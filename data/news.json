@@ -32,12 +32,13 @@
  "pro_sources": [
   "서울프라퍼티인사이트(SPI)",
   "딜사이트",
+  "더벨",
   "딜북뉴스",
   "디벨로퍼뉴스",
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1077,
+ "count": 1094,
  "items": [
   {
    "title": "대신證 “SK텔레콤, AI 데이터센터에 투입할 실탄 8.4조 확보”",
@@ -2436,6 +2437,22 @@
    "source_url": "https://www.kifuture.com"
   },
   {
+   "title": "주주 바뀐 케이핀운용, 부동산 펀드로 트랙레코드 첫발",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR2JVMDhDdkRDdEk4eWp2Z1BlVWk0TVpmTk93VWFGeE4yeHVhLXVSVnNtRDBWYlNBVmlUYUdZLWtGOVlYNWxaWWVaOGJoM04xZmMwVjUwOEd2U3dyaWFDaGNQbVMtSlM1Ml9kT2N5WVBsRDFWblM1ZDRaWmVJU0pNOEVLWkIteV9EMjFz?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-22T01:09:47+00:00",
+   "id": "7cf5998d42",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "부산역에 550면 주차빌딩 들어선다…코레일 민간사업자 공모",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00Vl9JOWstSmhfU09nRGVaMmc5QmtCTWZJRmhXTmlwWTVxTGkyN1F5ZC15Ymp3Mk5POWFxUGNpRDNSX0dvNm9nSjVKV2ViOWx2QzFBRzduRlRWQjI3M3NsTFk2VVppdE9iUEk5NFQ5VWNTWTA5?oc=5",
    "source": "부산일보",
@@ -3229,6 +3246,22 @@
    "pro": "대한경제"
   },
   {
+   "title": "'국민연금 4000억 약정' 스틱인베 펀드 1305억 순손실",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQk5pRi0zY2VjSzdFcnVTbWpKaE5YVzA3LWs0dktDczAzR0I0MUFBVzR4cXFRc2FuMXZmaDlGRDdKaUhGdkpBRzdHTlV0YXI4UURqT1JXYkpvQWdpRDU0YTRmSG41ZnVEcV9wSUFiRjdqSFctX0QzdTlFc2dQM1lLVXNMTVhUalU3?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-21T10:03:54+00:00",
+   "id": "b43f83d86c",
+   "tags": [
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "갈길 먼 죽전 물류센터 부지 개발… 용인시장 공약에도 이행은 뒷짐",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mbXJyS094d3NKUWRHdUd6bVFQVXBGSHZvQ0ZEX29jSDRBRmJKV25UMW9kVDl4LWNLb0x5cTZwbVNRdHB1dWJacmJ6Z3kyV1ZjUHc?oc=5",
    "source": "경인일보",
@@ -3426,6 +3459,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "건설사 12곳, 정비사업 수주액 80조원 육박…현대건설 '15조' 선두",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqS1Bac2Z2NWlIaFc0SWV2VGpEWWJWckF1al9LRHNoak5VVmFYeUpNSmp3c3ROM3JqUllfQURuM3pWc0VDc3djVnR3Z1hXd1JFQmhsUGF3SFhyZGRvUmVRSkNkbEJpUHZRUFdOeQ?oc=5",
+   "source": "굿모닝경제",
+   "source_url": "https://www.goodkyung.com",
+   "published": "2026-12-21T08:42:11+00:00",
+   "id": "719008cf10",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -4850,6 +4898,22 @@
    "source_url": "https://www.pinpointnews.co.kr"
   },
   {
+   "title": "PF",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMVExMF9NcVNVMVo2MFhfUFpYRHl0dW1ScHdTc0dmVjQ1Uzd2ZERzb1ZubGtMOUV4a2kzeDNUUWxCLXpKYzZCODRneWROcGE4RjhlR1h6a0FaQnAwVktKNVhKdHU?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-21T05:51:55+00:00",
+   "id": "21080924b5",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "영등포 1.7만평 오피스 ‘이레빌딩’, 젠스타메이트·삼정KPMG 매각 주관",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHdqc2pTMjVUTEhvTXBJRmt0SHRIaWVCajFZb0xGTkhfenVLdFhGVWpQanlIVy1DMFgwX3hTdWFsWUFMRGRwa21wbGdkMmZXTHpSaGdRTnVLeDNuYVNfbE5ZeVZJRUxvY0lVaUNad28yNFBsX0RUbVAtRmtzQlZVcVpKb01sMURXZk1lLTR2bDZzdDNiVTBPTVRDVElLakdCWm5rZDRONFRXZHl2YXBJSUM2NA?oc=5",
    "source": "딜북뉴스",
@@ -5280,6 +5344,24 @@
     "development:logistics"
    ],
    "source_url": "https://weekly.hankooki.com"
+  },
+  {
+   "title": "현대백화점 판교점, 5층 옥외 구역 수직 증축 검토",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3Y2RKV1J1emIxYW96b2dSU3NGdG9XM2UzLUtZWFdhd0Q4Rkd5Ri1RS2ZrREl6Z2NfSXQxdEFLSl9OMmc2eUd0V3FOZXRNNmtGZnpyX0RkSDZ2bVQ1SmFJY3ExX1pVUUVvVS1nQVludi01MnYzUDh4UUtpdEV3UQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-21T04:07:42+00:00",
+   "id": "df7f91b833",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "판교"
+   ],
+   "pro": "더벨"
   },
   {
    "title": "李대통령 AI 인프라 투자, 지방 중심…울산 SK데이터센터 찾아 약속",
@@ -9294,6 +9376,22 @@
    "source_url": "https://www.epnews.net"
   },
   {
+   "title": "리딩자산운용 1호 리츠…내년 3월 차환 첫 시험대",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFBSZXpkZmlQbWxTS0p2bzVaZW5OTFo1aHdWclJ6WmVrbTQ2c0k5ZU02Sk90aFpaMU5WR3doSTZDMGVySVZSVWp0U2NVR2N0Y2kzdkJMZVZKVGlHekIyYVdDSWxrMjIybnpsdmhjbmp0ZndQM1pGQ0pSemtZQmk2R182bWJ4cGdIWDdv?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-18T08:00:00+00:00",
+   "id": "2bc3851a66",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "하남 스타필드 교통체증에 뿔난 주민들…개발 앞두고 대책 마련 촉구",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pRUtYYXJSSVJjNjM4cEZnWmM2UTljZVN2c2dHWi13ekJpdkdyT1hSdU5yT2FrNTl6cm1IY0hlT3Q2M0dUcTJnT2wtRzVoWS12UFFEUnk2Q2pMaXc?oc=5",
    "source": "경기일보",
@@ -9309,6 +9407,21 @@
     "shinsegae:group"
    ],
    "source_url": "https://www.kyeonggi.com"
+  },
+  {
+   "title": "효성중공업, 청담동 오피스 신축공사 2,553억 원 수주…계열회사와 계약",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42VEVpdkFKaTU0ZVltSWtjSTVQNjdDVUlyWUpOOTFHdGJkOElRZlBsMG5KbmFDUFEtQWY1WTdQQlgwOEJHdFVkdWtjb25SMF95N1YyZkNTSFdKSy00Ul9mNzVFNU9LQUNadlVyMA?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2026-12-18T07:54:27+00:00",
+   "id": "3ae65ed7b0",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "코오롱글로벌, 하이테크 사업 날개 단다…첨단시설 수주 확대",
@@ -10702,6 +10815,22 @@
    "source_url": "https://www.4th.kr"
   },
   {
+   "title": "[Deal Done] 프리미어, 한국펀드파트너스 품는다…PTA 재출자 불참",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY1dDbmxIRXhLUGZfNUVrem1MSzhKUjBJVlRnLXZHOU9FcXc0b3RMeVVLUHE0Wmc1U2dmWTJFWXZoYndHSVFIOThVSnZXQzBKbF9rR19fWE9lUGdDaUlzY3RFNzR0MXY5RWNNSkl3aUUxRlBfTUloODhmVHozVUNVYmk5cTF3Y0RRX21B?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-18T01:46:51+00:00",
+   "id": "c7c2b244de",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "도심복합개발사업, 도시정비법상 ‘1+1주택 공급’ 특례 적용 불가",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BRUxCankzSFZ6OVZKOEd3ODFGUTZtd0pOeVQ5US0xUjZGVXliYzVVRDhMMFZsOXVQYWZSYUdXcFF1a1RRY2FBbnBNOTRpR3RSS29KZDFTN1dxS0Q0NlJoTjRhS2UyV0Ny?oc=5",
    "source": "한국주택경제신문",
@@ -11047,6 +11176,22 @@
     "development:retail"
    ],
    "source_url": "https://kr.investing.com"
+  },
+  {
+   "title": "[상장 리츠 리포트] 한화리츠, 금리 상승에도 연간 배당 유지 가닥",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlliUTZ0RUU3cVByMEI2OVV4ZGxtMjE3RWs1WVF0XzhPUWVpZ3p0N0N0SDRVWkd1Q0UwUEV0NFFxZlpVOFo3NHBWbmlrWDBmS3JYcFB4MHJNaTdTVU1EMWNhNW9HX3gxT1hQMWZFU2xxWHFjcEF2ZUJuRHRQaERKQVJHSEdxUm9zX1pR?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T22:01:00+00:00",
+   "id": "7e54ef0e2e",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "저축은행 규제 개편…소상공인 대출 여력 확대되나",
@@ -11441,6 +11586,22 @@
    "source_url": "https://www.digitaltoday.co.kr"
   },
   {
+   "title": "신세계에 자사주 매입 요구…팰리서 3% 무게는",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hRWExTmdVdXoxRHpuOUZucW9nbWY2MEcxTFBVakROWjQ4ZURmR3hVTTZGOUZVN1ZiT3VhLWgyVDM2TVhJbHVLSHo4TndSbWR6djBBb01FTGE0R203bk1ka3BCNVZzSFdmZ0hFMlhpRTBaOElWT1hrZGlEaVFVdw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T08:46:54+00:00",
+   "id": "c24f8a74af",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "한화 건설부문, 데이터센터 13개 사업 수행… 시장 공략 강화",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tSFJZWkplS1ZBblNHUUhfZVFSOVhYSjVoWUt0QVdsemNwbzZEeTUwamZLLU1VeS1YNUNicGRLdWdZS1l0cHoxQ0wzUGpQNkJSeGl0Q1FlVkM5a2txazMxaDRfZ2pHTVNiNzhGamhwbGczWHJuQmfSAWZBVV95cUxQNzdtbUNTbVBLMjBleHU5Ujl4dzJjS0FBZEtONFZxeW1TTzNFd3NOT2RteGJmQlZpcGpYM0Z0eWZYVkRFaktEaDdJRWN4cjduaHZjbXdRXzRXVXhfWExOSzJySjlfMlE?oc=5",
    "source": "동아일보",
@@ -11456,6 +11617,24 @@
    "source_url": "https://www.donga.com"
   },
   {
+   "title": "[SK인천석유화학 유동화] SK이노, 인천석화 지분 절반 비톨에 매각…원유 조달·수출 '공동경영'",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPV0RCWm1jRlJNREZVVFlnZGtXZ1JLd0FoQ3pYY1FrWjRhdVZiN1lFUzk2bjNxZTZGMU5GWkU3R05wTFpRcGJYbGQ1NkQyZGJqUVJhclpGdlpoRDJ2ak41d3lXUEh3cWVVeHdmSVV4cTRPTkNNQ1FHTkMtLUtsQQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T08:40:33+00:00",
+   "id": "7754b15cf4",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [
+    "인천"
+   ],
+   "pro": "더벨"
+  },
+  {
    "title": "부동산 PF 수치 개선 착시…? 내년 저축은행 더 어려워질 이유",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nRV9GMGRBUnI1VzlBNVhGcExKdFpicjFxSmJxNFJxOUtWTkUtSkdCNUE3cHE0WF9TWTNIRFlZbzh1TXViRTBSRmxjUzBKMjlfYnljdmRxTEluMlJTUEJIVnhLMGQ4Q2NqT0Vv0gFwQVVfeXFMUDRBWEVWWkJaRjl6TVZwQk9fdVlFRjdON3drLTF6MXlxXzBldWhnRGxBSVp2S1ZzTTNITDlNSVVYellUbE1WRDdXVTRKSXRVUXZ0TWFGdG5ZSFU3dWZ3clZyQkRIbVpjQk5uTTFnMjR3WA?oc=5",
    "source": "머니투데이",
@@ -11469,6 +11648,22 @@
     "capital:pf"
    ],
    "source_url": "https://www.mt.co.kr"
+  },
+  {
+   "title": "퍼시픽운용, 캠코 PF 정상화펀드 입성…주거 경험 주효",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYVdhQ2RzT0otUi0tcUZVM3ZEVzh1TkdEZFhZV3gwUW9qbFl2dlRHVzk5ZlI1MnhvNXlWeXVubmVVZ3ltdV9Kb0FvQ011Rm9MZWVERXFtYWpHZGczWWZWbE0zZDBlT0UxM21pZk1nTlJzeTV1VWtWT0U4VktRYWs3N0hfdzZxRzVjNVE?oc=5",
+   "source": "thebell Free",
+   "source_url": "https://m.thebell.co.kr",
+   "published": "2026-12-17T08:28:00+00:00",
+   "id": "bc6b2d6d72",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "열흘새 3곳 출점 … 이마트, 오프라인 승부수",
@@ -11885,6 +12080,22 @@
    "source_url": "https://it.chosun.com"
   },
   {
+   "title": "[SK AI 플라이휠 전략] 반도체부터 전력까지, 최태원의 '데이터센터 수출' 구상",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IbmpFaHBwV08xS0k4Z21mQnpfVnlabHdLZkhkQXBZVzFuZ1JjcFpydklEcktjWXJwTjNwTG41blV0di1VMnhsc01SMDBLN0xEU2hpVkd4dEJ5dDhJWE9keDZIYmxQRGZfa1ZUV0I4SHNZRU8yakZ1SnJveTFiQQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T06:55:58+00:00",
+   "id": "a9135f0e8d",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "[두산건설 재도약]③ PF 보증 64% 줄였다…결국은 '선별 수주'",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LOUJRY0JieE4wVU5LMUROUUtXVjJuN3hmOUdlYWpkbVAxSVFKVTZZMWk3WHpNYU5tZE8xcnliX210OVplZVE?oc=5",
    "source": "Daum",
@@ -12151,6 +12362,24 @@
    "source_url": "https://www.seoultimes.news"
   },
   {
+   "title": "[자본시장 패러다임 대전환] 메리츠 방식이 규칙으로, 좁아지는 자금조달 통로",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TUVFCaWNxSmlaYXFGWW9jWkNpV25WUWFZeXY4Y0pXUURXSVJJME4zT3hpNi13blRQZ0RCaENadWFZVEVSek5LRTdmNS1zRFBMSWUyS21KMExrOGdhTXFMa25KUXl1WjFlcHplVkJIUVFDTXloRHdwWDJMWExxUQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T05:31:00+00:00",
+   "id": "26a0ed9692",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [
+    "대전"
+   ],
+   "pro": "더벨"
+  },
+  {
    "title": "스틱인베스트먼트, '데이터센터' 이온에 첫 스케일업 펀드 투자",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zRjlmWEc2bG5TVzZnU3VHLWJkVm5Gd2FiR2t2M1NyNXNFSzZqR2h1Vm5mZ3RWM1Y5M2xZREgycTR3SkZndk5YTDBJY3AzZ18zWUtn0gFYQVVfeXFMUFFlOWhOcjVnRVQzV2kwTDhPUGg0T2hYaUxBcm9Xa2l6a09HWXlvM3Y0MDFVbHRhZmVHcFBFQjc3WFVqcjJYaGlpUVlmeENjQ1lEZWdjMjBIWQ?oc=5",
    "source": "SBS Biz",
@@ -12244,6 +12473,22 @@
     "capital:pf"
    ],
    "source_url": "https://www.greened.kr"
+  },
+  {
+   "title": "최대주주 구주 매각 에스엔바이오, '상장전 지배구조 재편'",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50LWtXOGpkRDJOUFU0YnRTM2RNdzlVU2FTMXJyb3RTWDdhVVAyWmZTMTlWNGVxMS1faW1sQVFadTRUYzBLNU5aUlk2V1k4dlJLMXpxU0lWSWF3MDk5d2RTSHNPUEZXSjcwbGdIOVlLWkRvc3BSY2l2Z0d3RkNBdw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T05:10:36+00:00",
+   "id": "8595e1852e",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "스타필드빌리지 청주, 18일 개장... 엔포드호텔에 쇼핑·미식 공간 결합",
@@ -13168,6 +13413,24 @@
    "source_url": "https://www.businesspost.co.kr"
   },
   {
+   "title": "[자본시장 패러다임 대전환] 개혁 수장 배출한 메리츠, 이미지 쇄신 기회 잡나",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWhwYXo1eVdRdzhVR1hjX1VkTXZJVmdDcTIyelctRUkyUFBLSDFjaUZTQ1B2S2c5TXFxZG5McmU3UXo5V2R4UG1IYXpSTWxIQWRPei1CZnpvdzBrX1kzNG9ZY3FjWkFMdjBRXzR5aTFDT3NYcTRMS2ItOU5DaU92dTlnVW4zdXFDLUU4?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-16T23:05:18+00:00",
+   "id": "ee72a98b5e",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [
+    "대전"
+   ],
+   "pro": "더벨"
+  },
+  {
    "title": "\"부동산은 결국 현장…얼어붙은 PF 녹이는 노하우 있다\"",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XdnRER2FmM25RcDY4Rk1rYmVHTDYtNjhXSGhLN3dhV21vVjVfV0xvMnV0blNyZkw5TUQ0bVhLa09Vb2ZQZzJmSVBjR2RKa3M?oc=5",
    "source": "딜사이트",
@@ -13213,6 +13476,22 @@
    "raw_tags": [
     "shinsegae:group"
    ]
+  },
+  {
+   "title": "[FSN 넥스트 스텝] 지분투자 전략, 광고회사에서 액셀러레이터 도약",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fLVNMN2t4TDBKVjB2NEE2UDNLNWNKSmgwcWtkZjZ4bDVOTVJnMUdjak90RDF4dngyV2pIMl9JdG5HRDRwTDB0ZnJ1QlNrd2dhdWpYc2xEZFBJLVJMdTBNaDdYeFVvNTRVYlViUkxCTHMxVnpWclpGQW5SS01vQQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-16T22:00:57+00:00",
+   "id": "9b7105e08e",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "‘새벽배송’ 도전장 낸 네이버… 1조 투자해 쿠팡 아성에 맞불",
@@ -13835,7 +14114,8 @@
    "regions": [],
    "raw_tags": [
     "development:mixed"
-   ]
+   ],
+   "source_url": "https://www.lak.co.kr"
   },
   {
    "title": "‘금투세 공포’ 과장됐나…“금융자산 과세 재논의해야”",
@@ -14552,19 +14832,20 @@
    "regions": []
   },
   {
-   "title": "한화 건설부문, 전력·냉각 기술 강화 박차…데이터센터 시장 정조준",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MUkJSSUlhNGtRT2lDNlE5ZGVrekE2d0tQV1FRQ0NpQ2FuZEdJWXZnY01BWGZBdUJadElLX1VFY00wMHpqV19DUE5oeEVONkk4amJ2NHQ3ejhhN2M4amtfYW5iOFZPelZ2N09r0gFvQVVfeXFMTm83SzEtWDhVVFpBQUVIY2VfS3dBa0hfbUJITDFsempqaGpwLWYyT3Yxdy1xd0I0cVdFbF9BcWdtV3BQMHFJVlNQNG1nNlRXcm5TN0V5ZjdTby1BM0hCNFZpZnhBRHdmYk55NVFzT1FZ?oc=5",
-   "source": "투데이신문",
-   "source_url": "https://www.ntoday.co.kr",
-   "published": "2026-12-16T02:58:53+00:00",
-   "id": "d4eddfeeb8",
+   "title": "'12.6조' 네이버 GPU 투자, 브룩필드와 대주단의 회수 셈법은",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kZ29MakJwWnVPMXJXbXpaY29FeFZfS1QxVzVzc1hRTVI1WUpYRFFxNVRRNUVaSm5TU3RlbnJCb21WZGJfWmtHQk5WalpTY1hBaGlET1E4SnFxV0lsT1hxeEEtR3ZRYjJtU09nVGR4UVVYbDQ1MEFNVEF1WTNwUQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-16T03:00:00+00:00",
+   "id": "9ab8ebc773",
    "tags": [
-    "development:datacenter"
+    "capital:pf"
    ],
    "raw_tags": [
-    "development:datacenter"
+    "capital:pf"
    ],
-   "regions": []
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "리조트 50년 노하우, 집으로 옮겼다… 모나용평 ‘리저브용평’ 첫 공급",
@@ -16770,6 +17051,20 @@
    ]
   },
   {
+   "title": "다보링크, 유증·CB 줄줄이 차질…최대주주엔 23억 대여",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzTHN0YnZseER2dU1mZ0R2M1J2QUI1SGZFeWJIWHl0M3NpZ21LOEE2UkRIVFd6VTdZcUhib1ljdTZHMldpOEEyUjI4R2I4aFE?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-22T21:30:00+00:00",
+   "id": "1ae0ba9e6b",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
+  {
    "title": "[2027 건설·부동산 전망] 첨단 산업이 끌고 전세난·고금리 흔들",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sT3QzVmptTHAwdXNtTlZScmdKMER6VHJDU3hCMnJmRjBJVGJ3di13ZXV3MTRDeHFlXy1teThJTFF1YVBveHptdmM3dWFxdkdmQ0hmamFSeGJBTkVOSEd6M21hR19Jc19ETzY5TUFXdklLcE1a?oc=5",
    "source": "파이낸셜포스트",
@@ -16901,6 +17196,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "베트남 남부 데이터센터 시장, 10억 달러 규모 경쟁에 돌입 [VietNam Insight]",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GaGJvZHg5U053aVFRS3c2RkVua0JYblJvdmFkQnNqaUVPc2xkSFVMRWRXOVZqbjJvY1JSZ2FCc0gwRzVHVEh2NlgydDQyOC1sam9LNGJiZlg2Tm5wbFcteFZHYU1vMWxWUmwwUF9R0gFyQVVfeXFMT1V2NGdYZkh6Q3ZtQXFWRWZrV0Q3bHpaYk93WnpVOXBGMm5FSXRVQlo2WFFGOVdlWnNUeUp2OWVieXRtZWJzQnFiQkZwMWRrR0NEQUhoRWcxaHk0RURXTlFmVFRqejk2dFI3bmdudUdSWFN3?oc=5",
+   "source": "시티타임스 CityTimes",
+   "source_url": "https://www.citytimes.co.kr",
+   "published": "2026-12-22T13:11:51+00:00",
+   "id": "da9a2fd107",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -17190,6 +17498,22 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "[LP Radar] 대전투자금융 500억 출자사업에 24곳 지원",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcU9qWENxdExfaEFndTdJTEZScC11NUhSeDNZclRwSW5ZdnNZemNLSkhHVkRXbzhmQnQ3XzNYRXJab3dMdXRZeGt5RXN0ZTZ2Y2pWOGtCOFpzbUNHSjZKTUhaM0dYSjU4cUhPWjJEOWNBemZTMTNyRFl6N2N1ZmYwZWlkRWt2OWhM?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-22T08:53:11+00:00",
+   "id": "bfa9d8a3ca",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [
+    "대전"
+   ],
+   "pro": "더벨"
   },
   {
    "title": "게임사 잇단 자사주 소각..펄어비스 1000억 추가 결정",
@@ -17783,6 +18107,48 @@
     "development:hotel"
    ],
    "regions": []
+  },
+  {
+   "title": "[하우스 분석 | 메리츠증권] 포스타입 IPO 공동주관사 낙점, ECM 인력 보강 결실",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGJpaHBqZUJDamdlM1Y3TjlHNUV6Rm04c0tYY0xoWXFybVZSaTZkOVYtOTdyS1F0VWdmcHJPeHhmVUNSLWZSaFVIcUtaZ2xNcldOOXhRdW44S0NJYXJrUUl6UExMUEZGZ0J2VEw2MmtYS3ZsY3lSbzlINndTTHVxMzJLanhQTlJ5OWVn?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-22T07:00:43+00:00",
+   "id": "0b6ab4ff8f",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
+   "title": "[이회림가 3세 경영 진단] 지배력 갖춘 이우성·이우일, 증여세에 막힌 지분 승계",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWtyQmVXSmFMOXBRTUJrcWVUdUYyYnZPeERTcTVYbUZpYVNsQmtNYTJHR2tEaUYwX0J3LWtqckgwTC0xTXJELTRVR3l6VTVIcEV0dWVtazk3UXhyQWNERjE2M3NfYmhxc1Q0U0xNZXc5M0poUFRyZklPaHlPbEFrZ0IwRWQtYzBRTlNB?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-22T06:59:38+00:00",
+   "id": "49f050a2e8",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
+   "title": "[2027 벤처출자 LP 로드맵] 조병준 총회연금 실장 \"VC는 알파 포지션, 섹터 쏠림은 경계\"",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMU5jSlQySUF5SkZLMEV1YVpacGFYSzh4aUF4anUwMUlKYklkcnZVMTJJZk5vdTJOZmJZQ2w1b3pZVVYyTnBhRU9LeTRhSVBISGZYWTdqSUNEYWxTNlFDdDJoZHpLS0MxaUItSFJCVm5obEFFWHZYT0xLS1VrZ0RCT3VOLTJpWU9KT2t3?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-22T06:59:12+00:00",
+   "id": "ee5678ab9f",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "한양증권, 공식 유튜브 누적 조회 수 100만 회 돌파",
@@ -19540,6 +19906,22 @@
    "source_url": "https://www.mt.co.kr"
   },
   {
+   "title": "[2027 벤처출자 LP 로드맵] 고양투자청, 내년 직·간접투자 병행…GP·LP 사업 각각 추진",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc2xUZ1VoS2tvUnNtb24yUUJWN3RsUnR1NkZDblBSeFczMkxVYVFpdnRROWw4RVo0UVJJRGVnUjVzbnV1MmlCTXE4VDNTdHN5czNnd3JVWFFJSVhDMVA3czZpQ19CVlAtcVFaTzBjZ3FFUTZ4QnhRVUJSaG55NUtlODg3c09pMkh2WVE4?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-21T23:07:22+00:00",
+   "id": "230628b9fe",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [
+    "고양"
+   ],
+   "pro": "더벨"
+  },
+  {
    "title": "모두투어 창업주, 지분 3위로 밀려…옛 계열사 인맥 '백기사' 될까",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mWjVjS1hqcWV4U3ZUUzVXaV9HN3Z2YXhrR01IaFdrYXhCSnB2NVpZMG9yYTFWZTZ5SXVWbGlhaUktb0duU0NaU1F5T0dSZTg?oc=5",
    "source": "딜사이트",
@@ -20210,7 +20592,8 @@
    "regions": [],
    "raw_tags": [
     "development:logistics",
-    "shinsegae:group"
+    "shinsegae:group",
+    "shinsegae:property"
    ],
    "source_url": "https://www.newsfreezone.co.kr"
   },
@@ -20504,6 +20887,20 @@
     "capital:investor"
    ],
    "source_url": "https://www.greened.kr"
+  },
+  {
+   "title": "[하우스 분석 | LS증권] 홍원식호 연말 인사, 리테일에 힘 싣고 IB 재정비",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zWVp0SEgwcDZnMXpTMHBNTXlIdmJYT215YVU2RkhvUDd1dHZfN3Q5VVJQZERqbXdvUjNia3BOWG9CWjBVMW9DVDBHczdXYkNtOENiYWNYbjA5OFVKbWotM2Q1TDlfcVA1RDEyenEyd1BFZ1J6OWFVb3lvdzhndw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-21T05:46:30+00:00",
+   "id": "11756a66a3",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "서울주택도시개발공사, 제52차 장기전세주택 1582세대 모집",
@@ -20938,6 +21335,20 @@
    "source_url": "https://www.tbc.co.kr"
   },
   {
+   "title": "이마트, 장기 승진 누락자 권고사직 추진",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFWV94b3E0TGNWTGJGLWhuUjNIaVUxQ0JCNDdKN3l0RXdzNWwyQUlHREtFQ3FfU0FQTmc2WVhCbEFPM21uWHQzY29YMHUxa3NMX3VJN2hnV1hlams1RjU0TEZRXzdoMGM0UFJnSktOZDZtMlVEZzdlRGZOQjlnZw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-21T01:46:15+00:00",
+   "id": "9ecabca19b",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "석 달 연속 신규 출점…탑텐, 생활 밀착형 유통 채널 접점 확대",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HeWlPM2tKM2x6c2dZRXFndDdzSVlQM2RLYlotcENKRlN2QS1nWFo1VXlqVzJQbWp3UGxzZi16bUxzZ0VHTUhGanVxd0lKNHRVM1dham96bExNWlFiTmJsV3F0RmdLQQ?oc=5",
    "source": "열린뉴스통신",
@@ -21243,6 +21654,20 @@
    "source_url": "http://www.sisacast.kr"
   },
   {
+   "title": "[삼성 거버넌스 전환 10년] 지배구조 바꾼 사법 이슈…순환출자 해소+지주전환 포기",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeFY3NWo1WXJOaDN6aG5KUFFITkhKemltRmtmekdud0tuSTYtYUdxdEV2NTdRMlhrZHZDckhMN2h4VVhMNUtZamx4WVkyZ2NLTlpDV2ZSMTBRQTZzZ0MtMS01V0lWdG04V0xablZRY3ZfeXVUSU9CcWhfME9PUk9TMnU3aWtKekd5?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-20T23:22:11+00:00",
+   "id": "d86051b16a",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "어벤져스 둠스데이, 박스오피스·예매율 1위",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ELTZmalFDWGo3QU5FeE5vVTBvUXZFUjJ3ejBCenRTZTRwcWFSUXo1ZElJT2VoZUdTdGIzd3FfRnF1Zkd1ckoxY1JZQ3lQRTJqc2MydUhSZTEzYXVQNFFrUnZ1dFc?oc=5",
    "source": "bnt뉴스",
@@ -21267,6 +21692,20 @@
     "development:logistics"
    ],
    "source_url": "https://dosyahaber.com"
+  },
+  {
+   "title": "[Weekly Brief] 이마트 1조 영구채 납입…LIG D&A 영구채 금리 확정",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2ctaGd3S0xMTThtSHBkQVVscnVMbUQ4ZElMalhXU1gtOFYzc0oxd3hIbWV5dkF3M0Z0QjEyd2lZaHJPYUR6ZFRELW1wRkJDSWJiZHNXVHdiREMzbHVYazVfVlhqN0pEdTlnNjdhOU5PdVBNZEhmWlZvYjJTRGtkM2dTcVUzdko5ektF?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-20T22:08:16+00:00",
+   "id": "ff81372217",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "“혹평에도 대박”… 어벤져스 둠스데이, 북미 흥행 신기록",
@@ -21536,7 +21975,8 @@
    "regions": [],
    "raw_tags": [
     "capital:investor"
-   ]
+   ],
+   "source_url": "https://www.pinpointnews.co.kr"
   },
   {
    "title": "[IPO 레이더] 신세계톰보이, 브랜드의 저력…다시 성장 궤도에 오를까",
@@ -21768,6 +22208,20 @@
     "capital:equity"
    ],
    "source_url": "https://tradersunion.com"
+  },
+  {
+   "title": "[LP Radar] NH벤처투자, 첫 민간모펀드 출자 GP 3곳 선정",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNk5Rb3pTSjFyTU5kcHZiaGZ5OHBRU0RBTk9HMFRRNG5DcjZKcThuWXg0RU1Ib2lQZW9sblNndmFkT0w5bHd4VldUaTl4ekcyT0duTUhOVXhnZExyaUdndC1sYUNaYVlLSFlZUll3S1ZYdk1EaG1tRXM2Q2dXOHhTLS1XOWNNanc2?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-20T08:25:10+00:00",
+   "id": "5fc21f9488",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "LH, 옛 공항고 부지에 공공주택 270가구 공급…복합개발 속도",
@@ -23886,6 +24340,20 @@
    ]
   },
   {
+   "title": "'태석광학 2대주주' 에이스톤벤처스, 멀티플 5배 넘본다",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yaHB2aWJBX3JHMFpTN1BWOHRyZ2M2aGdkSHhQZEM1RzNNbjk1TTdTc3Z5N0xrSVl0VWgxV2t2UzRrdVg4YndLQmloRE9EblpKX05BLUhPVFJtMF9nZGtyRDE2T0xQRk5nVkxOdjNuWjVPMjZ3N2xkaGR5MXJOdw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-18T01:40:10+00:00",
+   "id": "f4e2789072",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "현대차그룹, 새만금 AI 데이터센터· 태양광 발전 투자협약 체결…내년 3월 착공",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYm93VEh0aWFrd1dSdFg5R2lRTnQxNXJjR0xWSGgySzgzR0prdlhoOGlDZVFuWW5IZXk0bmpnOG5ESUZ0N1VCMnhxQ2JmT1lxX1pKZmQ1M1RxOFFJdWJfLXVwSl9uYTBiRmpuaXhuUzgyYl9SdExOZnUxYmt5aHRxMQ?oc=5",
    "source": "이데일리",
@@ -24188,6 +24656,20 @@
     "development:retail"
    ],
    "source_url": "https://www.securities.io"
+  },
+  {
+   "title": "[thebell note] 경찰공제회에 도는 활기",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85YmdPQ0JRY2ZjME9PbzRZRklITTgwc091LXJFazk0ME5CTnZWYkVKWXNweXc4ZFdDX1V1YzRvQ0owV0VrdEwySEwzUWNOY0hZWURvSEFrRF8wbHVHTG5wYWZ1VE96S2w4RDR3bkU3S1IwazkyWDdfMU5HNERVUQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T23:17:17+00:00",
+   "id": "aa39d43cda",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "[분석] 마이크론, 깜짝 실적에도 주가는 뒷걸음",
@@ -24867,6 +25349,21 @@
    ]
   },
   {
+   "title": "[이사회 분석 | 신세계몰] SSG닷컴과 동일한 구성, 교차지분 정리가 분수령",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEVXIyNEQ1cm1tVGp6a1Y4Y0NtX0tfbmNfYXFNQWFhM0pqXzA5by1BWWx3NFFGRExzejRScUM0NW5Qcm1VeEpsbWFMWHBzZVRmRDFBY2ZKU2s5LXhuUHlkLXB6SlBGLWExS3FMMmh0ZW9iRTJVQkV3Qkk3Mzhpdw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T08:00:00+00:00",
+   "id": "26eb5058a6",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity",
+    "shinsegae:group"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "스타필드 마켓 광명점 그랜드 오픈 外 아이파크몰·요기요·경동나비엔 [유통단신]",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DTVZ4N1ZUV1h4OGdnUmZ0czlIVVBFdGVHTEV6RWZ1RU54Q3dWaU14YlhzWUtpWHRIM2JhdFg5MDIxY1REdEdvT01kZWJ1Q2oxbmJRSlBGNlhZM1kyZFhvdW9TNA?oc=5",
    "source": "쿠키뉴스",
@@ -24929,6 +25426,20 @@
     "development:office"
    ],
    "source_url": "https://biz.chosun.com"
+  },
+  {
+   "title": "[신세계면세점 새판짜기] 비용 덜어낸 흑자…'매출 회복' 시험대",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHTy1PLWdhc0FrWlIyZWlleVYxRkxhOUpGOUhtczQxRUVZWXdvekRmUjNDdHZKZEFpUGJlOS1pUDhhVjRlajAzUjhoYV9fblJQOFFkTTl6VFF0bkdjNkVEbDRjVUMxNXdzU2xfbmliTWM2alZaMFFOQmNnY3p6dw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T07:34:19+00:00",
+   "id": "177248378a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "이찬진 금감원장, 부실징후기업 308곳 17년래 최다",
@@ -25044,7 +25555,8 @@
    "regions": [],
    "raw_tags": [
     "development:datacenter"
-   ]
+   ],
+   "source_url": "https://www.vietnam.vn"
   },
   {
    "title": "'370억 원' 맨션 되팔아 \"90억 남기겠다\"…유명 유튜버, 어마어마한 스케일에 입이 '떡' [MHN:글로벌]",
@@ -25083,6 +25595,20 @@
     "capital:pf"
    ],
    "source_url": "https://www.ppss.kr"
+  },
+  {
+   "title": "[의무공개매수의 경제학] 대주주가 덜 팔면 일반주주 2조 더 받는다",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdnV6a2hEczdHZGhzcEp0dU05ZkItTzNCNE9td3hsdWIwLUo0cG5pM3NuQlYzQVpnU1luenR6T3RaNHRxc3liZTdKQXdnQ3RfcUx2SjBEMmVGYzQxNW9RdVVCVXA0TndRaXVILXBLajdPTzB4S01KM0lxcDBtZHI2azZPUXBZME90eDk0?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T06:38:42+00:00",
+   "id": "d571561c51",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "도봉구 창동역 일대 광장·문화공원 조성",
@@ -25225,6 +25751,20 @@
    "source_url": "https://www.newsis.com"
   },
   {
+   "title": "[지배구조 분석 | 엠투엔] 최대주주 디케이마린, 장부에 못 미치는 자본 여력",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rVWhtb0lHREtaZmxRZk9kQ0h5am5rMy1zUkQzQnpmdmVROUdrMFZOV0MyOVpuTUMzeTdiUzQ3am5UUzBReVMzaUp3VFJDSFd6SUZBLWNfNXU1YXdxNVNQT1AyREZDRGo4OTNQX21fOUhSdzdIS1A3UHdKRm0yUQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T05:08:18+00:00",
+   "id": "9e59218272",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "[똑똑한쇼핑] 스타필드 빌리지 청주, 롯데백화점, 이마트, NS홈쇼핑, KT알파 쇼핑, G마켓, 롯데홈쇼핑, SSG닷컴, 쿠팡이츠, 요기요",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSS1daMGhpbDFvVFNXY0RxUWw1QWcxYTRYY3lUWERzX2d4Q2NuRWthOTZNeUdKVmtIMGFjU0g1T3ZmRHBVbU9ldndmT3FOQWJtNGlnSUhZdmZiaXM?oc=5",
    "source": "에너지경제신문",
@@ -25340,6 +25880,20 @@
     "development:hotel"
    ],
    "source_url": "https://www.newsis.com"
+  },
+  {
+   "title": "[현대차그룹 임원 인사] 외부 영입 '백오피스'로 확장…PR에도 구글 색채 입힌다",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42VTBkNmFEd2twdk9IMTBRM2xZMFpXUjhWYnRfNHMzWktRRlhKb0tUcDNJUWVZNF9MV3VlOWQ0YU5MbGJYVk9sN081N2RmRGNQY1IxN1JGVm5laXR1dmlsUHg1cU02LWNQeFRQcFFKa1Awc1Z4RVFrY0ZhX0VNdw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T02:18:02+00:00",
+   "id": "5ba6951e20",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "KG그룹, 상장사 주주환원율 50% 이상 추진…\"주주와의 약속 이행\"",
@@ -25527,6 +26081,20 @@
    "pro": "딜사이트"
   },
   {
+   "title": "[i-point] SG, 현대모비스 아산 물류센터에 에코스틸아스콘 공급",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeFAzSXY1WERWUzcyTHJ3b2w1VUREaFpxajZseUZVc2xqUGpteTNZSFhHRDNuNVBDN1VIS2lTRjNiSHRkb2MzWDdIckZNV3NrNHk1YjB1NWNyeHY3LWlHZ1B5UGMzQVZEbU12VUJhRGpnekpLdW1Udk1tMTlMUQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-17T00:33:33+00:00",
+   "id": "3f602b7da6",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "탑텐키즈, 스타필드 빌리지 청주점 오픈…체험형 매장 확대",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kazlUUGFWa0NoN1JSaDdFZFhINWxXTi0zMFFZQ2NDakdicVVlNHRKOEFscUpaVUV1MjVlaWZFU0Z1UlZfTlNNb3NKeHE5aE5ndEVDOXBLbk10elJ5UWhN?oc=5",
    "source": "뉴스1",
@@ -25642,6 +26210,20 @@
    ],
    "source_url": "https://dealsite.co.kr",
    "pro": "딜사이트"
+  },
+  {
+   "title": "[thebell note] 국민연금이 퇴직연금과 맞지 않는 이유",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oYVhuOTNSamhNNkRhV2VHTUE0aVUyWmt0NHRKVTQ1SGljSDRGM1dfVUZvb3kyaVNPNkJXWmEwbVdZdjFvLUdWbnlSVkNvaTEwMGdMSXctYzk3QVEyeFRhTk1VVlY5VTlaRDBSOEt0RTdqazJ4ZGI5X0xabw?oc=5",
+   "source": "thebell Free",
+   "source_url": "https://m.thebell.co.kr",
+   "published": "2026-12-16T22:52:00+00:00",
+   "id": "0bd1ba0bd5",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "[여의도 투자본부 1부] '미래에셋벤처투자, 위메이드' 명예의 전당 갈 종목은?",
@@ -26074,6 +26656,19 @@
    "source_url": "https://www.specialtimes.co.kr"
   },
   {
+   "title": "금감원, 디지털금융보안국·포용금융실 신설…포렌식팀도 눈길",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4M0FiWlVBQWJ4NE1MOTd4NWJqQzUzc0VvNGFsb2FlNHMwSWNoREsxb3FwcVNRZEpSWDI1TmFxOXZMWk9RWFQxdmg4bDRTTURHYnc?oc=5",
+   "source": "매일경제 마켓",
+   "source_url": "https://stock.mk.co.kr",
+   "published": "2026-12-16T06:14:01+00:00",
+   "id": "7119eab15a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트 2027년 '영업이익 1조' 목표 달성 불투명, 본업 수익성 개선에도 자회사 부진에 발목",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjZHA0bTBjWEFiQjhZVmVUYk1wSzZPdlNCajlzMGtRUUw5VzJpMk1lTzF5WnBISHJtQkFYOXQxUGFwUnNabjZUX0ZXaWJtc3hWUF9fMGdnX3VTV3k0NlZLWUJ1RjI3NnhqMnA1LWRFMnZtMEE?oc=5",
    "source": "비즈니스포스트",
@@ -26288,7 +26883,8 @@
    "regions": [],
    "raw_tags": [
     "development:office"
-   ]
+   ],
+   "source_url": "https://www.mk.co.kr"
   },
   {
    "title": "위블록, 글로벌 부동산 토큰화 나선다…SGC와 업무협약",

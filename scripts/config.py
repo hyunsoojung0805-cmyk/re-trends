@@ -67,7 +67,7 @@ DROP_WORDS = [
     "네이버 블로그", "[광고]", "[AD]", "ATLAS", "Rp", "billion",
     # '오피스'·'스타필드'가 들어가지만 다른 이야기
     "박스오피스", "오피스가드", "홈오피스", "메가박스", "특별관", "CGV", "마케팅", "해외채권", "축제",
-    "ETF", "리츠주", "수혜주", "관련주", "테마주", "주가", "목표가", "스타트업", "벤처", "토큰", "미국경제",
+    "ETF", "IPO", "ECM", "하우스 분석", "LP Radar", "거버넌스", "리츠주", "수혜주", "관련주", "테마주", "주가", "목표가", "스타트업", "벤처", "토큰", "미국경제",
 ]
 
 # 2) 제목에 이 중 하나는 있어야 함 (부동산 개발·거래 맥락)
@@ -116,6 +116,8 @@ PRO_SOURCES = [
     {"name": "서울프라퍼티인사이트(SPI)", "domain": "seoulpi.io", "names": ["SPI", "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스"],
      "queries": [""]},
     {"name": "딜사이트", "domain": "dealsite.co.kr", "names": ["딜사이트"],
+     "queries": ["부동산", "PF OR 브릿지론 OR 리파이낸싱", "오피스 OR 호텔 OR 물류센터 OR 데이터센터", "리츠 OR 운용사 OR 공제회 OR 연기금", "신세계 OR 이마트 OR 스타필드"]},
+    {"name": "더벨", "domain": "thebell.co.kr", "names": ["더벨", "thebell Free", "thebell"],
      "queries": ["부동산", "PF OR 브릿지론 OR 리파이낸싱", "오피스 OR 호텔 OR 물류센터 OR 데이터센터", "리츠 OR 운용사 OR 공제회 OR 연기금", "신세계 OR 이마트 OR 스타필드"]},
     {"name": "딜북뉴스", "domain": "dealbook.co.kr", "names": ["딜북뉴스"], "queries": [""]},
     {"name": "디벨로퍼뉴스", "domain": "dpnews.co.kr", "names": ["디벨로퍼뉴스"], "queries": [""]},

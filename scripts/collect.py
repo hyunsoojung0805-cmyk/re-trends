@@ -47,6 +47,7 @@ def clean_title(title, source):
     # Google 뉴스 제목 끝의 " - 언론사" 제거
     if source and title.endswith(" - " + source):
         title = title[: -len(" - " + source)]
+    title = re.sub(r" - (더벨|thebell)$", "", title)
     return re.sub(r"\s+", " ", title).strip()
 
 

@@ -42,7 +42,7 @@ python -m http.server 8000     # http://localhost:8000 접속
 
 ## 전문 매체
 
-서울프라퍼티인사이트(SPI), 딜사이트, 딜북뉴스, 디벨로퍼뉴스, 대한경제, 네이버페이 부동산(머니스토리)은 매체를 지정해 따로 모으고, 제목 키워드로 분야를 자동 분류합니다. 화면의 "전문 매체만"을 켜면 이 매체 기사만 볼 수 있습니다. 매체 추가는 `scripts/config.py`의 `PRO_SOURCES`에서 합니다. Vietnam.vn 같은 해외 매체는 `FOREIGN_SOURCES`, `FOREIGN_TLDS`로 제외합니다.
+서울프라퍼티인사이트(SPI), 딜사이트, 더벨, 딜북뉴스, 디벨로퍼뉴스, 대한경제, 네이버페이 부동산(머니스토리)은 매체를 지정해 따로 모으고, 제목 키워드로 분야를 자동 분류합니다. 화면의 "전문 매체만"을 켜면 이 매체 기사만 볼 수 있습니다. 매체 추가는 `scripts/config.py`의 `PRO_SOURCES`에서 합니다. Vietnam.vn 같은 해외 매체는 `FOREIGN_SOURCES`, `FOREIGN_TLDS`로 제외합니다.
 
 ## 키워드 맵
 
