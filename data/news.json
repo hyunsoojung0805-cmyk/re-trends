@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:26+09:00",
+ "updated": "2026-12-22T14:29+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -29,8 +29,19 @@
    }
   }
  },
- "count": 1448,
+ "count": 1471,
  "items": [
+  {
+   "title": "신한은행, 신진작가 4인 기획전 개최",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tZks2R093YWdSWUJYdXhTR2ZPaFlfMy13TG9aUUF4MlRZd2xtXzJBV3JwdG81ZGZWX29TWEFYcy1Mb242V3VhcjA2R1lvcUcwekdLWjA5OUZEaEhsVmlmc1h1dU96QQ?oc=5",
+   "source": "PRESS9",
+   "published": "2026-12-22T05:26:35+00:00",
+   "id": "18a13c3db1",
+   "tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "방배·내방역세권 민간도심복합개발1지구 추진위원회 PM(사업관리) 선정 입찰공고",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05aE52dVg0eFViMDdtT25CaldJakNmdjVGeElUQkRsc2hJeG16MlFpdWpCNTIyekRjT1BOS0hyWE8tUDg0UWVIbmh5LUNkbzN5dTN0YmVKMkZDQ0piYkJMb1R6ZzU2LWNr?oc=5",
@@ -333,6 +344,17 @@
    "regions": []
   },
   {
+   "title": "에잇퍼센트 석 달 연속 월간 흑자, 대출채권 해외 투자자와 잇는 사업도 시작",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PTXpmdndGUFdYLTl1QlRSeU5TV1duVUJlcFlYRE85M2xVVGtwSmo2NXFTUHVGQldNamVQU3M5ei1nUU9Da3dFNA?oc=5",
+   "source": "플래텀(Platum)",
+   "published": "2026-12-22T04:05:00+00:00",
+   "id": "05813ec410",
+   "tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "중수청, '前 직장 기술유출' 한화오션 거제 본사·서울 사무실 압색(종합)",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fVGdldDZXZXpKT3M5S2Z2dURBN2RQQmtfbWN2RnVYZllYTVJMS1VUQ2RIbmtvcWVqc29iM3gtY2dOWGtRV190TGNVeXdqbWliYUxLTHlpYXVvVnhGSXhCM1d2eV8?oc=5",
    "source": "뉴스1",
@@ -473,6 +495,17 @@
    "id": "4296b3dea1",
    "tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한양증권, 자체 제작 유튜브 콘텐츠 누적 조회수 100만회 돌파",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XTDJNemdnUnhKZlE1VF9BOENGREk5N1IxSE9pak1iSDdfZzJIcnBwNXhzMHlrbUppczdKdlhfaXQwU3lnbUIybU92a25TdzNhbnhVXzR1RW5VdjF6M1F4Y2lXMEpXTFI2clVJa1V3?oc=5",
+   "source": "뉴스후플러스",
+   "published": "2026-12-22T02:52:13+00:00",
+   "id": "df25645e69",
+   "tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -722,6 +755,17 @@
    "id": "bbf4565c08",
    "tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2026년 금융 10대 뉴스] 금리·규제에 달라진 금융시장…기업대출 늘고 증시 출렁",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tY1g1VEFmUVA1dlFmaDZvWmlDNlJNV3J6VDRRSDN5c3FseXU5WWhkV3NHUm5VNk5qZ0kyMFJUOThGbGoxZS1IZmdmSnNSNFlsLVgtSHhLZGRaeU5SLUhQbV9aTGNlTlpLR3JJ?oc=5",
+   "source": "대한데일리",
+   "published": "2026-12-22T02:12:01+00:00",
+   "id": "8d386ed7c9",
+   "tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -1548,6 +1592,17 @@
    "regions": []
   },
   {
+   "title": "\"전·월세도 매매도 조용\" 서울 아파트 거래 뚝...고가 급매만 들썩",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CRXNka1RDekFmaEdVWk5Td3JzNEF2ajN6eTFQRFhaTUxNMFU2a2JxYjZQRkVSbTJhM1UtMlpfYWREUkNUX21kSi1BTjhRMTQ1VUVQeWg4RW9XSUhoaVRybUxFZ0pYV0w2ZFHSAW9BVV95cUxQWFFNUXQ2V19ZZHVNdDVGb2ZxMkVhbnVzdjg1RFIzWGlydDJwdktnRlZPTTcyb1EzYXR3R0dQdlBLUHFtUEVmdXlHNTY1N08xOHpXZ3ViTW9rdFVBdW5pNEZnV0VuZlJ5dXNadU4wOVk?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-21T23:10:42+00:00",
+   "id": "39edc6bac5",
+   "tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "부산진해경제자유구역, 물류·데이터센터 투자 잇따라…건축행정도 속도",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLRTRZZmZkeHNtWU9zNmtUeE1LcGZLUG5zcDMwaHp5MEVKaTlXRjIzNVA0dWtvVUdnWGRQbldVRUduZm5kWUJCY1B3TEdIdGRFdEM5SS1lSThxRU40TVhQSFl0SUFrUHdPZmdxLXpvTFNONEU?oc=5",
    "source": "대한경제",
@@ -1568,6 +1623,17 @@
    "id": "0e1d63c817",
    "tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[IPO 레이더] 엘에스아이앤디, 슈페리어에섹스 앞세워 성장…재무·지배구조는",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUklhdUwtTVhDNjEtbGROQVhlY0kxcmZrbTQ4VkllUnMtZ1RVMzBCRG9ueXpKOHNxZFZ5emNtdC1lQjUwNER0dmxCNjUtYWdZU05tRXgycGlpUmc0RlFFRFJzMWE2XzBFZXp6NVRfRQ?oc=5",
+   "source": "프리스탁뉴스",
+   "published": "2026-12-21T22:27:56+00:00",
+   "id": "f19d893c74",
+   "tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -1612,6 +1678,17 @@
    "id": "a6957b19fb",
    "tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "귀성길 무거운 선물세트 부담 던다…이마트, 설 명절에 ‘오더픽’ 첫 적용",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WbjB1cWNIQ0RJQjZ6SEw0Y0U4T2FiSnZVOC0wbktsSlRFTndWVlJTQ1ljUEN0NzlvX2FUYXdxSzM0VXE2bFRULUg1N0hOUm9PNUhYeHVaanRrc2t1bGZ1cUFNNS1HNWFjM202UHRyY1XSAXRBVV95cUxQdGxPTkNnT1owTWYtT2lISkFzUWZYYlFiXzE1N3dHTmNvOE5Ya1JZRE5TSHVmVTNaYXhBd3I5d2NkNk5ScUdkM0FCSnloLUV0d3FLZUI5THFBZ0ZBNFc1ajZOeFlOX3J6TjlNYU9HdzI4QWdOYw?oc=5",
+   "source": "더페어",
+   "published": "2026-12-21T21:10:00+00:00",
+   "id": "f07145d868",
+   "tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -1900,6 +1977,17 @@
    "regions": []
   },
   {
+   "title": "집 한 채로 연 4884만원.. 주택연금, 부동산 투기판 키우나 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EUU9sVnZOS0t4YWxxTnRVSVFxTTdjZmZGRmpNZzZLeXV4YnNpVllFYW5UTm15T2NwR21QNFFZd0p3ay1wT0NneUZFVTFudnJYb3FBSnJBeTd3eVZkc25TS0F2WUVhRkk?oc=5",
+   "source": "지데일리",
+   "published": "2026-12-21T12:00:00+00:00",
+   "id": "18ecd467b1",
+   "tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "세계 AI 데이터센터 투자 경고등, 장성군은 안전한가",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vcm5OeTBpamdmNkk3bUIweUVxa0ZxWVJTcnlGTVB2eDJaTTlESWk0SkVqRUxNMnRCQ2FNU0pEUmo5TVpQRlRZSFNlSGh3NEJwNndwM1k3c0hUeW9reXFBQ0o3Y1hMZGhGSjZV?oc=5",
    "source": "주간장성신문",
@@ -2117,6 +2205,17 @@
    "regions": []
   },
   {
+   "title": "청주 트레이더스 온다…청주TP 복합몰 착공 임박",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xN0JYUjdNSE5xNUgxOFEtUkc2RW5mVm5WN0lTSHIzb0U1QjdhSHktSzBZbm80ZDZQdWk4SnVkdllkbjZxOU50b1hxZk9rMWpTY0Zlel9ybHNGZ0ZyaVo2eDZmdmhsenVDbkhVWnRR?oc=5",
+   "source": "충청투데이",
+   "published": "2026-12-21T09:00:00+00:00",
+   "id": "9da89655f6",
+   "tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "경남도, 김남필 경남신용보증재단 이사장 임명",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43NzlpdC1idUpqUDg2YmpZdjRIblZtMW9TT3M1N19ycEVMOS1NOEdIR2syNUdmZmVxS3loaEpqaE9NU3dUS1FUa0taNEFpWlcwR09TOWFhZGJyai0tVGxiR0lVZC0wR2dIOTh3dnR1bm92S1RKUEFZVNIBeEFVX3lxTE43NzlpdC1idUpqUDg2YmpZdjRIblZtMW9TT3M1N19ycEVMOS1NOEdIR2syNUdmZmVxS3loaEpqaE9NU3dUS1FUa0taNEFpWlcwR09TOWFhZGJyai0tVGxiR0lVZC0wR2dIOTh3dnR1bm92S1RKUEFZVA?oc=5",
    "source": "뉴시스",
@@ -2279,6 +2378,17 @@
    "tags": [
     "capital:pf",
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "IPARK현대산업개발, 숙대입구역세권 재개발 따냈다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3RGFSdEVDeFdUYlNaR0hheUVPUDVOX0F0LUNoVlZram42M21ZSDRQZk84YmQ0VXpJUlQtWHdhUEpUMzBwUEc5ZUpTNEV2eWZiczBFdTRqeFVZN0xWUTc1dHZ5UUFXZDllRFHSAW5BVV95cUxOZ2hCcEpFcVpRZElJb05yQlIxTG5BbTBqOWdGOGhVVndicURJaWFzdGNEWmNCelJITzd5T1E4UURNR2NnTXNFMTNZYXlPeHJGR280T3RrSWprVVE1QXRYMWFnR3lHTGgtQkFSS2pBZw?oc=5",
+   "source": "국토경제",
+   "published": "2026-12-21T08:19:17+00:00",
+   "id": "b0e0e5e50d",
+   "tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -2577,6 +2687,17 @@
    "regions": []
   },
   {
+   "title": "‘오너 3세 투자 PFV’ 리스크 안은 태광 계열사",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iSEljUExnQVNSVkwxMzJ4QTIyYTJISzI2MnAxaS1NaUNpbkZMcXU0SjlYT28tZG5DWjNCdEwtREc2aExZNWE3ei1FQmhjbGhuazc3LW5IMmlPWjktVnA0ag?oc=5",
+   "source": "뉴스토마토",
+   "published": "2026-12-21T07:36:50+00:00",
+   "id": "4bcb90677c",
+   "tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "[유미의 시선] 20대 넥슨家, 2550억에 '애플 강남' 품는 사연",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fTEFnNzVBV2hhOWN5UTNuUXRZckxMMHVTa2R2NzlFem1wMjVORXZsNVpLMDVvVUlweExEYTdQdlhzR3NSRmVhazdYbXpLSUJVSERVbTNBSHVCVWVRRmVmX0Z1dWNpaEM00gFsQVVfeXFMTUdibmMwdWNPVzVyNkhLUVJwaWl2SFFsR0syRmpIN21OUFRaUEFXQ1h4ZnRsbk41dldRV2RERjAxTWYzLWFhUjhyWlBfRFJseTZvV25KZEhTcnBYa2x0RGNlNUlpQWFXZFpkQWNx?oc=5",
    "source": "블로터",
@@ -2739,6 +2860,17 @@
    "regions": []
   },
   {
+   "title": "이장섭 청주시장 \"CTX 역세권 개발 구상해야\"",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uVW1VbWdKME5kWEZfQTBPdWlJbUdpQjRIOHk3SGQ1UU83SGhEaTRySHlUTWlRVk5IME5KTmVrUWRyYWRsRWNxdkxvY3Yxal9kZ0p1MDlMdFhZUGNUcEY2Rm1ibzFMOWF4WkE0dnNR0gFyQVVfeXFMTWlqQmF1R1NtOGxoM29pSWxFYnlUQ2NMM2ZRX3dKWGNDYU16ZjM0Tm11TWJrNDlPMndXNXkzYnJ4Zl9xS2paNHVlQVh6YkpfV0RxVXhEdHBlMktBblVhMnNlZzFBdWljWkpZOWxYNHE3UU1n?oc=5",
+   "source": "충청리뷰",
+   "published": "2026-12-21T07:13:41+00:00",
+   "id": "42aa5405d5",
+   "tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "하반기에만 11곳 싹쓸이…IPARK현대산업개발, 정비사업 ‘7조 클럽’ 육박",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hclJ2dl9xNjhHaXczTXBSUG5OSDdNOVF5N3FFeVNDdVc5WHNPZHVGN0dsYXlEUjd5VmVOVlIxcU50QU5XRnhJTjVUWWJqdWN5Y0hkekl1YnM?oc=5",
    "source": "매일경제",
@@ -2867,6 +2999,17 @@
    "id": "c7d5bee20e",
    "tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2027년 투자시장, AI 쏠림 벗어나 전력·방위·바이오 등 주목",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NeDA3Uy1LclV5LTZXYWlqZ3Y1aUtBaHp6LWNoR3FEc3dpRkFwb2NaamJ6Z0owa0tCNFJDUm5sMGdlMHhRZ2htSFNVMlVoNFROdEFXeTAxb1lrVmY0VlZYQ0VqTnZqWEtE?oc=5",
+   "source": "아이티데일리",
+   "published": "2026-12-21T06:55:39+00:00",
+   "id": "8de984f318",
+   "tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -3025,6 +3168,17 @@
    "id": "706ac23e6f",
    "tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이비엔(EBN)뉴스센터",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByWUN1eHdxdWlGdWhYQnBIT2xaWWZzWkM0eDQ5Nmd4WGhSN1VyR2xlcUY0dWNMSzFaMWZRMWdoTzZxV0NaZmF1RmhCVjZTbGI1RW1FbmtFNmNCbmVXUXFrVHBCQ0RNRW53UlFRZElRMGNBN0prb3c?oc=5",
+   "source": "www.ebn.co.kr",
+   "published": "2026-12-21T06:26:48+00:00",
+   "id": "ca64fc7ed5",
+   "tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -4527,6 +4681,17 @@
    "regions": []
   },
   {
+   "title": "하나證 \"현대모비스, 1.6조원 주식매수청구 수용 긍정적…목표가 55만원\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4dll4M0FPYzhWN3Z5M1hNNUg5dGhoOThkVG10bDBHcmZxOFhURXpHNjVZOENDNUtGWTlhTi1HaDdBaGNBSEUtWjlHUWdvUEZjQmVyZGg0VTJjSXB6SEVEStIBeEFVX3lxTE5IZlFnazNIcVN6cjhKeTlXVDNsdkUxNENMT1hWMmQ4LXprLVBzeTZjbXZPOTBiVEdjSndsYTVFdG9CcktabjQ2QjNpdEp5U09sNi1oRHBYS21HUk1tTTNhdGRmSVVYRzlVcEdXQ2VHaGZhbGJVR0tKQg?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-21T00:11:14+00:00",
+   "id": "c9c52d6f13",
+   "tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "‘죽전 물류센터 복합개발’ 공약 이행 요원한 용인시",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiYVNzRzNaRHNjTFZ2YmZCQ2ZPRE80UDNZTXExMjM4ajlRaFNybGxvcXNaYzN6MFJibTdJTGRkYzZabHg5eVcxWU5hRnh4UWpBdmc?oc=5",
    "source": "경인일보",
@@ -4891,6 +5056,17 @@
    "id": "391e0c8a85",
    "tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "현대차 새만금 AI 데이터센터, 투자 10조 원으로 키워 내년 3월 첫 삽…태양광 200MW도 함께 간다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yeGdPcFVjQmo1bVNkN2RFYktxNjYwUERzNGRVeDE1SlFxbi1ya19fYU4xajRsNnc2YnZ3WFBaNXlPLUJZRVRWYmJsYnJ0RTNDWmpadDZhTHhfZ1dzaGdDUFJON25RcWk4UXQ3OdIBcEFVX3lxTE10dnlBejJidnpRR0l2ME00YnB2R0Z1T1N3WTk0WDVTWExyUmE0M1dFZzdCYXNuSk53aDc2ckRyMnRPYlRxZ256UzJvS1RnMGRaLVY0d1RPVThhLWpyUjF5amJ4Z1VJeVcxZzFJckxHZmY?oc=5",
+   "source": "한국미디어창업뉴스",
+   "published": "2026-12-20T23:10:42+00:00",
+   "id": "0b28847311",
+   "tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -7298,6 +7474,17 @@
    "regions": []
   },
   {
+   "title": "AI 빅테크, 자사주 대신 데이터센터 올인…월가 \"성과부터 보여라\"",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON1ZLUGN3MGlhOURubzhhdWdQYllEN1RrTXlWdGNqV3QwLU5ZeUNNcWxpalVsbXVhcmVyZUJhSWtoQVBZQlVaVVA4eVVxdXp4Y0JpclFyOEhRNmtKclBMaWpuMldITGpHUF96d2RTLUJ2cGxPOG9DUlc0TlM2SUVMbw?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-18T13:47:32+00:00",
+   "id": "185428f2d4",
+   "tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "전기 남는 부산서 멈춘 MS, 허수에 막힌 데이터센터",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zeE1qQU1BQ2JRSTdjd3l1XzAyMmNDMDZCY2R6MUhNak5TYXRKQ2tlS1R6d1ZtMHpBZHR0WnVNVFZvTkRIWW81UmFkV29vWFAx?oc=5",
    "source": "브런치",
@@ -7575,6 +7762,17 @@
    "regions": []
   },
   {
+   "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조 원으로 확대…내년 3월 착공",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTQ0tsOWNVTGd4MU14amVQblp3OXZlTmQ1MEhCZ3doVUZjWERNUW91UzBPbFpfbXZmSWFpR2xKSVhldENOaThFbTAzWGpNZ1dmWGE2ZVRRU2o0bndDU3BzMmVKaWgtZE1TbExUQXlUTdIBckFVX3lxTE1JdWJKeW41NXBqNUtmbDRlbThOV1d4cmx3Z19wOFduTXJUWUt1dG9abFMwTHhtMjd2X2hXeXZVQ3FQQ1JmR21RaXhOcW1zdFlyQTROSzY2OXc5d2RCYkZOaDF2RS15UTFWRmtCNmRLbUwwQQ?oc=5",
+   "source": "팝콘뉴스",
+   "published": "2026-12-18T08:58:11+00:00",
+   "id": "48eb06cbc8",
+   "tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "[MD여행레저] 워커힐 호텔, 25일까지 숲속 축제 ‘산타 빌리지’ 개장",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PdXhMTUQxNDNGaC1NNmNpV2N3MEpJbnBKVU5iUzNiUEhjREJxcUxIajR6Q0hSSVh5SEFjV3RPUk9lT3FodURRYTlHRTJLOC0xN19WamdYellZSVQ1YUREaA?oc=5",
    "source": "마이데일리",
@@ -7705,6 +7903,17 @@
    "source": "뉴스토마토",
    "published": "2026-12-18T08:37:32+00:00",
    "id": "dfc08101bc",
+   "tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "벤처펀드 13조 '역대 최대'…연금·공제회 출자 40% 급감",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxOWxEcmdWa2drdHB0Qkw1MW9KNUY1LUxoN1lQc0xULVhjVDRweGtla2RMcVUxcjhDaEFfU1BpVjkydUNsQkV3WVpQM1l3VUJkallaTE5iTW9oYWxxenE3QVpPUFFCQ0RYbXc?oc=5",
+   "source": "IB토마토",
+   "published": "2026-12-18T08:37:32+00:00",
+   "id": "a7b3bd46e5",
    "tags": [
     "capital:pension"
    ],
@@ -11126,6 +11335,17 @@
    "regions": []
   },
   {
+   "title": "삼천리자산운용, 부동산 PEF 1호 '마티에 노블' 개관…대체투자 영토 확장",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pNDd5LW41anFQOU1OZlpQT3I5dmUxQWJiM3JfaVU0N0g1RWFmQV8zSmJud1FEVXJCN0tBN0s0N3RZTVY0WUl2VjlGZ2dPLWU4dF9HNVVJeE84dnRWaEN2Zk5IbGRnUDhjbHE3Rw?oc=5",
+   "source": "미래경제",
+   "published": "2026-12-17T05:41:50+00:00",
+   "id": "360e6ad2f9",
+   "tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트, 12월 한달간 트레이더스·스타필드 마켓·이마트 잇따라 오픈",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tN3hkQUFTMHBmM0NPaWZaU0J0RWpwSTQ2R25OeGU4NVN2OWUzN0JIMXVtY1AwbFRuRzVoS3VVQmp0WEowTFRlZkN6ODZXU29LRlNiMGhYNDJZQ1B2UDRnTXNrVnlPMXVBbzZz?oc=5",
    "source": "파이낸셜신문",
@@ -11342,6 +11562,18 @@
    "published": "2026-12-17T05:00:00+00:00",
    "id": "2c958ad70f",
    "tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계, 충청권 공략 본격화 … 2만㎡ 규모 스타필드 빌리지 청주 오픈",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBINm5nX3V2aXAwQzlKVEZnNmdjU1pBX0NOMl9QQmFGbVprOVBOQ1VGQUxoeGZPaEk2T1daZXpwMEFWMjYtSnVBTFktN3dUVTBLUmtPRGN1VlktZ3daVy1yc0RHT0l3TXM2T3JfcWFOZGRvSFRlN3dfSWltMNIBgAFBVV95cUxOS1VkZ0kyV3ZQZm1NYmJsZlZHSzJWS2ZtSVFwSjZNN3lFOVJ6LUw3R0JUZzc1b0ljSlVHVWl0Y25zYkxrd0o3T2R5Tmc4alFvUnAtNzAtLW5FUXM1aTlqUG1rWElwdmJHX2ZPR2N0dW5QeTVBWTl0VDRObWg1cHJMeA?oc=5",
+   "source": "뉴데일리 경제",
+   "published": "2026-12-17T05:00:00+00:00",
+   "id": "b81a5ddba7",
+   "tags": [
+    "development:retail",
     "shinsegae:property"
    ],
    "regions": []
@@ -12308,6 +12540,17 @@
    "source": "아시아경제",
    "published": "2026-12-16T21:00:00+00:00",
    "id": "2baac3b590",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "의정부 이어 광명·청주까지…스타필드 마켓·이마트 잇따라 개점",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6Zk1XaTJ2cnJMazdwalFZM29FR29YS2VBX1NuSUo0Qnl1R0luZFJ1eWx2cmFYbVpKTzRtNlZvTjliMWpfN3Rrek9rR01Zb3pVeDJqcllXSXRScDgydU9j?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-16T21:00:00+00:00",
+   "id": "86962edf66",
    "tags": [
     "shinsegae:group"
    ],
@@ -15013,6 +15256,17 @@
    "id": "ad537bd96f",
    "tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "김성주 “리밸런싱 유예 논쟁 끝낼 때…수익률 영향 설명할 것”[시그널]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vWTRYcHBhTlhKRlhqa3N6bDByOWdNN3J0SnFEUEMwVmswcVhpbFpiNlQ2VjJvYTFITWo0cm11NGYtTXAtekZsQWJkV0I3MzFXWHfSAVNBVV95cUxQcUlPT2FFWjBzbVNyZmR4a0hyd0RBSDAxaWYtRGc5OG9OWHNYQ1dndWNOSTAyUXpUOFljYk01a1FoR2FCNWdNRzc0S3I0ZlFfVWtfNA?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-15T05:46:21+00:00",
+   "id": "8bce382b8a",
+   "tags": [
+    "capital:pension"
    ],
    "regions": []
   },
