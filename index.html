@@ -17,6 +17,15 @@
   <nav class="wrap tabs" id="tabs" aria-label="대분류"></nav>
 </header>
 
+<section class="wrap kmap-wrap" aria-label="키워드 맵">
+  <div class="kmap-head">
+    <h2>키워드 맵 <span class="muted" id="kmap-period"></span></h2>
+    <div class="legend" id="kmap-legend"></div>
+  </div>
+  <div class="kmap" id="kmap"></div>
+  <p class="kmap-note">칸 크기는 소식 수(같은 소식을 다룬 여러 기사는 1건), 색은 직전 같은 기간 대비 증감입니다. 칸을 누르면 해당 기사를 봅니다.</p>
+</section>
+
 <main class="wrap layout">
   <section class="feed">
     <div class="controls">
@@ -56,6 +65,7 @@
 </main>
 
 <footer class="wrap foot">부동산 개발동향 · 매시간 자동 갱신 · 무료</footer>
+<script src="map.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

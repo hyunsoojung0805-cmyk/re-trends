@@ -202,12 +202,38 @@
     });
   }
 
+  var DAY = 864e5;
+  function renderMap() {
+    if (!window.KeywordMap) return;
+    var now = Date.now(), d = state.days * DAY;
+    var base = state.data.items.filter(function (i) { return !state.pro || i.pro; });
+    var cur = base.filter(function (i) { var t = Date.parse(i.published); return t >= now - d; });
+    var oldest = base.reduce(function (m, i) { return Math.min(m, Date.parse(i.published)); }, now);
+    var comparable = oldest <= now - 1.8 * d;
+    var prev = comparable ? base.filter(function (i) { var t = Date.parse(i.published); return t >= now - 2 * d && t < now - d; }) : null;
+    var pl = state.days === 1 ? "24시간" : state.days + "일";
+    $("kmap-period").textContent = "· 최근 " + pl + (state.pro ? " · 전문 매체" : "");
+    $("kmap-legend").innerHTML = comparable
+      ? "<em>감소</em>" + ["d3", "d2", "d1", "m0", "u1", "u2", "u3"].map(function (k) { return '<span style="background:var(--' + k + ')"></span>'; }).join("") + "<em>증가</em>"
+      : "<em>직전 " + pl + " 데이터가 쌓이면 증감 색이 표시됩니다</em>";
+    // 같은 소식을 다룬 여러 기사는 1건으로 (한 소식이 맵을 독차지하지 않게)
+    var leads = function (arr) { return group(arr).map(function (g) { return g.lead; }); };
+    window.KeywordMap.render({
+      el: $("kmap"), items: leads(cur), prev: prev ? leads(prev) : null, categories: state.data.categories,
+      onPick: function (c, s, w) {
+        state.cat = c; state.sub = s; state.q = w; $("q").value = w; update();
+        document.querySelector(".layout").scrollIntoView({ behavior: "smooth" });
+      }
+    });
+  }
+
   function update(keepShown) {
     if (!keepShown) state.shown = PAGE;
     writeHash();
     renderTabs(); renderSubs();
     var items = filtered();
     renderList(items); renderSide(items);
+    if (!keepShown) renderMap();
   }
 
   function init(data) {
@@ -222,6 +248,9 @@
     $("period").onchange = function () { state.days = Number($("period").value); update(); };
     $("more").onclick = function () { state.shown += PAGE; update(true); };
     update();
+    var lastW = 0;
+    var ro = new ResizeObserver(function () { var w = $("kmap").clientWidth; if (w !== lastW) { lastW = w; renderMap(); } });
+    ro.observe($("kmap"));
   }
 
   load().then(init).catch(function () {
