@@ -149,6 +149,13 @@
       return { c: c, label: cats[c].label, subs: subs, v: subs.reduce(function (t, x) { return t + x.v; }, 0) };
     }).filter(function (x) { return x.v > 0; });
 
+    var maxV = 1;
+    tree.forEach(function (c) { c.subs.forEach(function (sb) { sb.words.forEach(function (k) { maxV = Math.max(maxV, k.v); }); }); });
+    var LV = [8, 16, 28, 44, 62, 80];
+    function shade(v) {
+      var r = Math.log(1 + v) / Math.log(1 + maxV), n = Math.min(LV.length - 1, Math.floor(r * LV.length));
+      return { bg: "color-mix(in srgb, var(--accent) " + LV[n] + "%, var(--bg))", dark: n >= 3 };
+    }
     squarify(tree, 0, 0, W, H).forEach(function (cb) {
       var HD = 20;
       html += box(cb, "cat") + '<div class="mh mh-c" style="' + pos(cb.x, cb.y, cb.w, HD) + '">' + esc(cb.d.label) + "</div>";
@@ -162,8 +169,9 @@
           var lines = Math.max(1, Math.floor((kb.h - 8) / (fs * 1.25)) - 1);
           var fits = kb.w > 36 && kb.h > fs * 1.3 + 6;
           var showSub = kb.h > fs * 2.6 + 18 && kb.w > 50;
-          html += '<button class="mt" data-c="' + sd.c + '" data-s="' + sd.s + '" data-w="' + esc(k.key) + '" title="' +
-            esc(k.title + " (기사 " + k.v + "건)") + '" style="' + pos(kb.x, kb.y, kb.w, kb.h) + '">' +
+          var sh = shade(k.v);
+          html += '<button class="mt' + (sh.dark ? " dk" : "") + '" data-c="' + sd.c + '" data-s="' + sd.s + '" data-w="' + esc(k.key) + '" title="' +
+            esc(k.title + " (기사 " + k.v + "건)") + '" style="' + pos(kb.x, kb.y, kb.w, kb.h) + ";background:" + sh.bg + '">' +
             (fits ? '<b style="font-size:' + fs.toFixed(0) + 'px;-webkit-line-clamp:' + Math.min(3, lines + (showSub ? 0 : 1)) + '">' + esc(k.w) + "</b>" +
             (showSub ? "<i>기사 " + k.v + "건</i>" : "") : "") + "</button>";
         });
