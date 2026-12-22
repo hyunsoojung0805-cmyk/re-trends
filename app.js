@@ -143,7 +143,7 @@
       var day = dayText(i.published);
       if (day !== lastDay) { html += '<li class="day">' + day + "</li>"; lastDay = day; }
       var tags = i.tags.map(function (t) { return '<span class="tag">' + esc(label(t)) + "</span>"; }).join("");
-      html += '<li class="item"><a class="title" href="' + esc(i.url || i.link) + '" target="_blank" rel="noopener">' + esc(i.title) +
+      html += '<li class="item"><a class="title" href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) +
         '</a><div class="meta"><span>' + esc(i.pro || i.source) + (i.pro ? ' <b class="pro">전문</b>' : "") + "</span><span>" + timeText(i.published) + "</span>" + tags + "</div>" + related(g.more) + "</li>";
     });
     $("list").innerHTML = html;
@@ -153,7 +153,7 @@
   function related(more) {
     if (!more.length) return "";
     return '<details class="rel"><summary>같은 소식 ' + more.length + "건 더 보기</summary><ul>" + more.map(function (m) {
-      return '<li><a href="' + esc(m.url || m.link) + '" target="_blank" rel="noopener">' + esc(m.title) + '</a> <span class="muted">' + esc(m.source) + "</span></li>";
+      return '<li><a href="' + esc(m.link) + '" target="_blank" rel="noopener">' + esc(m.title) + '</a> <span class="muted">' + esc(m.source) + "</span></li>";
     }).join("") + "</ul></details>";
   }
 
