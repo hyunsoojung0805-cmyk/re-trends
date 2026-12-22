@@ -19,7 +19,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import (CATEGORIES, DROP_WORDS, EXCLUDE_WORDS, KEEP_DAYS, MIN_AMOUNT_EOK, NEED_WORDS, BIG_AMOUNT_EOK,  # noqa: E402
-                    OTHER_REGIONS, PENSION_NEED, QUERY_WINDOW, REGIONS, TARGET_REGIONS)
+                    OTHER_REGIONS, PENSION_NEED, QUERY_WINDOW, REGIONS, TARGET_REGIONS,
+                    FOREIGN_SOURCES, FOREIGN_TLDS, KEYWORDS, PRO_SOURCES, DEAL_WORDS, ASSET_WORDS, LOCAL_SOURCE_HINTS)
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "news.json"
@@ -58,6 +59,7 @@ def parse(xml_bytes):
     for item in root.iter("item"):
         src_el = item.find("source")
         source = src_el.text.strip() if src_el is not None and src_el.text else ""
+        src_url = (src_el.get("url") or "") if src_el is not None else ""
         title = clean_title(item.findtext("title", ""), source)
         link = item.findtext("link", "")
         pub = item.findtext("pubDate", "")
@@ -65,7 +67,7 @@ def parse(xml_bytes):
             dt = parsedate_to_datetime(pub).astimezone(timezone.utc)
         except Exception:
             continue
-        yield {"title": title, "link": link, "source": source, "published": dt.isoformat()}
+        yield {"title": title, "link": link, "source": source, "source_url": src_url, "published": dt.isoformat()}
 
 
 SG_WORDS = ("신세계", "이마트", "스타필드", "SSG", "프라퍼티", "스타벅스", "조선호텔")
@@ -86,9 +88,37 @@ def max_amount_eok(title):
     return max(vals) if vals else None
 
 
+PRO_DOMAINS = {p["domain"]: p["name"] for p in PRO_SOURCES}
+PRO_NAMES = {n: p["name"] for p in PRO_SOURCES for n in p["names"]}
+
+
+def host(url):
+    return urllib.parse.urlparse(url).netloc.lower().removeprefix("www.").removeprefix("m.")
+
+
+def is_foreign(item):
+    if item.get("source", "") in FOREIGN_SOURCES:
+        return True
+    h = host(item.get("source_url", ""))
+    return bool(h) and h not in PRO_DOMAINS and any(h.endswith(t) for t in FOREIGN_TLDS)
+
+
+def pro_name(item):
+    return PRO_DOMAINS.get(host(item.get("source_url", ""))) or PRO_NAMES.get(item.get("source", ""))
+
+
+def keyword_tags(title):
+    tags = {tag for tag, words in KEYWORDS.items() if any(w in title for w in words)}
+    if any(w in title for w in DEAL_WORDS) and any(w in title for w in ASSET_WORDS):
+        tags.add("capital:investor")
+    return sorted(tags)
+
+
 def filter_tags(item):
     """관련 없는 기사면 빈 목록, 아니면 남길 태그 목록."""
     t = item["title"]
+    if is_foreign(item):
+        return []
     if "블로그" in item.get("source", "") or any(w in t for w in DROP_WORDS + EXCLUDE_WORDS) or not any(w in t for w in NEED_WORDS):
         return []
     tags = list(item["tags"])
@@ -104,7 +134,9 @@ def filter_tags(item):
     if other:
         drop = False
         amt = max_amount_eok(t)
-        if (any(w in t for w in OTHER_REGIONS) and not any(w in t for w in TARGET_REGIONS)
+        other_place = (any(w in t for w in OTHER_REGIONS)
+                       or any(h in item.get("source", "") for h in LOCAL_SOURCE_HINTS))
+        if (other_place and not any(w in t for w in TARGET_REGIONS)
                 and not (amt and amt >= BIG_AMOUNT_EOK)):
             drop = True
         if amt is not None and amt < MIN_AMOUNT_EOK:
@@ -149,11 +181,37 @@ def main():
                         tags = set(items[key].get("tags", []))
                         tags.add(tag)
                         items[key]["tags"] = sorted(tags)
+                        if not items[key].get("source_url"):
+                            items[key]["source_url"] = it["source_url"]
                     else:
                         it["id"] = hashlib.md5(key.encode()).hexdigest()[:10]
                         it["tags"] = [tag]
                         items[key] = it
                 time.sleep(2)
+
+    # 전문 매체 지정 수집: 키워드로 분야 분류
+    for src in PRO_SOURCES:
+        for extra in src["queries"]:
+            query = f"site:{src['domain']} {extra}".strip()
+            try:
+                data = fetch(query)
+            except Exception as e:
+                errors += 1
+                print(f"[warn] {query}: {e}", file=sys.stderr)
+                continue
+            for it in parse(data):
+                key = norm_key(it["title"])
+                tags = keyword_tags(it["title"])
+                if not key or not tags:
+                    continue
+                if key in items:
+                    items[key]["tags"] = sorted(set(items[key].get("tags", [])) | set(tags))
+                    items[key].setdefault("source_url", it["source_url"])
+                else:
+                    it["id"] = hashlib.md5(key.encode()).hexdigest()[:10]
+                    it["tags"] = tags
+                    items[key] = it
+            time.sleep(2)
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)
     kept = [i for i in items.values() if datetime.fromisoformat(i["published"]) >= cutoff]
@@ -167,6 +225,11 @@ def main():
     print(f"관련성 필터로 숨김: {hidden}건")
     for i in kept:
         i["regions"] = [r for r in REGIONS if r in i["title"]]
+        pn = pro_name(i)
+        if pn:
+            i["pro"] = pn
+        else:
+            i.pop("pro", None)
     kept.sort(key=lambda i: i["published"], reverse=True)
     shown = [i for i in kept if i["tags"]]
 
@@ -181,6 +244,7 @@ def main():
     out = {
         "updated": datetime.now(KST).isoformat(timespec="minutes"),
         "categories": meta,
+        "pro_sources": [p["name"] for p in PRO_SOURCES],
         "count": len(shown),
         "items": shown,
         "hidden": [i for i in kept if not i["tags"]],

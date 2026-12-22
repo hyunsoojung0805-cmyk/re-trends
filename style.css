@@ -31,7 +31,11 @@ a{color:inherit;text-decoration:none}
 .filters{display:flex;gap:8px}
 .filters input,.filters select{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:6px;
   padding:7px 10px;background:var(--bg);color:var(--text)}
-.filters input{flex:1;min-width:0}
+.filters input[type=search]{flex:1;min-width:0}
+.filters{flex-wrap:wrap;align-items:center}
+.pro-toggle{display:flex;align-items:center;gap:5px;font-size:14px;color:var(--text);cursor:pointer;white-space:nowrap}
+.pro-toggle input{width:16px;height:16px;margin:0;accent-color:var(--accent)}
+.pro{font-weight:500;font-size:11px;color:var(--sub);border:1px solid var(--line);border-radius:3px;padding:0 4px;margin-left:2px}
 .result-count{font-size:13px;color:var(--sub);margin:16px 0 4px}
 
 .list{list-style:none;margin:0;padding:0}

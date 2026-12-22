@@ -5,7 +5,7 @@
     "기자 단독 종합 속보 뉴스 등 및 것 수 위 억 억원 조원 만에 첫 신규 확대 나선다 나서 본격 예정 전망 " +
     "미국 시장 기업 업계 대형 계획 오피스 호텔 리테일 물류센터 PF 리츠 펀드 신세계 그룹").split(" "));
 
-  var state = { data: null, cat: "all", sub: "all", q: "", days: 7, shown: PAGE };
+  var state = { data: null, cat: "all", sub: "all", q: "", days: 7, pro: false, shown: PAGE };
   var EMBED = window.top !== window;
   var $ = function (id) { return document.getElementById(id); };
 
@@ -27,6 +27,8 @@
     state.sub = p.get("s") || "all";
     state.q = p.get("q") || "";
     state.days = Number(p.get("d")) || 7;
+    state.pro = p.get("p") === "1";
+    $("pro").checked = state.pro;
     $("q").value = state.q;
     $("period").value = String(state.days);
   }
@@ -37,6 +39,7 @@
     if (state.sub !== "all") p.set("s", state.sub);
     if (state.q) p.set("q", state.q);
     if (state.days !== 7) p.set("d", state.days);
+    if (state.pro) p.set("p", "1");
     var h = p.toString();
     history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
   }
@@ -58,6 +61,7 @@
         var pre = state.cat + ":" + (state.sub !== "all" ? state.sub : "");
         if (!i.tags.some(function (t) { return state.sub !== "all" ? t === pre : t.indexOf(pre) === 0; })) return false;
       }
+      if (state.pro && !i.pro) return false;
       if (q && (i.title + " " + i.source).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
@@ -140,7 +144,7 @@
       if (day !== lastDay) { html += '<li class="day">' + day + "</li>"; lastDay = day; }
       var tags = i.tags.map(function (t) { return '<span class="tag">' + esc(label(t)) + "</span>"; }).join("");
       html += '<li class="item"><a class="title" href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) +
-        '</a><div class="meta"><span>' + esc(i.source) + "</span><span>" + timeText(i.published) + "</span>" + tags + "</div>" + related(g.more) + "</li>";
+        '</a><div class="meta"><span>' + esc(i.pro || i.source) + (i.pro ? ' <b class="pro">전문</b>' : "") + "</span><span>" + timeText(i.published) + "</span>" + tags + "</div>" + related(g.more) + "</li>";
     });
     $("list").innerHTML = html;
     $("more").hidden = groups.length <= state.shown;
@@ -214,6 +218,7 @@
     readHash();
     var t;
     $("q").oninput = function () { clearTimeout(t); t = setTimeout(function () { state.q = $("q").value; update(); }, 200); };
+    $("pro").onchange = function () { state.pro = $("pro").checked; update(); };
     $("period").onchange = function () { state.days = Number($("period").value); update(); };
     $("more").onclick = function () { state.shown += PAGE; update(true); };
     update();
