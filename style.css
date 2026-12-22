@@ -81,23 +81,7 @@ a{color:inherit;text-decoration:none}
   .tabs{gap:18px}
 }
 
-.kmap-wrap{padding-top:28px}
-.heads{padding-top:20px}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:14px}
-.hcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg);min-width:0}
-.hcard:hover strong{text-decoration:underline;text-underline-offset:3px}
-.hmain{grid-row:span 2}
-.himg{display:block;aspect-ratio:16/9;background:var(--soft);overflow:hidden}
-.himg img{width:100%;height:100%;object-fit:cover;display:block}
-.htxt{display:flex;flex-direction:column;gap:5px;padding:10px 12px 12px}
-.htag{font-size:12px;color:var(--accent)}
-.hcard strong{font-size:15px;font-weight:600;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.hmain strong{font-size:21px;line-height:1.35}
-.hmeta{font-size:12px;color:var(--sub)}
-.hcard.noimg .htxt{padding-top:14px}
-@media (max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hmain{grid-column:span 2;grid-row:auto}}
-@media (max-width:520px){.hgrid{grid-template-columns:minmax(0,1fr)}.hmain{grid-column:auto}
-  .hcard:not(.hmain){flex-direction:row}.hcard:not(.hmain) .himg{width:110px;flex:none;aspect-ratio:1}}
+.kmap-wrap{padding-top:20px}
 .kmap-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px}
 .kmap-head h2{font-size:15px;margin:0}
 .legend{display:flex;align-items:center;gap:2px;font-size:12px;color:var(--sub)}

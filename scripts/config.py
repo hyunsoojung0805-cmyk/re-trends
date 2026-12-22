@@ -154,20 +154,3 @@ FOREIGN_SOURCES = ["Vietnam.vn", "Dosya Haber", "Securities.io", "IndexBox", "Tr
 FOREIGN_TLDS = [".vn", ".tr", ".jp", ".cn", ".id", ".in", ".ph", ".th", ".my", ".sg", ".tw", ".hk",
                 ".de", ".fr", ".ru", ".uk", ".au", ".io"]
 
-
-# ───────────── 헤드라인 이미지 ─────────────
-# 인기 소식(같은 소식을 보도한 언론사 수 기준)의 원문 주소와 대표 이미지를 언론사 공식 RSS에서 찾습니다.
-# 많은 언론사가 쓰는 /rss/allArticle.xml 은 자동으로 시도하고, 아래는 따로 아는 주소입니다.
-HEADLINE_COUNT = 10          # 이미지를 찾아볼 인기 소식 수
-KNOWN_FEEDS = {
-    "hankyung.com": ["https://www.hankyung.com/feed/realestate", "https://www.hankyung.com/feed/economy"],
-    "mk.co.kr": ["https://www.mk.co.kr/rss/50300009/", "https://www.mk.co.kr/rss/30100041/"],
-    "chosun.com": ["https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml"],
-    "donga.com": ["https://rss.donga.com/economy.xml"],
-    "yna.co.kr": ["https://www.yna.co.kr/rss/economy.xml"],
-    "newsis.com": ["https://newsis.com/RSS/economy.xml", "https://newsis.com/RSS/industry.xml"],
-    "khan.co.kr": ["https://www.khan.co.kr/rss/rssdata/economy_news.xml"],
-    "seoul.co.kr": ["https://www.seoul.co.kr/xml/rss/rss_economy.xml"],
-    "kmib.co.kr": ["http://rss.kmib.co.kr/data/kmibEcoRss.xml"],
-    "segye.com": ["http://www.segye.com/Articles/RSSList/segye_economy.xml"],
-}

@@ -224,20 +224,6 @@
     });
   }
 
-  function renderHeads() {
-    var hs = state.data.headlines || [];
-    $("heads").parentNode.hidden = !hs.length;
-    $("heads").innerHTML = hs.map(function (h, n) {
-      var img = h.image ? '<span class="himg"><img src="' + esc(h.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer"></span>' : "";
-      return '<a class="hcard' + (n === 0 ? " hmain" : "") + (img ? "" : " noimg") + '" href="' + esc(h.link) + '" target="_blank" rel="noopener">' + img +
-        '<span class="htxt"><span class="htag">' + esc(h.tags.slice(0, 2).map(label).join(" · ")) + "</span><strong>" + esc(h.title) +
-        '</strong><span class="hmeta">' + esc(h.source) + " · " + timeText(h.published) + " · 언론사 " + h.sources + "곳 보도</span></span></a>";
-    }).join("");
-    $("heads").querySelectorAll("img").forEach(function (im) {
-      im.onerror = function () { var c = im.closest(".hcard"); im.parentNode.remove(); c.classList.add("noimg"); };
-    });
-  }
-
   function update(keepShown) {
     if (!keepShown) state.shown = PAGE;
     writeHash();
@@ -253,7 +239,6 @@
     $("updated").textContent = "업데이트 " + (u.getMonth() + 1) + "." + u.getDate() + " " +
       String(u.getHours()).padStart(2, "0") + ":" + String(u.getMinutes()).padStart(2, "0");
     readHash();
-    renderHeads();
     var t;
     $("q").oninput = function () { clearTimeout(t); t = setTimeout(function () { state.q = $("q").value; update(); }, 200); };
     $("pro").onchange = function () { state.pro = $("pro").checked; update(); };
