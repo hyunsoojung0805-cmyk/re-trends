@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부동산 개발동향</title>
+<meta name="claude:search" content="서울과 국내 부동산 개발동향 뉴스를 분야별로 자동 수집해 보여주는 페이지. 오피스, 호텔, 리테일, 물류센터 등 시설별 동향과 투자자, 지분출자, PF, 연기금 등 캐피탈마켓, 신세계그룹·신세계프라퍼티 관련 기사를 탭으로 나눠 검색하고 분야별 기사 수와 지역, 키워드를 함께 볼 수 있다. 흰 바탕의 단순한 뉴스 목록 형태.">
+<meta name="description" content="서울·국내 주요 부동산 개발동향, 캐피탈마켓, 신세계 관련 뉴스를 자동으로 모아 보여주는 무료 페이지">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <h1><a href="./">부동산 개발동향</a></h1>
+    <p class="updated" id="updated">불러오는 중…</p>
+  </div>
+  <nav class="wrap tabs" id="tabs" aria-label="대분류"></nav>
+</header>
+
+<main class="wrap layout">
+  <section class="feed">
+    <div class="controls">
+      <div class="chips" id="subs" aria-label="소분류"></div>
+      <div class="filters">
+        <input type="search" id="q" placeholder="검색 (예: 여의도, 리파이낸싱)" aria-label="검색">
+        <select id="period" aria-label="기간">
+          <option value="1">24시간</option>
+          <option value="7" selected>7일</option>
+          <option value="30">30일</option>
+        </select>
+      </div>
+    </div>
+    <p class="result-count" id="count"></p>
+    <ol class="list" id="list"></ol>
+    <button class="more" id="more" hidden>더 보기</button>
+  </section>
+
+  <aside class="side">
+    <section class="box">
+      <h2>분야별 기사 수 <span class="muted" id="side-period"></span></h2>
+      <ul class="stat" id="stat-subs"></ul>
+    </section>
+    <section class="box">
+      <h2>많이 언급된 지역</h2>
+      <ul class="stat" id="stat-regions"></ul>
+    </section>
+    <section class="box">
+      <h2>자주 나온 키워드</h2>
+      <p class="keywords" id="stat-words"></p>
+    </section>
+    <section class="box note">
+      <p>Google 뉴스에 공개된 기사 제목을 분야별 검색어로 자동 수집합니다. 기사 원문과 저작권은 각 언론사에 있습니다. 분류는 검색어 기준이라 일부 어긋날 수 있습니다.</p>
+    </section>
+  </aside>
+</main>
+
+<footer class="wrap foot">부동산 개발동향 · 매시간 자동 갱신 · 무료</footer>
+<script src="app.js"></script>
+</body>
+</html>
