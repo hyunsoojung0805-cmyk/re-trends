@@ -154,3 +154,20 @@ FOREIGN_SOURCES = ["Vietnam.vn", "Dosya Haber", "Securities.io", "IndexBox", "Tr
 FOREIGN_TLDS = [".vn", ".tr", ".jp", ".cn", ".id", ".in", ".ph", ".th", ".my", ".sg", ".tw", ".hk",
                 ".de", ".fr", ".ru", ".uk", ".au", ".io"]
 
+
+
+# ───────────── 원문 링크 ─────────────
+# 언론사 RSS 주소. 여기 없는 언론사는 /rss/allArticle.xml 을 자동으로 시도합니다.
+KNOWN_FEEDS = {
+    "hankyung.com": ["https://www.hankyung.com/feed/realestate", "https://www.hankyung.com/feed/economy", "https://www.hankyung.com/feed/finance"],
+    "mk.co.kr": ["https://www.mk.co.kr/rss/50300009/", "https://www.mk.co.kr/rss/30100041/", "https://www.mk.co.kr/rss/40300001/"],
+    "chosun.com": ["https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml"],
+    "donga.com": ["https://rss.donga.com/economy.xml"],
+    "yna.co.kr": ["https://www.yna.co.kr/rss/economy.xml"],
+    "newsis.com": ["https://newsis.com/RSS/economy.xml", "https://newsis.com/RSS/industry.xml", "https://newsis.com/RSS/bank.xml"],
+    "khan.co.kr": ["https://www.khan.co.kr/rss/rssdata/economy_news.xml"],
+    "seoul.co.kr": ["https://www.seoul.co.kr/xml/rss/rss_economy.xml"],
+    "kmib.co.kr": ["http://rss.kmib.co.kr/data/kmibEcoRss.xml"],
+    "segye.com": ["http://www.segye.com/Articles/RSSList/segye_economy.xml"],
+    "hani.co.kr": ["https://www.hani.co.kr/rss/economy/"],
+}
