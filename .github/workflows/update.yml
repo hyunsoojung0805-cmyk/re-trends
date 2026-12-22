@@ -32,5 +32,6 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') 업데이트"
+            git pull --rebase -X theirs origin main || true
             git push
           fi
