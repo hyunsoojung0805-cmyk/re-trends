@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:52+09:00",
+ "updated": "2026-12-22T20:47+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -37,7 +37,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 985,
+ "count": 996,
  "items": [
   {
    "title": "[NPL NEWS] 예보, 14년간 회수 지연된 캄코시티 부실자산 매각…2,132억원 규모 계약 체결",
@@ -74,6 +74,24 @@
    "url": "https://www.newscj.com/news/articleView.html?idxno=3459700"
   },
   {
+   "title": "한화리츠, 제10기 사업보고서 제출...오피스 자산 7개 보유·자본금 898억 원 유지",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JUVlJVjF5X01STzhtS3pwRVJlMGN0RlBndHduRjFoSFpFWXNlcXJyTDI4eDNIN01wREtkRmFPeENzTmZtczRZUm9kZ3hweWl1WTgzdlhBN2J3akczT1dzRGhEYlJORDM3eTBsY1kzXzQ2Tzg?oc=5",
+   "source": "Investing.com 한국어",
+   "source_url": "https://kr.investing.com",
+   "published": "2026-12-22T09:32:00+00:00",
+   "id": "77b5b0121b",
+   "tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
    "title": "재개발·데이터센터가 살린 건설수주…민간 쏠림 심화",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fajJQNUlORHByeGRBY2phQkJMbmFadWc3Mlc0V1BQZzVzZ21PaGtPQk1YaHQzOXhmM3pndkZkNlY0cEEtbmw3bE9VY0dqNzJQMUdoMFc1elM4UjFnVkcwMHdmSEdkM19OeVpjSQ?oc=5",
    "source": "ER 이코노믹리뷰",
@@ -105,7 +123,7 @@
     "shinsegae:group"
    ],
    "regions": [],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "인터지스, 반도체·이차전지 맞춤 물류센터 개소… “중부권 첨단 산업 수요 공략”",
@@ -121,7 +139,7 @@
     "development:logistics"
    ],
    "regions": [],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "감사원, 이번에도 하림 손 들었다…양재동 7조짜리 복합 개발 속도 내나",
@@ -186,6 +204,22 @@
    ],
    "regions": [],
    "url_try": 3
+  },
+  {
+   "title": "한화리츠, 감사의견 적정…매출액 94,611,646,630원으로 정정",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UZjJxemsxX2k3eFRteThzMVFneVRLOFBYZHRUcklEbHBrU00xdVpmdm4ya1Y3VGxaYW54cEYtQ0lqWFo3dEticGN0QkgxX1JHQy1YaHdCVFh4Ym9mdkNzTjFoVlVYcmM2S1Z3cw?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2026-12-22T08:33:02+00:00",
+   "id": "4937dc0b71",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=410525"
   },
   {
    "title": "\"오피스 시장 양극화…신흥업무지구 수서·성수 유망\"",
@@ -262,10 +296,12 @@
    "published": "2026-12-22T08:10:00+00:00",
    "id": "45ae4a5cbb",
    "tags": [
-    "shinsegae:group"
+    "shinsegae:group",
+    "shinsegae:property"
    ],
    "raw_tags": [
-    "shinsegae:group"
+    "shinsegae:group",
+    "shinsegae:property"
    ],
    "regions": [
     "청라"
@@ -318,7 +354,7 @@
     "development:logistics"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "부동산 대출 1000억 넣는 건근공...수익률 눈높이도 높아졌다",
@@ -846,7 +882,7 @@
    ],
    "regions": [],
    "pro": "딜사이트",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "정부, 내년에도 반도체·AI·AI 데이터센터 투자",
@@ -1057,6 +1093,22 @@
    ],
    "regions": [],
    "url_try": 3
+  },
+  {
+   "title": "[기획] 정비사업 투자 어디까지 안전한가…토허구역·사업 방식별 체크포인트",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5MXhyNENkQ3lyOElBQl9UTnJhdzd5NzVEWVFKdy00QmxBbjE3cDBxNGJHQWVLcGVjUkk5NHFZbm05RW1vcGtCX0NFSm9Ga3JXVXVBMWg5VUYxMDZrSUVmWU01eTE?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-22T05:12:20+00:00",
+   "id": "bb1ebc551a",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "한투, 별도 개발사업 투자 의향 철회…홈플러스 자금 조달 과제와 MBK 책임론 여전",
@@ -2536,7 +2588,7 @@
     "capital:investor"
    ],
    "source_url": "http://knpp.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "집 한 채로 연 4884만원.. 주택연금, 부동산 투기판 키우나 > 뉴스",
@@ -2552,7 +2604,7 @@
     "capital:pension"
    ],
    "source_url": "http://gdaily.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "세계 AI 데이터센터 투자 경고등, 장성군은 안전한가",
@@ -2584,7 +2636,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.koreareport.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "캄보디아 캄코시티 자산 2,132억 원에 매각…부산저축은행 피해구제 길 열려",
@@ -2620,7 +2672,7 @@
     "development:office"
    ],
    "source_url": "https://www.theonetv.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[지식재산이야기-358] CJ대한통운, 물류센터 시뮬레이터 개발…가상에서 검증",
@@ -2653,7 +2705,7 @@
    ],
    "source_url": "https://m.dnews.co.kr",
    "pro": "대한경제",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주...공사비 5,596억원",
@@ -2669,7 +2721,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.ppss.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 용산 숙대입구역세권 재개발 수주 … 연간 6조원 돌파",
@@ -2687,7 +2739,7 @@
     "development:mixed"
    ],
    "source_url": "https://biz.newdaily.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "AI 데이터센터에 10조원 승부수…현대차그룹, 자동차 넘어 피지컬 AI로",
@@ -2703,7 +2755,7 @@
     "development:datacenter"
    ],
    "source_url": "https://www.socialvalue.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "1기 신도시 재건축 확대…늘어난 물량 60% 일산·중동에",
@@ -2720,7 +2772,7 @@
    ],
    "regions": [],
    "pro": "딜사이트",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 5,596억 원 숙대입구역세권 재개발 수주",
@@ -2736,7 +2788,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.gokorea.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주...누적 6조7000억 원 달성",
@@ -2752,7 +2804,7 @@
     "development:mixed"
    ],
    "source_url": "http://www.popcornnews.net",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "“서버부터 전력망까지”…AI 데이터센터가 삼키는 구리",
@@ -2768,7 +2820,7 @@
     "development:datacenter"
    ],
    "source_url": "https://www.edaily.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 시공사 선정",
@@ -2784,7 +2836,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.seoultimes.news",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "현대건설, 에이치엠지에이아이데이터센터에 555억 출자",
@@ -2803,7 +2855,7 @@
    ],
    "regions": [],
    "pro": "딜사이트",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[도시정비 신기록]대우건설, 도시정비 수주 8조 돌파…창사 이래 최대 기록",
@@ -2835,7 +2887,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.ajunews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "“펀드 껍데기 씌워도 리스크는 94%”…DB하이텍, 1600억 신사동 베팅과 ‘담보 81.5%’의 경고음",
@@ -2851,7 +2903,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…올해 6조7000억원 돌파",
@@ -2867,7 +2919,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.fntimes.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 5596억 규모 숙대입구역세권 재개발 수주",
@@ -2883,7 +2935,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.newspim.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…올해 6조7208억원 달성",
@@ -2915,7 +2967,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 품었다...5596억 규모",
@@ -2931,7 +2983,7 @@
     "development:mixed"
    ],
    "source_url": "https://thetracker.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 도시정비형 재개발사업 수주",
@@ -2947,7 +2999,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.news2day.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "고덕강일1역세권, 최고 28층·199세대 공급…용도지역 상향으로 역세권 개발 본격화",
@@ -2979,7 +3031,7 @@
     "development:mixed"
    ],
    "source_url": "https://go.seoul.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "코람코자산신탁, PF 개발앵커리츠 첫 투자···300억원 투입",
@@ -3029,7 +3081,7 @@
     "development:mixed"
    ],
    "source_url": "https://sports.hankooki.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "HDC현대산업개발, 5,596억 원 규모 숙대입구역세권 재개발 시공사 선정",
@@ -3077,7 +3129,7 @@
     "development:office"
    ],
    "source_url": "https://biz.chosun.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[단독]출자 펀드 보유분, 장부와 532억 차이…국민연금 '깜깜이 공시'",
@@ -3093,7 +3145,7 @@
     "capital:pension"
    ],
    "source_url": "https://www.mt.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "숙대입구역세권 쥔 IPARK현산, 강변강서 잇는 ‘용산 피날레’ 노린다",
@@ -3111,7 +3163,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.arunews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "대우건설, 도시정비 수주 8조원 돌파…창사 이래 최대",
@@ -3127,7 +3179,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.tfmedia.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이션 시스템 ‘테시브 센터 심’ 개발",
@@ -3143,7 +3195,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.m-i.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 짓기 전 '가상 리허설'…시뮬레이터 개발",
@@ -3159,7 +3211,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.ajunews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "자원개발부터 지분투자까지…공급망 직접 확보 나선 韓기업",
@@ -3175,7 +3227,7 @@
     "capital:equity"
    ],
    "source_url": "https://www.g-enews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…올해 도시정비 7조원 눈앞",
@@ -3191,7 +3243,7 @@
     "development:mixed"
    ],
    "source_url": "https://m.megaeconomy.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "대우건설, 도시정비사업 수주액 8조 원 돌파…창사 이래 최대 실적 달성",
@@ -3207,7 +3259,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.fntoday.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "산지 직매입·온라인도매시장으로 유통 혁신…더자인 최상욱 대표, 농식품부 장관 표창",
@@ -3239,7 +3291,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.econovill.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 수주...용산 '아이파크 벨트' 넓힌다",
@@ -3257,7 +3309,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.newsway.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…올해 6.7조 확보",
@@ -3273,7 +3325,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.edaily.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "탐방/ 부산항 북항재개발 홍보관 -‘부산, 북항시대 개막’",
@@ -3307,7 +3359,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.m-i.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 수주…용산 거점 넓힌다",
@@ -3325,7 +3377,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.wikileaks-kr.org",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 수주",
@@ -3341,7 +3393,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.financialpost.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "북아현3구역 재개발, 내년 3월 새 집행부 구성 추진…사업 정상화 기대감",
@@ -3374,7 +3426,7 @@
     "capital:equity"
    ],
    "source_url": "https://www.newstomato.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "ARA코리아, 리츠·부동산 펀드 사업 통합 \"강동헌 체제 새출발\"",
@@ -3406,7 +3458,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.lawissue.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역 재개발 수주…정비사업 6.7조 돌파",
@@ -3422,7 +3474,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.businessplus.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…설비·인력·로봇 배치 사전 검증",
@@ -3438,7 +3490,7 @@
     "development:logistics"
    ],
    "source_url": "https://byline.network",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 디지털 시뮬레이터 개발…설비·인력·로봇 운영 최적화",
@@ -3454,7 +3506,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.e-science.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "캡스톤운용, 가산 데이터센터 7000억 인수 [시그널]",
@@ -3474,7 +3526,7 @@
     "development:datacenter"
    ],
    "source_url": "https://www.sedaily.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "캡스톤운용, 가산 데이터센터 7000억에 인수 [시그널]",
@@ -3494,7 +3546,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 '테시브 센터 심' 개발",
@@ -3510,7 +3562,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.finomy.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "AI 데이터센터 우주로…금융투자업계도 선점 경쟁",
@@ -3526,7 +3578,7 @@
     "development:datacenter"
    ],
    "source_url": "https://www.4th.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "프린시펄자산운용, 투자 전략 다변화로 한국 시장 공략",
@@ -3544,7 +3596,7 @@
     "development:datacenter"
    ],
    "source_url": "https://www.hankyung.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "\"공장 부지샀다고 놀림 받았는데\" ... 이승엽, 성수동 빌딩으로 874억 원 벌었다",
@@ -3562,7 +3614,7 @@
     "development:office"
    ],
    "source_url": "https://www.autotribune.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "'펀드 투자자, 연말 휴장으로 올해 환매대금 받으려면 24일까지 신청해야'",
@@ -3578,7 +3630,7 @@
     "capital:investor"
    ],
    "source_url": "https://daily.hankooki.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "하반기에만 11곳 싹쓸이…IPARK현대산업개발, 정비사업 ‘7조 클럽’ 육박",
@@ -3610,7 +3662,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.asiatoday.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…가상공간서 사전 검증",
@@ -3626,7 +3678,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.sedaily.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 수주…도시정비 7조원 눈앞",
@@ -3658,7 +3710,7 @@
     "development:mixed"
    ],
    "source_url": "https://k-buildnews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…올해 누적 6.7조 '돌파'",
@@ -3674,7 +3726,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.g-enews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…올해 누적 6.7조",
@@ -3690,7 +3742,7 @@
     "development:mixed"
    ],
    "source_url": "https://news.tf.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[10번째 경제자유구역] ③ 송도는 바이오·부산은 물류…충남, 과거 실패 넘을까",
@@ -3710,7 +3762,7 @@
     "송도"
    ],
    "pro": "대한경제",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "우리은행, 기업대출에 AI 투입…실행기간 ‘10→6영업일’로 당긴다",
@@ -3727,7 +3779,7 @@
    ],
    "regions": [],
    "pro": "대한경제",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "GTX 삼성역 '철거 후 재시공' 피했다…서울시 \"보강공사 속도\"",
@@ -3743,7 +3795,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.mt.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "강민석의 IPARK현대산업개발, ‘숙대입구역세권 재개발’ 수주…누적 수주액 6조 7208억 달성",
@@ -3759,7 +3811,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.paxetv.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "여의도 대교·한양 재건축, 대교 설계변경에 ‘이격거리’ 쟁점…서울시 통합심의 주목",
@@ -3794,7 +3846,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.yna.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "IPARK현대산업개발, 5596억 숙대입구역세권 재개발 수주 外",
@@ -3810,7 +3862,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.topdaily.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "2027년 투자시장, AI 쏠림 벗어나 전력·방위·바이오 등 주목",
@@ -3825,7 +3877,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.itdaily.kr"
+   "source_url": "https://www.itdaily.kr",
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243832"
   },
   {
    "title": "IPARK현대산업개발, 5,596억 ‘숙대입구역세권 도시정비형 재개발’ 수주",
@@ -3840,7 +3893,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.ikld.kr"
+   "source_url": "http://www.ikld.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업, 숙대입구역세권 재개발 수주…올해 누적 6.7조원 돌파",
@@ -3855,7 +3909,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://kbthink.com"
+   "source_url": "https://kbthink.com",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 수주…도시정비 6조7208억원",
@@ -3870,7 +3925,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.pinpointnews.co.kr"
+   "source_url": "https://www.pinpointnews.co.kr",
+   "url_try": 1
   },
   {
    "title": "신세계건설, 2000억 PF 걸린 옛 포항역 개발계획 손본다",
@@ -3885,7 +3941,8 @@
    "raw_tags": [
     "shinsegae:group"
    ],
-   "source_url": "https://www.newsway.co.kr"
+   "source_url": "https://www.newsway.co.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 용산 숙대입구역세권 재개발 시공사 선정… 올해 6조 7208억 원 달성",
@@ -3902,7 +3959,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.ilyoweekly.co.kr"
+   "source_url": "https://www.ilyoweekly.co.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주",
@@ -3917,7 +3975,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.newslock.co.kr"
+   "source_url": "http://www.newslock.co.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…공사비 5596억원 규모",
@@ -3948,7 +4007,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.smartbizn.com"
+   "source_url": "https://www.smartbizn.com",
+   "url_try": 1
   },
   {
    "title": "PARK현대산업개발, 5596억원 규모 숙대입구역세권 재개발 시공사 선정",
@@ -3963,7 +4023,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.ddaily.co.kr"
+   "source_url": "https://www.ddaily.co.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발사업 시공사 선정…공사예정금액 5596억원",
@@ -3992,7 +4053,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.news1.kr"
+   "source_url": "https://www.news1.kr",
+   "url_try": 1
   },
   {
    "title": "[2026 건설업계 동향]㊤ 정비사업 ‘건당 1조’…AI 데이터센터 전력망까지 짓는 대형사",
@@ -4009,7 +4071,8 @@
     "development:datacenter",
     "development:mixed"
    ],
-   "source_url": "https://www.smarttoday.co.kr"
+   "source_url": "https://www.smarttoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 5596억 용산 숙대입구역세권 재개발 수주",
@@ -4026,7 +4089,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.fetv.co.kr"
+   "source_url": "https://www.fetv.co.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 5596억 규모 숙대입구역세권 도시정비형 재개발 수주",
@@ -4041,7 +4105,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://biz.chosun.com"
+   "source_url": "https://biz.chosun.com",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 5596억원 규모 숙대입구역세권 재개발 수주",
@@ -4056,7 +4121,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.inews24.com"
+   "source_url": "http://www.inews24.com",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…5596억원 규모",
@@ -4071,7 +4137,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.newsdream.kr"
+   "source_url": "https://www.newsdream.kr",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 가상 시뮬레이션 시스템 ‘테시브 센터 심’ 개발로 물류센터 최적화 서비스 제공",
@@ -4086,7 +4153,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.pinpointnews.co.kr"
+   "source_url": "https://www.pinpointnews.co.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현산, 5596억 규모 숙대입구역세권 재개발 수주",
@@ -4115,7 +4183,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.newsworks.co.kr"
+   "source_url": "https://www.newsworks.co.kr",
+   "url_try": 1
   },
   {
    "title": "\"사옥 실수요부터 기관 자금까지…\" 효성ITX 본사 '이레빌딩' 매각 시동 [fn마켓워치]",
@@ -4130,7 +4199,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "source_url": "https://busan.fnnews.com"
+   "source_url": "https://busan.fnnews.com",
+   "url_try": 1
   },
   {
    "title": "[재건축ㆍ재개발 속도가 답이다]④ 도봉구, GTX-Cㆍ창동민자 품고 동북권 주거 중심지로",
@@ -4146,7 +4216,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 5596억원 규모 숙대입구역세권 재개발 시공사 선정",
@@ -4161,7 +4232,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.datatooza.com"
+   "source_url": "https://www.datatooza.com",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 시공사 선정…공사예정금액 5,596억원",
@@ -4190,7 +4262,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.4th.kr"
+   "source_url": "https://www.4th.kr",
+   "url_try": 1
   },
   {
    "title": "현대모비스, 현금 1조원 순유출에도 미래사업 집중..램프 사업 매각 예정대로",
@@ -4205,7 +4278,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://kpenews.com"
+   "source_url": "https://kpenews.com",
+   "url_try": 1
   },
   {
    "title": "예보 14년 만에 '캄코시티' 2132억원 매각",
@@ -4222,7 +4296,8 @@
     "development:hotel",
     "development:retail"
    ],
-   "source_url": "https://www.safemoney.co.kr"
+   "source_url": "https://www.safemoney.co.kr",
+   "url": "https://www.safemoney.co.kr/news/articleView.html?idxno=31855"
   },
   {
    "title": "저축은행, 새해에도 기업 대출 늘리고 자영업자 대출 줄인다",
@@ -4237,7 +4312,8 @@
    "raw_tags": [
     "capital:pf"
    ],
-   "source_url": "https://www.newstomato.com"
+   "source_url": "https://www.newstomato.com",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 물류센터 설계·운영 시뮬레이션 시스템 개발",
@@ -4252,7 +4328,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.srtimes.kr"
+   "source_url": "https://www.srtimes.kr",
+   "url_try": 1
   },
   {
    "title": "스타필드 키우고 와우샵 띄우고…새판 짜는 이마트",
@@ -4267,7 +4344,8 @@
    "raw_tags": [
     "shinsegae:group"
    ],
-   "source_url": "https://www.sisaon.co.kr"
+   "source_url": "https://www.sisaon.co.kr",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207136"
   },
   {
    "title": "[공시모음] GS건설, 하안주공12단지 재건축 시공사 선정 外",
@@ -4283,7 +4361,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "딜사이트"
+   "pro": "딜사이트",
+   "url_try": 1
   },
   {
    "title": "15조·12조·11조… 대형 건설사 도시정비 수주 신기록, 이제는 ‘이익 전쟁’",
@@ -4298,7 +4377,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.pinpointnews.co.kr"
+   "source_url": "https://www.pinpointnews.co.kr",
+   "url_try": 1
   },
   {
    "title": "영등포 1.7만평 오피스 ‘이레빌딩’, 젠스타메이트·삼정KPMG 매각 주관",
@@ -4316,7 +4396,8 @@
     "development:office"
    ],
    "source_url": "https://www.dealbook.co.kr",
-   "pro": "딜북뉴스"
+   "pro": "딜북뉴스",
+   "url_try": 1
   },
   {
    "title": "서초 우면한라, 재건축 추진위 승인…정비구역 지정 전 추진위 구축",
@@ -4334,7 +4415,8 @@
    "regions": [
     "서초"
    ],
-   "pro": "디벨로퍼뉴스"
+   "pro": "디벨로퍼뉴스",
+   "url": "https://www.dpnews.co.kr/news/articleView.html?idxno=2993"
   },
   {
    "title": "서울 영등포 '이레빌딩' 매각 시동…젠스타메이트·삼정KPMG 공동 주관",
@@ -4353,7 +4435,8 @@
     "development:mixed",
     "development:office"
    ],
-   "source_url": "https://www.edaily.co.kr"
+   "source_url": "https://www.edaily.co.kr",
+   "url_try": 1
   },
   {
    "title": "대우건설, 올 정비사업 수주고 8조 돌파",
@@ -4369,7 +4452,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이션 시스템 개발",
@@ -4384,7 +4468,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://m.kpinews.kr"
+   "source_url": "https://m.kpinews.kr",
+   "url_try": 1
   },
   {
    "title": "에스디제사차 등, 대신밸류리츠 지분 5.73%로 확대",
@@ -4399,7 +4484,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "source_url": "https://www.datatooza.com"
+   "source_url": "https://www.datatooza.com",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 물류시설 투자·운영 효율화..‘테시브 센터 심’ 개발",
@@ -5214,7 +5300,8 @@
    "regions": [],
    "raw_tags": [
     "development:logistics"
-   ]
+   ],
+   "source_url": "https://www.ziksir.com"
   },
   {
    "title": "CJ대한통운, 시뮬레이션 시스템 ‘테시브 센터 심’ 개발…물류 최적화 실현",
@@ -7013,6 +7100,21 @@
    "source_url": "https://www.ajunews.com"
   },
   {
+   "title": "투자둔화로 DC사업위험상승",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14RVp3Z0gyODc0aEdtT3Faa0EtYTAyRWtRUWNvYlZoTUtrdzlfTlIxT0Q5UUZ2WkRfYmF1dzVSU2M4VXRjTEx6U2xWSmctZw?oc=5",
+   "source": "브런치",
+   "source_url": "https://brunch.co.kr",
+   "published": "2026-12-20T04:20:47+00:00",
+   "id": "fc873f0c59",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "예보, 14년 만에 캄코시티 자산 매각…2132억 회수",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2TlBRcUEtZXgxTzRKUzJzUXFCa1M4bE5kTXpVMzBWaEc2N3JwZmFMdFMtODMxYWU1OERQRkdIWXRwckdlWmJrOHgydlVMczRCSUVKRHV6VnI3Y2ZVT2oxbFZaQjRWekNCbWxheXk4c9IBc0FVX3lxTE0xYjk4V3pEUlJqamh4bUdPM0l3emtWTVVONmdYZTVBbC1pdjJ2X2FaXzhLVi00dGw1YVpGa2NlNVFMeTZXbE1lWXpsMllFcUxNemFBRXhPX3FHRzdVZ0VqQXlyQnFrTE5NekpUNlZnV3BfMzg?oc=5",
    "source": "뉴스웍스",
@@ -8705,7 +8807,8 @@
    "regions": [],
    "raw_tags": [
     "development:datacenter"
-   ]
+   ],
+   "source_url": "https://www.straightnews.co.kr"
   },
   {
    "title": "네이버가 그리는 물류 생태계…물류기업은 파트너일까, 하청업체일까",
@@ -9257,6 +9360,24 @@
    "raw_tags": [
     "development:datacenter"
    ]
+  },
+  {
+   "title": "복정역세권 '힐스테이트 송파더그리드' 공급",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WaGhSNUJUOUI2c0ZfU3hZNUk5ZzlkNi1tcHVCLV9jN2lNQWRIRzRRd2wyazNRRHBneTg4UXo4LU1JWTNCRjYtbmNEVFRxaVVqdXdQZmVyZWkyV3lGR0hUa2VyQnBEYXZvUXdPLUJnOVVCd3M?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-18T03:41:28+00:00",
+   "id": "0a8590f486",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "송파"
+   ],
+   "pro": "대한경제"
   },
   {
    "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조 원으로 확대…태양광도 투자협약",
@@ -10313,6 +10434,22 @@
    "pro": "딜사이트"
   },
   {
+   "title": "틱톡샵, 카테고리ㆍ물류 조직 갖춘 오픈마켓형으로 한국 상륙",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LbW5hRG9HUnc5Y0g1WHFRb0dHdzNxNGpuZDdjZGN3X3BlQkFKTVpTR1ZpbG5yTTM4eDlEVjQtYm1PbERmT0xsMjNoa2FBNDY0SkhGOEF3UGg2Wm5GOWEwbHk3RXFIcWNOTlpPeEFzak1qd2s?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-17T21:00:21+00:00",
+   "id": "5950a47fa0",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
    "title": "자이에스앤디, 7년 묵은 강남 땅 매각…주택·데이터센터 사업 집중",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zOF9BR2lfc21TWFpXZGplZGxpampCU01JSVluQ2ZjSmZoLVQ1alNpbEpXUFVEVlFORWp2Mk9GNFg0bktpd0FnSGMweUZZYW15cTRXQUFIQWZQSVFn?oc=5",
    "source": "뉴스핌",
@@ -10328,6 +10465,21 @@
     "development:datacenter"
    ],
    "source_url": "https://www.newspim.com"
+  },
+  {
+   "title": "[직썰 2026 결산] 불황·규제로 주택시장 침체…건설사, 수익성 방어·신사업 확대 집중",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BNFlOSEE3SXZXeDR4NnFsbEtBM0Z5NmhYLW9nbktSWmFQNzFxRFllMlpqSHd3ZThYbU9XXzFXcWsyRHBXQ2RsVkFGWDEzdkc0UGltcThVVjJJS08yTEpsZXRLRmxfQTVI0gFsQVVfeXFMTWZxVENlMjktTEN4TGFZRTVJeDJhamVZbWFMeElfU0hDX2ZqV19tS1pveTBXYmdWclhOM2lsU0xpOXU5RTcwM1NDaXFzNUJPT2c0aDI0Mk9XZlVLeUMyVU9mNm1vU0hIcWQ5UmpB?oc=5",
+   "source": "직썰",
+   "source_url": "https://www.ziksir.com",
+   "published": "2026-12-17T21:00:00+00:00",
+   "id": "917d808d72",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "(주)제이알글로벌위탁관리부동산투자회사 이사회·등기임원 인물DB",
@@ -10850,6 +11002,21 @@
    "raw_tags": [
     "development:hotel"
    ]
+  },
+  {
+   "title": "﻿AI 데이터센터는 전력·냉각·기계설비 복합인프라···건설·IT업계 ‘업역 경계’ 넓어진다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LVW1SSVNyNTRFWjlmOWwwbGdYa0RUZmxVSUhaX3BQNHRIcDc4ZUc5eFVRbFoySkJZdEt0UTBoX1ZtSms2NlJfNG51aVBUY2U4bktqSWoxYksxb0pJNElTVmxsYnJHT2tI0gFsQVVfeXFMUHBBeXFXY1EzVERsZl9zblNsNWVKOU1HdlZrTTk1QWJ1V0NCR29OSDEzdkJWb1A3MGdsTkk1U2R2ME9ST2ZqSXpGSjEtUjBtZWFGWXlfM0o1Vi1qSGw1ZHl4enU4dEZJRHItRDh3?oc=5",
+   "source": "대한전문건설신문",
+   "source_url": "https://www.koscaj.com",
+   "published": "2026-12-17T07:35:07+00:00",
+   "id": "a76faf9499",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "충청권 첫 스타필드, 5성급 호텔에 개장…지역 밀착형 쇼핑몰 확대",
@@ -12287,6 +12454,22 @@
    "source_url": "https://weekly.donga.com"
   },
   {
+   "title": "주택공급 법안 65% 국회 문턱 못 넘어…“정비사업 규제완화 서둘러야”",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03OTFTZUowYjduQTdBSmdJTklDQmctalVPQUR3SWRVT1ZVZ0VzM2Nid3kwMHJzT1ctWTJtdERlZmpJY1dmWFZJWXh1N1FGaFJXLWVpeU8zaVBfcjlndW0xTldZMXFRcGxzTkdqTjNrSDlra3M5?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-16T21:01:08+00:00",
+   "id": "1682a4ebfb",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
    "title": "이마트, 9일간 트레이더스·스타필드마켓·이마트 잇단 출점… 본업 경쟁력 강화",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnQ0VqLVByRDU0eTVCdWEyOXdDWDJwNHdoQlp6R0c5YVpmRm1zb0dqNE9Oalkza3AweU94WFNsWVdVOGtyNThORFpuMTJaLU9SNzJEaVdXdTJ3UQ?oc=5",
    "source": "브릿지경제",
@@ -12331,7 +12514,8 @@
    "regions": [],
    "raw_tags": [
     "shinsegae:group"
-   ]
+   ],
+   "source_url": "https://www.newstopkorea.com"
   },
   {
    "title": "이마트, 9일간 3개 점포 연속 출점 … 스타필드 마켓 광명점·이마트 동청주점 잇따라 개점",
@@ -12995,6 +13179,22 @@
     "capital:pf"
    ],
    "source_url": "https://www.mediapen.com"
+  },
+  {
+   "title": "‘3·3·7·7 서울관광대상’에 서울신라호텔",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oNDA3Ym1KelFjXzNDSzc3NmJwc1ZPNlZJQ0kwNEZseEUtY1QzNWVyd2hMSEw1aHRiMWxqYmlHZjJMUUFSSmNaem5EVmNaNkEzc2hsLVFzTmZHYUk2ZUlHQ2d2bVpwSEYyREtyd1BtaTlIS1E?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-16T06:00:36+00:00",
+   "id": "de025ad5ff",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [],
+   "pro": "대한경제"
   },
   {
    "title": "부동산PF 구조조정에도 고금리 여파 못 피했다…부동산업종 부실기업 82개사, 전년대비 2배 늘어",
@@ -13822,6 +14022,21 @@
    "raw_tags": [
     "development:datacenter"
    ]
+  },
+  {
+   "title": "신세계프라퍼티, 복합쇼핑몰 안전관리 고도화···산업통상부장관 표창",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UNGNicXZ2MjhRY085NUlXMlpReS1qb082OVEzTmtsbHVFYXdHNzJIOUV5NHNNUFpuT09CYlpPdUlHYno5bnNsZkJXUFM0clBRYTdINjJpcjhpMDJ2S0cwVjJGdmttbDNyZUVBTU9vOW5tU0HSAXdBVV95cUxOcVRZdHl1a04zUlVzM29UVkhmV3RmT3hCM2ZKVjIxMDVLVlNDa2hWMHRwMXdxdHdmSnVmRGhQQmNoMXlfNF9kNnZrck5yUjI5cnR6RlczZEtFaVlKamZ2NF9ld1NTd1BUeDlqT0NnVmVDTVlPUTZqZw?oc=5",
+   "source": "뉴스프리존",
+   "source_url": "https://www.newsfreezone.co.kr",
+   "published": "2026-12-16T00:29:42+00:00",
+   "id": "17f861772f",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
   },
   {
    "title": "초대형부터 도심형까지…한화 건설, 데이터센터 사업 영토 넓힌다",
@@ -15395,6 +15610,19 @@
  ],
  "hidden": [
   {
+   "title": "신한은행, 신진작가 4인의 예술세계 조명…‘데드 레터 오피스’ 기획전",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lYkRaVEx1cDVFQ256MTdxU0ZxZW43VWFqNUIwUk9WVWptM0VOcVUxdUs2YlZHN21YLVRSTy1ZVElTT3lfd3poSG5fZHZPLWhTQ2poM21HMjZMQUlWOWVhMlR2S0k?oc=5",
+   "source": "베타뉴스",
+   "source_url": "https://www.betanews.net",
+   "published": "2026-12-22T11:13:03+00:00",
+   "id": "95c7622647",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "설립 1년여 된 타이 안 컴퍼니(Thai An Company)가 채권 발행을 통해 1조 1천억 VND를 조달했습니다.",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2tuU1pfSk1jV09sYUFtQUNRRFNyckZSc3hKZVZRLVpoY3JMMXVGanZFN2l6ZUR5WHU0VDRMUEFyVXlYcmFLNUlsUEtZVmJrQ0txeTZTRGJqZHF2dVc4TnNwY0VxVlJKMGpxSkJhWG5qMGk0MkhCdXZVcG1kSW5xRHlhYWQya1oxN3hJUDdMQmo2ZnNu?oc=5",
    "source": "Vietnam.vn",
@@ -15443,6 +15671,32 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "`사생활 의혹` 황정민, 5개월 만에 돌아왔다…\"`크로스` 3편까지 하고파\"",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDb2dSaHpBRTRWV19RVHdQX1hyZDZHcW9hZFItSWpWamR5S2pQdGtDSXZQS3VUdjFwWjNuT3VtY0FZblN0ektIRmJBMWxPbG5jQUt6TGVpN2M1d1BHUGZzenFnX2xUUQ?oc=5",
+   "source": "마이데일리",
+   "source_url": "https://www.mydaily.co.kr",
+   "published": "2026-12-22T09:33:16+00:00",
+   "id": "f16b7dbaf7",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 희망퇴직 2년 만에 권고사직 추진…노조 '경영진 먼저 책임져야'",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HRjlVX25VZFlwYjFEcFpkaklxQ3BEMmI3VnQ5Q3dsbVUxdUF3R3ltVEgzZjlObzR4SVRodVpvd3pBX3diNVpHbC1DRWdRa2lVdGtyUTBDTFRyRjlPQlhrZDJRZmw?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-22T09:24:00+00:00",
+   "id": "fd58848ea9",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -15908,6 +16162,19 @@
    "regions": []
   },
   {
+   "title": "“이번엔 바닥이겠지, 돈 좀 빌릴게요”…연말 반등에 베팅한 빚투 개미들",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TaFNRZW1UWXFMaEY2aXVhNDIyQWdGOWlGZl9Jb3ZjR3RxNmF1STVJLWZjTlZMa3NyMHhBUGNwVDB4SVJKNHRKMy1IU0RDVnUwM0E?oc=5",
+   "source": "매일경제 마켓",
+   "source_url": "https://stock.mk.co.kr",
+   "published": "2026-12-22T07:15:32+00:00",
+   "id": "f3ab5b8fd8",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "홈플러스 새 주인 찾기 난항…MBK 책임론 여전",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BWnU5R29ibnRtbDFFc05GY19pR3BTMTBpcE1PMFdDdDltbE1FZWZjTHVsanBNclExSGVjd21vRl9mbFA2RF9FZEU1UmI3TXJZVG5hb1FrWjdzVFpaUzNiZElRQkxKNzhpbzF4Nk9UNl9kQzQ?oc=5",
    "source": "스포츠동아",
@@ -16218,6 +16485,19 @@
    ],
    "regions": [],
    "source_url": "https://zdnet.co.kr"
+  },
+  {
+   "title": "[인터뷰] 이중연 JAS건축사사무소 대표",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdDBlckt4bThfNUZ4dEdSQ25KVDZZSV8wWkhRaWRaX3gwYlB1d3dHdGxYZ2pQYmU2YkxXbWl2anBrQmlpbm1pWUVfMXN1NFpCbjgxSXZZNG9JU0hDcG5na0JIYUczUQ?oc=5",
+   "source": "콜드체인뉴스",
+   "source_url": "https://www.coldchainnews.kr",
+   "published": "2026-12-22T05:35:28+00:00",
+   "id": "abd3615fe9",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "[상생경영] 쿠팡, 2027년 지역 밀착형 사회공헌 판 키운다",
@@ -16780,6 +17060,19 @@
     "development:hotel"
    ],
    "source_url": "https://mobile.newsis.com"
+  },
+  {
+   "title": "크로스2 출연하는 정만식",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9na2JvMFpwQTVmWEtfaGpXZ2M0VnJ5eFp6VndmMTZjYno4czJkdVpxenJZUEJmNFpXUndOVjVUVl94UDFjVnpIU0RzMm1OSVZ3RGVUN3Bhb3hoRjlybkpxMg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-22T02:42:01+00:00",
+   "id": "a737347a62",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
   },
   {
    "title": "황정민-염정아, 다시 뭉친 두 사람",
@@ -17620,6 +17913,19 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "안동 한국문화테마파크 부지 또 유찰… 5억 가까이 낮춰도 응찰자 ‘0명’",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6RjdkaXEyU2ZhdUxqNjVCUFVRZjFBTmN6V2NzN29GVldkMElvU1c4cnY1TVNmUWxMMnlYcjJuOFNDelNJS1dVSW9fWElxdzU5SGxlZVJXSnhDNndQVnN1VEVEbjVVcG8?oc=5",
+   "source": "영남경제",
+   "source_url": "https://www.ynenews.kr",
+   "published": "2026-12-21T22:37:28+00:00",
+   "id": "90416f6616",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
   },
   {
    "title": "[IPO 레이더] 엘에스아이앤디, 슈페리어에섹스 앞세워 성장…재무·지배구조는",
@@ -23199,6 +23505,19 @@
    "source_url": "http://www.choicenews.co.kr"
   },
   {
+   "title": "재초환 폐지 촉구 삭발 투쟁…“미실현 이익에 수억원 웬말”",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tZXBPWUdISExxazFUODh3bzlmRlh1dEdOTnZKWXZpNkRYLTM2YXktbUJnY2ZmQkE0eERjQ1B4czJUQ1NQRXRQNEQtYWVGNkYxNFHSAVNBVV95cUxQMEtvbG9oVlJ0akxIS0JRNm5xQVpPSUFZMTE5RV9QVmhnY0JUa1lveUxuMDEtRFJua19ZN1FEWldRNU45TUpGVU12R1hEeUtCZzhkNA?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-17T01:36:17+00:00",
+   "id": "42ee2056ea",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "탑텐키즈, '체험형 매장' 스타필드 빌리지 청주점 개점",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VQXpiQXJ2b3J6UjJZa2FVZE9Sd09TYzVCdVo1Q3A3dGtfdWZTR29VbmlxZTJLeDZwQzFNbmpWdGw0cUN4RlA2ZmhObTU5ZWZHR0ZTNWhtZ0p6dw?oc=5",
    "source": "파이낸셜뉴스",
@@ -23354,7 +23673,8 @@
    "regions": [],
    "raw_tags": [
     "shinsegae:group"
-   ]
+   ],
+   "source_url": "https://www.m-i.kr"
   },
   {
    "title": "마트에 쇼핑·여가 더했다…이마트, 광명·청주 잇단 개점",
@@ -23588,6 +23908,20 @@
    "raw_tags": [
     "development:retail"
    ]
+  },
+  {
+   "title": "[직썰 2026 결산] 오너 등판·CEO 물갈이…유통가 생존 위한 대수술",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03YzZZNWx1S1hpdGxob1IwM05uNHY4TXN0dlN0c2k1OWNPRmNDR3FNLWJYMWRWUVZvOGdrWmZPS1hrZG5XOWtrTXVfd3g2Q2VRaDBMTW9sT3hSb1BLYTA2TlhadUxCNWJQ0gFsQVVfeXFMUHp3cWxiajc3LU1mZ21tS3U5ZFM1UWVSdU5SVlI1ZkFIR294MGI0bmtTWkVhWnJaX014WGZsUXhSZUVmMnc2WTJ3XzJUVF9wOUJNdGIzak1JSzZqcGlLTlgzeWoxNF8tQXI5QTBk?oc=5",
+   "source": "직썰",
+   "source_url": "https://www.ziksir.com",
+   "published": "2026-12-16T15:00:00+00:00",
+   "id": "8d0377619c",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "regions": []
   },
   {
    "title": "워싱턴주, 데이터센터 세금 혜택 전면 폐지 추진…전기료 인상도 차단 > 시애틀 뉴스/핫이슈",
@@ -24288,6 +24622,19 @@
    "raw_tags": [
     "shinsegae:property"
    ]
+  },
+  {
+   "title": "방어회 반값 할인…이마트, 창립 33주년 고객 감사제",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkJ4bV93dVBHam94WHBQT3kzYng0czRFamR5UHRWajZGR19ZV1FmeC13SXRKSnhqbkE4NHJBM0pYSVRFRGVtZ3Fndno5RDdsVXExb3cyeWdrUEJVTUs4QjdwQWJ4TkhDUGRibnREZ0hXcWR5MzN5REVEbG1UblVvc2JwbW55QXBVeXfSAZ4BQVVfeXFMTkotOE4wTGR5cGJjQURhenVzbW5ObXc1WktQM3hlZW5iRG96MENZUTloVmpBUEkwMUlyNHpIanRqY0dBRUxGXzZuNWZuNGlfb2lleTdvX21tV3pxUTJzZ2g2ZDJfNGJSZ2RDTkx4X1cwcnMxX0ZRc09SNjRxeVdhLVVpNms1X0gxQnVhUThtM08zaVM3TXB4eWM2NzZ2aHc?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-16T00:06:00+00:00",
+   "id": "bcbfa163be",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "“나전칠기부터 한지까지… 우리 전통을 일상으로” 신세계백화점, 공진원 협업 전통 문화 공예품 출시",
