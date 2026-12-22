@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:52+09:00",
+ "updated": "2026-12-23T01:54+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -37,7 +37,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1019,
+ "count": 1022,
  "items": [
   {
    "title": "9차례 매각 유찰된 시흥 월곶동 995번지, 개발방식 바꿔 재도전",
@@ -53,7 +53,7 @@
     "development:retail"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[2027 경제정책] 자사주 소각·배당 분리과세 확대…20조원+α 국부펀드 내년 하반기 투자 개시",
@@ -251,7 +251,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "포항 펜타시티 495억 부지 낙찰...‘이마트 입점설’에 동해안 상권 촉각",
@@ -456,6 +456,23 @@
    "regions": [],
    "pro": "대한경제",
    "url_try": 3
+  },
+  {
+   "title": "김한모 HM그룹 회장, 20년 묵은 ‘상암 DMC 랜드마크’ 품었다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwUDR0cVVXUGVsWlpqN0p6VWtzd2FiR2FRRGZBWWdjdFJyQURkUHNDNWIzS1VOWUJCWEdiZU1XelhEYUxudWZka1FDVWJ3S3RKSV9FWmUtOG44aHpoTzlsNjA2UkYwS0hsY3RJRWhhVC1TejVM?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-22T07:48:17+00:00",
+   "id": "cb34c1c89b",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "평촌 샘마을 통합재건축, 한국토지신탁 사업시행자 지정…사업 본격화",
@@ -1112,7 +1129,7 @@
    "regions": [
     "하남"
    ],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "방배·내방역세권 민간도심복합개발1지구 추진위원회 PM(사업관리) 선정 입찰공고",
@@ -2355,7 +2372,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "시흥시, 월곶동 장기 미매각 부지 복합개발 재추진",
@@ -5379,6 +5396,22 @@
    "url_try": 3
   },
   {
+   "title": "수익 없는 AI 투자에 경고등…반도체·변압기주 옥석 가리기 시작",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94c2NfRnR0VElNUUs5YXpnUERxWk5WdnlvVjlIaXR2Wkowd2RKR21DRGN5dXdhS0JWeDFjM0ZsbzhzUi1XeFdVRGFfR09iMnBqc1g5bDFZWjdneE8zS0NvVVAxNFJnVGc4eUNieDVLMnYwSW_SAXdBVV95cUxPa3pSSlZtajhuVktFRlNORjhPLXhTYjhTMUIxVFB3Zy1FRzIxeWFuVXZOYVpzSWx6d2xOSXd0LWZHeWRkQjZJMGNLTnEyMDFIQktCdVp1QTNkTHB3ZHV3RnM1WUJSTFhRTnNEaXFfOW5YMTE5SDVXdw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-21T02:10:11+00:00",
+   "id": "3c1ba20dc0",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
    "title": "[2026 건설 결산①] '70조' 금맥 터진 도시정비시장…건설사들, 수주 '신기록 행진'",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNb2kyTFpyZ1UydjJIVDRTenNNc092V3FuYnlQRGUxNi1pN3JJQlI1aVAtVk9QQXNJdWN3STZMbUFXaTlGVlpfVGNzcmhfNFh4T3BRNA?oc=5",
    "source": "미디어펜",
@@ -5907,7 +5940,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.viva100.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "CJ대한통운, 물류센터 짓기 전에 가상으로 먼저 돌린다",
@@ -5942,7 +5975,7 @@
    ],
    "source_url": "https://seoulpi.io",
    "pro": "서울프라퍼티인사이트(SPI)",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "‘죽전 물류센터 복합개발’ 공약 이행 요원한 용인시",
@@ -5958,7 +5991,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.kyeongin.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "CJ대한통운, 물류센터 설계·운영 가상 구현 ‘테시브 센터 심’ 개발",
@@ -5974,7 +6007,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.metroseoul.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "LH, 서울교육청과 학교용지 복합개발 추진…옛 공항고 부지 주택 공급",
@@ -6006,7 +6039,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.mt.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "CJ대한통운, 물류센터 가상공간에 구현… 설비·인력·로봇 최적 배치",
@@ -6036,7 +6069,7 @@
     "development:logistics"
    ],
    "source_url": "https://biz.heraldcorp.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "CJ대한통운, 물류센터 운영 가상 검증 시스템 개발…설계부터 최적화까지",
@@ -6052,7 +6085,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.news2day.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "LH 개발앵커리츠 첫 투자처, 마포 상수동 주택사업 낙점",
@@ -6098,7 +6131,7 @@
     "development:office"
    ],
    "source_url": "https://www.datatooza.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "[한진그룹 줌인] 한진, 지분은 30%인데 PF 3900억 연대책임...인천신항 '승부수'의 무게",
@@ -6116,7 +6149,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.thebigdata.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "AI 전력까지 새만금에서 묶는다… 현대차그룹, 10조원 'AI 데이터센터' 투자 본격화",
@@ -6132,7 +6165,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "현대모비스, 램프 매각 사업재편 속도…주주환원 기대-흥국증권",
@@ -6162,7 +6195,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.polinews.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "예보, 캄코시티 매각 성사…14년 묶인 2132억원 회수",
@@ -6178,7 +6211,7 @@
     "development:retail"
    ],
    "source_url": "https://www.sentv.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "숙대입구 잡은 IPARK현대산업개발…남산부터 한강까지 '아이파크 벨트'",
@@ -6194,7 +6227,7 @@
     "development:mixed"
    ],
    "source_url": "https://biz.sbs.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "CJ대한통운, 가상 물류센터 시뮬레이터 개발···최적 물류 모델 구현",
@@ -6210,7 +6243,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.seoulfn.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "폴라리스오피스, 글로벌 AI 영상 플랫폼 힉스필드와 맞손",
@@ -6226,7 +6259,7 @@
     "development:office"
    ],
    "source_url": "https://www.mt.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…가상공간서 운영 최적화",
@@ -6242,7 +6275,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.joongangenews.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "폴라리스오피스, 글로벌 AI 영상 플랫폼 힉스필드와 협력…기업 시장 공략",
@@ -6258,7 +6291,7 @@
     "development:office"
    ],
    "source_url": "https://www.asiae.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "CJ대한통운, 가상 물류센터 구현…비용 줄이고 생산성 높인다",
@@ -6274,7 +6307,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.newspim.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "서울시교육청, 옛 공항고 부지 공공주택·체육시설 동시 조성",
@@ -6290,7 +6323,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.jeonmae.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "외국인 230조원 팔아치웠는데…삼성전자 추가 자사주 매입에 쏠리는 눈",
@@ -6323,7 +6356,7 @@
    ],
    "regions": [],
    "pro": "딜사이트",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "\"호텔에서 만나는 파리의 낭만\" 롯데호텔, 미셸 들라크루아展 패키지",
@@ -6339,7 +6372,7 @@
     "development:hotel"
    ],
    "source_url": "https://www.newsis.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "수의계약 굳어진 정비시장…공정위發 경쟁입찰 살아날까",
@@ -6355,7 +6388,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.asiatoday.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "서울교육청·LH, 옛 공항고 부지 복합개발 추진…공공주택 270호 조성",
@@ -6371,7 +6404,7 @@
     "development:mixed"
    ],
    "source_url": "http://www.inews24.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "현대차 새만금 AI 데이터센터, 투자 10조 원으로 키워 내년 3월 첫 삽…태양광 200MW도 함께 간다",
@@ -6403,7 +6436,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.ggeco.co.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "수익성 악화 속에 자산 매각...투자 줄여 빚 갚은 롯데칠성음료",
@@ -6419,7 +6452,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.youthdaily.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "부산저축銀 캄코시티 자산 매각…피해자 3만6000명 배당",
@@ -6437,7 +6470,7 @@
     "development:hotel"
    ],
    "source_url": "https://news.jkn.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "현대차그룹, 새만금 투자 본격화…AI 데이터센터 10조원 규모로 확대",
@@ -6453,7 +6486,7 @@
     "development:datacenter"
    ],
    "source_url": "https://www.etoday.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "한전 자회사 ‘켑코이에스’, 한투리얼의 삼성역 AI 데이터센터 사업에 금융리스로 500억 투입",
@@ -6470,7 +6503,7 @@
    ],
    "source_url": "https://seoulpi.io",
    "pro": "서울프라퍼티인사이트(SPI)",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[개발 이슈]인천 신포동, 수십 년 침체 깨고 날개 달다… 역세권 활성화 조례 통과 ‘개발’ 불붙는다",
@@ -6488,7 +6521,7 @@
     "development:mixed"
    ],
    "source_url": "https://biz.heraldcorp.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "강남 세곡동과 맞닿은 대왕판교로변, 사옥에 적합한 성남신촌 부지",
@@ -6508,7 +6541,7 @@
     "판교"
    ],
    "pro": "서울프라퍼티인사이트(SPI)",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "예보, 캄코시티 관련 자산 2132억 원 매각 계약",
@@ -6544,7 +6577,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.aflnews.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "호텔신라 사옥 주차장 '빈 땅'으로 본 중구청…법원, 세금 3219만원 취소",
@@ -6560,7 +6593,7 @@
     "development:hotel"
    ],
    "source_url": "https://www.mt.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "호텔신라 주차장 '빈 땅'으로 봐…法 \"세금 3219만원 취소\"",
@@ -6576,7 +6609,7 @@
     "development:hotel"
    ],
    "source_url": "https://www.newsis.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "LF, VIP자산운용 주주행동 직면...내년 주총 '촉각'",
@@ -6593,7 +6626,7 @@
    ],
    "regions": [],
    "pro": "딜사이트",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "금리 올라도 배당 지킨다…한화리츠, 임대수익이 방패",
@@ -6609,7 +6642,7 @@
     "capital:investor"
    ],
    "source_url": "https://contents.premium.naver.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "환인제약, 대규모 투자 결실…3Q 누적 영업익 115% 늘고 잉여현금 14배 껑충",
@@ -6625,7 +6658,7 @@
     "development:office"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "\"공장지대 빌딩을 293억에?\" 혹평 받은 이승엽 투자, 17년 만에 1167억 됐다",
@@ -6641,7 +6674,7 @@
     "development:office"
    ],
    "source_url": "https://m.news.nate.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[직장금고 열전] 우량금고 모범 보인 행안부…조합원 출자금 이탈은 과제",
@@ -6658,7 +6691,7 @@
    ],
    "regions": [],
    "pro": "딜사이트",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[2026 결산] 외국인에 웃은 백화점, 홈플러스에 흔들린 대형마트",
@@ -6674,7 +6707,8 @@
     "development:retail",
     "shinsegae:group"
    ],
-   "source_url": "https://daily.hankooki.com"
+   "source_url": "https://daily.hankooki.com",
+   "url_try": 1
   },
   {
    "title": "\"16년 버텼더니 4배 껑충\"...이승엽, 성수동 빌딩 1167억 '대박'",
@@ -6691,7 +6725,8 @@
    "regions": [
     "성수"
    ],
-   "source_url": "https://hugs.fnnews.com"
+   "source_url": "https://hugs.fnnews.com",
+   "url_try": 1
   },
   {
    "title": "[2026 도시정비 결산]②광주ㆍ창원ㆍ대구 ‘지방 수주거점’ 확산… 소규모 정비사업 두각",
@@ -6710,7 +6745,8 @@
     "대구",
     "광주"
    ],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "[이번주 재개발ㆍ재건축] 강변강서 공공재건축 시공사 결정",
@@ -6726,7 +6762,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "80대 고객 돈 350만불 ‘꿀꺽’… 투자사기 한인 실형",
@@ -6741,7 +6778,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "source_url": "https://www.koreatimes.com"
+   "source_url": "https://www.koreatimes.com",
+   "url_try": 1
   },
   {
    "title": "LH, 학교용지 복합개발 속도 낸다…옛 공항고 부지에 270가구 조성",
@@ -6756,7 +6794,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.apnews.kr"
+   "source_url": "https://www.apnews.kr",
+   "url_try": 1
   },
   {
    "title": "자동차 반도체 설계 기업의 변신…아이에이, AI 데이터센터에 도전장",
@@ -6771,7 +6810,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.pinpointnews.co.kr"
+   "source_url": "https://www.pinpointnews.co.kr",
+   "url_try": 1
   },
   {
    "title": "동서울터미널·센터필드 품은 이마트…숨겨진 자산가치 깨어날까",
@@ -6790,7 +6830,8 @@
     "shinsegae:group",
     "shinsegae:property"
    ],
-   "source_url": "https://www.pinpointnews.co.kr"
+   "source_url": "https://www.pinpointnews.co.kr",
+   "url_try": 1
   },
   {
    "title": "넥슨 창업주 20대 두 딸, '애플 강남' 빌딩 2550억 전액 현금 매입",
@@ -6807,7 +6848,8 @@
    "raw_tags": [
     "development:hotel"
    ],
-   "source_url": "https://www.newsis.com"
+   "source_url": "https://www.newsis.com",
+   "url_try": 1
   },
   {
    "title": "[동국대 시니어산업개발 최고위과정] 시니어하우징의 지속가능한 운영모델 모색",
@@ -6822,7 +6864,8 @@
    "raw_tags": [
     "development:hotel"
    ],
-   "source_url": "https://www.jjmagazin.com"
+   "source_url": "https://www.jjmagazin.com",
+   "url": "https://www.jjmagazin.com/news/articleView.html?idxno=57567"
   },
   {
    "title": "LH, 서울시교육청과 학교용지 복합개발 협약 체결",
@@ -6837,7 +6880,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.newslock.co.kr"
+   "source_url": "http://www.newslock.co.kr",
+   "url_try": 1
   },
   {
    "title": "이동운 시의원, 서대구역세권 실효성 있는 개발 방안 촉구",
@@ -6854,7 +6898,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.idaegu.co.kr"
+   "source_url": "https://www.idaegu.co.kr",
+   "url_try": 1
   },
   {
    "title": "서울 자양7구역 1,065세대 재건축",
@@ -6869,7 +6914,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.cenews.co.kr"
+   "source_url": "https://www.cenews.co.kr",
+   "url": "https://www.cenews.co.kr/news/articleView.html?idxno=30064"
   },
   {
    "title": "LH, 서울시교육청과 학교용지 복합개발 추진… 선도사업 1438호 공급",
@@ -6884,7 +6930,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.newscj.com"
+   "source_url": "https://www.newscj.com",
+   "url_try": 1
   },
   {
    "title": "예보, 캄코시티 자산 14년 만에 매각…2132억원 회수",
@@ -6899,7 +6946,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.koreareport.co.kr"
+   "source_url": "https://www.koreareport.co.kr",
+   "url_try": 1
   },
   {
    "title": "LH·서울시교육청, 학교용지 복합개발 본격 추진…옛 공항고 협력",
@@ -6914,7 +6962,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.gukjenews.com"
+   "source_url": "https://www.gukjenews.com",
+   "url_try": 1
   },
   {
    "title": "내년 건설경기 회복, 첨단 ICT인프라 육성이 관건",
@@ -6931,7 +6980,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.koit.co.kr"
+   "source_url": "https://www.koit.co.kr",
+   "url_try": 1
   },
   {
    "title": "예보, 캄코시티 자산 매각…14년 만에 2132억 회수(종합)",
@@ -6960,7 +7010,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.betanews.net"
+   "source_url": "https://www.betanews.net",
+   "url_try": 1
   },
   {
    "title": "한화리츠, 시청역 앞 한화손보 사옥 매입…자산 2.2조원으로",
@@ -6975,7 +7026,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "source_url": "https://www.etnews.com"
+   "source_url": "https://www.etnews.com",
+   "url_try": 1
   },
   {
    "title": "독산2구역 재개발, GS건설 시공사 선정…8335억원 규모",
@@ -6991,7 +7043,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "디벨로퍼뉴스"
+   "pro": "디벨로퍼뉴스",
+   "url": "https://www.dpnews.co.kr/news/articleView.html?idxno=2988"
   },
   {
    "title": "현대차, 새만금 AI 데이터센터 10조로 확대…내년 3월 첫 삽",
@@ -7006,7 +7059,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.electimes.com"
+   "source_url": "https://www.electimes.com",
+   "url_try": 1
   },
   {
    "title": "서울교육청·LH, 학교용지 복합개발 맞손… 옛 공항고서 첫발",
@@ -7021,7 +7075,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.newscj.com"
+   "source_url": "https://www.newscj.com",
+   "url_try": 1
   },
   {
    "title": "현대차 새만금 투자 본궤도...AI 데이터센터 10조원 규모 전망",
@@ -7036,7 +7091,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "http://jeonmin.co.kr"
+   "source_url": "http://jeonmin.co.kr",
+   "url_try": 1
   },
   {
    "title": "메트로·서울로부지(이오타2) 오피스 개발, 2조원 본PF 조달 협의 착수",
@@ -7054,7 +7110,8 @@
     "development:office"
    ],
    "source_url": "https://www.dealbook.co.kr",
-   "pro": "딜북뉴스"
+   "pro": "딜북뉴스",
+   "url_try": 1
   },
   {
    "title": "정부·서울시 도심 주택 공급 속도전…민간 재개발 탄력·공공 첫 착공",
@@ -7069,7 +7126,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.mt.co.kr"
+   "source_url": "https://www.mt.co.kr",
+   "url_try": 1
   },
   {
    "title": "'10조 승부수' 던진 현대차…새만금 AI 데이터센터에 미래 운명 달려",
@@ -7084,7 +7142,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "http://jeonmin.co.kr"
+   "source_url": "http://jeonmin.co.kr",
+   "url_try": 1
   },
   {
    "title": "학교 떠난 자리에 아파트…서울 1호 '주교복합' 시동",
@@ -7099,7 +7158,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.hankyung.com"
+   "source_url": "https://www.hankyung.com",
+   "url_try": 1
   },
   {
    "title": "‘애플 강남’ 빌딩 2550억에 산 넥슨 창업주 20대 두 딸…전액 현금 매입",
@@ -7116,7 +7176,8 @@
    "raw_tags": [
     "development:hotel"
    ],
-   "source_url": "https://www.heraldk.com"
+   "source_url": "https://www.heraldk.com",
+   "url_try": 1
   },
   {
    "title": "서울시교육청, 옛 공항고 부지 주거·교육 복합개발 추진",
@@ -7131,7 +7192,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.ksw-news.com"
+   "source_url": "https://www.ksw-news.com",
+   "url_try": 1
   },
   {
    "title": "예보, 캄코시티 자산 매각…14년 만에 2132억 회수",
@@ -7146,7 +7208,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.etoday.co.kr"
+   "source_url": "https://www.etoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "서울시교육청, 옛 공항고 부지 활용한 주거·교육 복합사업 착수",
@@ -7161,7 +7224,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "서울시교육청, 학교용지 복합개발로 교육·주거 상생 모델 추진",
@@ -7176,7 +7240,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.webeconomy.co.kr"
+   "source_url": "https://www.webeconomy.co.kr",
+   "url_try": 1
   },
   {
    "title": "장위13-1·2구역 6000세대 대규모 주거단지로...을지로 세운5-5구역엔 49층 복합공간",
@@ -7223,7 +7288,8 @@
     "development:mixed",
     "development:retail"
    ],
-   "source_url": "https://www.newsworks.co.kr"
+   "source_url": "https://www.newsworks.co.kr",
+   "url_try": 1
   },
   {
    "title": "LH, 학교용지 복합개발 본격화…옛 공항고에 270가구 추진",
@@ -7238,7 +7304,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.inews24.com"
+   "source_url": "http://www.inews24.com",
+   "url_try": 1
   },
   {
    "title": "5년 전 2%대 대출 역풍 … 영끌족 ‘눈물의 아파트 손절’",
@@ -7267,7 +7334,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "LH, 서울시교육청과 학교용지 복합개발 추진…옛 공항고 부지에 270호 공급",
@@ -7282,7 +7350,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.lawissue.co.kr"
+   "source_url": "https://www.lawissue.co.kr",
+   "url_try": 1
   },
   {
    "title": "예금보험공사, 캄보디아 캄코시티 자산 매각 계약…‘2132억원’ 회수",
@@ -7297,7 +7366,8 @@
    "raw_tags": [
     "development:hotel"
    ],
-   "source_url": "https://www.pinpointnews.co.kr"
+   "source_url": "https://www.pinpointnews.co.kr",
+   "url_try": 1
   },
   {
    "title": "서울 옛 공항고 부지 공공주택 270가구·학생체육관 조성…내년 사업계획 승인 추진",
@@ -7312,7 +7382,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://m.ekn.kr"
+   "source_url": "https://m.ekn.kr",
+   "url_try": 1
   },
   {
    "title": "GTX금정역 역세권1구역, 대우건설 시공사 선정…협력업체 라인업도 ‘완성’",
@@ -7328,7 +7399,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "디벨로퍼뉴스"
+   "pro": "디벨로퍼뉴스",
+   "url": "https://www.dpnews.co.kr/news/articleView.html?idxno=2986"
   },
   {
    "title": "LH, 옛 공항고 부지 270채 공급 추진…서울형 주거·교육 복합사업 협약",
@@ -7343,7 +7415,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.donga.com"
+   "source_url": "https://www.donga.com",
+   "url_try": 1
   },
   {
    "title": "한국토지주택공사(LH), 학교용지 복합개발 본격화",
@@ -7358,7 +7431,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.ikld.kr"
+   "source_url": "http://www.ikld.kr",
+   "url_try": 1
   },
   {
    "title": "LH·서울시교육청 손잡고 옛 공항고 등 유휴 학교용지에 공공주택·생활 SOC 복합개발",
@@ -7373,7 +7447,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.ttlnews.com"
+   "source_url": "http://www.ttlnews.com",
+   "url_try": 1
   },
   {
    "title": "외국인 230조 팔 때 기타법인 90조 샀다…삼성전자 추가 자사주 매입 주목",
@@ -7388,7 +7463,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "source_url": "https://biz.chosun.com"
+   "source_url": "https://biz.chosun.com",
+   "url_try": 1
   },
   {
    "title": "현대차 새만금 투자 본격화… AI 데이터센터 10조 투자",
@@ -7403,7 +7479,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "http://www.jeollailbo.com"
+   "source_url": "http://www.jeollailbo.com",
+   "url_try": 1
   },
   {
    "title": "예금보험공사, 14년 묶인 ‘캄코시티’ 매각 종결…2,132억원 회수",
@@ -7432,7 +7509,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.shinailbo.co.kr"
+   "source_url": "https://www.shinailbo.co.kr",
+   "url_try": 1
   },
   {
    "title": "예보, 캄코시티 매각 14년 만에 종결…2132억원 회수",
@@ -7447,7 +7525,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.ajunews.com"
+   "source_url": "https://www.ajunews.com",
+   "url_try": 1
   },
   {
    "title": "투자둔화로 DC사업위험상승",
@@ -7462,7 +7541,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "예보, 14년 만에 캄코시티 자산 매각…2132억 회수",
@@ -7477,7 +7557,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.newsworks.co.kr"
+   "source_url": "https://www.newsworks.co.kr",
+   "url_try": 1
   },
   {
    "title": "[NEW 피플] \"부동산 먹튀 아니다\" 홈플러스 인수 선언한 신철승 더와이즈 회장은?",
@@ -7492,7 +7573,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.climatepol.com"
+   "source_url": "https://www.climatepol.com",
+   "url_try": 1
   },
   {
    "title": "파주소방서, 롯데프리미엄아울렛 현장 안전지도 점검",
@@ -7507,7 +7589,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "http://www.joongboo.com"
+   "source_url": "http://www.joongboo.com",
+   "url_try": 1
   },
   {
    "title": "서울시교육청-LH, 학교용지 복합개발 맞손, 교육·주거 상생 모델 구축",
@@ -7522,7 +7605,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.enewstoday.co.kr"
+   "source_url": "http://www.enewstoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "예보, 캄코시티 자산 매각 계약…14년 만에 2132억원 회수",
@@ -7537,7 +7621,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.etnews.com"
+   "source_url": "https://www.etnews.com",
+   "url_try": 1
   },
   {
    "title": "LH·서울시교육청, 옛 공항고 부지에 공공주택·학생체육관",
@@ -7552,7 +7637,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.fnnews.com"
+   "source_url": "https://www.fnnews.com",
+   "url_try": 1
   },
   {
    "title": "정용진의 오프라인 역주행…이마트 실적 반등, 출점·리뉴얼로 번졌다",
@@ -7567,7 +7653,8 @@
    "raw_tags": [
     "shinsegae:group"
    ],
-   "source_url": "https://www.the-pr.co.kr"
+   "source_url": "https://www.the-pr.co.kr",
+   "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63823"
   },
   {
    "title": "서울 옛 공항고 부지에 공공주택 270호·복합체육관 조성 추진",
@@ -7582,7 +7669,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.asiatoday.co.kr"
+   "source_url": "https://www.asiatoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "포스트운용, 영등포 오피스 포니링크타워 인수해 호텔로 전환",
@@ -7602,7 +7690,8 @@
     "development:office"
    ],
    "regions": [],
-   "pro": "딜북뉴스"
+   "pro": "딜북뉴스",
+   "url_try": 1
   },
   {
    "title": "우선주 쇼핑 나선 신한글로벌액티브리츠, 케이트윈타워 투자",
@@ -7618,7 +7707,8 @@
     "capital:investor"
    ],
    "regions": [],
-   "pro": "딜북뉴스"
+   "pro": "딜북뉴스",
+   "url_try": 1
   },
   {
    "title": "예금보험공사, 캄코시티 자산 매각… 14년 만에 2132억원 회수",
@@ -7647,7 +7737,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.4th.kr"
+   "source_url": "https://www.4th.kr",
+   "url_try": 1
   },
   {
    "title": "LH·서울교육청, 옛 공항고 부지 복합개발 추진…2027년 사업계획 승인 목표",
@@ -7662,7 +7753,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.fnnews.com"
+   "source_url": "https://www.fnnews.com",
+   "url_try": 1
   },
   {
    "title": "을지로4가에 49층 복합시설…길음·거여·마천 개발 규제 완화[부동산360]",
@@ -7679,7 +7771,8 @@
    "raw_tags": [
     "development:hotel"
    ],
-   "source_url": "https://biz.heraldcorp.com"
+   "source_url": "https://biz.heraldcorp.com",
+   "url_try": 1
   },
   {
    "title": "LH·서울시교육청, 학교용지 복합개발 본격화",
@@ -7708,7 +7801,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.mt.co.kr"
+   "source_url": "https://www.mt.co.kr",
+   "url_try": 1
   },
   {
    "title": "현대차그룹, 새만금 AI 데이터센터 구축 4조 투입…글로벌 빅테크 유치 추진",
@@ -7723,7 +7817,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "LH, 학교용지 복합개발 본격화…옛 공항고에 270가구 공급",
@@ -7738,7 +7833,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.ajunews.com"
+   "source_url": "https://www.ajunews.com",
+   "url_try": 1
   },
   {
    "title": "김태형 도의원 “기업 투자유치·성장 지원에 도의회 함께할 것”",
@@ -7767,7 +7863,8 @@
    "raw_tags": [
     "capital:pf"
    ],
-   "source_url": "http://www.gimpo.com"
+   "source_url": "http://www.gimpo.com",
+   "url_try": 1
   },
   {
    "title": "예금보험공사, 캄코시티 자산 매각으로 2,132억원 회수",
@@ -7782,7 +7879,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.globalnewsagency.kr"
+   "source_url": "https://www.globalnewsagency.kr",
+   "url_try": 1
   },
   {
    "title": "서울시내 유휴 학교용지 복합개발 빨라진다…LH-서울시교육청 MOU",
@@ -11416,6 +11514,23 @@
     "shinsegae:property"
    ],
    "source_url": "https://www.ddaily.co.kr"
+  },
+  {
+   "title": "투자 부담 덜고 덩치 키운다···펀드와 손잡는 호텔들",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10dG4wUnNWeUtEMHBNb0ZyMDhvd0FfaFQ2ZTF4NjdRVFBIdFRpY20wYThvYTJUV01rSVVoX185TGQ4NXZIb2NPNFpJOHg4TkRieGFlLUQ4N1dFdHFtVkdjNGtDUkg4VXJrUUE?oc=5",
+   "source": "뉴스웨이",
+   "source_url": "https://www.newsway.co.kr",
+   "published": "2026-12-17T07:24:44+00:00",
+   "id": "e8f9822d2f",
+   "tags": [
+    "capital:equity",
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "capital:equity",
+    "development:hotel"
+   ],
+   "regions": []
   },
   {
    "title": "한국투자증권, 더와이즈그룹에 3000억 투자 의향서 제출...“인수와 무관한 부동산 PF”",
@@ -16094,6 +16209,19 @@
  ],
  "hidden": [
   {
+   "title": "아메리스 푸꾸옥: 여러 세대가 함께하는 가족 관광 부문의 획기적인 발전.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRFFUS09BRmxpMWp3aGotQWRxdkJyQzcxU0drY1Y4X0tWSFRUVTh5U1BEa05ON2pHZ0w1TVNKZlZQaGZmcmltX1lOYmhBNVN1b3B2dF9tclZ4ZG1Gc01VOXdaazgwSjhEczZCNlF4aTdKcU1oTXJZcmJLWkFudU9tMG9Xa3pZakY5b1pCZ1ZYWQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-22T16:33:53+00:00",
+   "id": "eb04da1aed",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "“홍천역세권 종착역 넘어 수요창출형 복합자산 개발해야”",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UOTIwQVVHRHpkeDVrendYeFN4SmxrZzlvWWdEVWI0TzJqM2Q4YUlmRDdUUkl3TmRzVVNWalg2U0dUV1lJcjZkaW1TeVNHbzA1VFNnRl9mTEh5Q2hDZTFNOUJsOVhJcnc?oc=5",
    "source": "강원도민일보",
@@ -16120,6 +16248,19 @@
    "regions": [
     "강남"
    ]
+  },
+  {
+   "title": "토큰증권, 부동산·미술품 넘어 '회사채·MMF'로…기업금융 영토 넓힌다",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EeVRsUDJuYWtic1ZOVS13Mk1jME45dEg4U3hyUGp3RVJNei1GcTZ2czNVZjNobHRBV3kwNXRHS3htU09Yb2lKSnd6SXlmeGZfM1pVTklLU3M3cG1xTU9zbGRsSDltd1nSAWtBVV95cUxQZGlvXzZwa0QwdWlGOFRRMGFaWEJoenVTZENPdmVidllFMkJIWFB1YmRvZjJsRkdnUXF1YmxqRmFuS05COXBDNmpCbGc4NnFGdlNtT2xqYThwTmZYc1RnOXMzR1pHUXZocXQyVQ?oc=5",
+   "source": "금융계",
+   "source_url": "https://www.fn1966.com",
+   "published": "2026-12-22T14:54:47+00:00",
+   "id": "8c0db58533",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
   },
   {
    "title": "호치민시는 43만 제곱미터 규모의 새로운 사무 공간을 맞이할 것으로 예상되며, 그중 절반은 동부 지역에 공급될 예정이다.",
@@ -16157,6 +16298,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "디플러스 기아 매각 지연 여파…2027시즌까지 급여 체불 지속",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ueVBuZ255UU9STFQzVFRhYnVqenJSbHZpT2dYQXhJMmFJbHlGUHlQYnU5MzhkbElqLWNvakxGamZhYXFuR2VnNWIxaENwQzJDSzlHN09PZWV5ZFFqVHNGX0VBN0c0aTg?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-22T11:54:00+00:00",
+   "id": "8b68aade35",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -19239,6 +19393,19 @@
    "source_url": "https://www.bloter.net"
   },
   {
+   "title": "삼성증권, 실적 개선 속 최대 8000억 회사채 발행 추진",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00aVdWOERGUV9rQjBvb2p1T1NuQWtzQ1hiTTlid0pnN3NXRi01bU5lVC12MmlVNWNJOVBQOWpReFF2M2dkVHFKREdIdXZHVW5Gc3dXNW5KZVdOWV8xQkJ3WUl2RkJZVjBRMVJWZUYyVjR1QQ?oc=5",
+   "source": "마켓인",
+   "source_url": "https://marketin.edaily.co.kr",
+   "published": "2026-12-21T07:29:48+00:00",
+   "id": "be3a27a74e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
    "title": "각자도생 신세계 vs 구조조정 롯데, ‘생존 기로’ 선 유통 두 거인",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZWHVEd0ltak01N0twRDR4SWEtSlY1OUNBc3JsZmtnVGsta3pEMEZvOXBSaWg0ZzF2U1QyYXlscFFCajFPdl9mSGpxRVZGSDdjeWo5d0xaaHMxSFgtcXFOQlNUakx1TGxIZ2NTQmxMY0YxYjjSAXdBVV95cUxPWmRJc09OR21xXzU1Y05NOHI4N3Exa2t1ek5SUUt0dXlJMGdLd2dmOWJlekFXOEQxYUZXUlFJM2pTcW1FOEw4bXYwUXN5RDhac0FSUDN5Vk53R1ZXRWVWbEoweFRVbUFKdHFoWmx5b0dtb1dtRXJQQQ?oc=5",
    "source": "뉴스프리존",
@@ -19865,7 +20032,8 @@
    "regions": [],
    "raw_tags": [
     "development:office"
-   ]
+   ],
+   "source_url": "https://www.emoneynews.co.kr"
   },
   {
    "title": "1,427만 관객 울린 ‘국제시장’, 또 한 번 통할까",
