@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:23+09:00",
+ "updated": "2026-12-22T16:00+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -37,8 +37,144 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 922,
+ "count": 937,
  "items": [
+  {
+   "title": "상계한신1·2차 재건축, 정비계획 동시 재공람…3개 단지 시공사 단일화 추진",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TMnREbHJXTXFjcllneWRmRUFnN01PcWxkZXFiMml6RUJicENVQVNmWi1zNE1aWFU1cC1scVppWWxlMS1zQ2RjUjBVdWlhSkRlODcwNGVWLXc0d0I4VFp0bl9veUFUaUpi?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2026-12-22T06:42:59+00:00",
+   "id": "2eceeccc21",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "삼성자산운용, 대신밸류리츠 지분 3.27%로 축소",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rSFNLSW9IOWtvSFBZUXExNVdBZG5SRXdqUFdib0Q4UURwUGFFMXRJQ2w3NjV2azVqNGFqWEgyeHA0b3d3U25PMDRBSzVLcWRWSVcxWFVtTzU2djYxZDl6OFBMejFIR2E4MzlaRFprekFWVDA?oc=5",
+   "source": "데이터투자",
+   "source_url": "https://www.datatooza.com",
+   "published": "2026-12-22T06:40:43+00:00",
+   "id": "9e53fac32d",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "소상공인 디지털 교육 50% 늘린다…쿠팡, 지역 상생 사업 강화",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96R3lReE9jdjB2YXk1aHViVHpac1Bkb1psUDFiT3NlQm5icVprRm5lX2RUdGJqR3RTNTlWRTZiQ3FTS0VnWEZEbS1kdEc5SnkxQkVZekVBWkdEUEcwYl94NkZR?oc=5",
+   "source": "디지털데일리",
+   "source_url": "https://m.ddaily.co.kr",
+   "published": "2026-12-22T06:39:41+00:00",
+   "id": "87e8a3318b",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "도시정비사업 수주 풍년 맞은 건설사···내년은 수익성 싸움",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44V3lsOUs5dDZZaHpnSzhWNDI3Ui1uM1Y4bFdneTdDLU5kSFdnN3gza0R5VkQ4T0VsOGw5cEdqbG1ER0REd3BEWUFFN05ibi1mMU5qVDJUUGQ2VGpuSUpudDVraE5yenlXelE?oc=5",
+   "source": "서울파이낸스",
+   "source_url": "https://www.seoulfn.com",
+   "published": "2026-12-22T06:37:35+00:00",
+   "id": "f6c6fa7215",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "삼성자산운용, 디앤디플랫폼리츠 지분 3.95%로 축소",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZN3pPUG5EZUdNc1dmN2ViaDIteXBQM1h3b1JpZG9tVzVjQ2xVelE3UExQR1dWMUhtSmNkODlWS3ZsS2pRYWptR2NZMFN5UkRnRVhzNjhETGctSHVnN2lpUV91NFFxaUZEWXZiazIyLTVTQ00?oc=5",
+   "source": "데이터투자",
+   "source_url": "https://www.datatooza.com",
+   "published": "2026-12-22T06:35:09+00:00",
+   "id": "a310cb2886",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"한투 개발사업 투자 의향 철회에 다시 떠오른 '홈플러스 MBK 책임론'\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vTWZ5dFNYMTJmWXgzSEd3NFQ3THVwMTE1TERRbzFQQ1hBX0dUYm9OenVuWGhtWFM2TXFJRnpoOWFGaFNuajNQa2VsODZZVFNQSnZhcEgxYkgwY2VDUE5aUFBUeUhLc3J5a2c?oc=5",
+   "source": "비즈월드",
+   "source_url": "http://www.bizwnews.com",
+   "published": "2026-12-22T06:29:00+00:00",
+   "id": "68214c98ab",
+   "tags": [
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“소액주주 154명 뭉쳤지만 끝내 고배”…제이알글로벌리츠 이사회 과반 확보 무산",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TWF84VVNLZUljNWhENlNYUWxYTlE3SjNsSDE5Z2hndGRRTlhiTE9tZkVNWWktWGlibkd6ZEkzdlF1MFI1N3pmZHh3YU9EOXdRZ1dNV1VDZTBKWTZ4VVA5OTln?oc=5",
+   "source": "디지털데일리",
+   "source_url": "https://m.ddaily.co.kr",
+   "published": "2026-12-22T06:28:43+00:00",
+   "id": "f28b3bd25b",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 5000억 수혈에 빚 줄인 신세계건설…계열 수주 78%에도 미분양 ‘발목’",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oSlh1djFpLWRtQ2ZmbjNyUExjaWs4ZEZONzJ3NWg2QlNWYy1RZktIa1lUdFdsM2RWTC1TZWV2MTVTQVJZVW1hbXMtSm9BVWU3SEFIcHZUOXZKbmdkLTVZbV9mUldkQlYxUGJTeEVZNzFSQQ?oc=5",
+   "source": "오피니언뉴스",
+   "source_url": "https://www.opinionnews.co.kr",
+   "published": "2026-12-22T06:18:17+00:00",
+   "id": "1b934c3173",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "대우건설, AI 데이터센터 모듈러 사업 시동…시공 넘어 개발사업 확장",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROXlqYkZrek9KNExEenlxLVEweGFCalQ2V19zeUhadTdsZm5zSU9mRDRUVXNtbXhtWFRGUkg0am9UNXpZN3VhcnN0ZWtwRkxFcVNNVHRNeHZWRHhRbXJHWFhCM3I4SVFLbjJRdHd3?oc=5",
+   "source": "이지경제",
+   "source_url": "https://www.ezyeconomy.com",
+   "published": "2026-12-22T06:16:35+00:00",
+   "id": "286b52a94c",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "방배내방 역세권민간 도심복합개발 1지구 PM업체 선정",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fdDFhemJoNEZJeTFEVjBZbHdwaHpDZnlxSU9ITHFwcE1CUmFmQm05TEZVODZuS3NCMS05RlRudHBFODFYbHJRNjJwNUNKeFRPdUt0X2o3ZEM2dE1paXF2V0x4RDZsZkdRb2NCeHc3dldqam8?oc=5",
@@ -66,6 +202,52 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신한은행, 신한갤러리 기획전 ‘데드 레터 오피스’",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02QUkwVk42T2ItV0JkSmRmblFDX09NNENIQ3VmME1WU3JBY2VWWm41REVtTUlscnZrT1p4YTRrWVVFaUN6RTYyWEdYdVVhT191VkJzOHpQWkhObm44YUdTbQ?oc=5",
+   "source": "메트로신문",
+   "source_url": "https://www.metroseoul.co.kr",
+   "published": "2026-12-22T06:10:49+00:00",
+   "id": "a3dd48be5c",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "LH 서울본부 “신축매입임대주택 신속 착공 위해 지자체 협력 확대”",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TZmpSWnpBNzV4Rk5KeTJrd0NvOW9HX2xWa1EzWmNFdWdFbTRZbTdFU1A4TjItUFNZQkpnSGZDTmplM3h0Z0ZKM0NzX3Y4d1FDMWNNbWtwSkt0YVVUdzZLZnVKczI3WEgzV0dTdlo0UDNib2h5?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-22T06:08:36+00:00",
+   "id": "d09b30f459",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
+   "title": "이마트 사업부별 성과 엇갈려…주력 할인점 '주춤', 에브리데이 '약진'",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LajVZMlplajlaSEoyVGJaRzlYNjUxaXlJQlp1elAtdFNZelc2ZVhQMlViRjZreGIwQTl4TGNLelc2MWc1SUZfT0JxeVVqeVhtaVo0OEJVTndQSHZWYV90N2hvNmpXeGl1X3g40gFvQVVfeXFMTmtXR2Z2bEkxcGhTblZLQWJNelg2cVNYal90bWtlS1dJRUs2MWIwQ2prUWhMQ3NhUzVYc0hBdmVXREZXcjhIWXgydlAzX05aSlQtQ1p5N3RoWVVxMzdSa1laMXpxcGhtTnJ5ZWN5ZnRn?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-22T06:00:51+00:00",
+   "id": "052d1efb96",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -798,6 +980,21 @@
     "development:retail"
    ],
    "source_url": "https://www.yna.co.kr"
+  },
+  {
+   "title": "신한은행, 신한갤러리 기획전 '데드 레터 오피스' 개최...신진작가 4인 참여",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94ZV9abkpMMm1HbHBidjBsa0VEY2FRaWRnUDNSZ0Z3QnNMcGJXdUljLVJOYnBsTy1EcnNOYWc4NnNmYmNfVXBLX1BCNndqM2Rkby1HdDc2bnVrdE1jOUlwRVBneGV4cTUzbjdaQ09oc2_SAXRBVV95cUxPWm1CSDZrYzJXdnZ6YTNuX0lHM1k4NVFlbEkwUHFFOWV0RnlVVWVUNmFMZWQ1UElsZ0Z3dnpnMzc3Y0JxZmU3c05helRrYm0yUGxXc3hXVkRrTWhCUnhQUko1Y3pLWE1vQW5NbFRva2Y0T1FMTA?oc=5",
+   "source": "우먼타임스",
+   "source_url": "https://www.womentimes.co.kr",
+   "published": "2026-12-22T02:06:32+00:00",
+   "id": "936d9895e5",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "세종 백화점·복합쇼핑몰 유치 제안…행복청 2027년 업무계획 주목",
@@ -1624,6 +1821,21 @@
     "development:mixed"
    ],
    "source_url": "https://www.apnews.kr"
+  },
+  {
+   "title": "\"2주면 설치\"… 컨테이너형 데이터센터 뜬다",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWtTaGRnSk9rWFo5OURHdkZ3QXFIYUprR3I4U0R0TkFOMTZ6blhKcnpqckRLd2ZTaUQ2R2hOVEw0LXRRbXR2YlE0Q1U3QzVFMUlSOVVGeFc5dHNTTVFNbXJDeDE0cm5QRXVDVy0zSnhCNUQ4aVFRanJQeVYtZzNZSzg3NA?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-21T15:33:00+00:00",
+   "id": "c5a7bfc460",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "IPARK현대산업개발, 5596억원 숙대입구역세권 재개발 시공사 선정",
@@ -12992,6 +13204,21 @@
    "source_url": "https://www.vegannews.co.kr"
   },
   {
+   "title": "데이터센터: 대규모 건설 시대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XYVdpeXFqaVo0RWs2Z3ZsXzY1OXNsa2hHRGNZRVdwb1pMNmJBZlJuUWZveVRNT0k2NVZ2V1RvcGN1QVVGQWg5VFFGNzJOTlBuQkt6T3d4bkZDMXBPM1JRSTROUU16amVHdTZuMQ?oc=5",
+   "source": "Law.asia",
+   "source_url": "https://law.asia",
+   "published": "2026-12-15T15:10:55+00:00",
+   "id": "88b8658ac2",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "김우성 인천시의원 대표발의 조례 2건 본회의 통과…노후계획도시 정비·역세권 활성화 탄력",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWnJSbEJVejFjM2tfeWhKeTNrZTg5a3BpZEM1NS1tcFRQWXNzeGM3MmtsVl9Ydm1vYUsxRFEzN3g5S2NHZ19LQ09jWjNmX0xzLUc5M3VreW43eTJacWFhNkRkY3hxcW8wb0dlb0F4Y9IBckFVX3lxTE1fSlhkMWwzUGxaUzNPWUFrdko1Zm5oNkQwVGVfd0x0VjZyQ2lmNElhSXRVWmVxdERpV2Z2UHRwLU5NNUxEU00wNlFYbXFfM1pVSEt2ZnVjdW44cE4zek5vRFd0Q1doVVVKeTV5VFg2VlZBUQ?oc=5",
    "source": "포커스인천",
@@ -14173,6 +14400,19 @@
  ],
  "hidden": [
   {
+   "title": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…비유럽 기업 유일",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11MjM5UEUzbm9sMFhGaXN4cFdUMTl1SFR0Q0hJTDlIUlItdG1qbktqMk9UZXkzdUFlUEtMbno2b3JuaFRQQVpkMWt6TS0zaFZ1NzRaTUpNY3RuYXIyczVjNUlNcFFXMUk0WXFHcTF3?oc=5",
+   "source": "알파경제",
+   "source_url": "https://www.alphabiz.co.kr",
+   "published": "2026-12-22T06:26:25+00:00",
+   "id": "9e0427f301",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "쿠팡, 내년 사회공헌 5대 분야 선정…전통시장·의료 지원 강화",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4SXJKNjVsWUxxSXZtYnNMbHEzMUkxQ3hscFpTb0poXy1sc0E3OXRJblRHU1BTZF9xbmNLSll3eUFReG4waHAwZm5kT1gyVjBXZ2dZaWhJekRyUXVORWdWblBCWTA0MG52?oc=5",
    "source": "뉴스포스트",
@@ -14223,6 +14463,19 @@
    ],
    "regions": [],
    "source_url": "https://www.kado.net"
+  },
+  {
+   "title": "[기자수첩] 하이트진로음료 150억 출자 논란…오너 회사 인수 자금 지원 의혹",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VQWJHOTkwa3Z3dG5fOG9TdGpmc1c1S0VFYlBJNTBWdGRmUHVqZzhPZ01TRU9wOFY0dmJkLXd0OGRnaGY3U0sxLVNNMy1OaC1yVGFlZFVBV1NjMXhneWhJQkNwcjZjSlJPcUpfVQ?oc=5",
+   "source": "센머니",
+   "source_url": "https://www.senmoney.co.kr",
+   "published": "2026-12-22T05:53:00+00:00",
+   "id": "4b98f9b8f3",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
   },
   {
    "title": "홈플러스 매각 난항…MBK 책임론 계속",
@@ -14350,6 +14603,21 @@
    "regions": [],
    "raw_tags": [
     "capital:investor"
+   ]
+  },
+  {
+   "title": "블루보틀, 스타필드 하남에 신규 카페 오픈",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03SDhsVHB5WEw1bkdNbTlrWmdXNDYzeHJ5R0ZITm5OenpkZklQZ2U4X1NQZUlrRUFtX1dNd2t4QURkaE4zRTNMQlhiS2QxOEJqUDh0MlRZZzZ0b2p4d3dFOVdfSVNqZnfSAWtBVV95cUxPSkR1SWZtblJpOTh5ajdMTF90RXI2RW81aWlNZFNVTnRFYWp6eENCcWZNSFFGdFhBWWxGUXRmLUc4MDQyZ2ZWUmRLUnl1Wjlwa2ppOElxZ2RPeVgzc1ZMNDZHQU9XT21nUVZBNA?oc=5",
+   "source": "핸드메이커",
+   "source_url": "https://www.handmk.com",
+   "published": "2026-12-22T05:18:14+00:00",
+   "id": "9e1170fe87",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "하남"
    ]
   },
   {
@@ -15175,6 +15443,20 @@
    "source_url": "https://www.joongangenews.com"
   },
   {
+   "title": "연말, 기업들이 건물을 파는 이유와 거래의 기술",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2Q0dWFMRnQ0WkVkZDE5a3VnRDlnd01mSmhwTklpemQ2dVhWcVU3MEg5MkJpREdXU0ZhUk5HSWIyZ0h5bm9CRVFhOEVPZWk5anU4bDBiS1pndHZVM0EzRWhZOXRTVGVodzdaMWdkVjNqaGV6V0ZabkFqU1NybTFQbUxSb1QzWVdxaHkxcHFn?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-22T00:47:22+00:00",
+   "id": "9020f64921",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
+  {
    "title": "한양증권 유튜브 누적 100만 뷰…직원 일상 다큐 인기",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGSFR2elRlU0gwM3hYTzJTUzRyeWo2ckh6UERmOTQyV1F0ZmZOM1JwcXFHVzlmS2dTU3dCZ0EyZDUyUHpNN1o3LUtmbDRZSl9yaVJocGlmb0pPLWxwZlphUVU2Nm0?oc=5",
    "source": "서울경제TV",
@@ -15923,6 +16205,19 @@
    "source_url": "https://www.wsobi.com"
   },
   {
+   "title": "서울 집합건물 임의경매 매각 두 달 새 57.6% 증가",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pTkxxaWtxUVg3YlJUZWdFU0lnXzd3bnlCbEVqd2QzalpEZGNScER1dHV6aFR5dXA1U2d0Q3kxUnBTNEUtY2xUWWhUZw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-21T08:05:35+00:00",
+   "id": "d3c35c9836",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "2차 지방이전 공방 속…투자 큰손들 '전주행' 권하는 국민연금 수장[마켓인]",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2tIdFJmbmItclFEUVh2bEVITzh3bTVLcHZfTlNGMDZyRHg3WlVlTno5eXRXUVNVN25nazhhUnZkVlM5cG9PdWxSak5UR2tpN0tCUDlvSHRtVGcyV1V3Z2lEdW5pLWEtdkdBTko5eEJEaVdSdEl1VFdvZzB0LWVsZw?oc=5",
    "source": "이데일리",
@@ -16371,6 +16666,19 @@
     "shinsegae:group"
    ],
    "source_url": "http://www.hansbiz.co.kr"
+  },
+  {
+   "title": "[토큰증권 시대④] 누구나 빌딩에 투자한다지만…유동성·투자자 보호 ‘시험대’",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53Mk03TWg1WE5LQTBqbXo2c0t4WmtfaGthZmQ4TzdpdGNpYW9wWEoyZkhNMktxZWZQbzVFZE5TaHROUDFzZUFDNlJtMmI1OC1PUzJqOHFCTThUclJSaTZ6V3JwVlVhR2VxNHV3QQ?oc=5",
+   "source": "굿모닝경제",
+   "source_url": "https://www.goodkyung.com",
+   "published": "2026-12-21T04:21:27+00:00",
+   "id": "42d1e9d7e2",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
   },
   {
    "title": "지역 시세 지형 바꾸는 ‘첫 브랜드 단지’… 차별화된 상품성으로 대장주 부상",
@@ -17628,7 +17936,8 @@
    "regions": [],
    "raw_tags": [
     "capital:investor"
-   ]
+   ],
+   "source_url": "https://www.newspim.com"
   },
   {
    "title": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
@@ -17712,6 +18021,19 @@
     "development:mixed"
    ],
    "source_url": "https://news.tf.co.kr"
+  },
+  {
+   "title": "한신평, 신세계건설 'A2-'…여전한 미분양 부담",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wV29MWHhxaHA4c2g5V1NVU01iM2hUclRKNXhaRF9IUnczWk5OTW9qSmp6ODNvbTd2SmVFUUJTUm1ESlBSTmpQNWdhOXpmazQ3YXdDamc3Y1k0VVFkMlppbUk3YmhHV1VJ0gFsQVVfeXFMTkNMN3NFMzRzVEZIaGdrOHRLeGRGWEZrZ2RGckJNY2VsbWk3d2dfdXpmOGpvU3B6Rkpic3loc1lndUtHajdjSkJIZWJvUWNpQWZzdjQ4UFQzOUFLNG8zVVdISzRFdGhXQklaeDJD?oc=5",
+   "source": "블로터",
+   "source_url": "https://www.bloter.net",
+   "published": "2026-12-20T02:00:05+00:00",
+   "id": "ce0edec0cf",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "LH, 폐교 부지에 공공주택 짓는다…옛 공항고 등 4곳 개발",
@@ -19726,7 +20048,8 @@
    "regions": [],
    "raw_tags": [
     "development:retail"
-   ]
+   ],
+   "source_url": "https://www.securities.io"
   },
   {
    "title": "[분석] 마이크론, 깜짝 실적에도 주가는 뒷걸음",
@@ -21660,7 +21983,8 @@
    "regions": [],
    "raw_tags": [
     "development:hotel"
-   ]
+   ],
+   "source_url": "https://www.news1.kr"
   },
   {
    "title": "김성주 이사장 \"미래대응기금, 국민연금 투입 제안…미래 세대 부담 줄여\"",
@@ -22130,6 +22454,19 @@
    "source_url": "https://www.businesspost.co.kr"
   },
   {
+   "title": "“600억 빌려줬는데 원금도 못 건질 판”…출구 안 보이는 지방 부동산",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ST3hhcDVKQVVWYkJITTY2cmZTYVlmaDVGSmhLV3VMX1g4SENtS080RGFaU05ma1E1aDRqT3FqYmk3S0NnU0ludjJRWDkzZWFXTldNYzRVRlI?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-15T21:03:44+00:00",
+   "id": "d5b6e4fe45",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
    "title": "\"부동산·PF는 제외\"..저축은행, 지방기업 대출한도 120억→150억원",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zVGlxYkxaTUkzZDQwaW85dWgxOHlGYVVtTzdPTFBodTBESkl4dEZhVjRvZmNuWm04eVFHTzhfT2JScVdIWE9YaUpTamY5QTh0NkNPd190NWFiUQ?oc=5",
    "source": "파이낸셜뉴스",
@@ -22452,6 +22789,19 @@
     "capital:pension"
    ],
    "source_url": "https://www.fnnews.com"
+  },
+  {
+   "title": "김성주 국민연금 이사장 '정부 미래대응기금 일부 국민연금 투입 필요'",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQcGxXRXBxMExWYWc2U21yOHlIVHBWekhvbFhFNjAzNTdBcjNMRFl6NF9nczlIbmlMWEZFVjg5S3lZRzNXYVZCWWNfaDNIVVFRTzBRMTBvZE9rY0s5REJqaDIyVVE?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-15T09:12:00+00:00",
+   "id": "c593fc255b",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
   },
   {
    "title": "다낭에 15개의 물류센터를 건설하는 계획에서 발생하는 기회들.",
