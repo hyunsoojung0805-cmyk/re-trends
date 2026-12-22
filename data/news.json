@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:05+09:00",
+ "updated": "2026-12-22T17:51+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -37,8 +37,207 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 944,
+ "count": 964,
  "items": [
+  {
+   "title": "제이알리츠 현 이사회 체제로 경영 정상화",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFeDZQNkQxLWZfRUxhLXIxUnU5dWdDMzdoWlM5T3lwM2hhQmpjR0YtWGd3cElvOU13SDZfdWhrZDdrcFlNVlpYYzZ6YXppWjJFenpzWWRlbko?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-22T08:39:07+00:00",
+   "id": "b1f8a57755",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "url": "https://www.mk.co.kr/news/realestate/12240575"
+  },
+  {
+   "title": "\"재생에너지가 AIDC 해법 … 韓 투자 검토\"",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FNmUzblNNSWJyYVdvWDFVS3pxVURBb2pPRzMxNzRLclV6ZXktNUY4ejA3dkpGblJmMnlOZkxaQ3Ric00wX1h0T2lhWkx3VndMdnc?oc=5",
+   "source": "매일경제 마켓",
+   "source_url": "https://stock.mk.co.kr",
+   "published": "2026-12-22T08:36:01+00:00",
+   "id": "6095ce2aa4",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "포항 펜타시티 495억 부지 낙찰...‘이마트 입점설’에 동해안 상권 촉각",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5abV8wU2FtTUV0VUhNN180VVlfYUhhbC1xWGc0b3JmeTg2dG15Vk1uaDRZTlBGSWtfSlNFZTdaOWZFOWlUc3A4cmluM3dNZHV3ajBzd0FOWlpGdw?oc=5",
+   "source": "경북매일",
+   "source_url": "https://www.kbmaeil.com",
+   "published": "2026-12-22T08:34:00+00:00",
+   "id": "200859298a",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "\"오피스 시장 양극화…신흥업무지구 수서·성수 유망\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CY0lZdncyV2ZFMUZhN3R1akJpQTJoY1MwZ010MlE4Vkg4Z3BYb0FGZWlPNWFKbGNYQ0JMNFhyeWZ1MFR1V25pWjlCS0g3OTZ4T01WeUVpTW9sZw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-22T08:30:00+00:00",
+   "id": "c18307cff9",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "성수"
+   ],
+   "url_try": 1
+  },
+  {
+   "title": "물류센터도 가상공간서 최적화…CJ대한통운, 시뮬레이터 기술 승부수",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdUpMSHpnTzBWNEhfS0FTYnQxRUhMSTd5RUFhY1RmZlhBZTVfMElXQnFjLU4zQXloZkRqTHZ1V29Ma19pc2piRGdpUmMzcldrVGJQYVNwdDVwSkVTQjJad3B1TmVzMmpDdDBQbmpIZTY?oc=5",
+   "source": "위키리크스한국",
+   "source_url": "https://www.wikileaks-kr.org",
+   "published": "2026-12-22T08:25:58+00:00",
+   "id": "3addf9d85c",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [],
+   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196737"
+  },
+  {
+   "title": "한국투자증권, 홈플러스 점포 개발사업에 3000억원 투자 계획 철회",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OUzJJenotZ1NkalBXWTFhSFhXRWxsc01tRXQ2WjY0NjktWjVWV0psRGlzREJCMm56VU1faVVucW00Y1A3eVpBbUE4QnNFalVROUd3QkItWElvVGtSaUIwUllEZWo?oc=5",
+   "source": "디지털데일리",
+   "source_url": "https://www.ddaily.co.kr",
+   "published": "2026-12-22T08:24:30+00:00",
+   "id": "c6f5d92b4b",
+   "tags": [
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "[석호익 IT칼럼] AI 시대의 국가 경쟁력, 데이터센터에서 시작된다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pMmM1QUVycW52VTJVZ0M4OW02WkZKMWlTNGtXYUtlcDJ5QlVUVjM5ZU9xNDFQeEVLWm5TUVVYcTcwaWNRemdkSUhLbnhxV0didW90Uzd1OWFjbkhVeGx4TjNlcDRxNU9vdEE?oc=5",
+   "source": "천지일보",
+   "source_url": "https://www.newscj.com",
+   "published": "2026-12-22T08:11:00+00:00",
+   "id": "0b973a33ec",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3459644"
+  },
+  {
+   "title": "‘스타필드 청라’ 건립 속도⋯신세계, 내년 공사비 4000억원 투입",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rSXk5VGdhMFR0dV9OVW81bXNnNjY4cTdPVTdDTlE3ajMxOXotUFlMOFVTQ2VjYllYUnRlNVBzYUVnVnlnNUF2NWxkRzJYS2lsOWd4Wg?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-22T08:10:00+00:00",
+   "id": "45ae4a5cbb",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "청라"
+   ],
+   "url_try": 1
+  },
+  {
+   "title": "시흥시, 월곶동 장기 미매각 부지 복합개발 재공모",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KbngySlZ5LUhKdnN2Q2JzR2d2SVJrbVhJaHM5VGxSemN4YVViczhTSDZtN01najJQd0lpSFNNQUhjS0tESFh5bzByMkVWbW56cmhvZEwtaFJpQWNrZGVVQkw0OXpmSTB2dnJNSmlB?oc=5",
+   "source": "중부일보",
+   "source_url": "http://www.joongboo.com",
+   "published": "2026-12-22T08:08:00+00:00",
+   "id": "4c94436d04",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "시흥시, 월곶동 995번지 복합개발 재공모…1·2구역 나눠 공급",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94QmxoaGIzZTJUblFFQllnTmdoaDVHemNkQjVXR0pia245alI2TkJqU3JvcF9EU3BvQ3pBRnI4b2pkRkQxajNRaXFleVlqR0VpbC1YMlYtTGd0amJaVVFISm5R?oc=5",
+   "source": "경기신문",
+   "source_url": "https://www.kgnews.co.kr",
+   "published": "2026-12-22T08:05:17+00:00",
+   "id": "ad4550cecd",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "부동산 대출 1000억 넣는 건근공...수익률 눈높이도 높아졌다",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNX09HZlF1c3ZhRzZ1OXR3MlpPTDJscUlxYklZRzNUbXV6S2J1bWRQVlBaZDdEQ1JFcENjTXJBanBWendoa0hiTUVOT1l0TldmWXFodFptUVgzREpIcjkyb1FDZEhsMjZidGxSWDc2dWRldw?oc=5",
+   "source": "마켓인",
+   "source_url": "https://marketin.edaily.co.kr",
+   "published": "2026-12-22T07:59:06+00:00",
+   "id": "2b9edb92b1",
+   "tags": [
+    "capital:pension",
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pension",
+    "capital:pf"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "[현장] “AI·반도체·데이터센터 묶어야 AX 플라이휠 완성”",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95bER3U251WFlLMkdEWF9CQTZUSGN2ZnpEc0ZkWFltOEpfZHBkeFZlUTRxeDhNRW1pdE9DYWlQbXZrTk5sTTZDRkZFUUJZSXpyYzVESnFoX1hORHNKaktZc0w0RHpRTnc1MGN1WkNxQ3lNZG9l?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-22T07:58:54+00:00",
+   "id": "43abb749da",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "대한경제",
+   "url_try": 1
+  },
   {
    "title": "평촌 샘마을 통합재건축, 한국토지신탁 사업시행자 지정…사업 본격화",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jcG96Um41OXJQQW9JTHNPZ192SWc5NG55MFhGM1p5YU16Zk9LT0x6Rkl3OXRHTjRadE9kbUlrakhmbUdSLTFCYlI4WEZ1NGVXTXFIWkg2aXE0Tkd0NzB6Z2RSS0Flc3pJ?oc=5",
@@ -55,7 +254,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "디벨로퍼뉴스"
+   "pro": "디벨로퍼뉴스",
+   "url": "https://www.dpnews.co.kr/news/articleView.html?idxno=3000"
   },
   {
    "title": "AI 데이터센터 투자 확대…HD현대일렉트릭·SK하이닉스 주목",
@@ -70,7 +270,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516813"
   },
   {
    "title": "[시흥 24시] 10년 넘게 잠자던 월곶 중심부, 복합개발로 새 성장동력 찾는다",
@@ -85,7 +286,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "regions": []
+   "regions": [],
+   "url": "https://www.sisajournal.com/news/articleView.html?idxno=398385"
   },
   {
    "title": "리츠협회 \"공제회 기업집단 자산 산정서 리츠 제외해야\"",
@@ -100,7 +302,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "스타필드 청라 2028년 개장인데 7호선 역은 2033년?…이세리 의원, 교통 공백 지적 [자치의정브리핑 쇼츠]",
@@ -117,7 +320,8 @@
    ],
    "regions": [
     "청라"
-   ]
+   ],
+   "url_try": 1
   },
   {
    "title": "새 이사 4명 전원 '부결'…제이알글로벌리츠, 주총서 '경영 연속성' 확보했다",
@@ -132,7 +336,24 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "AI 인프라 투자 느는데...'데이터센터 장비 국산화율 약 10%'",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFFHYjJGakVDeVJaYnBzVTlLS2FiZEltNDBweUYwWG9PMXNMeEdQV2s4UUVKN1ZrVjFBLTJrNURfbnV2Wk1hNFJhUzgyU1hMUXFQbGstOWdnWElmZHk0VXk2ZjE5d9IBakFVX3lxTE9UQnBLNERmU2xXejlrYlB4MDN3dURCOEJIUW9JdXJtYzhGZElmM3dmX1E5VkVoNFA2UFptcmJTSTR1aDhlYWJULUJzN3hVSXJGVzlFOXpPdUFpRlF3eE1WUGd0T2VETVY2dHc?oc=5",
+   "source": "테크M",
+   "source_url": "https://www.techm.kr",
+   "published": "2026-12-22T07:05:57+00:00",
+   "id": "19c6518c39",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158610"
   },
   {
    "title": "홈플러스 인수자금 확보 '안갯속'… MBK 경영 책임·금융권 투자 판단 재조명",
@@ -149,7 +370,8 @@
     "capital:investor",
     "capital:pension"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "에잇퍼센트, AI 도입 효과에 3개 연속 흑자…RWA 사업 확장",
@@ -164,7 +386,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "AI 데이터센터 내준 SK브로드밴드…성장 정체된 유선·미디어 사업 승부",
@@ -179,7 +402,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "상계한신1·2차 재건축, 정비계획 동시 재공람…3개 단지 시공사 단일화 추진",
@@ -195,7 +419,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "디벨로퍼뉴스"
+   "pro": "디벨로퍼뉴스",
+   "url": "https://www.dpnews.co.kr/news/articleView.html?idxno=2998"
   },
   {
    "title": "삼성자산운용, 대신밸류리츠 지분 3.27%로 축소",
@@ -210,7 +435,24 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "시흥시, 월곶동 1만9천㎡ 복합개발 재추진 민간사업자 재공모",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ZnVoYTdXbUk3YVN5YUlxb3RCTlhjRHZ1ZW15THpTelJQcWlMdzZESDIxRVh5NWhySVJNbzFoblAzXzBfcHUzSTZza0ZKMTBGeEJEcVU4elNHQQ?oc=5",
+   "source": "브릿지경제",
+   "source_url": "https://www.viva100.com",
+   "published": "2026-12-22T06:40:00+00:00",
+   "id": "e26ca2b46c",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "소상공인 디지털 교육 50% 늘린다…쿠팡, 지역 상생 사업 강화",
@@ -225,7 +467,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "도시정비사업 수주 풍년 맞은 건설사···내년은 수익성 싸움",
@@ -240,7 +483,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "regions": []
+   "regions": [],
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646475"
   },
   {
    "title": "삼성자산운용, 디앤디플랫폼리츠 지분 3.95%로 축소",
@@ -255,7 +499,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "\"한투 개발사업 투자 의향 철회에 다시 떠오른 '홈플러스 MBK 책임론'\"",
@@ -270,7 +515,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "regions": []
+   "regions": [],
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=156198"
   },
   {
    "title": "“소액주주 154명 뭉쳤지만 끝내 고배”…제이알글로벌리츠 이사회 과반 확보 무산",
@@ -285,7 +531,24 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
+  },
+  {
+   "title": "코람코라이프인프라리츠, 노은 주유소 3,116백만원에 처분… 예정일은 2027년 6월 17일",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14bXZMUldaUndYdUoydGJQSlZRUGcwUG9LOGg5dVEwYXlDTmF3eTNheUQ2N1Q5ZGM3UlB5MVNUa052eUVQTGFKSGZ2bDR6RlFQV1NiMjBwTVhtejltSVNWSVdKUDBTaktwQ0hfQg?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2026-12-22T06:19:51+00:00",
+   "id": "54aff3a4f3",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "이마트 5000억 수혈에 빚 줄인 신세계건설…계열 수주 78%에도 미분양 ‘발목’",
@@ -300,7 +563,8 @@
    "raw_tags": [
     "shinsegae:group"
    ],
-   "regions": []
+   "regions": [],
+   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148725"
   },
   {
    "title": "대우건설, AI 데이터센터 모듈러 사업 시동…시공 넘어 개발사업 확장",
@@ -315,7 +579,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243147"
   },
   {
    "title": "방배내방 역세권민간 도심복합개발 1지구 PM업체 선정",
@@ -330,7 +595,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "regions": []
+   "regions": [],
+   "url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63831"
   },
   {
    "title": "업계 첫 15조·역대 최대 줄줄이⋯도시정비 ‘10조 클럽’만 3곳",
@@ -345,7 +611,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "LH 서울본부 “신축매입임대주택 신속 착공 위해 지자체 협력 확대”",
@@ -361,7 +628,8 @@
     "development:office"
    ],
    "regions": [],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "이마트 사업부별 성과 엇갈려…주력 할인점 '주춤', 에브리데이 '약진'",
@@ -376,7 +644,8 @@
    "raw_tags": [
     "shinsegae:group"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "'틈새시장'서 '조 단위 먹거리'로···공공정비까지 눈 돌린 대형 건설사들",
@@ -391,7 +660,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "source_url": "https://www.newsway.co.kr"
+   "source_url": "https://www.newsway.co.kr",
+   "url_try": 1
   },
   {
    "title": "수원시, 올해 도시개발 가속·첨단기업 30개 유치 달성…미래 성장 기반 다져",
@@ -409,7 +679,8 @@
    "regions": [
     "수원"
    ],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "코람코라이프인프라리츠, 동원 주유소 500백만원에 처분 예정… 처분일은 2027년 6월 30일",
@@ -424,7 +695,8 @@
     "capital:investor"
    ],
    "regions": [],
-   "source_url": "https://www.fntoday.co.kr"
+   "source_url": "https://www.fntoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "정부, 내년에도 반도체·AI·AI 데이터센터 투자",
@@ -439,7 +711,8 @@
     "development:datacenter"
    ],
    "regions": [],
-   "source_url": "https://www.newscj.com"
+   "source_url": "https://www.newscj.com",
+   "url_try": 1
   },
   {
    "title": "제이알글로벌리츠, 주총서 이사 후보 4명 전원 부결…\"경영 연속성 확보\"",
@@ -454,7 +727,8 @@
     "capital:investor"
    ],
    "regions": [],
-   "source_url": "https://www.chosun.com"
+   "source_url": "https://www.chosun.com",
+   "url": "https://www.chosun.com/economy/economy_general/2026/12/22/ZEFAKXBVGFFT3DHDU2QSRFQ6KI/"
   },
   {
    "title": "HUG, 임대주택 공급에 1000억 회사채…금융비용 90억 절감 기대",
@@ -469,7 +743,8 @@
     "capital:pf"
    ],
    "regions": [],
-   "source_url": "https://www.edaily.co.kr"
+   "source_url": "https://www.edaily.co.kr",
+   "url_try": 1
   },
   {
    "title": "대기업도 공유오피스에 둥지 튼다…1년 이상 이용 비중 2년 새 두 배↑",
@@ -484,7 +759,8 @@
     "development:office"
    ],
    "regions": [],
-   "source_url": "https://www.etnews.com"
+   "source_url": "https://www.etnews.com",
+   "url_try": 1
   },
   {
    "title": "위례 땅 매입 7년…호반산업 투자금 회수 향방은",
@@ -499,7 +775,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "source_url": "https://www.asiatoday.co.kr"
+   "source_url": "https://www.asiatoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "인천 원도심 대형 개발사업 ‘10년 장기전’…중·단기 활성화 사업 우선 시행",
@@ -516,7 +793,8 @@
    "regions": [
     "인천"
    ],
-   "source_url": "https://www.kihoilbo.co.kr"
+   "source_url": "https://www.kihoilbo.co.kr",
+   "url_try": 1
   },
   {
    "title": "[2027 경방] 정부가 AI 로봇 1400대 산다…SK 울산 데이터센터 가동 추진",
@@ -531,7 +809,8 @@
     "development:datacenter"
    ],
    "regions": [],
-   "source_url": "https://www.dailian.co.kr"
+   "source_url": "https://www.dailian.co.kr",
+   "url_try": 1
   },
   {
    "title": "방배·내방역세권 민간도심복합개발1지구 추진위원회 PM(사업관리) 선정 입찰공고",
@@ -546,7 +825,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.arunews.com"
+   "source_url": "https://www.arunews.com",
+   "url": "https://www.arunews.com/news/articleView.html?idxno=71125"
   },
   {
    "title": "리츠협회 \"공제회 투자 리츠 자산, 대기업집단 합산서 제외해야\"",
@@ -561,7 +841,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "PFCT, 저축은행 연계대출 5508억원 공급…절반 이상 저신용자에",
@@ -576,7 +857,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "source_url": "https://www.etnews.com"
+   "source_url": "https://www.etnews.com",
+   "url_try": 1
   },
   {
    "title": "한투, 홈플 개발사업 투자의향 철회…\"매각 국면 MBK 책임은?\"",
@@ -591,7 +873,8 @@
     "capital:pension"
    ],
    "regions": [],
-   "source_url": "https://www.dailybrief.co.kr"
+   "source_url": "https://www.dailybrief.co.kr",
+   "url": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7652"
   },
   {
    "title": "월곶동 995번지 1만9천㎡ 부지 개발 본격화…시흥시 민간사업자 재공모",
@@ -606,7 +889,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://liberalmedia.co.kr"
+   "source_url": "https://liberalmedia.co.kr",
+   "url_try": 1
   },
   {
    "title": "리싸이클오피스, ‘원스톱 종합렌탈 서비스’로 컨테이너 렌탈 사업 확대…400동 돌파",
@@ -621,7 +905,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "한투, 별도 개발사업 투자 의향 철회…홈플러스 자금 조달 과제와 MBK 책임론 여전",
@@ -636,7 +921,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "source_url": "https://www.kyeonggi.com"
+   "source_url": "https://www.kyeonggi.com",
+   "url_try": 1
   },
   {
    "title": "마루베니, 인도 부동산 운용 참여…1조 달러 전망 시장 겨냥",
@@ -651,7 +937,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "source_url": "https://www.g-enews.com"
+   "source_url": "https://www.g-enews.com",
+   "url_try": 1
   },
   {
    "title": "신반포 12차 등 서울 7개 정비사업지 통합심의 통과… 6000세대 착공 가시화",
@@ -667,7 +954,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "지방이전 난리통에…기보 480억 여의도 사옥 매입",
@@ -687,7 +975,8 @@
     "development:office"
    ],
    "source_url": "https://dealsite.co.kr",
-   "pro": "딜사이트"
+   "pro": "딜사이트",
+   "url_try": 1
   },
   {
    "title": "서울시, 하림 양재 물류단지 신분당선역 분담 조건 합의 없이 변경…감사원, 6명 주의 요구",
@@ -703,7 +992,8 @@
     "development:logistics"
    ],
    "regions": [],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "7300억 투자했다가 '대기업집단' 지정…리츠協, 자산 합산 제외 건의",
@@ -718,7 +1008,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "source_url": "https://www.asiae.co.kr"
+   "source_url": "https://www.asiae.co.kr",
+   "url_try": 1
   },
   {
    "title": "[2027년 경제정책방향]'AI 인프라'로 성장 견인…반도체·피지컬AI·데이터센터 투자 속도전",
@@ -733,7 +1024,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.etnews.com"
+   "source_url": "https://www.etnews.com",
+   "url_try": 1
   },
   {
    "title": "미중 AI 전쟁, 데이터센터로 번졌다…삼성SDS·네이버·전력기기 '눈길'",
@@ -748,7 +1040,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.pinpointnews.co.kr"
+   "source_url": "https://www.pinpointnews.co.kr",
+   "url_try": 1
   },
   {
    "title": "한투, 별도 개발사업 투자 의향 철회…홈플러스 인수 관련 MBK 책임론 '여전'",
@@ -763,7 +1056,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "source_url": "https://www.etnews.com"
+   "source_url": "https://www.etnews.com",
+   "url_try": 1
   },
   {
    "title": "보험사 투자, 신재생에너지에서 데이터센터까지…내년 생산적 금융 확대",
@@ -778,7 +1072,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.insjournal.co.kr"
+   "source_url": "https://www.insjournal.co.kr",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34602"
   },
   {
    "title": "대형 건설사, 도시정비 수주 경쟁 격화… 현대건설 15조원으로 선두",
@@ -793,7 +1088,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.biztribune.co.kr"
+   "source_url": "https://www.biztribune.co.kr",
+   "url_try": 1
   },
   {
    "title": "홈플러스 매각 불확실성 여전…한투, 점포 개발 투자 의향 철회",
@@ -808,7 +1104,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "source_url": "https://www.etoday.co.kr"
+   "source_url": "https://www.etoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "홈플러스 인수 나선 더와이즈, 1조원 조달이 관건",
@@ -823,7 +1120,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "source_url": "https://www.sentv.co.kr"
+   "source_url": "https://www.sentv.co.kr",
+   "url_try": 1
   },
   {
    "title": "HUG, ‘1호 리코본드’ 발행해 임대리츠 조달비용 낮췄다",
@@ -838,7 +1136,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "source_url": "https://biz.heraldcorp.com"
+   "source_url": "https://biz.heraldcorp.com",
+   "url_try": 1
   },
   {
    "title": "시흥시, 월곶동 995번지 복합개발 민간공모 재추진…구역 분할·방식 이원화",
@@ -853,7 +1152,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.kyeonggi.com"
+   "source_url": "https://www.kyeonggi.com",
+   "url_try": 1
   },
   {
    "title": "GS건설, 필리핀 대형 국책사업 따냈다…포스코이앤씨와 협력",
@@ -868,7 +1168,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52257"
   },
   {
    "title": "한국리츠협회, “공시대상기업집단 지정에 리츠 자산 제외해 달라”",
@@ -884,7 +1185,8 @@
     "capital:investor"
    ],
    "regions": [],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "에잇퍼센트 석 달 연속 월간 흑자, 대출채권 해외 투자자와 잇는 사업도 시작",
@@ -899,7 +1201,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "source_url": "https://platum.kr"
+   "source_url": "https://platum.kr",
+   "url_try": 1
   },
   {
    "title": "\"1.3조 서울스퀘어 인수 참여했는데\"…삼성증권, 당혹해하는 이유",
@@ -916,7 +1219,8 @@
     "capital:equity",
     "development:office"
    ],
-   "source_url": "https://m.ddaily.co.kr"
+   "source_url": "https://m.ddaily.co.kr",
+   "url_try": 1
   },
   {
    "title": "데이터센터 선택한 용답동 예스코 부지, KT vs 코람코",
@@ -932,7 +1236,8 @@
     "development:datacenter"
    ],
    "source_url": "https://seoulpi.io",
-   "pro": "서울프라퍼티인사이트(SPI)"
+   "pro": "서울프라퍼티인사이트(SPI)",
+   "url_try": 1
   },
   {
    "title": "임대형 인공지능 데이터센터 통합투자세액공제 한시 적용",
@@ -947,7 +1252,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "http://www.taxtimes.co.kr"
+   "source_url": "http://www.taxtimes.co.kr",
+   "url_try": 1
   },
   {
    "title": "[내일은 종투사, 중형사가 간다] ⑥ iM證, PF 부실 넘어 몸집 키운다…관건은 자본효율성",
@@ -962,7 +1268,8 @@
    "raw_tags": [
     "capital:pf"
    ],
-   "source_url": "https://www.straightnews.co.kr"
+   "source_url": "https://www.straightnews.co.kr",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318265"
   },
   {
    "title": "인천 내항 1·8부두 재개발 첫 삽… 원도심 부활 기대",
@@ -979,7 +1286,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.bokjitoday.com"
+   "source_url": "https://www.bokjitoday.com",
+   "url": "https://www.bokjitoday.com/news/articleView.html?idxno=20942"
   },
   {
    "title": "미래에셋자산운용, ‘AI 데이터센터 메모리’ 전 영역 투자",
@@ -994,7 +1302,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.100ssd.co.kr"
+   "source_url": "https://www.100ssd.co.kr",
+   "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215572"
   },
   {
    "title": "김포 풍무역세권, 인하대 병원 예정지 인근 준주거용지 12개 필지서 3개로 통합",
@@ -1011,7 +1320,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.gpsimin.com"
+   "source_url": "http://www.gpsimin.com",
+   "url_try": 1
   },
   {
    "title": "신도시 종합병원 부지, 15년 넘게 매각 난항…1612억원 의료용지 ‘장기 표류’",
@@ -1026,7 +1336,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.thedailyeconomy.kr"
+   "source_url": "https://www.thedailyeconomy.kr",
+   "url": "https://www.thedailyeconomy.kr/news/articleView.html?idxno=6977"
   },
   {
    "title": "부국증권, 블루코브운용의 고양삼송 물류센터 투자 65% 평가손실",
@@ -1044,7 +1355,8 @@
    "regions": [
     "고양"
    ],
-   "pro": "딜북뉴스"
+   "pro": "딜북뉴스",
+   "url_try": 1
   },
   {
    "title": "루카831 오피스텔, 650억 미분양 담보대출 조달",
@@ -1062,7 +1374,8 @@
     "development:office"
    ],
    "regions": [],
-   "pro": "딜북뉴스"
+   "pro": "딜북뉴스",
+   "url_try": 1
   },
   {
    "title": "대우건설, 서울 중구에 신축 호텔 연 10% 임대수익 눈길",
@@ -1077,7 +1390,24 @@
    "raw_tags": [
     "development:hotel"
    ],
-   "source_url": "https://www.chungnamilbo.co.kr"
+   "source_url": "https://www.chungnamilbo.co.kr",
+   "url_try": 1
+  },
+  {
+   "title": "[분양소식] 대우건설, 서울 중구에 신축 호텔 연 10% 임대수익 눈길",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBcU9XM0RwQmQxOEtMRU9VQUEwaGkycEJ2bDRIS0NSX202MG1sN3k0LVgxWERQQjhDSnl5VXFJdF9IVmxKcUVqQVFKY2JaaWs0a3VkeGxfdTBlSk1tNW1NY1lncV9kVG9oZG83OGJxYWZTenc?oc=5",
+   "source": "충남일보",
+   "source_url": "https://www.chungnamilbo.co.kr",
+   "published": "2026-12-22T02:22:45+00:00",
+   "id": "24322908fa",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "‘인천의 명동’ 신포동, 수십 년 침체 깬다…재개발 기대감 고조",
@@ -1094,7 +1424,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.ngonews.kr"
+   "source_url": "https://www.ngonews.kr",
+   "url_try": 1
   },
   {
    "title": "한투, 홈플러스 연계 개발사업 투자 검토 철회…MBK 책임론 계속",
@@ -1109,7 +1440,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "source_url": "http://www.inews24.com"
+   "source_url": "http://www.inews24.com",
+   "url_try": 1
   },
   {
    "title": "시흥시, '장기 방치' 시유지 마린월드 부지 사업자 선정 재추진",
@@ -1124,7 +1456,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.yna.co.kr"
+   "source_url": "https://www.yna.co.kr",
+   "url": "https://www.yna.co.kr/view/AKR20261222074800061"
   },
   {
    "title": "세종 백화점·복합쇼핑몰 유치 제안…행복청 2027년 업무계획 주목",
@@ -1139,7 +1472,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://daejeonpress.co.kr"
+   "source_url": "https://daejeonpress.co.kr",
+   "url_try": 1
   },
   {
    "title": "‘인천 내항 재개발사업’ 23일 착공식 개최",
@@ -1157,7 +1491,8 @@
    "regions": [
     "인천"
    ],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "코람코자산신탁, LH와 손잡은 개발앵커리츠 1호 투자처 마포 상수동 확정",
@@ -1172,7 +1507,8 @@
    "raw_tags": [
     "capital:pf"
    ],
-   "source_url": "https://www.nbnbiz.co.kr"
+   "source_url": "https://www.nbnbiz.co.kr",
+   "url": "http://www.nbnbiz.co.kr/news/articleView.html?idxno=48165"
   },
   {
    "title": "국민연금, 덱서스와 호주 실버타운 투자 확대…LDK헬스케어 지분 인수",
@@ -1190,7 +1526,8 @@
     "capital:pension"
    ],
    "source_url": "https://www.dealbook.co.kr",
-   "pro": "딜북뉴스"
+   "pro": "딜북뉴스",
+   "url_try": 1
   },
   {
    "title": "서울시정비사업연합회, ‘65개 정비구역’으로 성장…“내년 ‘역세권·모아타운’까지 외연 확대”",
@@ -1206,7 +1543,8 @@
     "development:mixed"
    ],
    "regions": [],
-   "pro": "디벨로퍼뉴스"
+   "pro": "디벨로퍼뉴스",
+   "url": "https://www.dpnews.co.kr/news/articleView.html?idxno=2997"
   },
   {
    "title": "정부, 반도체·피지컬 AI·데이터센터 중심 미래 성장동력 육성",
@@ -1221,7 +1559,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url": "https://www.entv.kr/news/articleView.html?idxno=222094"
   },
   {
    "title": "이지스, AI 데이터센터 입지 분석 솔루션 출시",
@@ -1236,7 +1575,25 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.newspim.com"
+   "source_url": "https://www.newspim.com",
+   "url_try": 1
+  },
+  {
+   "title": "HUG, 임대리츠 회사채 ‘리코본드’ 첫 발행…1000억원 규모",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTdjFiMG9fMGpSc2dUS05QcXVGYkEyRng2ZnM2Q3NRMWdLanBsaGVOWUlxb29ITENFM1Zpd0hvUEFDX2J0VS1qSG1YYXhFRTBXckF0Zl9LNjlfU0ZCcDNpWTNmclA3bzJCeVcwWmoycklraXc?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-22T01:46:20+00:00",
+   "id": "eb4877828e",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "대한경제",
+   "url_try": 1
   },
   {
    "title": "김대중 동교동 사저, 피부관리샵으로…일반인 매각 2년 반 만",
@@ -1251,7 +1608,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://news.jtbc.co.kr"
+   "source_url": "https://news.jtbc.co.kr",
+   "url_try": 1
   },
   {
    "title": "'사모펀드 밸류업 비밀'…현역 운용사 대표, 20년 투자경험 발간",
@@ -1266,7 +1624,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "source_url": "https://www.yna.co.kr"
+   "source_url": "https://www.yna.co.kr",
+   "url_try": 1
   },
   {
    "title": "데이터센터 핵심설비 세액공제…반도체 생산거점 확대 본격화 [2027 경제정책]",
@@ -1281,7 +1640,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.newsis.com"
+   "source_url": "https://www.newsis.com",
+   "url": "https://www.newsis.com/view/NISX20261221_0003918364"
   },
   {
    "title": "내년 공공에 AI로봇 1400대 푼다…울산 AI데이터센터도 가동",
@@ -1296,7 +1656,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.news1.kr"
+   "source_url": "https://www.news1.kr",
+   "url_try": 1
   },
   {
    "title": "[2027 경제정책방향] 20조 국부펀드 내년 하반기 투자 착수…국가자산기본법 제정 추진",
@@ -1313,7 +1674,8 @@
     "capital:equity",
     "capital:investor"
    ],
-   "source_url": "https://www.ajunews.com"
+   "source_url": "https://www.ajunews.com",
+   "url_try": 1
   },
   {
    "title": "[2027 경제] 20조+α 국부펀드 하반기 투자 착수…서비스산업 육성",
@@ -1330,7 +1692,8 @@
     "capital:equity",
     "capital:investor"
    ],
-   "source_url": "https://kbthink.com"
+   "source_url": "https://kbthink.com",
+   "url_try": 1
   },
   {
    "title": "[2027 경제정책] 내년 하반기 '20조+α' 국부펀드 투자…기업 규제·기관 평가도 손질",
@@ -1347,7 +1710,8 @@
     "capital:equity",
     "capital:investor"
    ],
-   "source_url": "https://www.newspim.com"
+   "source_url": "https://www.newspim.com",
+   "url_try": 1
   },
   {
    "title": "시흥시, 월곶동 995번지 복합개발 재추진…민간사업자 재공모",
@@ -1362,7 +1726,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.beyondpost.co.kr"
+   "source_url": "https://www.beyondpost.co.kr",
+   "url_try": 1
   },
   {
    "title": "[특징주] 정부 지원·우주 데이터센터 기대에 우주항공株 'AP위성·루미르' 18%↑",
@@ -1377,7 +1742,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.newspim.com"
+   "source_url": "https://www.newspim.com",
+   "url_try": 1
   },
   {
    "title": "쌍용·두산 등 중견 건설사, 서울 소규모 정비사업 집중 … 가로주택·모아타운 틈새시장 공략",
@@ -1392,7 +1758,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.queen.co.kr"
+   "source_url": "https://www.queen.co.kr",
+   "url_try": 1
   },
   {
    "title": "시흥시, 10년 넘게 미매각된 월곶동 1만 9140㎡ 개발 재공모",
@@ -1407,7 +1774,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.kifuture.com"
+   "source_url": "https://www.kifuture.com",
+   "url_try": 1
   },
   {
    "title": "부산역에 550면 주차빌딩 들어선다…코레일 민간사업자 공모",
@@ -1424,7 +1792,8 @@
    "raw_tags": [
     "development:hotel"
    ],
-   "source_url": "https://www.busan.com"
+   "source_url": "https://www.busan.com",
+   "url_try": 1
   },
   {
    "title": "코오롱글로벌, 모아타운부터 대형 재개발까지⋯정비사업 누적 7.8만가구 확보",
@@ -1439,7 +1808,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.etoday.co.kr"
+   "source_url": "https://www.etoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "JW중외제약 화성 물류센터 매각 자문사에 삼정KPMG-우유니 컨소시엄",
@@ -1456,7 +1826,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.corebeat.co.kr"
+   "source_url": "https://www.corebeat.co.kr",
+   "url_try": 1
   },
   {
    "title": "HUG 보증 임대리츠 회사채 리코본드 1천억원 첫 발행",
@@ -1471,7 +1842,8 @@
    "raw_tags": [
     "capital:investor"
    ],
-   "source_url": "https://stock.mk.co.kr"
+   "source_url": "https://stock.mk.co.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 5,596억 원 규모 숙대입구역세권 도시정비형 재개발사업 수주",
@@ -1486,7 +1858,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.datafocus.co.kr"
+   "source_url": "https://www.datafocus.co.kr",
+   "url": "https://www.datafocus.co.kr/news/articleView.html?idxno=1750"
   },
   {
    "title": "시흥시, 월곶동 1만9140㎡ 복합개발 민간사업자 재공모",
@@ -1501,7 +1874,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "http://www.gungsireong.com"
+   "source_url": "http://www.gungsireong.com",
+   "url": "https://www.gungsireong.com/news/articleView.html?idxno=55660"
   },
   {
    "title": "한화 건설부문 ‘한화포레나’ 2026년 디자인 혁신으로 브랜드 성장기반 마련·데이터센터 시장 공략 강화",
@@ -1516,7 +1890,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.wsobi.com"
+   "source_url": "https://www.wsobi.com",
+   "url": "https://www.wsobi.com/news/articleView.html?idxno=400734"
   },
   {
    "title": "시흥시, '월곶동 복합개발사업 민간사업자 선정 공모' 재추진",
@@ -1531,7 +1906,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.m-i.kr"
+   "source_url": "https://www.m-i.kr",
+   "url_try": 1
   },
   {
    "title": "IPARK현대산업개발, 하반기에 11개 정비사업장 수주… 연간 수주액 7조 육박",
@@ -1546,7 +1922,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://biz.chosun.com"
+   "source_url": "https://biz.chosun.com",
+   "url_try": 1
   },
   {
    "title": "[단독] 메리츠증권·KB운용, 8000억 대출 PEF 운용…올해 두 번째 규모",
@@ -1561,7 +1938,8 @@
    "raw_tags": [
     "capital:pf"
    ],
-   "source_url": "https://www.numbers.co.kr"
+   "source_url": "https://www.numbers.co.kr",
+   "url": "https://www.numbers.co.kr/news/articleView.html?idxno=23493"
   },
   {
    "title": "KT클라우드, 조 단위 투자 유치 '미확정'…데이터센터 임차만 2조원",
@@ -1576,7 +1954,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.numbers.co.kr"
+   "source_url": "https://www.numbers.co.kr",
+   "url": "https://www.numbers.co.kr/news/articleView.html?idxno=23491"
   },
   {
    "title": "서울IR·유진투자증권, 비상장 유망기업 투자설명회 성황리 개최",
@@ -1936,6 +2315,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "오늘 ‘수도권 홍천’ 철도시대 청사진 모색",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aX1V1VkdLb3lRT2oyM3hSMTZRTjFsekNVdGJhMHNSdWJ1RjNnQjV0TTJKRndYelJDR0NUSlJyVHhVOHAxb3pBS1dxODB4dFFMZGt1S1dlUndJQVBOdk5kOFZoLU1pSkE?oc=5",
+   "source": "강원도민일보",
+   "source_url": "https://www.kado.net",
+   "published": "2026-12-21T15:02:01+00:00",
+   "id": "333110e00f",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -2506,7 +2900,8 @@
    "regions": [],
    "raw_tags": [
     "development:mixed"
-   ]
+   ],
+   "source_url": "https://www.tfmedia.co.kr"
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이션 시스템 ‘테시브 센터 심’ 개발",
@@ -2833,6 +3228,25 @@
     "development:datacenter"
    ],
    "source_url": "https://www.sedaily.com"
+  },
+  {
+   "title": "캡스톤운용, 가산 데이터센터 7000억에 인수 [시그널]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00M1VTb3dFUWdiazN2VFZ6UGpLTUN4eU5YRjVTalFUNzd6SFNQT1lvbk8yaElWTjhXTFc2UXpDd0x0ZkdoUmdYN1BGeE5SWmlRZ3fSAVNBVV95cUxQMDV3Yy02SXRJR0tMbWF5Zm9JcFd3UHZFNlY4azF5NmRfb19LOEFfLVBIQjBvUlU1a0dfaDVPNjM5STVGd0ZqZGZCdWEweW1TQVNGTQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-21T07:17:05+00:00",
+   "id": "e8ba50e9c4",
+   "tags": [
+    "capital:investor",
+    "capital:pension",
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "capital:pension",
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 '테시브 센터 심' 개발",
@@ -10334,7 +10748,8 @@
    "regions": [],
    "raw_tags": [
     "development:hotel"
-   ]
+   ],
+   "source_url": "https://www.mirae-biz.com"
   },
   {
    "title": "이마트, 12월 한달간 트레이더스·스타필드 마켓·이마트 잇따라 오픈",
@@ -12079,6 +12494,21 @@
     "capital:pf"
    ],
    "source_url": "https://www.greened.kr"
+  },
+  {
+   "title": "마포구, 외국인관광도시민박업소 1455곳 등 안전 점검",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwdVpOeVREQlNpRHBvejhCUlhXdHdwUEtOeDE3S3B4V0N0RU10UTltaFNBYmFfVWo1WlBQV3FVNVVrWjREWHI5Tl9QY0J6MEgzT0FvTGFPUmZGMW5xWnczdNIBeEFVX3lxTE5FbUN5UHZXU0lvLWxCWXJ3RXhCaUREN1VyWnhiRnllbjN6dzFqZEt2WFoxblNickh3VEhnZnZaX3pTZ21TcEtVMEVIeEVjTU5ZUVVmNkVmZk9aQXg5VVpJZjYzaEoxWGRXWjAyZEFQQjBrWDRuLTZwTQ?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-16T06:27:10+00:00",
+   "id": "13e178e52c",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
   },
   {
    "title": "리벨리온 투자한 NH손보 '방긋'···9개월 만에 몸값 두배로 '껑충'",
@@ -14524,6 +14954,139 @@
  ],
  "hidden": [
   {
+   "title": "인터지스, 청주 복합물류센터 개소…반도체·이차전지 물류 공략",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wWXNrMVdPdGhtSUcxeEdqN19ONk9ldUlCRXZvd3k3c3AzQ1FaVGh1MW53U09WRTNZcWdiT2J1RU5RbndGM0kzVDFpU0F4V0Rhc3ZIbUQ5djdWdmJfeTByamZsNmRZbVpJWFRfN2I4UXA?oc=5",
+   "source": "신아일보",
+   "source_url": "https://www.shinailbo.co.kr",
+   "published": "2026-12-22T08:33:48+00:00",
+   "id": "4d018afddf",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[김투PICK] 김포 풍무역세권, 공원 용지 1,817㎡ 줄고 주차장 용지 487㎡ 늘었다 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkZFTWt0elNJWkhPYm1ucnRsWkVvV0hyU2hfRm1MVnlyUnltdmN0UE4zMjh4ek9YblVFUzllaFdndFlrMVA0XzVHcEpFS2JXWE9Cc2FLTXNFM050bGNmNE02M1V2Ymt0UXpTX2dHRUNFTzdsU0NBbmt0RzV4aGx1amI2UmlTUWdFUmljNWlCWDZkUQ?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-22T08:33:28+00:00",
+   "id": "43472576a2",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "김포"
+   ]
+  },
+  {
+   "title": "JR리츠, 임시주총서 이사 4명 선임 불발…현 이사회 체제 유지",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15Y3dDQ1JtZndkZ2RzMEtPZWNhNV82MHp2Q00xRVZPS0N1THI3Q3NjMzRObHNka244MDBxZ1dzTW5PdjJWUmsxZXVwTzgydzFvdU5wNXpIamZrRmpBTEFsd051ekMtb3VH0gFuQVVfeXFMUDg2S0oxOExaUERiY2xVNjdUUFZJYktNNF8xNmZfbXVBeGZIZHlvNXo3RXVnRy1ISFdIMTJ5UldRUmdVREVSS29Vb25FbzJndmVqTk9ReUlfQi1xTU9SbWMwWjAxS2xPNnkyOG16THc?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-22T08:30:28+00:00",
+   "id": "4e648f3b9b",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 ‘본업 강화’ 속도···이마트, 12년 만에 한 달 새 3개 점포 개점",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrbUpQMjRDOHFIWTJXX0NWa0dfbVFRSzdDcDdfV2ktMXR3Q1RPU3E2ZmlZdjVjeU1sa3lHdlc5RnBjZHB3MTlVX1cwR1FsbXVxWjAwaHlPMVNkV1IwUUlXcU5VYzJ1d3VyWjAw?oc=5",
+   "source": "CNB뉴스",
+   "source_url": "https://www.cnbnews.com",
+   "published": "2026-12-22T08:27:13+00:00",
+   "id": "f066a9c969",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "쿠팡, 내년 지역 밀착 사회공헌 확대…소상공인 교육 50% 늘린다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFQWptV3pGcTBoc2VjcmNIZDBLYVFzMjZPbllxWmt1d2o4S3A2U3R2SGhHTTFvdVNrTlJiNWloU01kSVpFZURRVE54X2Y3S0tScThKWlZuelVURXVOaFFrREl0c3lxN1o1Smo4?oc=5",
+   "source": "서울타임즈뉴스",
+   "source_url": "https://www.seoultimes.news",
+   "published": "2026-12-22T08:16:25+00:00",
+   "id": "b53e797546",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "아이씨에이치, 제3자배정 유상증자·공동경영 합의…납입금 50억 원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTZmpuUFZ5MEV0OW9Kdko1c3RSVldKUDhLMjhNbGd4NlduUkt2d192SnVnTERsTHF1NXhsbVlrSXp2c3JjanYycVA5UEEtbVRCTlNqTnQ1Rk1rVnMxZHlLMWdjTUNCb2ZPQmtWVg?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2026-12-22T08:12:25+00:00",
+   "id": "6481cf5435",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "故 이병철 회장의 중앙일보, 61년만에 삼성 품으로",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oWXVjNWFfZC12N08tSThuSWdISV9WSFM4Nkg5VHdDTUVDMk9wOC15Y2VMWTVJNHVydXFnQVlUZnZOelBWb3BId1dLS21SbFhfNVV0blVvM2lFZlNmRlhDU0xHdE5ack9TVkE?oc=5",
+   "source": "서울파이낸스",
+   "source_url": "https://www.seoulfn.com",
+   "published": "2026-12-22T08:06:39+00:00",
+   "id": "09989a4135",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "구의2동A구역 “내년 3월 추진위 구성 목표”…주민설명회에 대형건설사 '집결'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51QnpPUnZIUVFGOHFJd2xQMWRMM0QxWDE1VnhNQkh4WnFLREhUVUtKVGFpRlpXV2lUUXdIdGJRZ1Q2dExFV3BLSFN0bEJseGVpeXFiOEl1NmZpOHpaRklaQmVIdW1YWXVa?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2026-12-22T08:05:23+00:00",
+   "id": "e6cc179d5e",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "[2026 건설·부동산 10대 뉴스] 집값 하락에 AI 데이터센터까지…시장·업계 재편",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KQTBrUEpOM1BPb3dYMGd3Tmc3VjZOY0dJOTQ1VDhhQ2psZlh0QlhRS0tiYVNnQ0NTbjg5czhRdFlxQmI4VG9kc3hfRl9FYlNOTk9MRWJVNFVPd0RSZWc?oc=5",
+   "source": "뉴스투데이",
+   "source_url": "https://www.news2day.co.kr",
+   "published": "2026-12-22T08:02:00+00:00",
+   "id": "92c686fb6d",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "제이알글로벌리츠, 현 이사회 체제 유지…이사 선임안 모두 부결",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SbjlkcnhRanc1aFprb3h3bWhHdGcza3dQM2FZcUFaM3VheW9NUjlXUWxnXzZpa0R1SHVINVJKMVZ5TFBaSkxDQTllSDJteTJ1bnRzWW53cENDWlpTU0Y1b9IBeEFVX3lxTE1GUHA2VWZqQ0dnaURSbERsRHlkMkpYOExoX3JQZ3Jhckh3dGs0OEhvNUEwX3FINE9tNzAtUnE5ZE1ONUVid2pHTi0xUVVtY0pTU3JwNFNHdXNnRkNFMkhmX0xqR192R1ZDV3RydENPNWpWa0k4SzRhWQ?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-22T08:01:48+00:00",
+   "id": "aca9b3d303",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "AI 데이터센터로 돈 벌려면…한국 승부처는 '토큰 수출'",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GVTcwV0NSMFBkTHFqbmhCZklwT1hnVDF0WHVJNUxRdkdJZ0VFXzNVOW42N1NLS29lTElCNl9mRnBESk1lMURTb3VGNEpUY29QNXBoQmhn?oc=5",
    "source": "지디넷코리아",
@@ -14821,6 +15384,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "대신밸류리츠, 삼성자산운용 지분 3.27%로 감소… 보유주식 1,955,820주",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JdlY2QVNwMmhtTTBpUTN6anhCM1liTjB1VXNsd0hSUEtRckN0NG5zMi1ZX0FwOTFRRHhrV0pHNkNqUnFvVXU0cENfMDZjT2U3SmlwSUtEVEdXUWdtSnJONzNHZEZCbURiZ25qQg?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2026-12-22T06:36:33+00:00",
+   "id": "842f86101b",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -15700,6 +16276,19 @@
    "source_url": "https://www.etnews.com"
   },
   {
+   "title": "인류 종말 대비하나… 오픈AI 샘 올트먼, 400억대 ‘요새형 별장’ 짓는다",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX1hmM01leFFPeThkcG92NU1zcGdUbmp2OHYwQmg0VGh4a3dYbi0yUnAzOHAwNjREY2xHZWFBb0pFcWdxSG9lTHY2TG5iTHFqUzBMZjZwSkVxWHVzTC1VTnREQnZIdVNQdnlOR0NqaV9fNmwtUC1aN3g5dksyLW9PUFJmNA?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-22T02:11:05+00:00",
+   "id": "866c5a0dcc",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "신한은행, 신한갤러리 기획전 '데드 레터 오피스' 개최...신진작가 4인 참여",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94ZV9abkpMMm1HbHBidjBsa0VEY2FRaWRnUDNSZ0Z3QnNMcGJXdUljLVJOYnBsTy1EcnNOYWc4NnNmYmNfVXBLX1BCNndqM2Rkby1HdDc2bnVrdE1jOUlwRVBneGV4cTUzbjdaQ09oc2_SAXRBVV95cUxPWm1CSDZrYzJXdnZ6YTNuX0lHM1k4NVFlbEkwUHFFOWV0RnlVVWVUNmFMZWQ1UElsZ0Z3dnpnMzc3Y0JxZmU3c05helRrYm0yUGxXc3hXVkRrTWhCUnhQUko1Y3pLWE1vQW5NbFRva2Y0T1FMTA?oc=5",
    "source": "우먼타임스",
@@ -16525,6 +17114,19 @@
     "capital:investor"
    ],
    "source_url": "https://www.hankyung.com"
+  },
+  {
+   "title": "12/22 경매 뉴스 브리핑",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52RTJ0TXVQZFFqb0NwTGdZeWpQQ2Y4TmZYcHdlbHotWEw5blNIMnJXQmdtM2xqd0ZvNmtHaC1tOEw2cEdGQXFmUGdpN3k?oc=5",
+   "source": "브런치",
+   "source_url": "https://brunch.co.kr",
+   "published": "2026-12-21T13:54:41+00:00",
+   "id": "c3b805cd51",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
   },
   {
    "title": "오만 호텔업: 2026년 3분기 매출 및 객실 점유율 - 뉴스 및 통계",
@@ -19694,6 +20296,19 @@
    "source_url": "https://biz.chosun.com"
   },
   {
+   "title": "'글로벌 판로 확대' G마켓, '2026 대한민국 소상공인대상' 온라인플랫폼상 수상",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NUlNZb1d5dE9KV2h5bDB3Q3pVTEFEYkk0MS1oSkU5RFFvYTlqN25NNXROcXB2c3pZRmJtdkFQOWRQdU1GQkUwYlprVVRwUDhHMWZ0T18teDUxbTlIMWo4?oc=5",
+   "source": "MTN 머니투데이방송",
+   "source_url": "https://news.mtn.co.kr",
+   "published": "2026-12-18T06:46:20+00:00",
+   "id": "6b56c1947c",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "군산시, 현대차 새만금 AI데이터센터·태양광 투자협약 체결…사업 본격 시동",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1USEtXbnphaFlrN2t6OHBnYkYyX3FjRTIzNExibmt6V1I2dzAxLVRZdXFrcC1DazNQR3E4bWVQNHlnODg4R3l1ZW95ZkZLVmNudGNIb09Mc19ZUU0?oc=5",
    "source": "연합뉴스",
@@ -20743,8 +21358,11 @@
    "id": "a94dcee381",
    "tags": [],
    "regions": [],
-   "raw_tags": [],
-   "pro": "딜사이트"
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "pro": "딜사이트",
+   "source_url": "https://dealsite.co.kr"
   },
   {
    "title": "제로금리는 추억으로...빌딩 팔고 사모대출 찾는 일본 기업들",
