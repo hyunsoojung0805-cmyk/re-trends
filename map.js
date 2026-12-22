@@ -117,9 +117,9 @@
           var fits = fs >= 9;
           var showSub = fits && kb.h > fs + 20 && kb.w > 44;
           html += '<button class="mt" data-c="' + sd.c + '" data-s="' + sd.s + '" data-w="' + esc(k.w) + '" title="' +
-            esc(sd.label + " · " + k.w + " " + k.v + "건 " + chText(k.ch, k.p)) + '" style="' + pos(kb.x, kb.y, kb.w, kb.h) +
-            ";background:" + color(k.ch) + '">' + (fits ? '<b style="font-size:' + fs.toFixed(0) + 'px">' + esc(k.w) + "</b>" +
-            (showSub ? "<i>" + k.v + "건 " + chText(k.ch, k.p) + "</i>" : "") : "") + "</button>";
+            esc(sd.label + " · " + k.w + " " + k.v + "건") + '" style="' + pos(kb.x, kb.y, kb.w, kb.h) +
+            '">' + (fits ? '<b style="font-size:' + fs.toFixed(0) + 'px">' + esc(k.w) + "</b>" +
+            (showSub ? "<i>" + k.v + "건</i>" : "") : "") + "</button>";
         });
       });
     });

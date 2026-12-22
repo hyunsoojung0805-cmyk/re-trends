@@ -57,7 +57,7 @@ DROP_WORDS = [
     "개그맨", "개그우먼", "김어준", "서장훈", "송은이", "엄지 척", "[MHN", "스포츠", "야구", "축구", "골프장 라운딩",
     # 생활·유통 이벤트
     "% 할인", "할인 행사", "할인전", "세일", "쿠폰", "이벤트", "프로모션", "레시피", "맛집", "운세", "채용", "봉사", "기부", "시상",
-    "수상", "부고", "대표에", "신임 대표", "사회공헌", "정책포럼", "선임", "취임", "인사]", "[인사", "똑똑한쇼핑", "유통단신", "팝업스토어",
+    "수상", "부고", "대표에", "신임 대표", "사회공헌", "정책포럼", "갤러리", "기획전", "전시회", "선임", "취임", "인사]", "[인사", "똑똑한쇼핑", "유통단신", "팝업스토어",
     # 부동산과 무관한 투자·기술
     "비트코인", "코인", "가상자산", "양자컴", "증시", "코스피", "코스닥", "주식", "공모주", "환율", "엔비디아",
     # 소규모 주거·개인 투자
@@ -67,7 +67,7 @@ DROP_WORDS = [
     "네이버 블로그", "[광고]", "[AD]", "ATLAS", "Rp", "billion",
     # '오피스'·'스타필드'가 들어가지만 다른 이야기
     "박스오피스", "오피스가드", "홈오피스", "메가박스", "특별관", "CGV", "마케팅", "해외채권", "축제",
-    "ETF", "리츠주", "주가", "목표가", "스타트업", "벤처", "토큰", "미국경제",
+    "ETF", "리츠주", "수혜주", "관련주", "테마주", "주가", "목표가", "스타트업", "벤처", "토큰", "미국경제",
 ]
 
 # 2) 제목에 이 중 하나는 있어야 함 (부동산 개발·거래 맥락)
@@ -153,3 +153,21 @@ FOREIGN_SOURCES = ["Vietnam.vn", "Dosya Haber", "Securities.io", "IndexBox", "Tr
 # 매체 주소가 이 국가 도메인으로 끝나면 제외
 FOREIGN_TLDS = [".vn", ".tr", ".jp", ".cn", ".id", ".in", ".ph", ".th", ".my", ".sg", ".tw", ".hk",
                 ".de", ".fr", ".ru", ".uk", ".au", ".io"]
+
+
+# ───────────── 헤드라인 이미지 ─────────────
+# 인기 소식(같은 소식을 보도한 언론사 수 기준)의 원문 주소와 대표 이미지를 언론사 공식 RSS에서 찾습니다.
+# 많은 언론사가 쓰는 /rss/allArticle.xml 은 자동으로 시도하고, 아래는 따로 아는 주소입니다.
+HEADLINE_COUNT = 10          # 이미지를 찾아볼 인기 소식 수
+KNOWN_FEEDS = {
+    "hankyung.com": ["https://www.hankyung.com/feed/realestate", "https://www.hankyung.com/feed/economy"],
+    "mk.co.kr": ["https://www.mk.co.kr/rss/50300009/", "https://www.mk.co.kr/rss/30100041/"],
+    "chosun.com": ["https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml"],
+    "donga.com": ["https://rss.donga.com/economy.xml"],
+    "yna.co.kr": ["https://www.yna.co.kr/rss/economy.xml"],
+    "newsis.com": ["https://newsis.com/RSS/economy.xml", "https://newsis.com/RSS/industry.xml"],
+    "khan.co.kr": ["https://www.khan.co.kr/rss/rssdata/economy_news.xml"],
+    "seoul.co.kr": ["https://www.seoul.co.kr/xml/rss/rss_economy.xml"],
+    "kmib.co.kr": ["http://rss.kmib.co.kr/data/kmibEcoRss.xml"],
+    "segye.com": ["http://www.segye.com/Articles/RSSList/segye_economy.xml"],
+}

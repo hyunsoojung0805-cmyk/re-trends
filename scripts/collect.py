@@ -4,6 +4,7 @@
 실행: python scripts/collect.py
 """
 import hashlib
+import os
 import json
 import re
 import sys
@@ -20,7 +21,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import (CATEGORIES, DROP_WORDS, EXCLUDE_WORDS, KEEP_DAYS, MIN_AMOUNT_EOK, NEED_WORDS, BIG_AMOUNT_EOK,  # noqa: E402
                     OTHER_REGIONS, PENSION_NEED, QUERY_WINDOW, REGIONS, TARGET_REGIONS,
-                    FOREIGN_SOURCES, FOREIGN_TLDS, KEYWORDS, PRO_SOURCES, DEAL_WORDS, ASSET_WORDS, LOCAL_SOURCE_HINTS)
+                    FOREIGN_SOURCES, FOREIGN_TLDS, KEYWORDS, PRO_SOURCES, DEAL_WORDS, ASSET_WORDS, LOCAL_SOURCE_HINTS,
+                    HEADLINE_COUNT, KNOWN_FEEDS)
+import images  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "news.json"
@@ -232,6 +235,11 @@ def main():
             i.pop("pro", None)
     kept.sort(key=lambda i: i["published"], reverse=True)
     shown = [i for i in kept if i["tags"]]
+    try:
+        if os.environ.get("SKIP_IMAGES") != "1":
+                images.attach_images(shown, KNOWN_FEEDS, HEADLINE_COUNT, host)
+    except Exception as e:  # 이미지가 없어도 사이트는 동작
+        print(f"[warn] 헤드라인 이미지: {e}", file=sys.stderr)
 
     if not kept and errors:
         print("수집 실패: 기존 데이터를 유지합니다.", file=sys.stderr)
@@ -245,6 +253,7 @@ def main():
         "updated": datetime.now(KST).isoformat(timespec="minutes"),
         "categories": meta,
         "pro_sources": [p["name"] for p in PRO_SOURCES],
+        "headlines": images.headlines(shown, 5),
         "count": len(shown),
         "items": shown,
         "hidden": [i for i in kept if not i["tags"]],

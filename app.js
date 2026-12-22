@@ -213,9 +213,6 @@
     var prev = comparable ? base.filter(function (i) { var t = Date.parse(i.published); return t >= now - 2 * d && t < now - d; }) : null;
     var pl = state.days === 1 ? "24시간" : state.days + "일";
     $("kmap-period").textContent = "· 최근 " + pl + (state.pro ? " · 전문 매체" : "");
-    $("kmap-legend").innerHTML = comparable
-      ? "<em>감소</em>" + ["d3", "d2", "d1", "m0", "u1", "u2", "u3"].map(function (k) { return '<span style="background:var(--' + k + ')"></span>'; }).join("") + "<em>증가</em>"
-      : "<em>직전 " + pl + " 데이터가 쌓이면 증감 색이 표시됩니다</em>";
     // 같은 소식을 다룬 여러 기사는 1건으로 (한 소식이 맵을 독차지하지 않게)
     var leads = function (arr) { return group(arr).map(function (g) { return g.lead; }); };
     window.KeywordMap.render({
@@ -224,6 +221,20 @@
         state.cat = c; state.sub = s; state.q = w; $("q").value = w; update();
         document.querySelector(".layout").scrollIntoView({ behavior: "smooth" });
       }
+    });
+  }
+
+  function renderHeads() {
+    var hs = state.data.headlines || [];
+    $("heads").parentNode.hidden = !hs.length;
+    $("heads").innerHTML = hs.map(function (h, n) {
+      var img = h.image ? '<span class="himg"><img src="' + esc(h.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer"></span>' : "";
+      return '<a class="hcard' + (n === 0 ? " hmain" : "") + (img ? "" : " noimg") + '" href="' + esc(h.link) + '" target="_blank" rel="noopener">' + img +
+        '<span class="htxt"><span class="htag">' + esc(h.tags.slice(0, 2).map(label).join(" · ")) + "</span><strong>" + esc(h.title) +
+        '</strong><span class="hmeta">' + esc(h.source) + " · " + timeText(h.published) + " · 언론사 " + h.sources + "곳 보도</span></span></a>";
+    }).join("");
+    $("heads").querySelectorAll("img").forEach(function (im) {
+      im.onerror = function () { var c = im.closest(".hcard"); im.parentNode.remove(); c.classList.add("noimg"); };
     });
   }
 
@@ -242,6 +253,7 @@
     $("updated").textContent = "업데이트 " + (u.getMonth() + 1) + "." + u.getDate() + " " +
       String(u.getHours()).padStart(2, "0") + ":" + String(u.getMinutes()).padStart(2, "0");
     readHash();
+    renderHeads();
     var t;
     $("q").oninput = function () { clearTimeout(t); t = setTimeout(function () { state.q = $("q").value; update(); }, 200); };
     $("pro").onchange = function () { state.pro = $("pro").checked; update(); };
