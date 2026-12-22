@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:03+09:00",
+ "updated": "2026-12-22T15:06+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -29,8 +29,22 @@
    }
   }
  },
- "count": 888,
+ "count": 885,
  "items": [
+  {
+   "title": "'틈새시장'서 '조 단위 먹거리'로···공공정비까지 눈 돌린 대형 건설사들",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1meEt0ZVpSd2duTGp1RU1GSFRQYzZnaVNvTldRTmdibUxNOV9CbE1yUWVLVG90bU1YaTZRU1FwTTZaWEl3Zi1STldqeTVhNnhEeC1pR21QS29Ic05BOUpLbmVtYU5JTnpiN0E?oc=5",
+   "source": "뉴스웨이",
+   "published": "2026-12-22T05:59:54+00:00",
+   "id": "3edf91267b",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "코람코라이프인프라리츠, 동원 주유소 500백만원에 처분 예정… 처분일은 2027년 6월 30일",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rN05ra1JUb3NDRzFuMGdRTTdnMUhpcGxwaWxhMllzUE1Obnh6OC1renk0dG8wNVUzbEJVYTRJYlk3bng1Tm9nZmltMGFqNkpMRmhYMDRPU0tzdWU4STBMSEJxVzdORDFJaEoyNA?oc=5",
@@ -439,20 +453,6 @@
    "regions": [],
    "raw_tags": [
     "capital:investor"
-   ]
-  },
-  {
-   "title": "텍사스 민주당 규제 공언에도…데이터센터 개발사들 공사 강행",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14OGZtbXRwTjJNcDIzMC1UcjY4STB2aGdNTUpuN1JlSW1pc25DNk1weHFzdDRBZFExRHc3amxWMWh6eWMyYll3blRLajNqRmttQXdqazlfNWllWjFudkN0dENGTmtiYUEwYVhvanNDQ3nSAXRBVV95cUxOSzIxYmFRWkNTbnhZZWR6SWt2eUlJLTRjam1iV0U1Vkhwbko4X1VHQUUxM0s1Nk1BQjQtMzRjdVlWX1NvRGhnNi1OQTY5Nm9FbWxPblJ0WHdDNFNwaGdqd1B3d1BpdUM3b2ZZbEtUeFpXODkyUA?oc=5",
-   "source": "연합인포맥스",
-   "published": "2026-12-22T03:38:05+00:00",
-   "id": "e30e78dd79",
-   "tags": [
-    "development:datacenter"
-   ],
-   "regions": [],
-   "raw_tags": [
-    "development:datacenter"
    ]
   },
   {
@@ -11705,20 +11705,6 @@
    ]
   },
   {
-   "title": "반값에도 외면받는 지방 부동산 공매…낙찰률 5%대 추락",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12VnVsekpPYl9CNUJPOWZSeGdiZl9GUXFEeE5SOG5OOVh1SzAtT1JXZHNQNW12M2ZBUzJqOGNXSzhUb1NyQWVabURuRms1bUpiNGZxQUFTT2ZEbVdGSGFNZEhWR1E?oc=5",
-   "source": "Dosya Haber",
-   "published": "2026-12-15T09:34:57+00:00",
-   "id": "c0be03364b",
-   "tags": [
-    "capital:pf"
-   ],
-   "regions": [],
-   "raw_tags": [
-    "capital:pf"
-   ]
-  },
-  {
    "title": "경기 광주시, 하수도정비기본계획 전면 개편 착수…20년 수요 반영",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uOWhnM25DVXMzVThOQkJ5OXBCN1phZGJZTnc2RDBOQkl1ZWtwUjNtbmp3d3lGbUZpOXYxQ2dzcFpzejdDdHN0dVQ1dm9Tc3gxa0JGcElmR1BYUk0?oc=5",
    "source": "경기일보",
@@ -11966,6 +11952,20 @@
    ]
   },
   {
+   "title": "아파트 지하에 '데이터센터' 생기자…“한겨울에도 에어컨 풀가동·45도 넘는 수돗물 콸콸”",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15djZyUDF4RVVzcVVETGtGT1liUWxXWVVpM3dONWhIVDMyU2h0RWFybTY5cHdLRC1CMGhscE42UnVqamEzN2xqX0laT1lTUQ?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-15T06:18:31+00:00",
+   "id": "431448fad3",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "인천 노후계획도시 정비·역세권 개발 탄력… 인천시의회, 뒷받침 조례안 최종 가결",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1adEdJS0Znd0JCMDFSZnhMNS1md1p6MXJnbVBfTkZJS3ZDNTZyOXFTbjFlcnhUYlhDdFB0eV8zeTQ0LTVWV1A5aVlNR0dWSGJxRkN1RGp3?oc=5",
    "source": "헤럴드경제",
@@ -12143,20 +12143,6 @@
    ]
   },
   {
-   "title": "김어준 '딴지그룹', 서울 역세권 땅 사들였다… 매입 가격이 무려",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IT0dodGJmakZjNUJjZmd5R0VRQXlMRERZblBqRzJfY3JhZUZUX3VqSWlHYUl2SzhJaTVkS1BMTl84OTZaREVBekdZRUdhemhSRFBrdk9B?oc=5",
-   "source": "위키트리",
-   "published": "2026-12-15T02:42:00+00:00",
-   "id": "9ac41f7065",
-   "tags": [
-    "development:office"
-   ],
-   "regions": [],
-   "raw_tags": [
-    "development:office"
-   ]
-  },
-  {
    "title": "‘1조원 물류 승부수’ 네이버…쿠팡 벽 넘기 어려운 까닭",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhb1l5bHpaXzY5eGN3ZE9NV3VUazlnY0FYSy10NDRxUXl4cG5HamkzazVNR08xZW5TZGZVQUV3cUNxa3lTeGpzdlFfaDMyWUVrNHRJVW93?oc=5",
    "source": "매일경제",
@@ -12259,20 +12245,6 @@
    ]
   },
   {
-   "title": "“연매출 455억, 껑충 뛰더니”…김어준 ‘딴지그룹’, 145억에 ‘아현동 땅’ 매입",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85eV9LcFpub3QtSUJNanc5cHJZM2loZUQ0aFRUMUU1LUZySENaOFJ1ZEtZN3oyWXpVVWRaak9CNEQ2RlFsUzN5WVNTSmZrSXZjOG5hM0hR?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-15T00:44:15+00:00",
-   "id": "75b1fb3fbf",
-   "tags": [
-    "development:office"
-   ],
-   "regions": [],
-   "raw_tags": [
-    "development:office"
-   ]
-  },
-  {
    "title": "단순 테마 넘어 구독·클라우드 실적 본다…NHN·폴라리스오피스가 쏘아 올린 스마트워크 재평가",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzTXFRVTlwQnFPVXBSajVSNFF4MkhlMHRVLUQwUVBPeS0tUXFNbF9WWng4ZlJmekRmT2dEVDZuazByeWROVWsyblNNZE9ORXV6TUtHLWlTeFJrdTd0ZExaVlNrT2FhVm9maHZ6a01UcGZJZFXSAXdBVV95cUxQeEFaODFPZDY4N2M4NklTVXpuSFNiS3NoMWVDQTRpVXh1S21IaDdqMVN1bnR3UEE0NWMweS1NQ0JiQnJtYmtDYlpMblFvaWhxUFhwZEhDOVU0TmJTdUIzREtTMVg2RGVzeE94V0I3ZHJEZC13ZXdoQQ?oc=5",
    "source": "핀포인트뉴스",
@@ -12368,20 +12340,6 @@
    "regions": [],
    "raw_tags": [
     "shinsegae:group"
-   ]
-  },
-  {
-   "title": "연매출 455억 찍더니…김어준, 145억 땅 '전액 현금' 매입했나",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQXh5Nk9DQ2NNMTJ4dzJzUkUzUkI5VXZRbDJUb0UzMDYyZHBlY2thUEg3V1RCRG1GSkNVWGZjQ2VPdjY4cjBZeG52ZVJCOVR6YnpfS09lM1loN1hBbGpsWFNOWE9taG1yQVhoT01lZ0RlZFdPTHdFVzVyTm1pQUc2bQ?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-14T23:50:45+00:00",
-   "id": "aa5f61ea5d",
-   "tags": [
-    "development:office"
-   ],
-   "regions": [],
-   "raw_tags": [
-    "development:office"
    ]
   },
   {
@@ -13004,6 +12962,18 @@
    "regions": []
   },
   {
+   "title": "하루 700만 달러로 산 속도… 스카이댄스·워너 합병 청구서가 한국에 온다",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wTzdNR2g1SFQtMG81bXMxTE93bzhxWUZMX2FqQUZDTld3bXFsOThRQjJVTXVtUFQ5cFRITElTMWJ5NWNoMDFaemJhVmRSWjRxUHRuWXBwUEI2VlBSY201QQ?oc=5",
+   "source": "K-EnterTech Hub",
+   "published": "2026-12-22T03:56:44+00:00",
+   "id": "1ad1b3f24b",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "서금원-신복위, 용인서민금융통합지원센터 개소…경기 동남부권 원스톱 상담",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MWjdmYXR0TWlKS05jWHpUOVlhQmMwc0RVTlhDLUdBZ2cwNm9BVUl2VkpvR2kxSGZ0TTFEcVRWWDlEcHd0Z256VUJ5SjZMdw?oc=5",
    "source": "전자신문",
@@ -13027,6 +12997,18 @@
    "regions": [],
    "raw_tags": [
     "development:hotel"
+   ]
+  },
+  {
+   "title": "텍사스 민주당 규제 공언에도…데이터센터 개발사들 공사 강행",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14OGZtbXRwTjJNcDIzMC1UcjY4STB2aGdNTUpuN1JlSW1pc25DNk1weHFzdDRBZFExRHc3amxWMWh6eWMyYll3blRLajNqRmttQXdqazlfNWllWjFudkN0dENGTmtiYUEwYVhvanNDQ3nSAXRBVV95cUxOSzIxYmFRWkNTbnhZZWR6SWt2eUlJLTRjam1iV0U1Vkhwbko4X1VHQUUxM0s1Nk1BQjQtMzRjdVlWX1NvRGhnNi1OQTY5Nm9FbWxPblJ0WHdDNFNwaGdqd1B3d1BpdUM3b2ZZbEtUeFpXODkyUA?oc=5",
+   "source": "연합인포맥스",
+   "published": "2026-12-22T03:38:05+00:00",
+   "id": "e30e78dd79",
+   "tags": [],
+   "regions": [],
+   "raw_tags": [
+    "development:datacenter"
    ]
   },
   {
@@ -19472,6 +19454,18 @@
    ]
   },
   {
+   "title": "반값에도 외면받는 지방 부동산 공매…낙찰률 5%대 추락",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12VnVsekpPYl9CNUJPOWZSeGdiZl9GUXFEeE5SOG5OOVh1SzAtT1JXZHNQNW12M2ZBUzJqOGNXSzhUb1NyQWVabURuRms1bUpiNGZxQUFTT2ZEbVdGSGFNZEhWR1E?oc=5",
+   "source": "Dosya Haber",
+   "published": "2026-12-15T09:34:57+00:00",
+   "id": "c0be03364b",
+   "tags": [],
+   "regions": [],
+   "raw_tags": [
+    "capital:pf"
+   ]
+  },
+  {
    "title": "사라진 환 쿠션…서학개미도 환헤지 필수",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iZmQ1bkJZS3hRRFNwZmJKVWotcDNJMGluMlBNLXhydHdLV2ttVzBrV0RvQXhvaXpNWlUzeFJHR1hEODFia1RDTFB3RHRZYVIzYlRweWppSGdld19zek5NRWlFMkhBU1Vt?oc=5",
    "source": "한경매거진",
@@ -19931,6 +19925,18 @@
    ]
   },
   {
+   "title": "김어준 '딴지그룹', 서울 역세권 땅 사들였다… 매입 가격이 무려",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IT0dodGJmakZjNUJjZmd5R0VRQXlMRERZblBqRzJfY3JhZUZUX3VqSWlHYUl2SzhJaTVkS1BMTl84OTZaREVBekdZRUdhemhSRFBrdk9B?oc=5",
+   "source": "위키트리",
+   "published": "2026-12-15T02:42:00+00:00",
+   "id": "9ac41f7065",
+   "tags": [],
+   "regions": [],
+   "raw_tags": [
+    "development:office"
+   ]
+  },
+  {
    "title": "이마트 트레이더스 의정부점, 외부 고객 44%…광역상권 공략 통해",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yNk1jSm1HVklaTmpFRWxGUXJ4UGdsWURhcHYwR1l5eHZxYkhPdW44a2hqSnBhVExaaGY1SGwwanIyNTRIeEQ5S3FrZjNaRHhTY213TUhTc085YXpWMlpjZlp6UXVCNzNibHJWOHFHM2psMU9o?oc=5",
    "source": "파이낸셜포스트",
@@ -20154,6 +20160,18 @@
    ]
   },
   {
+   "title": "“연매출 455억, 껑충 뛰더니”…김어준 ‘딴지그룹’, 145억에 ‘아현동 땅’ 매입",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85eV9LcFpub3QtSUJNanc5cHJZM2loZUQ0aFRUMUU1LUZySENaOFJ1ZEtZN3oyWXpVVWRaak9CNEQ2RlFsUzN5WVNTSmZrSXZjOG5hM0hR?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-15T00:44:15+00:00",
+   "id": "75b1fb3fbf",
+   "tags": [],
+   "regions": [],
+   "raw_tags": [
+    "development:office"
+   ]
+  },
+  {
    "title": "송은이 사옥카페서 불륜 사건… \"법원에 CCTV 영상 제출\"",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwc3p0bmFjRjVJYkFkRVVSZ1FXSTljTm5lRU9kWjJPRnBpY2hpZjhqaTZIbFNVWk50Z0l2dlNQV2JtNzFjYXVweG12SUl1azlrZUg5alBzNkR1TjlVZzFtYlc0ZmxjSGJtM2NELVBoUUVKQmvSAXhBVV95cUxNT1JRZkR1OXJDU1RZZ25UQkxESGFEdHYzc3dFa0N0bkwyV3BLLTlOQ0NtNHFLdmJVaUdLMjZ1MkFpNkRFOGNidXZ5bm16dXNpWU9IZTNxWjhtYWdCUmJWMGNGYjZ4TUdpRTlib2ZOeVlBUzg0NjNIR2g?oc=5",
    "source": "머니투데이",
@@ -20225,6 +20243,18 @@
    ],
    "raw_tags": [
     "shinsegae:group"
+   ]
+  },
+  {
+   "title": "연매출 455억 찍더니…김어준, 145억 땅 '전액 현금' 매입했나",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQXh5Nk9DQ2NNMTJ4dzJzUkUzUkI5VXZRbDJUb0UzMDYyZHBlY2thUEg3V1RCRG1GSkNVWGZjQ2VPdjY4cjBZeG52ZVJCOVR6YnpfS09lM1loN1hBbGpsWFNOWE9taG1yQVhoT01lZ0RlZFdPTHdFVzVyTm1pQUc2bQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-14T23:50:45+00:00",
+   "id": "aa5f61ea5d",
+   "tags": [],
+   "regions": [],
+   "raw_tags": [
+    "development:office"
    ]
   },
   {
