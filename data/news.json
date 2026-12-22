@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:03+09:00",
+ "updated": "2026-12-22T23:55+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -37,7 +37,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1013,
+ "count": 1015,
  "items": [
   {
    "title": "[2027 경제정책] 자사주 소각·배당 분리과세 확대…20조원+α 국부펀드 내년 하반기 투자 개시",
@@ -87,7 +87,7 @@
     "development:retail"
    ],
    "regions": [],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "SKB ‘해저케이블·데이터센터’ 떼어낸다… ‘SK호라이즌’ 출범 초읽기",
@@ -222,6 +222,22 @@
    "url_try": 3
   },
   {
+   "title": "[GAII 2026] \"재생에너지가 AIDC 해법 … 韓 투자 검토\"",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FNmUzblNNSWJyYVdvWDFVS3pxVURBb2pPRzMxNzRLclV6ZXktNUY4ejA3dkpGblJmMnlOZkxaQ3Ric00wX1h0T2lhWkx3VndMdnc?oc=5",
+   "source": "매일경제 마켓",
+   "source_url": "https://stock.mk.co.kr",
+   "published": "2026-12-22T08:36:01+00:00",
+   "id": "908072091b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "url_try": 1
+  },
+  {
    "title": "포항 펜타시티 495억 부지 낙찰...‘이마트 입점설’에 동해안 상권 촉각",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5abV8wU2FtTUV0VUhNN180VVlfYUhhbC1xWGc0b3JmeTg2dG15Vk1uaDRZTlBGSWtfSlNFZTdaOWZFOWlUc3A4cmluM3dNZHV3ajBzd0FOWlpGdw?oc=5",
    "source": "경북매일",
@@ -328,10 +344,12 @@
    "published": "2026-12-22T08:10:00+00:00",
    "id": "45ae4a5cbb",
    "tags": [
+    "development:retail",
     "shinsegae:group",
     "shinsegae:property"
    ],
    "raw_tags": [
+    "development:retail",
     "shinsegae:group",
     "shinsegae:property"
    ],
@@ -620,7 +638,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "상계한신1·2차 재건축, 정비계획 동시 재공람…3개 단지 시공사 단일화 추진",
@@ -1061,6 +1079,24 @@
    "regions": [],
    "source_url": "https://www.dailian.co.kr",
    "url_try": 3
+  },
+  {
+   "title": "블루보틀 커피 코리아, 스타필드 하남에서 새로운 커피 경험 제안",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TWTJ4YkppMURHY2RJTC1TamZIdVljRWh1VVFUUFFBeTdsbzhRWWU2VHdGa1lSUXZDYzh3VEJHOEhvUzRqVWthN29IUUlJOEo4Q28xa1VMSzluUGhJYXN2REp6b9IBbEFVX3lxTFB0ZWVwVDJpUklNVHB5elVsS0g5Z3JWb3FqSy13SHdVX0NVc3Q3cWdJOWl5eXFXVUxfeHRHS2R3NE9lRHI2TDhISXNsX3lNcnZzWXNBWnh5OGNOTmxlc09xb2pqRktGUGlGRjdicw?oc=5",
+   "source": "소셜밸류",
+   "source_url": "https://www.socialvalue.kr",
+   "published": "2026-12-22T05:22:52+00:00",
+   "id": "2738e595ea",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "하남"
+   ],
+   "url_try": 1
   },
   {
    "title": "방배·내방역세권 민간도심복합개발1지구 추진위원회 PM(사업관리) 선정 입찰공고",
@@ -1553,7 +1589,7 @@
    "regions": [
     "인천"
    ],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "인천 내항 1·8부두 재개발 첫 삽… 원도심 부활 기대",
@@ -2159,7 +2195,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "IPARK현대산업개발, 5,596억 원 규모 숙대입구역세권 도시정비형 재개발사업 수주",
@@ -2552,7 +2588,7 @@
     "development:logistics"
    ],
    "regions": [],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "규제 피하려… 수도권 ‘미니 데이터센터’ 신청 급증",
@@ -2851,7 +2887,7 @@
     "development:logistics"
    ],
    "regions": [],
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주...공사비 5,596억원",
@@ -4615,7 +4651,7 @@
     "development:logistics"
    ],
    "source_url": "https://m.kpinews.kr",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "에스디제사차 등, 대신밸류리츠 지분 5.73%로 확대",
@@ -4631,7 +4667,7 @@
     "capital:investor"
    ],
    "source_url": "https://www.datatooza.com",
-   "url_try": 2
+   "url_try": 3
   },
   {
    "title": "CJ대한통운, 물류시설 투자·운영 효율화..‘테시브 센터 심’ 개발",
@@ -4661,7 +4697,7 @@
     "development:office"
    ],
    "source_url": "https://www.techsuda.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "교보증권, 사모펀드 GP 등록...IB 수익원 다변화",
@@ -4677,7 +4713,7 @@
     "capital:pension"
    ],
    "source_url": "https://www.pinpointnews.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "효성중공업, 청담동 35층 오피스 2553억원에 수주",
@@ -4707,7 +4743,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.cstimes.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "가상공간서 로봇 배치하고 상품 옮긴다 … CJ대한통운, 물류센터 시뮬레이션 기술 개발",
@@ -4737,7 +4773,7 @@
     "development:mixed"
    ],
    "source_url": "https://news.ifm.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발해 가상공간서 검증",
@@ -4753,7 +4789,7 @@
     "development:logistics"
    ],
    "source_url": "http://www.whitepaper.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[5분발언] 이옥비 시의원 “거북섬 물류센터·장현 두부공장, 법에 맞으면 끝인가”",
@@ -4783,7 +4819,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.fnnews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "롯데관광개발, 알래스카 크루즈 패키지 출시 外",
@@ -4814,7 +4850,7 @@
    ],
    "regions": [],
    "pro": "대한경제",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…로봇 효과 사전 검증",
@@ -4846,7 +4882,7 @@
     "shinsegae:group"
    ],
    "source_url": "https://mydaily.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "반얀트리 국내 첫 회원제 리조트 '부산 해운대' 1월 개장",
@@ -4864,7 +4900,7 @@
     "development:hotel"
    ],
    "source_url": "https://www.koreareport.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "AI 전력난에 데이터센터 바다로…해상풍력으로 서버 돌린다",
@@ -4880,7 +4916,7 @@
    ],
    "regions": [],
    "source_url": "http://www.hansbiz.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "민간 침체에 공공으로…건설사 수주 지형 바뀐다",
@@ -4896,7 +4932,7 @@
     "development:mixed"
    ],
    "source_url": "http://www.hansbiz.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "파주시, 2027년 도시개발 청사진 공개…GTX 역세권 및 공공시설 확충 예고",
@@ -4912,7 +4948,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.metroseoul.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "광주, 역세권2 ‘행정 부당’ 감사원 감사 청구",
@@ -4946,7 +4982,7 @@
     "development:mixed"
    ],
    "source_url": "http://www.ctnews.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "예보, 캄코시티 2,132억 원 매각 계약∙∙∙피해자 배당은 어떻게",
@@ -4978,7 +5014,7 @@
     "development:logistics"
    ],
    "source_url": "https://weekly.hankooki.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "李대통령 AI 인프라 투자, 지방 중심…울산 SK데이터센터 찾아 약속",
@@ -4994,7 +5030,7 @@
     "development:datacenter"
    ],
    "regions": [],
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "광주역세권2 비대위, 감사원에 공익감사 청구",
@@ -5028,7 +5064,7 @@
     "capital:pf"
    ],
    "source_url": "https://www.creditnews.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "물류센터 짓기 전 가상공간서 돌려본다…설비 투자도 시뮬레이션",
@@ -5058,7 +5094,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.lcnews.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 로봇 도입 효과 미리 검증…물류 시뮬레이션 시스템 개발",
@@ -5074,7 +5110,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.dailian.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발",
@@ -5106,7 +5142,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.lawissue.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "부천종합운동장 역세권 개발사업 공정률 저조…사업기간 2028년까지 연장",
@@ -5122,7 +5158,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.kyeonggi.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "금투협, 연내 펀드 환매대금 받으려면 24일까지 신청해야",
@@ -5152,7 +5188,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.straightnews.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "AI 데이터센터, 온실行…전력망 빌리고 '열'로 갚는다",
@@ -5198,7 +5234,7 @@
     "shinsegae:group"
    ],
    "source_url": "https://www.edaily.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "\"브릿지론서 본PF로…\" 코람코 '개발앵커리츠' 첫 투자에 300억 쏜다 [fn마켓워치]",
@@ -5214,7 +5250,7 @@
     "capital:pf"
    ],
    "source_url": "https://www.fnnews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "부동산 PF 정상화 '마중물' 코람코, 개발앵커리츠 첫 투자",
@@ -5230,7 +5266,7 @@
     "capital:pf"
    ],
    "source_url": "https://m.newsprime.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운 '설비·인력·로봇 배치' 물류센터 시뮬레이터 개발",
@@ -5246,7 +5282,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.koreareport.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "사업 재편 속도 낸 韓 대기업…PE들 투자 기회에 '방긋'",
@@ -5262,7 +5298,7 @@
     "capital:investor"
    ],
    "source_url": "https://www.edaily.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "서울 밖으로 눈 돌리는 외국인…지역 호텔 예약 88% 급증",
@@ -5278,7 +5314,7 @@
     "development:hotel"
    ],
    "source_url": "https://www.news1.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "LH·서울시교육청, 학교용지 복합개발 본격 추진",
@@ -5308,7 +5344,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.fntimes.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[2026 건설 결산①] '70조' 금맥 터진 도시정비시장…건설사들, 수주 '신기록 행진'",
@@ -5324,7 +5360,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.mediapen.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "코람코 개발앵커리츠, 첫 투자 확정…마포 상수동 130가구",
@@ -5340,7 +5376,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.fntimes.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[서울사이버대학교 AI부동산학과, 미술치료학과] 시대의 변화에 응답하는 교육 시대의 변화에 응답하는 교육",
@@ -5356,7 +5392,7 @@
     "development:datacenter"
    ],
    "source_url": "https://cine21.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[KDB생명 매각] 산은, 1조 추가 출자…위험가중자산은 2.5조 증가",
@@ -5375,7 +5411,7 @@
    ],
    "regions": [],
    "pro": "딜사이트",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "코람코자산신탁, '개발앵커리츠' 1호 투자처 확정…마포 상수동에 300억",
@@ -5391,7 +5427,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.newspim.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "통신 3사, AI 데이터센터에 승부…투자 확대 속 수익성 확보 과제",
@@ -5407,7 +5443,7 @@
     "development:datacenter"
    ],
    "source_url": "https://m.tf.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "창동역 환승주차장 복합개발 본격화…GTX-C 연계 ‘K-엔터타운’ 조성",
@@ -5459,7 +5495,7 @@
     "development:datacenter"
    ],
    "source_url": "https://www.bloter.net",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이션 시스템 개발...피지컬 AI 대응",
@@ -5475,7 +5511,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.womentimes.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 가상 물류센터 시뮬레이터 '테시브 센터 심' 개발",
@@ -5491,7 +5527,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.livebiz.today",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이션 시스템 개발···설계·운영 사전 검증",
@@ -5507,7 +5543,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.ziksir.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 시뮬레이션 시스템 ‘테시브 센터 심’ 개발…물류 최적화 실현",
@@ -5553,7 +5589,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.businesspost.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 '가상 리허설'…운영 최적화 시뮬레이터 개발",
@@ -5569,7 +5605,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.shinailbo.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 ‘테시브 센터 심(TESIV Center Sim)’ 개발…가상공간에서 물류 최적화 실현",
@@ -5585,7 +5621,7 @@
     "development:logistics"
    ],
    "source_url": "https://cjnews.cj.net",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "힐튼은 왜 가성비 호텔에 주목할까…달라지는 호텔산업의 문법",
@@ -5602,7 +5638,7 @@
    ],
    "regions": [],
    "pro": "딜북뉴스",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "코람코·LH 개발앵커리츠, 마포 상수동 주상복합에 첫 300억 투자",
@@ -5619,7 +5655,7 @@
    ],
    "regions": [],
    "pro": "딜북뉴스",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터도 가상공간서 ‘사전 가동’…운영 효율 극대화",
@@ -5649,7 +5685,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.kdfnews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…가상공간서 생산성 검증",
@@ -5665,7 +5701,7 @@
     "development:logistics"
    ],
    "source_url": "https://stock.mk.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터로 물류 최적화 추진",
@@ -5695,7 +5731,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.cnbnews.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "서울시교육청, 학교용지 활용 새 길 연다…LH와 '서울형 주교복합' 추진",
@@ -5711,7 +5747,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.seoultopnews.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 가상 시뮬레이터 개발…설비·인력 배치 사전 검증",
@@ -5727,7 +5763,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.fetv.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "LH, 서울시교육청과 학교용지 활용 복합개발 속도",
@@ -5743,7 +5779,7 @@
     "development:mixed"
    ],
    "source_url": "https://www.mirae-biz.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "물류센터 짓기 전 가상공간서 ‘리허설’…CJ대한통운, 시뮬레이터 개발",
@@ -5759,7 +5795,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.busan.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 가상 물류 시뮬레이터 '테시브 센터 심' 개발",
@@ -5775,7 +5811,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.newsdream.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…착공 전 가상공간서 운영 검증",
@@ -5791,7 +5827,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.ddaily.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "[종목뷰]현대모비스, 램프 사업 매각 불확실성 해소",
@@ -5807,7 +5843,7 @@
     "development:office"
    ],
    "source_url": "http://www.finomy.com",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 가상공간에 물류센터 구현…로봇 도입 효과까지 검증",
@@ -5823,7 +5859,7 @@
     "development:logistics"
    ],
    "source_url": "https://www.etoday.co.kr",
-   "url_try": 1
+   "url_try": 2
   },
   {
    "title": "CJ대한통운, 물류센터 운영 효율 높인다… 시뮬레이션 시스템 개발",
@@ -5838,7 +5874,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.viva100.com"
+   "source_url": "https://www.viva100.com",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 물류센터 짓기 전에 가상으로 먼저 돌린다",
@@ -5872,7 +5909,8 @@
     "development:office"
    ],
    "source_url": "https://seoulpi.io",
-   "pro": "서울프라퍼티인사이트(SPI)"
+   "pro": "서울프라퍼티인사이트(SPI)",
+   "url_try": 1
   },
   {
    "title": "‘죽전 물류센터 복합개발’ 공약 이행 요원한 용인시",
@@ -5887,7 +5925,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.kyeongin.com"
+   "source_url": "https://www.kyeongin.com",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 물류센터 설계·운영 가상 구현 ‘테시브 센터 심’ 개발",
@@ -5902,7 +5941,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.metroseoul.co.kr"
+   "source_url": "https://www.metroseoul.co.kr",
+   "url_try": 1
   },
   {
    "title": "LH, 서울교육청과 학교용지 복합개발 추진…옛 공항고 부지 주택 공급",
@@ -5917,7 +5957,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.ilyoeconomy.com"
+   "source_url": "https://www.ilyoeconomy.com",
+   "url": "http://www.ilyoeconomy.com/news/articleView.html?idxno=78048"
   },
   {
    "title": "휴머노이드 몇 대 써야 이득?…CJ대한통운, 가상 물류센터서 따져본다",
@@ -5932,7 +5973,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.mt.co.kr"
+   "source_url": "https://www.mt.co.kr",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 물류센터 가상공간에 구현… 설비·인력·로봇 최적 배치",
@@ -5961,7 +6003,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://biz.heraldcorp.com"
+   "source_url": "https://biz.heraldcorp.com",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 물류센터 운영 가상 검증 시스템 개발…설계부터 최적화까지",
@@ -5976,7 +6019,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.news2day.co.kr"
+   "source_url": "https://www.news2day.co.kr",
+   "url_try": 1
   },
   {
    "title": "LH 개발앵커리츠 첫 투자처, 마포 상수동 주택사업 낙점",
@@ -6005,7 +6049,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "https://www.impacton.net"
+   "source_url": "https://www.impacton.net",
+   "url": "https://www.impacton.net/news/articleView.html?idxno=31200"
   },
   {
    "title": "폴라리스오피스, 영상 AI 힉스필드와 손잡고 기업 시장 공략",
@@ -6020,7 +6065,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "source_url": "https://www.datatooza.com"
+   "source_url": "https://www.datatooza.com",
+   "url_try": 1
   },
   {
    "title": "[한진그룹 줌인] 한진, 지분은 30%인데 PF 3900억 연대책임...인천신항 '승부수'의 무게",
@@ -6037,7 +6083,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.thebigdata.co.kr"
+   "source_url": "https://www.thebigdata.co.kr",
+   "url_try": 1
   },
   {
    "title": "AI 전력까지 새만금에서 묶는다… 현대차그룹, 10조원 'AI 데이터센터' 투자 본격화",
@@ -6052,7 +6099,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "regions": []
+   "regions": [],
+   "url_try": 1
   },
   {
    "title": "현대모비스, 램프 매각 사업재편 속도…주주환원 기대-흥국증권",
@@ -6081,7 +6129,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.polinews.co.kr"
+   "source_url": "https://www.polinews.co.kr",
+   "url_try": 1
   },
   {
    "title": "예보, 캄코시티 매각 성사…14년 묶인 2132억원 회수",
@@ -6096,7 +6145,8 @@
    "raw_tags": [
     "development:retail"
    ],
-   "source_url": "https://www.sentv.co.kr"
+   "source_url": "https://www.sentv.co.kr",
+   "url_try": 1
   },
   {
    "title": "숙대입구 잡은 IPARK현대산업개발…남산부터 한강까지 '아이파크 벨트'",
@@ -6111,7 +6161,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://biz.sbs.co.kr"
+   "source_url": "https://biz.sbs.co.kr",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 가상 물류센터 시뮬레이터 개발···최적 물류 모델 구현",
@@ -6126,7 +6177,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.seoulfn.com"
+   "source_url": "https://www.seoulfn.com",
+   "url_try": 1
   },
   {
    "title": "폴라리스오피스, 글로벌 AI 영상 플랫폼 힉스필드와 맞손",
@@ -6141,7 +6193,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "source_url": "https://www.mt.co.kr"
+   "source_url": "https://www.mt.co.kr",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…가상공간서 운영 최적화",
@@ -6156,7 +6209,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.joongangenews.com"
+   "source_url": "https://www.joongangenews.com",
+   "url_try": 1
   },
   {
    "title": "폴라리스오피스, 글로벌 AI 영상 플랫폼 힉스필드와 협력…기업 시장 공략",
@@ -6171,7 +6225,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "source_url": "https://www.asiae.co.kr"
+   "source_url": "https://www.asiae.co.kr",
+   "url_try": 1
   },
   {
    "title": "CJ대한통운, 가상 물류센터 구현…비용 줄이고 생산성 높인다",
@@ -6186,7 +6241,8 @@
    "raw_tags": [
     "development:logistics"
    ],
-   "source_url": "https://www.newspim.com"
+   "source_url": "https://www.newspim.com",
+   "url_try": 1
   },
   {
    "title": "서울시교육청, 옛 공항고 부지 공공주택·체육시설 동시 조성",
@@ -6201,7 +6257,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.jeonmae.co.kr"
+   "source_url": "https://www.jeonmae.co.kr",
+   "url_try": 1
   },
   {
    "title": "외국인 230조원 팔아치웠는데…삼성전자 추가 자사주 매입에 쏠리는 눈",
@@ -6216,7 +6273,8 @@
    "raw_tags": [
     "development:office"
    ],
-   "source_url": "https://www.daily25news.com"
+   "source_url": "https://www.daily25news.com",
+   "url": "https://www.daily25news.com/news/articleView.html?idxno=10499"
   },
   {
    "title": "[타봤더니] 제네시스 GV90 네오룬, 움직이는 5성급 호텔…마이바흐에 '맞불'",
@@ -6232,7 +6290,8 @@
     "development:hotel"
    ],
    "regions": [],
-   "pro": "딜사이트"
+   "pro": "딜사이트",
+   "url_try": 1
   },
   {
    "title": "\"호텔에서 만나는 파리의 낭만\" 롯데호텔, 미셸 들라크루아展 패키지",
@@ -6247,7 +6306,8 @@
    "raw_tags": [
     "development:hotel"
    ],
-   "source_url": "https://www.newsis.com"
+   "source_url": "https://www.newsis.com",
+   "url_try": 1
   },
   {
    "title": "수의계약 굳어진 정비시장…공정위發 경쟁입찰 살아날까",
@@ -6262,7 +6322,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.asiatoday.co.kr"
+   "source_url": "https://www.asiatoday.co.kr",
+   "url_try": 1
   },
   {
    "title": "서울교육청·LH, 옛 공항고 부지 복합개발 추진…공공주택 270호 조성",
@@ -6277,7 +6338,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "http://www.inews24.com"
+   "source_url": "http://www.inews24.com",
+   "url_try": 1
   },
   {
    "title": "현대차 새만금 AI 데이터센터, 투자 10조 원으로 키워 내년 3월 첫 삽…태양광 200MW도 함께 간다",
@@ -6292,7 +6354,8 @@
    "raw_tags": [
     "development:datacenter"
    ],
-   "source_url": "http://www.kmedia-news.com"
+   "source_url": "http://www.kmedia-news.com",
+   "url": "http://www.kmedia-news.com/news/articleView.html?idxno=14131"
   },
   {
    "title": "한국토지주택공사(LH), 서울시교육청과 업무협약 체결...학교용지 복합개발 본격화",
@@ -6307,7 +6370,8 @@
    "raw_tags": [
     "development:mixed"
    ],
-   "source_url": "https://www.ggeco.co.kr"
+   "source_url": "https://www.ggeco.co.kr",
+   "url_try": 1
   },
   {
    "title": "수익성 악화 속에 자산 매각...투자 줄여 빚 갚은 롯데칠성음료",
@@ -14370,10 +14434,12 @@
    "published": "2026-12-16T00:29:42+00:00",
    "id": "17f861772f",
    "tags": [
-    "development:retail"
+    "development:retail",
+    "shinsegae:property"
    ],
    "raw_tags": [
-    "development:retail"
+    "development:retail",
+    "shinsegae:property"
    ],
    "regions": []
   },
@@ -15948,6 +16014,19 @@
   }
  ],
  "hidden": [
+  {
+   "title": "호치민시는 43만 제곱미터 규모의 새로운 사무 공간을 맞이할 것으로 예상되며, 그중 절반은 동부 지역에 공급될 예정이다.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHg5X1NMdHR3anNnOGlYSDNTU3lyanhfWmJsUURQSGpMZEh4WnMzN1hGWGFfZjJBVjVmWVlQU2VNWXBzajBCamxBdTdmaUVVNFFOUVk1dlZWTWZFMjR6cldHRUVnUEw0QkwtS1lsbVlYT0Z1WXZuWDBfWlR6SHR3Z2RoazR5czBNblp2N2pyVGxqekFHUW53UnBFTGhpem5NdjNMLS1R?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-22T13:20:20+00:00",
+   "id": "f91eb0594b",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "호치민시 동부 지역이 신규 사무실 공급량의 절반을 차지하며, 이는 주요한 변화의 시작을 알리는 신호입니다.",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSkdIck90NkFlX1dIaE5kTmwyV2NqOUtmbGhoWDMxRUdXd29ZZVZvSEFjNVV3UEp2M1VQOHNHRWk0dHdvZWVGa1FtSE1IQmwxdm9mVExISjROYzZkazdtUFdfcVN1TjVaX25QRndhVjFQWmNhVWFXTWN5cjJyNEl4d2dUWjZmWkw1c1hUQzNwRVo1YVhacnRnSzk4Q0ltVkUtZDNsbUZhVUxaM2ZH?oc=5",
@@ -18921,6 +19000,19 @@
    "source_url": "https://m.dailypharm.com"
   },
   {
+   "title": "▒종합 경제정보 미디어 - 이데일리IR▒",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xNHpVeXRndHJtblotYS1IcEkzYWpraXVoSElHTXh6THFmbFRNOEkxZlFNbmRQOXRmTDAyTGR1ZFNqTlN4REJlTkJmUDBuaTJSVVVjcFpwVVVCWm9HSzlHWkdNcw?oc=5",
+   "source": "ir.edaily.co.kr",
+   "source_url": "https://ir.edaily.co.kr",
+   "published": "2026-12-21T08:30:04+00:00",
+   "id": "5aff6e644b",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
    "title": "맵스리얼티, 주당 150원 배당…기업가치 제고 본격화",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlbThFR0J3UDNPTWl3dmZGNG1JNWJNM3VNWUxvcnpwbTN2Q19kSS1yUFIzTURmVlhLN205SVZwYk0tMXRVcG1qdC1ENzI3VUVZS0YtY01LVVFjS0NEZG1CeExaTG8wcFVQdmc?oc=5",
    "source": "컨슈머타임스",
@@ -19432,7 +19524,8 @@
    "regions": [],
    "raw_tags": [
     "capital:pension"
-   ]
+   ],
+   "source_url": "https://www.rcast.co.kr"
   },
   {
    "title": "[손기호의 일본탐방] 금리 1.5% 시대…기업들 해외서 25조엔 조달",
@@ -21957,7 +22050,8 @@
    "regions": [],
    "raw_tags": [
     "development:datacenter"
-   ]
+   ],
+   "source_url": "https://www.sankyungilbo.com"
   },
   {
    "title": "‘현장에서 답을 찾는 안전 행보’...파주소방서 대형 판매시설 화재안전망 구축",
@@ -23793,7 +23887,8 @@
    "tags": [],
    "regions": [],
    "raw_tags": [
-    "development:retail"
+    "development:retail",
+    "shinsegae:group"
    ],
    "source_url": "https://www.g-enews.com"
   },
@@ -24354,6 +24449,19 @@
     "development:mixed"
    ],
    "source_url": "https://news.bizwatch.co.kr"
+  },
+  {
+   "title": "“합병 없다”던 카카오게임즈, 라인게임즈 지분 40% 품는다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VR050dG80Xy1mSkxCaTZEZ2RoYmQ5MlpzZnNsTG9kYUFZTzd1OFlEQXNGZ05xeVRUTTVHWnFKaEZXVlJLTzRWUkNsOHVfZG5CYjhzUkQyWjJiS21nUU1XakdjUkRfWXVzSWJR0gFvQVVfeXFMT3RyQ3loeVgzS3JLQ0pSc3VjUUhHN3dLLWcyQjlyS3UtUmtJWGgxa3o0WnVkTHFvTHlzVndtd0Y4VzNOMlcyaUhIcGR2b1ZYU3JVV1ZhMnBOam9SWFRhQ3lpWE9neGJrX2NYSTZCd0pv?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-16T21:30:00+00:00",
+   "id": "9c17947876",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
   },
   {
    "title": "이마트 초저가 전략 온라인으로⋯SSG닷컴, ‘와우샵’ 공식 입점",
