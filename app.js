@@ -213,10 +213,9 @@
     var prev = comparable ? base.filter(function (i) { var t = Date.parse(i.published); return t >= now - 2 * d && t < now - d; }) : null;
     var pl = state.days === 1 ? "24시간" : state.days + "일";
     $("kmap-period").textContent = "· 최근 " + pl + (state.pro ? " · 전문 매체" : "");
-    // 같은 소식을 다룬 여러 기사는 1건으로 (한 소식이 맵을 독차지하지 않게)
-    var leads = function (arr) { return group(arr).map(function (g) { return g.lead; }); };
+    var stories = group(cur).map(function (g) { return { members: [g.lead].concat(g.more) }; });
     window.KeywordMap.render({
-      el: $("kmap"), items: leads(cur), prev: prev ? leads(prev) : null, categories: state.data.categories,
+      el: $("kmap"), stories: stories, categories: state.data.categories,
       onPick: function (c, s, w) {
         state.cat = c; state.sub = s; state.q = w; $("q").value = w; update();
         document.querySelector(".layout").scrollIntoView({ behavior: "smooth" });

@@ -22,14 +22,60 @@
     return Object.keys(out);
   }
 
-  function countBy(items, tag) {
+  var AMT = /(\d[\d,.]*)\s*(조|억)\s*(\d[\d,]*\s*억)?/;
+
+  // 대표 단어 3개 중 2개 이상 겹치는 소식은 한 번 더 합치기 (같은 소식이 여러 칸으로 나뉘지 않게)
+  function sig(st) {
     var c = {};
-    items.forEach(function (i) {
-      if (i.tags.indexOf(tag) < 0) return;
-      i._tok = i._tok || tokens(i.title);
-      i._tok.forEach(function (w) { c[w] = (c[w] || 0) + 1; });
+    st.members.forEach(function (i) { (i._tok = i._tok || tokens(i.title)).forEach(function (w) { c[w] = (c[w] || 0) + 1; }); });
+    return Object.keys(c).sort(function (a, b) { return c[b] - c[a]; }).slice(0, 3);
+  }
+  function merge(stories) {
+    var out = [];
+    stories.sort(function (a, b) { return b.members.length - a.members.length; }).forEach(function (st) {
+      var sg = sig(st);
+      for (var k = 0; k < out.length; k++) {
+        var same = sg.filter(function (w) { return out[k].sg.indexOf(w) >= 0; }).length;
+        if (same >= 2) { out[k].members = out[k].members.concat(st.members); return; }
+      }
+      st.sg = sg; out.push(st);
     });
-    return c;
+    return out;
+  }
+
+  // 소식(같은 내용 기사 묶음)마다 그 소식에서만 두드러지는 단어 2~3개 + 금액으로 핵심 문구 만들기
+  function phrases(stories) {
+    var df = {}, N = stories.length;
+    stories.forEach(function (st) {
+      var u = {};
+      st.members.forEach(function (i) { (i._tok = i._tok || tokens(i.title)).forEach(function (w) { u[w] = 1; }); });
+      st._u = u;
+      Object.keys(u).forEach(function (w) { df[w] = (df[w] || 0) + 1; });
+    });
+    stories.forEach(function (st) {
+      var tf = {}, n = st.members.length, lead = st.members[0].title;
+      st.members.forEach(function (i) { i._tok.forEach(function (w) { tf[w] = (tf[w] || 0) + 1; }); });
+      var sc = Object.keys(tf).map(function (w) {
+        var pos = lead.indexOf(w);
+        return { w: w, s: (tf[w] / n) * Math.log(1 + N / df[w]) * (pos >= 0 ? 1.2 : 1), pos: pos < 0 ? 999 : pos };
+      }).sort(function (a, b) { return b.s - a.s; });
+      var pick = [];
+      sc.forEach(function (x) {
+        if (pick.length >= 3) return;
+        if (pick.some(function (p) { return p.w.indexOf(x.w) >= 0 || x.w.indexOf(p.w) >= 0; })) return;
+        if (pick.length >= 2 && x.s < sc[0].s * 0.35) return;
+        pick.push(x);
+      });
+      st.key = pick.length ? pick[0].w : "";
+      var amts = {};
+      st.members.forEach(function (i) { var m = i.title.match(AMT); if (m) { var a = m[0].replace(/\s+/g, ""); amts[a] = (amts[a] || 0) + 1; } });
+      var amt = Object.keys(amts).sort(function (a, b) { return amts[b] - amts[a]; })[0];
+      st.phrase = pick.sort(function (a, b) { return a.pos - b.pos; }).map(function (x) { return x.w; }).join(" ") +
+        (amt ? " " + amt.replace(/원$/, "") : "");
+      var tc = {};
+      st.members.forEach(function (i) { i.tags.forEach(function (t) { tc[t] = (tc[t] || 0) + 1; }); });
+      st.tag = Object.keys(tc).sort(function (a, b) { return tc[b] - tc[a]; })[0];
+    });
   }
 
   // squarified treemap: rows → [{x,y,w,h,d}]
@@ -89,16 +135,15 @@
   /* opts: {el, items, prev (or null = 비교 불가), categories, perSub, onPick(cat, sub, word)} */
   function render(opts) {
     var el = opts.el, W = el.clientWidth, H = el.clientHeight, cats = opts.categories;
-    var mobile = W < 640, perSub = mobile ? 3 : 8, html = "";
+    var mobile = W < 640, perSub = mobile ? 3 : 6, html = "";
+    var stories = merge(opts.stories.filter(function (st) { return st.members.length; }));
+    phrases(stories);
     var tree = Object.keys(cats).map(function (c) {
       var subs = Object.keys(cats[c].subs).map(function (s) {
-        var tag = c + ":" + s, cur = countBy(opts.items, tag), prev = opts.prev ? countBy(opts.prev, tag) : null;
-        var words = Object.keys(cur).sort(function (a, b) { return cur[b] - cur[a]; })
-          .filter(function (w, i) { return i < perSub && (cur[w] >= 2 || i < 2); })
-          .map(function (w) {
-            var p = prev ? (prev[w] || 0) : null;
-            return { w: w, v: cur[w], p: p, ch: p === null ? null : (cur[w] - p) / Math.max(p, 1) };
-          });
+        var tag = c + ":" + s;
+        var words = stories.filter(function (st) { return st.tag === tag && st.phrase; })
+          .sort(function (a, b) { return b.members.length - a.members.length; }).slice(0, perSub)
+          .map(function (st) { return { w: st.phrase, key: st.key, v: st.members.length, title: st.members[0].title }; });
         return { c: c, s: s, label: cats[c].subs[s], words: words, v: words.reduce(function (t, x) { return t + x.v; }, 0) };
       }).filter(function (x) { return x.v > 0; }).sort(function (a, b) { return b.v - a.v; });
       return { c: c, label: cats[c].label, subs: subs, v: subs.reduce(function (t, x) { return t + x.v; }, 0) };
@@ -113,13 +158,14 @@
         if (sb.h - SH < 18 || sb.w < 30) return;
         squarify(sd.words, sb.x, sb.y + SH, sb.w, sb.h - SH).forEach(function (kb) {
           var k = kb.d, area = kb.w * kb.h;
-          var fs = Math.min(26, Math.sqrt(area) / 4.2, (kb.w - 8) / (k.w.length * 1.02), kb.h - 6);
-          var fits = fs >= 9;
-          var showSub = fits && kb.h > fs + 20 && kb.w > 44;
-          html += '<button class="mt" data-c="' + sd.c + '" data-s="' + sd.s + '" data-w="' + esc(k.w) + '" title="' +
-            esc(sd.label + " · " + k.w + " " + k.v + "건") + '" style="' + pos(kb.x, kb.y, kb.w, kb.h) +
-            '">' + (fits ? '<b style="font-size:' + fs.toFixed(0) + 'px">' + esc(k.w) + "</b>" +
-            (showSub ? "<i>" + k.v + "건</i>" : "") : "") + "</button>";
+          var fs = Math.max(10, Math.min(20, Math.sqrt(area) / 6.5));
+          var lines = Math.max(1, Math.floor((kb.h - 8) / (fs * 1.25)) - 1);
+          var fits = kb.w > 36 && kb.h > fs * 1.3 + 6;
+          var showSub = kb.h > fs * 2.6 + 18 && kb.w > 50;
+          html += '<button class="mt" data-c="' + sd.c + '" data-s="' + sd.s + '" data-w="' + esc(k.key) + '" title="' +
+            esc(k.title + " (기사 " + k.v + "건)") + '" style="' + pos(kb.x, kb.y, kb.w, kb.h) + '">' +
+            (fits ? '<b style="font-size:' + fs.toFixed(0) + 'px;-webkit-line-clamp:' + Math.min(3, lines + (showSub ? 0 : 1)) + '">' + esc(k.w) + "</b>" +
+            (showSub ? "<i>기사 " + k.v + "건</i>" : "") : "") + "</button>";
         });
       });
     });

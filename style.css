@@ -96,7 +96,7 @@ a{color:inherit;text-decoration:none}
 .kmap .mh-s:hover{color:var(--text);text-decoration:underline}
 .kmap .mt{border:1px solid var(--bg);padding:2px 4px;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;
   align-items:center;justify-content:center;text-align:center;color:var(--text);font:inherit;line-height:1.15}
-.kmap .mt b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.kmap .mt b{font-weight:600;line-height:1.25;overflow:hidden;max-width:100%;display:-webkit-box;-webkit-box-orient:vertical;word-break:keep-all;overflow-wrap:anywhere}
 .kmap .mt i{font-style:normal;font-size:11.5px;color:var(--sub);margin-top:2px;white-space:nowrap}
 .kmap .mt:hover{outline:2px solid var(--text);outline-offset:-2px;z-index:2}
 .kmap .mt:focus-visible,.kmap .mh-s:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;z-index:2}
