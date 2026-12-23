@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:43+09:00",
+ "updated": "2026-12-23T21:55+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1282,
+ "count": 1287,
  "items": [
+  {
+   "title": "㈜한화 건설부문, 데이터센터 시장 공략 강화...하이퍼스케일, 엣지, 리모델링까지 노하우 갖춰",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkeXVndlBhM1hpNVpxVWxFdjU0UmRDcGlHc29GS0hmdDVxd3FEVGNpRDJDVEwzVF85d1k5enBnZkZsYUNYZ01KYVZyYWxXOUdLMjRsOXE0RUhVSm5pT0dhdXZWWEU4cENN?oc=5",
+   "source": "부동산신문",
+   "source_url": "http://www.renews.co.kr",
+   "published": "2026-12-23T12:06:59+00:00",
+   "id": "d20fc97cd3",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
@@ -115,11 +130,13 @@
    "id": "e303697dcb",
    "tags": [
     "capital:investor",
-    "development:datacenter"
+    "development:datacenter",
+    "development:office"
    ],
    "raw_tags": [
     "capital:investor",
-    "development:datacenter"
+    "development:datacenter",
+    "development:office"
    ],
    "regions": []
   },
@@ -437,6 +454,21 @@
    "regions": []
   },
   {
+   "title": "현대차그룹 10조 AI 데이터센터 건축허가…내년 3월 첫삽",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tSFZrV0syS0lDZ3pfU3l5UjR2c1dIX0dtU0lvS2pMRnNfendZeFdxUXU4N3YzUFRndTBSeXVrbEVLbHNYWHZLQkV3Um5kRVdVb09odmtqVmRIQ2JtaDdmYtIBeEFVX3lxTFAxamhvTE9zYjgxOEx1YXhSQUJrRXRCWmlkbzg5ZlFFdl9JelZEXzJ6eE4xUXF4czIyYjVpb0w1Z194WDI1U1V2NDc1U0NUcUJrdWtHMXhtTUczdzMtSmlmRlNfSEo3TWdGd2hLV3RPOENCWXc5dzZobg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-23T07:50:31+00:00",
+   "id": "5af7170c06",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "[단독] 관광공사, 20년 만에 ‘베니키아’ 호텔 사업 종료",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rQmZqU2pOVjFKY1lTOGtzTUR0TnhrbWw4ak1raHVQTFVRckdlMmpReWEyYUV1eVpOMXJFR05tM0JvYmN3ME9FS1N1dkdpT1ZXUFHSAVNBVV95cUxOQmdYeUFGTGpGQWJWZWVSVkdJc2VIVTUzY2RJaEgyUGtiRzZqSWt0N0FUcmdvdEdpNkVld0NBR1l4ODVhaG10LThMUDFFckI4Y0diRQ?oc=5",
    "source": "서울경제",
@@ -545,6 +577,21 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "삼성물산, 스마트빌딩 플랫폼 ‘바인드’ 결제 기능 도입",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrbVpRRlZYNG43OFVPTVFCSWZnMkJYQXd1eklySi1ZTjhJdzAxRWdMVkRSOXJiZ2FkT2c4eVN0eVFFVjhPLUdVUlJic185Y0VDN1HSAVNBVV95cUxQNG8td2o5QWdJRU1ibl8xYUd1R01tWnhXVjlRTGRVNmFZTU95QWF2T1J4UVdKTk9xMVZfSWpBMG5JdWo4ZFlGTHFtR0RIN2liZ2RMSQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-23T07:26:05+00:00",
+   "id": "d1075875d6",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "폴라리스오피스, 안양문화고와 산학협력 업무협약 체결",
@@ -2071,6 +2118,21 @@
    "source_url": "https://www.newswire.co.kr",
    "published": "2026-12-23T00:07:18+00:00",
    "id": "9c0d1318d2",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "폴라리스오피스, 소방청 문서 80만건 HWPX 전환…공공 AI 시장 공략",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rSHFYVUZQTHczTnNqRmFfWlAySjVtMWxqY0F1RW9pUDlrMk5pUUR2eEN6VEhhc1NvZHJMT3FxUVFzUjFuZzBxS0lFenlweWRleUJfWTludWY0d05KSWh3VA?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-23T00:02:53+00:00",
+   "id": "59a25420cb",
    "tags": [
     "development:office"
    ],
@@ -7429,6 +7491,21 @@
     "development:office"
    ],
    "source_url": "https://www.edaily.co.kr"
+  },
+  {
+   "title": "건설업계 ‘파푸아 LNG 다운스트림 프로젝트’ 계약 완료·GTX 금정역 역세권1구역 재개발 사업 시공사 선정",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wMXJBcC1TT3RnYURycjN1UmRfNVFSVnNJUGFCY29DODc4R0VvNWlRb0J1a29wd3NMOVdudUFzYk9tY1NSNUg5YXRKWnJSVmpMMnptNnpjeGFOQUNyOE84b2JVREV4bW8?oc=5",
+   "source": "여성소비자신문",
+   "source_url": "https://www.wsobi.com",
+   "published": "2026-12-21T05:43:37+00:00",
+   "id": "3a449209d3",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "대우건설, 올 정비사업 수주고 8조 돌파",
@@ -19850,6 +19927,45 @@
  ],
  "hidden": [
   {
+   "title": "[부동산 특집] 천안산단 출퇴근 편리… 수요 확대 기대",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43SGlxVm1xWjM0QU8ySURrU0FjVVBGT0Y4N1VmZ0RLNHZjZEFiMmRRTnRYaWwybnFuVWd5Z0xjY0JYdEF1NFlybmdNaVdEM0JIRU4ycjVNZXg?oc=5",
+   "source": "세계일보",
+   "source_url": "https://www.segye.com",
+   "published": "2026-12-23T12:17:24+00:00",
+   "id": "dce2252109",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[마켓톡스]2027년 금값 반등 전망…UBS·TD증권 “5000달러 회복 기대”",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSS1wandyMGVfUGQwa0oxUmtkd0FRa2hqVkx4cW1yWjV3b3dWenNCZTllUDNFMUlkRTh2d2I0WGYwNHRtQ2FuLXM2NmlNVnp2UjNDaGpFdUxhOE01UmpqOFBWRGNIZWVLdGpuNTRvMnU4WjAxVFFvYmkxcDdsaVd5eA?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-23T11:43:08+00:00",
+   "id": "18de60b3cd",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[마켓인]한진, ‘A-’ 달자마자 4400억 빚보증…자체 체력은 BBB급",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbE80MHF0UGxUS3NQcXNJSU0zT3RrRFBGYklFSXA3dTBZQkE2NWdYdjFYLW9XOTIzMFVOTll4elY5b0dfaG9BNXdGZkpkUG5ZVFgyRXdOZy1uLU9BSHg3bGlsbk5Wc0VJV0QzejJzX2Ixc2dPdk5HY29WODdCdGZSMg?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-23T11:09:05+00:00",
+   "id": "1c088818b3",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "금감원·산은 남기고 한은은 옮기고…정부 선정기준 논란 확산",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zYVhkU2p6SnBqWGYySUpiZmREcXVJa2tKRzV3VDRCX1hWcUhpY1dfTjIyZlFOcVRxMHptUEd0S3otWHFOWEt6YzkxTl9BX081Q2NDdUwyU3dzUQ?oc=5",
    "source": "한국경제",
@@ -20047,6 +20163,19 @@
    "regions": []
   },
   {
+   "title": "출입·예약 넘어 결제까지…삼성물산 '바인드' 서비스 확대",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Sk0wbV9RRjV6MWdJdXZCa0M5eHdqOExjZHA1TWNsTVVrX2JzVmFDZjVIT1RkZWNGT2dCVG9Fcy0zSl9JekdpNllNR1B4YWlHa25hbXc4Q3ZXQ3Y5STRnR1F4VWphcm1nRFdsNVh1SG8?oc=5",
+   "source": "신아일보",
+   "source_url": "https://www.shinailbo.co.kr",
+   "published": "2026-12-23T08:08:45+00:00",
+   "id": "56cb2dfd27",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트, 사원·대리급 장기근속자 권고사직 제안에 노조 \"역대급 실적에도 인색\" 반발",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBySExnR0ltOXplVVBHQl9LNmp4bzk1cDVFWVlZWXgwMjRQRWtFWkE3T3RVdDd1R0F5VktrQTctd3NuZUNEa1J5TlFtRUw0NllUM2psY25wTkdwMDYxZkVrcVdOZnlPb0g2?oc=5",
    "source": "녹색경제신문",
@@ -20122,6 +20251,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "황정민, 급 노화? `사생활 논란` 5개월만 공식석상…\"살 더 빠졌다\" [MD이슈]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wVG1WSHNtN0VWT2Z5RHdJVTU0MnVWUGZJZkdqRDB1dUtNbFdpaTloTW9FNXhYYjRzM2d5NU5uRWxncXNHSUpndWkzdDhvU25YeFV1d3cxaUw3SEhpMTNNZw?oc=5",
+   "source": "마이데일리",
+   "source_url": "https://mydaily.co.kr",
+   "published": "2026-12-23T07:28:02+00:00",
+   "id": "4c7ba9a318",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -20666,6 +20808,19 @@
    "regions": []
   },
   {
+   "title": "침체된 LA 다운타운 대변신 예고 … 억만장자 패션재벌이 나섰다.",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11QmdLNFp1S21JVFBDQURfMXlLVklHMzRBWjI4eGV6cXp1QUN6Q3RJdHM2UHhCVmdtVkN6ay1SVkNDOW9ZWl9mUlBKYW43VnlMNGc?oc=5",
+   "source": "KNEWSLA",
+   "source_url": "https://knewsla.com",
+   "published": "2026-12-23T05:15:55+00:00",
+   "id": "4eaac8bfaf",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "[공공기관 지방이전②] 한은·농협·공제회 지방행…법 개정·인력 이탈 복병",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02ZVB0Qy1MbkJUZkpZT2lFRXFvNm5vWjk2RzBIQmxpYWVHRVZ5YlBPMV9INVNPSHoxZWRyLTFTMUVmaDN6dzFTcFl4bUM0TUtBeDRQYUJycVBwNzhwUXBVZll3LUk3dWhBNUZZ?oc=5",
    "source": "대한데일리",
@@ -21043,6 +21198,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "데이터 센터 전기 신청 철회, 8개월 만에 전년比 2배로… 왜?",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZckZMREVCTFliQV8tdWY5SUpCSm5FNmtIdXNJaXUyblJBaVZwN0VJTU85WHZ3WGY5cFBOY3IzMEpFVTgyZi1zV3hLQVhMaHhNUXZnUzdSS1E5WVBSc2dtR004d1doQ29XeHVXbFg2ONIBc0FVX3lxTE15T1o4Z0xhWHBqSDNRQ3VGNDJidG5xMkpLaG9YVzVkUm9VTkEtS1EwVTI5aG42RVNoa0lPWGVsR045bmRjb1NYeEpfdWRfUklELU5QUDZLZV95dG9zM3FGZTdRaGNSRFFyamJ6YlhWb2g3WlU?oc=5",
+   "source": "한국클라우드신문",
+   "source_url": "https://www.kcloudnews.co.kr",
+   "published": "2026-12-23T02:39:14+00:00",
+   "id": "ee6411421f",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -21556,6 +21724,20 @@
     "development:office"
    ],
    "regions": []
+  },
+  {
+   "title": "토큰증권 2월4일 시작, 내가 살 수 있는 상품은 무엇일까?",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TWjktTFNOWWFjWTVFaHN2X2ZuOGNUejc0bnlKTjdCODI1RXpXU25UNGlieW40ZXBJLVVHakRlTWpKeENlR01PbkNSS3lWSk84S3NvcG5GMnpGTDA?oc=5",
+   "source": "네이버페이 머니스토리",
+   "source_url": "https://story.pay.naver.com",
+   "published": "2026-12-23T00:35:36+00:00",
+   "id": "1cee19dc41",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [],
+   "pro": "네이버페이 부동산"
   },
   {
    "title": "[임배근 특별기고] 1450만 개인 투자자를 카지노판으로 내모는 한국 증시",
@@ -31161,6 +31343,19 @@
     "shinsegae:group"
    ],
    "source_url": "https://www.mt.co.kr"
+  },
+  {
+   "title": "웰크론한텍, 한국남동발전서 150억 규모 수ㆍ폐수처리설비 수주",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DLXF3TDh6eGZSQWMxWVNtNXJEblh6TU9jMDJOQUhwVFJzOEk2UDFpSXR0N2ZtV1EyT3ExTFZzYTV6U0NMaU9PeGU4Ynh4QW9ITzJFTw?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-17T01:18:00+00:00",
+   "id": "5f05463fca",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "'이병헌♥' 이민정, '18만원' 크리스마스 케이크 공개",
