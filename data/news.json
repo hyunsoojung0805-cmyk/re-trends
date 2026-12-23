@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:49+09:00",
+ "updated": "2026-12-24T02:46+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1302,
+ "count": 1305,
  "items": [
+  {
+   "title": "[The Numbers] 화려한 포시즌스 호텔, 이익은 뒷걸음질, 투자는 광폭 행보…미래에셋컨설팅의 위험한 '줄타기'",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzNElJZVd3Ym9ULVdsNFZPdlFpaTllNTZUMWVzNFdkb0lSTHlBM2lzNDFSdnF5VV9fdlhYSkFmX2Fnb3NKbEZBcEZ3YmppQXNYNUVsWk1ObEo1QUZlMnBLNQ?oc=5",
+   "source": "뉴스스페이스",
+   "source_url": "https://www.newsspace.kr",
+   "published": "2026-12-23T17:00:00+00:00",
+   "id": "aea4f2671c",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "“수도권 연결 넘어 산업·일자리 갖춘 경제도시 도약”",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WNFV1MlFsbll4Q19PVXJaT1Y3R3FlakNaOTRsTURLMWlGN3M2SEUxQVFGeXlXcFBYVWFUVjRIcG5UNWJ4b1ZFYURqTW84Sjd2Zng2WFJTZm9BcTRITFgzd0pvRFNPeWhW?oc=5",
@@ -1401,6 +1416,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "LH, 수도권 민간택지 미분양 매입확약 시행…내년 1월 4일부터 접수",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CMzE5UlkxVE41dHIzR01mYXk5Y1phdXFZWDJGZ1hPdWpKd3hvWkNob2RuQUtWeTFoY1FqejF2d3pOOWhpZ3dlLVBMUERvT3B0Q3AySWk5ZENPaTFKaERVYTlmc2pueGNrY1UwM1pUXzgxRVMxcG1XUkZ3?oc=5",
+   "source": "로이슈",
+   "source_url": "https://www.lawissue.co.kr",
+   "published": "2026-12-23T03:10:59+00:00",
+   "id": "fd8f9b2751",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -7898,6 +7928,23 @@
    "pro": "대한경제"
   },
   {
+   "title": "물류센터·데이터센터 잇단 가동… 부산진해경제자유구역 투자 확대",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtVC11TkIxOERSWEJSWlRnbHJ4LVEycS0zU3ZlUm50MnhCNmlpcjJ3M1c1VEl6TWFKUXdZQmljV09WSUxlMjJuRURSel9wX0dHS1FMRk9KZlZONFd3WExLNg?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-21T04:57:05+00:00",
+   "id": "c6c03bca06",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…로봇 효과 사전 검증",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKbmQ4T0RscDZ4VV9tWmVmRE12UnhjSkRTOUdhQnlLT2Z1R3E4cWFHSUtBLWpoaURUbGVFZWR4WUVRRS12ZmVhcmVxRWx2QTdwbVdoUXljU1A0cUtSMUVxUnpOZ2Zib2hGOTlDUQ?oc=5",
    "source": "미래경제",
@@ -12811,11 +12858,13 @@
    "published": "2026-12-18T05:08:42+00:00",
    "id": "6ee6356c36",
    "tags": [
+    "development:mixed",
     "shinsegae:group",
     "shinsegae:property"
    ],
    "regions": [],
    "raw_tags": [
+    "development:mixed",
     "shinsegae:group",
     "shinsegae:property"
    ],
@@ -20302,6 +20351,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "156조 VND 규모의 채권 발행 압력 속에서 부동산 M&A 시장은 새로운 기회를 맞이하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYjVKeXI5RXl5TzdRb0hQZlhKTm82TTNCWHZRQVF4VlplV0swblNFcW5qWDBSVkV0YlMtb0loWldoX0x1dDlnU1pSV0MwMGdVRVlSMldDSHVJTThZQ1JOeUNvRFl6c3JhdnhYYTVFNmJqNUVpS3MwQ0xnUmlrS0FtemhPZVNiaHFqUHR3ODV1bFZTUVBfeFlaWkVVczBfVWs1Qm5lYQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-23T10:34:53+00:00",
+   "id": "43a62a8b47",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -30279,6 +30341,19 @@
     "capital:pension"
    ],
    "source_url": "https://www.news1.kr"
+  },
+  {
+   "title": "SK하이닉스 담고 삼성전자 던졌다…초고수, 22% 뛴 다우데이타도 정리[주식 초고수는 지금]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85X01jWkJsR2hvZXFnNmtBSXlpMnhmRklWRGRXNW9zZVVjTHZOU3FOclQ5Sjd1RHlZT1FRaEJ4VVVLclppWE1ONThIUTB3OXdNZWc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-18T01:01:56+00:00",
+   "id": "cbb2d19baf",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
   },
   {
    "title": "[부고] 정순녕(한화자산운용 홍보차장)씨 모친상",
