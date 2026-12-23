@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:40+09:00",
+ "updated": "2026-12-24T06:38+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,74 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1311,
+ "count": 1315,
  "items": [
+  {
+   "title": "대형사 '수주 경쟁' 중견사 '폐업 걱정'…건설업 양극화 심화",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBESHNyVUlReVBORzZkQmRNNG9kdjNQWUY0Qmc0cjVjcU95T0h0Q2ZDVV9iOXJDcDloRHlDUUJrRmJHZ1djVGh6NTQ4eXJoeEdSWllRNDNxb0U5VUwzSHlURdIBeEFVX3lxTE1GaElqaDNPcTJ6RTVvSHBpVTBpa0dyRXppOEpseG15S2Z6MnZrTGRBZ1B1ay0xV19jZTYwUl9OdjltQzVfaFlSaEVKdUhpUDNvcHdoeG5PS1JwRGlJbTJ5TmdMS1BaVEJOdEVZREl3UW4wajhPZDNxdA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-23T21:30:00+00:00",
+   "id": "1ff1f04fb3",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동서울터미널부터 센터필드까지…이마트, 부동산에 1조 쓰는 이유",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzU0NOc0Zza1RvQzM3QndxYlF3RzZqdHNLRE5hS3RJZFJtLTJEN2dUWXhwZFI5RFZ5NFE0Y1dIZEgwcDI2MDhqcG5fZlNCQXBKU2Fob0lTWnpCaWR2SVRF?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-23T21:20:00+00:00",
+   "id": "6d1de30b52",
+   "tags": [
+    "development:office",
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "development:office",
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "최대 700% 용적률 내건 민간도심복합개발…세부 기준에 사업지 촉각",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZbXN3YjYwYlZEeG9ERFlVT2xKUi1JdUhLWE45OVBsYmU5eUNvVzBCU1RRZW1mWTVyY1Z4UkhwUGdnZWFZMkkyMmVDcjlUMnlFcmZFV194cVBMbk4x?oc=5",
+   "source": "뉴스핌",
+   "source_url": "https://www.newspim.com",
+   "published": "2026-12-23T21:00:00+00:00",
+   "id": "2809475722",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "인천 내항 1·8부두 재개발 착공…문화·관광 중심 해양공간 조성",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ER09kZUdHWE0yYXAydHA2YU5KYm84T2Z1UUZvOWhqRy11SDRlUHY5ZWlRbXZiZ2I1VGg0d1dZYlFPYmVQZHpHZ2NKcmY3eEFtbTNnTF9JMlRSdF9CSjJYekNvTk9nVEE?oc=5",
+   "source": "현대해양",
+   "source_url": "https://www.hdhy.co.kr",
+   "published": "2026-12-23T20:43:52+00:00",
+   "id": "8aa325b14e",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
   {
    "title": "1.5조 빌딩도 사들였다…자금 미리 확보한 펀드·기업의 시간 [빌딩 거래 '돈맥경화'③]",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tTTBMUVZlenJLaGpoRE1USDMxMmU1Nlctd0kyVGQ1WjQ5czFyM0d1RUtMRHJRX2VZRmQ3RmdQb0oyREprTXRjUDdFdmh2Z2lMQUYteQ?oc=5",
@@ -20303,6 +20369,32 @@
  ],
  "hidden": [
   {
+   "title": "링크홈 홀딩스, 259만 달러 규모 사모증자 계약…주당 0.70달러",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rbndqSXRQdVV6czdyQ3hrNFBZNnRGeFpBNURTMXd0Y0VnNVlEUUJ4dnplckRuVHUtajhmV2pnWkdTWEtiN2VDQXNxekxHeE5nak5aYXZjRTkwWENiSTYxSXlwU09HeHRJVUVCcFItUDZrMXc?oc=5",
+   "source": "데이터투자",
+   "source_url": "https://www.datatooza.com",
+   "published": "2026-12-23T21:12:29+00:00",
+   "id": "35cff0c1d2",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "외국인 덕에 '돈벼락' 맞더니…'땅은 안 사요' 놀라운 반전",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sMVlHZS15Q0o2WnpRNG1McVZoSW14WTk2OXVGTDczMVVFdmJIZ1BjckF2WDF2YjdSU0U5NlF2dS1vN0hKSU9OVUkxZjBzR0N0Ulk5Vk5IbUk5dw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-23T21:00:04+00:00",
+   "id": "1886c544ce",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "외국인 요금은 올리고 홍보비는 줄이고? … 부담 확 커지는 미국 관광",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zMDFxS3B6dzFkOUZIT0E3VFZ1c1liWGVlUEpQcjhyTUJIcTZRUi1jTUphY3pHMG80V3d6ek1tZTlxVGFkWkF4WDBITnBXRmRpUEE?oc=5",
    "source": "매일경제",
@@ -20325,6 +20417,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "中, 토종칩으로 美 수출통제 반격...韓 데이터센터도 쓴다? 外 [글로벌 비즈 브리핑]",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02ZnJKZnFCTkN5a0VndDZWUmN4dmxORDdSaEpBbzVmUG53ZDRFdjVONDJVOGIyemFmSWZITkNVQU1TbHZuRDNiZ0pJckVlM184bGxF0gFYQVVfeXFMT2Z0eXdFeTU5cmxLV1pyTHJYQ0FoOEl1Mnc3ZkdJbllUMFFLaE0xVmFENW9FSEdUMnAxTm9SUXNkRGdVcC1zWGVJZG1LNEtfeW1aeWR5a3JOaw?oc=5",
+   "source": "SBS Biz",
+   "source_url": "https://biz.sbs.co.kr",
+   "published": "2026-12-23T19:51:00+00:00",
+   "id": "d25fca7e54",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -21031,6 +21136,19 @@
    "regions": []
   },
   {
+   "title": "지질자원연, 희토류 자립 열쇠 ‘K-플랜트’ 개발 본격화",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WNTZLUVVxdFFmU3VZUGJDUUZBU1VqNTZoNzh3NEhWdC1YdUk2dDdwcmZHV3V3ZTdzaHA2OURKYmRDeXp3NlNiRVVSTnhGalpMZlJoYzlOMWdfNF9ZN0pENnFOcDhsVWpBNmxB?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-23T06:53:15+00:00",
+   "id": "28f7cf07f7",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "코람코, 2027년 정기 임원인사 단행…전무 3명·상무 5명 승진 [시그널]",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GYnk3enhHamRwUTM3cE5VaXhjNDJXZkJ2Vmxoc19ZeVAwdFBORktDRWR0enN0QjQ2SnE1OUZPT01wcF9nNmNZZmZmUURsT1dIbHfSAVNBVV95cUxPd0pKSDRna0UybzExak9LWjdqcGN2RXBSTmhYTzdRckx0Y2VUdWQzSW1iTVUxTEJWWmQ4b3BpTXBYaG1MQk53ajlCZThJblFfMlpqRQ?oc=5",
    "source": "서울경제",
@@ -21127,7 +21245,8 @@
    "id": "6d02ba6069",
    "tags": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "development:office"
    ],
    "regions": []
   },
@@ -22140,6 +22259,19 @@
    "source_url": "https://www.newsis.com",
    "published": "2026-12-23T02:02:55+00:00",
    "id": "a8edf39b13",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "세리머니 하는 배경훈 부총리",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BSDJKT3JNSnp3LS12eHFvOWlDWDBFTzhrSTVjV0RfcTAwa2xZcWJkQVZIMWVaMUE0dHVqbzNMVW1OVk9wbURIQTg2eEE0cnpJSEdCUkpHSnUtV1hUWU5ySQ?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-23T02:02:55+00:00",
+   "id": "0327c50b4d",
    "tags": [],
    "raw_tags": [
     "development:hotel"
