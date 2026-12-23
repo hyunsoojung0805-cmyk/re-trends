@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:55+09:00",
+ "updated": "2026-12-23T22:59+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1287,
+ "count": 1289,
  "items": [
   {
    "title": "㈜한화 건설부문, 데이터센터 시장 공략 강화...하이퍼스케일, 엣지, 리모델링까지 노하우 갖춰",
@@ -3100,6 +3100,21 @@
    ],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“오프라인 성장 가속화” 이마트, ‘동청주점’·‘스타필드마켓 광명점’ 오픈",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50Z21OMXJhYXdTUXVOVkNoS2tEOE5vY0NDQjVzb0RVTDFFa2tvenJHRzNwWjd1MWpsT0Q1S2oyZm5KZEJwUDdScFVLUUJWelByQ1lLbXUweWpSMW1IUVlaMWlYdnJKOWg4bzBHQlpOUXRkY2c?oc=5",
+   "source": "스포츠동아",
+   "source_url": "https://sports.donga.com",
+   "published": "2026-12-22T07:33:59+00:00",
+   "id": "4ff620b25d",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -13913,6 +13928,21 @@
    "source_url": "https://www.newsis.com"
   },
   {
+   "title": "[패밀리오피스 고객을 잡아라⑥] 신영증권 '생전부터 사후까지' 가문의 자산 지킨다, 신탁 명가의 차별화 전략",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VR1FXdHMwMEdHSnZwMUNyWEllRlJEdFo2ZTJLenpiWmtYc3VkTC1yODE5OXlycnFMSzBzYTZFZEQxZkw3WXV0c1o2bU82NEF5VTlmS0NTeU5HUjBYX2l5WWxwSlBfdTlCQkZJT09PeDNEOGc?oc=5",
+   "source": "비즈니스포스트",
+   "source_url": "https://www.businesspost.co.kr",
+   "published": "2026-12-17T23:30:00+00:00",
+   "id": "f58bce31b8",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "Aravest, ‘노바 에코 파워’ 설립해 한국 신재생에너지·전력·데이터센터 투자 본격화",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UeTFlQzVYYmpoaU5vTkEwdWZ5NlFsdTJ3VHZ2UWh5UFZ6ejhrVlVWUW5aTVRtaEN4Y0hma0hpSkdIQll3QlplMk1ZV1BCTXVoSGdnQnRrV3JRd3M?oc=5",
    "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
@@ -19927,6 +19957,19 @@
  ],
  "hidden": [
   {
+   "title": "증권사·신탁사 불공정 약관 36개 시정…해외주식 면책·마일리지 일방 종료 제동",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43azhabU01NWdacWhIOWdZZUxSNUtOSS1qZ2hoWVJKdlNrZW5GLVo5eU5PMkpHdWlGMGgyaVJPU2MxZWhUOU4wZHNBM0U1NzVkTFBUZ2NOcUUtZnc3UU52SU9aY1FyazFMMDZ1SEJLcUpWUQ?oc=5",
+   "source": "https://www.newscenterkorea.com/",
+   "source_url": "https://www.newscenterkorea.com",
+   "published": "2026-12-23T13:21:37+00:00",
+   "id": "348e4f0ef5",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "[부동산 특집] 천안산단 출퇴근 편리… 수요 확대 기대",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43SGlxVm1xWjM0QU8ySURrU0FjVVBGT0Y4N1VmZ0RLNHZjZEFiMmRRTnRYaWwybnFuVWd5Z0xjY0JYdEF1NFlybmdNaVdEM0JIRU4ycjVNZXg?oc=5",
    "source": "세계일보",
@@ -19936,6 +19979,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "강정호 도의원, ‘속초항 국제여객터미널 리모델링’ 2027년도 예산 0원 질타",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHc2JhWk5iQ0E4dHJuWExTNXVzQlNVQkRmVXNNTnFmcnpZNW41cVdrbk51UUVuV3htOHdZSFRvdmFvV2RyckJGZ1QzUVZCbm1t?oc=5",
+   "source": "뉴스미터",
+   "source_url": "https://newsmeter.co.kr",
+   "published": "2026-12-23T12:09:43+00:00",
+   "id": "d6222e4d59",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -20014,6 +20070,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "현대차 새만금 AI 데이터센터 건축허가…내년 3월 착공",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvckgwWnp4azJlTXRTOFNFM2Zlc1Qtb3FoSHliWXdpQ0ZnajBDZkNWWjZTTW5BcG5NNGdhNE5qQlBBc0htbU1mbnB3SG5yY2JaSXY0d29UUzdVOXRFWFRIZQ?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-23T09:18:48+00:00",
+   "id": "fd240a9900",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -20202,6 +20271,19 @@
    "regions": []
   },
   {
+   "title": "[단독] 관광공사, 194억 쏟은 베니키아 호텔 손 떼",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rQmZqU2pOVjFKY1lTOGtzTUR0TnhrbWw4ak1raHVQTFVRckdlMmpReWEyYUV1eVpOMXJFR05tM0JvYmN3ME9FS1N1dkdpT1ZXUFHSAVNBVV95cUxOQmdYeUFGTGpGQWJWZWVSVkdJc2VIVTUzY2RJaEgyUGtiRzZqSWt0N0FUcmdvdEdpNkVld0NBR1l4ODVhaG10LThMUDFFckI4Y0diRQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-23T07:45:25+00:00",
+   "id": "4172d8ce04",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "금감원·국책은행 서울에 남고...한은·공제회 등 24곳 지방행",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSkg1VlJsYnNscE55bWRWUVhsc3lhV1gtc2Q5WldNLUdReFlkLUZRTnA1QkxSNWtVX3MzaURsNFptcFl5RUEwN1NDNlVHaWhKT2V6b0hZZFl3OXQ1SHNSZGFfR1U3eXJfdXRhdlFYSUg?oc=5",
    "source": "우먼타임스",
@@ -20211,6 +20293,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "전찬성 도의원, 강릉 AI데이터센터 조사특위 활동 중단 촉구",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jcGFUem55VTRRMXB5Q0JhWnFhZXRQM3dXWlctX0xwbVZPSVBaSXFyS25ZWWtCTW1XMVo4V0J1cUpDaW1Zcks2aE9PZFVuanhYOVU0MFJrY2hGTm5iQm00N25iQkNJVGM?oc=5",
+   "source": "원주신문",
+   "source_url": "http://www.iwjnews.com",
+   "published": "2026-12-23T07:30:00+00:00",
+   "id": "a7c7380595",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -21611,6 +21706,19 @@
    "source_url": "https://www.news1.kr",
    "published": "2026-12-23T01:05:36+00:00",
    "id": "10f46789af",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "올해 국내 ESG금융 시장 250조원↑... 국민연금 제외시 0.5% 증가에 그쳐",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtNEh4THE4cXg1NXQ5Y2FXaHJjN21SZ3hYb2dEb1hnWXlNa1lJdzhzWVhfWFM4ek1xcE1jNjVTcHdnNmRJQjZ5Y056bXlPV3VqbTBUeEtpQ3JFdS1zUXRoakxOeUN3OGRRM2RF?oc=5",
+   "source": "파이낸셜신문",
+   "source_url": "https://www.efnews.co.kr",
+   "published": "2026-12-23T01:05:00+00:00",
+   "id": "921c285a22",
    "tags": [],
    "raw_tags": [
     "capital:pension"
