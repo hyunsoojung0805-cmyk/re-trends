@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:52+09:00",
+ "updated": "2026-12-23T13:53+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,113 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1171,
+ "count": 1187,
  "items": [
+  {
+   "title": "연체율 29.7% 덮친 증권사, 저축은행 PF 뇌관 떠안아",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qNnA3d0JTbnUzSU1aRVFzWXQ5ZlFjUElwMEViWGE3c3RiZmw3dl8zYTZ5NUotYWE3d3J6NmE4NExPUW53dWJ5YXQ4bmhvbXVMWnJrOEs0cm9aSVh3M0RqM0dnLURVVl91dVh3?oc=5",
+   "source": "한국신용신문",
+   "source_url": "https://www.creditnews.kr",
+   "published": "2026-12-23T04:47:00+00:00",
+   "id": "60c6859b23",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "부안 격포 관광개발 부지 매각 완료…골프장·관광호텔 본궤도",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OenJ5NVo3T2ljMHNaS0VUQ2U2WlJhTU5kYkt2Zm5SVTF3d09GbDQwYU1yNlV6V0VBeWJnOVFKQ3lib01xSVRnY3NrTWh6bEtNejY5VTVKajg3VmhnUDFYQ9IBeEFVX3lxTE5EeFRTdlNEb29VZGJaQWszb2ZNQUo2MXpGUUJUb2pNODE4bTNWdnRBQWxfZGM3WTZRQ1l6WmQyU294SW5ndHFIZmtRbEJrN19HYmhLS2I2WHVqWUtoRGV1T2xVUFJMb3VSZk9yTEo4LUppVy1rQkg5Sw?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-23T04:37:43+00:00",
+   "id": "7bfde4deaa",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "안산선 중앙~초지역 땅속으로…안산시 71만㎡ 역세권 개발 속도",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6Y1RxTHJuNTBwcVRSaG9haTgtZGNjamdJWkU0TjVINWdYZnpHSnZTWXdqQmU5d3VHZzZfcGY2TTdIN2otTDZkTklkeW5tM25FMFRzMzNZbFpLUFBaTG5NWl9ZeFhlWGVheHfSAW9BVV95cUxPdFJlaVY5WjJUV01GaFBtcmVSaU1Oam5FUm1MTGVwN2huOEhEVU9ZWXlvWjFKQ1BRVnZoRTVXcFVRVHB2TUIyWlVSX3l3Tm1zamhzOUNlZklMNjN4WXNiRjM1dzJld3hLYTJQSF9kTXc?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-23T04:31:14+00:00",
+   "id": "b02d53bbb7",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[초점] EU AI 투자 전환이 던진 과제…한국 제조업 생산성·데이터센터 전력 확보 함께 풀어야",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NNVZaTUZLbFFTZ01OYW9oU29ab0ZKbmRxWWs3YmFHdUZ4QVZ3VzlVMWVSMFRJOGt0YU9wNmVwX2tNVGZkRVpYZ0lZSGlBTl9SMk5hdzMtN192UVVVWUpOX3duMUFYVklOcVROZy1uWjRIZw?oc=5",
+   "source": "에너지데일리",
+   "source_url": "https://www.energydaily.co.kr",
+   "published": "2026-12-23T04:24:01+00:00",
+   "id": "ccb6dd9326",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[건설사 체력점검 – 태영건설②] 끝나지 않은 PF 부실과의 싸움",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SejFZbm9hanFDYjdpc29KWjVucURpU042b1dkSmEtekN3TUdPcjVBTHNoX3BoUW1CMkpvV0o1bm5OaVZ6OC1XQnJUbHNKS0dQSFJ6MlhqZHo?oc=5",
+   "source": "뷰어스",
+   "source_url": "https://theviewers.co.kr",
+   "published": "2026-12-23T04:00:03+00:00",
+   "id": "21f53276c7",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "부동산 소유에서 ‘공간 구독’으로…공유오피스·공유 창고 이용 확산",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12Y1YxQ0VKeDB2VUpHdEhCcFR2SE5TaEZ0ajl4V21hdHJEMUhXZGVzX3Fpc2k2NkhhMjZLWUduekJiY1A4ZTlrbV9faW90WWRRT3FBSUY2ZnVzVlppc2taRHVkVVJNaVQ0RU9OeVN3?oc=5",
+   "source": "포커스경제",
+   "source_url": "https://www.gungsireong.com",
+   "published": "2026-12-23T03:55:50+00:00",
+   "id": "ff383bfd67",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "데이터센터 광통신 수요 늘지만…중소형주 매도 압력",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Wa0JSb0pIbnJITkNRTjFYbHMxa2ZaUGlGY0tPQ3ZnM2M3VDhPcXpYNGlYczg5QkxTR1RrWFYzeUx0S2NRLTBscXM2aHFsclFMbUhYTjc0eGk3OVk1aHB5MWFPS2NMSlVBWGVVbXFoQUZySTDSAXdBVV95cUxQSW0wWU95QjBCblIwUWNOeXJiaFNIY1RWSEdwcDh0WnRRRUE1cnhBWGR0cmdEOE1icEZNZmlyeVpxZURYRXB5MXRZenFEYnRiRlNkcTZmdU1wY09xemU4SWlwSlBVR1BTZTNGVk1VRDh2SGdvZFpSNA?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-23T03:48:47+00:00",
+   "id": "e0e42e26a5",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "허태정 대전시장, 대전역세권·연축지구 중심 공공기관 배치 추진",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKY2FqekRveVVrN18wdUZnSTNPZDJzb21EdE1jUHlmakhhUHFvNExaR1pfWGRGNXBTRHlnSUNNbWd0VXROTk8wZVAtdG9nSVI2Vmx5cw?oc=5",
@@ -52,6 +157,53 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "금리 3.25% 시대, 한은 'AI·가계빚·PF' 경고등",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BYlc2Q0NqaGdKZkx5U0hOWU91YXJoQXZ3aVkwdHY3ZWxSZ0RZMXRKdVBZM0pfNTdQSzdKX0pWeG0ySFJ5S19UUFgySnlHTTlnNWowb3dFb3cxM3pRd09lbUpXdTdKTlnSAWdBVV95cUxNQWJXNkNDamhnSmZMeVNITllPdWFyaEF2d2lZMHR2N2VsUmdEWTF0SnVQWTNKXzU3UEs3Sl9KVnhtMkhSeUtfVFBYMkp5R005ZzVqMG93RW93MTN6UXdPZW1KV3U3Sk5Z?oc=5",
+   "source": "국민기자뉴스",
+   "source_url": "http://www.kmkj.kr",
+   "published": "2026-12-23T03:11:15+00:00",
+   "id": "05bd4b4202",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 동부화물터미널 620세대·고덕강일 시니어 복합시설 건축심의 통과",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KNy1NWnp6UXBIdzhfSFdQWnBIdXY5SkVzN2g1NUFNMU1BUHpKU2pZZzhnYk5ydVZYWWk2bGtGT2lhWGJUYXIyWk83dDEtYU5ZMUdEa200MU53Vy1rT0xYNXZiM0ZxRms?oc=5",
+   "source": "코리아방송",
+   "source_url": "https://www.hnlife.kr",
+   "published": "2026-12-23T03:03:49+00:00",
+   "id": "4e2b137b76",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'7명 사망' 대전 현대아울렛 화재 2심도 백화점-관리업체 책임공방",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZmJpMWJhOG9BMk9fOUpWMHdOSk44bmcxNFltb0VRRGtCbEJEX0VEUGw5OUZSdWNtbmsyaDdfbUZ4YlB1ZkRMdERSMEdsMGt0NmgySUg5a2c5ZmtYWmh5bA?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-23T02:52:50+00:00",
+   "id": "eff9d26c87",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": [
     "대전"
@@ -103,6 +255,21 @@
    "regions": []
   },
   {
+   "title": "한은 “금융 안정” 평가에도 가계대출 다시 늘고 PF 부실 우려",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54Q3NiaGhvTnZkdndjdEpaMkgybnR1OVpVTnBTQWxGcVY1MTJUNFlaZUdVVEdSbFFXX2Y4Q18tS1prREVfRGRLdEhRMA?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-23T02:39:00+00:00",
+   "id": "c085ec3060",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
    "title": "한화 건설부문, 데이터센터 시장 공략…전력·냉각 기술 차별화",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BWWJ3QzBGbTlMSHpiaVpHRHoxR1RLdlVLLTRJdlYwakRVR051T0xZT19zczg1QzFjSGpIOHZzS0hMb2xVQzJTX2p3elNMNFNVSk5mQUktOE1ZOS1nQklDSU10bFE?oc=5",
    "source": "포쓰저널",
@@ -129,6 +296,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "내년 기업 R&D에 역대 최대 8.5조원 투입…지분투자형 지원 신설",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBESmo1eTZrR2lwUkZleXdTOXJvZTZmcGRRM3VTSzZ0SHExY0k4alQ0cC00WHZ4OTBqejNKMktDcmRPb1Z6Tkg3bF9kanl2Z3JYSjhrb3RQMUhLc1VJZ0l5NUc2M18tQXRsNlltddIBcEFVX3lxTE53WjQxZEpPdHd5RDdaR09Zdlc2dldQemhncVBIaGxLZmZXU2EyU3JPVzB4eU9TVWRXdnNkVkZPT3ZMRExCV2F1OThIanlDYWNfM09HV3czUUo2S01yVHAtYmoyM3cyZWVHRTQ1MzlvcWg?oc=5",
+   "source": "내외뉴스통신",
+   "source_url": "http://www.nbnnews.co.kr",
+   "published": "2026-12-23T02:32:31+00:00",
+   "id": "82c07363b0",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -170,6 +352,21 @@
    "source_url": "https://biz.heraldcorp.com",
    "published": "2026-12-23T02:15:00+00:00",
    "id": "73e8b187bc",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동부화물터미널에 620가구 공급⋯고덕강일엔 주거·의료 복합시설",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vNnFldWhKbHFFZHFyWXRpSnlSR2FPSXBBUWhxazExY2VJWVBkR1RONU9UaURNeHk3Zm9vZEVNR0FhN3M0YTlfak5jM0hUNzd3RTNSTjhiY1FRYnFwb182Zm5wYTRiTTkwZFZnbVY3c3FMN0U5?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-23T02:15:00+00:00",
+   "id": "5ee280c251",
    "tags": [
     "development:mixed"
    ],
@@ -344,6 +541,21 @@
    "regions": [
     "경기"
    ]
+  },
+  {
+   "title": "DB캐피탈, 자산 1조 눈앞…외형 키우고 부실 줄였다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LY3ZEOTlBRjJMSEJQY0pRWXIzMHNDQmV3MThfY1B4VnRMSXNkcWlKaEt4dDJHME5xbUwxOV9mQ1d3bXBkNmxRWE00UzllU2Nnc3g0TllWTkYyYmR2aGVUZlYxMmhFZ3V6Zmc?oc=5",
+   "source": "IB토마토",
+   "source_url": "https://www.ibtomato.com",
+   "published": "2026-12-23T01:56:58+00:00",
+   "id": "c5bf2a0ddb",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
   },
   {
    "title": "이지스자산운용, 전 임직원 대상 생성형 AI 실무 교육",
@@ -635,7 +847,8 @@
     "development:mixed"
    ],
    "raw_tags": [
-    "development:mixed"
+    "development:mixed",
+    "shinsegae:property"
    ],
    "regions": [
     "마곡"
@@ -3959,6 +4172,21 @@
    "source_url": "https://www.kado.net",
    "published": "2026-12-21T15:02:01+00:00",
    "id": "333110e00f",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "IPARK현대산업개발, 숙대입구역세권 재개발 5,596억 원 수주…도시정비사업 6조 원 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzcktjZ3JaY2hzVEtvTTA2S3BQdFVxbXNFYVJvdkQ2UVZtaWhwTURCcUZlTGdtOFJGNUk4X1RnaXZSS0hCLXZrcXFwY3gtTzNrOUxkTExHdndORjhPMzBlN2d0RQ?oc=5",
+   "source": "데일리환경",
+   "source_url": "https://www.dailyt.co.kr",
+   "published": "2026-12-21T14:02:45+00:00",
+   "id": "37ab148400",
    "tags": [
     "development:mixed"
    ],
@@ -9124,6 +9352,23 @@
    "source_url": "https://thetracker.co.kr"
   },
   {
+   "title": "신세계사이먼, 여주·파주·부산 등 5개 아울렛 '크리스마스 페스타'",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1c1ZmbGFkSlV3M3YzSWZWZTVlVkVIaEtMeHNZSlFITm56a0RxVC0zYmR4T0FpdWd0aVpKeFkzWXBiQ0pzeXE2U3hqWHBQcE5JbldBRWFfN3NpemxmTm1B?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-20T01:07:21+00:00",
+   "id": "7b9280c583",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
    "title": "유스호스텔 대신 공공주택 270가구…LH·서울교육청, 옛 공항고 개발 본격화",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mU3NNMWt5dnZwU1V3WlFra2szdGc5Sm5jTUZOREgxWmp0MHhnckVKRmc2RF8tSW5UelhEWDU2Nk1iX2NWYTFMdi0zLXYxaFhqdER4R0NWWUNnYVV3U1RUQw?oc=5",
    "source": "아시아경제",
@@ -12340,9 +12585,11 @@
    "published": "2026-12-17T21:00:00+00:00",
    "id": "05c2cdf50a",
    "tags": [
+    "capital:investor",
     "development:hotel"
    ],
    "raw_tags": [
+    "capital:investor",
     "development:hotel"
    ],
    "regions": []
@@ -15299,7 +15546,8 @@
    "regions": [],
    "raw_tags": [
     "capital:pf"
-   ]
+   ],
+   "source_url": "https://www.pinpointnews.co.kr"
   },
   {
    "title": "한국내셔널트러스트, 내자·필운 일대 재개발 반대…“역사문화경관 보전해야”",
@@ -18102,6 +18350,123 @@
  ],
  "hidden": [
   {
+   "title": "저축은행 지방기업 대출 한도 150억으로…'부동산 쏠림' 벗고 지역 돈줄로",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vdnNrNnBUWkg4VWNMSTM3d01rWmVsSHAwbHNzbGh3OWFUS1BtU2hicEVCRVFNbjg5eHBNblZLcWxOUTlTM2JWVk9GWnZKWjRIc2JLU0UwWDAwRUxzNWEwM2dNUEQ?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-23T04:41:57+00:00",
+   "id": "53adff484d",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "KIC 노조 \"지방이전 원점 재검토해야\"… 공제회도 절차 문제 제기",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wRzV6eXUxbW1ESHl1Rm5BcEJHUUZrQ0wwcXljZ1owZHdnYXVJQUhORHFqTk5TMnVGd3A4ZmlYc2pEbGlOWm05NlNlNFdEbTBMV2JaTVZSYURUYWY5bEtnemY5bm1uM29zOHNSZ2ZiMS0?oc=5",
+   "source": "비즈트리뷴",
+   "source_url": "https://www.biztribune.co.kr",
+   "published": "2026-12-23T04:34:33+00:00",
+   "id": "f421656ab3",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“농협은 중앙회만 지방으로…3만5000명 전원 이전 아냐”",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzNzdSeFlCakFpTWhSQkplT3Uyc3JFcGRMVDJINjN0MXQwNWc2akF2bE9zalV4ajNxTkZ2UmZqUmpwQjB1OTZSOXlCR0ROenFmMTNHSjB5YnU2dw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-23T04:33:59+00:00",
+   "id": "0f993dacbf",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "공공기관 174곳 지방행…지방 부동산 깨울까, 전월세만 들썩일까",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQZEQxODhjanRVaEZyVW8wQWNnVGVsUmhtZlZ1cnpKelctV0x0b012Tk1vWGNJR0ZtYXlLd3lScG8xY3lfel9aTFpsZ0ZvY0dRbl9FU2Z6YTZhQ1pnc3NaZHhn?oc=5",
+   "source": "에너지경제신문",
+   "source_url": "http://www.ekn.kr",
+   "published": "2026-12-23T04:33:21+00:00",
+   "id": "e6fe2815b0",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "포항 펜타시티에 ‘이마트 트레이더스’ 들어선다…계약금 납부 완료",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cmhBRHVnWkR2aTBsTHN6RFhpVG5jWUlzbGV6Nkhsekg4VHE0NTFTNlJSaU1ZbjhkZWQ0TjVlUm53NTZZRUZfWjEyVUw3d044RFlULU4xczM0UQ?oc=5",
+   "source": "경북매일",
+   "source_url": "https://www.kbmaeil.com",
+   "published": "2026-12-23T04:21:00+00:00",
+   "id": "3235ec9bfa",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "전북에 농협중앙회, 한국투자공사 등 15개 공공기관 이전",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOQ3dPQmpzWUhydGdLaDZGUThhNHNQQzRjaWtDdHJqNy1uWmJnNE5BSjE3V2hoWFBoVU5adUJ2TVRGR1Rnam04YmFoYWtGMHpEZ3RsVlpCanphX2lSeHY4U2RhNA?oc=5",
+   "source": "쿠키뉴스",
+   "source_url": "https://www.kukinews.com",
+   "published": "2026-12-23T04:18:54+00:00",
+   "id": "8719e1833a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "삼성전자 서울 R&D 캠퍼스, 국내 최초 스마트스코어 ‘플래티넘’ 획득",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12YVByb2F5OFEwVnRZb1k3N1plemJtbGh0bW1pd3VQb1c0ajZ0TFEwYlNmN2JGdl9LQzczR3B4eUU1cVl4akxKa25CWDdoX1VUa2hGWWRtYzlQdXlKcWNKWU5zQVE5aE5DdC1EOVdB?oc=5",
+   "source": "포커스경제",
+   "source_url": "https://www.gungsireong.com",
+   "published": "2026-12-23T04:08:17+00:00",
+   "id": "cb06566cbe",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 ‘매출 5조’에도 권고사직…노조 “책임 전가” vs 사측 “자율 선택”",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mTDEwYzQzQmxUMXo0WlNpTFhvT3JDNkNSeFFadlVZem5MTFVzMW8wMEtJMlc5bkRPdHhFZWZOVVpFckRPREdzVm1Kd3g5NllvQU5zUE9HLTQ5NEMzN0RzU3ZXOWh6aGZWNkRCUXA5aVZHalRq?oc=5",
+   "source": "헬스케어N",
+   "source_url": "https://m.healthcaren.com",
+   "published": "2026-12-23T03:56:31+00:00",
+   "id": "d30b52f5ce",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[미국 특징주] 美 박스오피스 7년 만에 연 매출 100억 달러 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Wbi1xZjZQMWFXbUxnb09GMU1oUF9qSzhINDZUTjByVmFXMHVzWV9PRWlXSHhNSjgtX2lSSlBMczh2dldLU0w4eHdNNjFwcjF1cHY3ZDIwSkh3RTQ3?oc=5",
+   "source": "뉴스핌",
+   "source_url": "https://www.newspim.com",
+   "published": "2026-12-23T03:53:00+00:00",
+   "id": "aeff2007d0",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "한국투자공사·9대 공제회 품은 전북, 제3금융중심지로 도약하나",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TVGlzdDk1OW5aV040WThONkdjaG03blg2UmhWcEpqRm41eEFkR05wZWE1TG5vaUlQV2w2TVAwWVBLM0pPb0QzWlBVOXk2UmtzVEllQU9PVzZ5ZmvSAWBBVV95cUxOck5jVWk3cTNDa0tlSUQ4WkdzT1VPTVJ6SGI4MWo5Y3p0OFo2dkJvalJSWXJ0NXpXR2lqOEJjREZvNFVRMGVJLVRja0loeVhjU04zVjYwaU5xNXhZa0UyUVc?oc=5",
    "source": "연합뉴스",
@@ -18154,6 +18519,19 @@
    "regions": []
   },
   {
+   "title": "공공기관 15곳 전북 이전 확정…지자체·정치권 \"환영\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zZHFzbDRnR2lOVlR3b2NReXZ1aGhPeTR1d3FOUEJid1dhNlgtRF9VNThTNnREWGttYVJfVEcza1ZrTjE4MV90NXp2RjBJd0ZVdWJrejBhZVhldUHSAWBBVV95cUxQUjBWUExzVWxEQXBBeVYwaU8wWDE2bmdrVzQyWlVKZ3FzVjAwRnYyRFVSbU9YRE1FZUhtZ2hrTHhIdW1EVWlKWm5pcGd3aUpjeGdCUGhVQ2UzX09GTHdkWkQ?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-23T02:50:07+00:00",
+   "id": "065b99dccc",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금, '노령연금 자동지급 서비스' 첫발..안내자 신청률 23%",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xei10cFFmRHVmZjIxczV1bnJfNlJza1NtblNrbTRZOUZyZ015S2pCUmFjWlFmc0lIVXVtSkhTTE1Xa2hXTl9VNEVPWTRyTzBSdnc?oc=5",
    "source": "한국정경신문",
@@ -18176,6 +18554,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한국교직원공제회, 스승상 후보 접수… 국민 추천 1월 15일까지",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKV1NLcl9XTWhqSHhkaFluZE5CUFhSUnBjeTBkdnZRSHJPN0plZ3NJRkJWU0hrSDRqMC1XT2hTQkR4ZWRGZ0ZQVGkxTTFGY01mem5pRmN0QVFkR3pSeTlOOXZwbk1HV1gxS3Qw0gFvQVVfeXFMT3JYcVRJR3ZzdnViOE1XNWxUT2NDOWM4d1lldFktUlRKenZkUEMtdEF1aGJFTXMwQWM2NTFvUUhpTmxPYUpHZE42MzIwdGl6WlZhaHQ4dWFDcVlSWFVNc2ozeTNwcEZXSS1iTEZrSjZ3?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-23T02:30:50+00:00",
+   "id": "b9bdaa3f93",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -18410,6 +18801,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "해외주식 시세 잘못 알려줘도 ‘책임 없다’…공정위, 증권사 불공정 약관에 제동",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9leUx6Rm15M2dqTFppMWR0ZkZxbDFFVG1XaVJkZ1V4NFR6d1c2VENvRzFxbjMwZ2VoMVRFTVpMSTJZTzRfdTBCZ3lUR2UwN2VuSkdWYTlzTUQ0eGE0NXc?oc=5",
+   "source": "뉴스투데이",
+   "source_url": "https://www.news2day.co.kr",
+   "published": "2026-12-23T01:43:00+00:00",
+   "id": "5336c183ab",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -19039,6 +19443,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "오사카 이바라키시의 우주 테마 학습 이벤트 '미래의 우주 리더 in 이바라키'에서 어린이가 위성 개발팀이 되어봅니다",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHFxOF9uTU40VUlFZ3liSVlEaDFQYk4tcnNXbTNHcVpKUDg0OFVhSThHMnJiQ0dpbmRHYUt0VVRXQ3hNcnNreUVURzhsZ3duSWxPUzFUaWZnLUY5U0xPSlFvYWNGR05ReGMzTkFubU1QWG5Qb0dnNlVPbmVJdjFVaVpNVVpUa2FWU0RfUC1EdlhMenRxQkQ5c0xNbTZjNWll?oc=5",
+   "source": "www.haveagood-holiday.com",
+   "source_url": "https://www.haveagood-holiday.com",
+   "published": "2026-12-22T15:43:57+00:00",
+   "id": "e0f2748ec2",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -22402,6 +22819,19 @@
    "source_url": "https://mbnmoney.mbn.co.kr"
   },
   {
+   "title": "LS전선의 '외상 확장'…차입 9개월 새 1.3조 늘었다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6UUhJTF90MXFPbjVjV2lhZm9uT3lseE1rSHRqSjV6VFhzSW1IYUNaZmsxR2xjWG5MTVdSUFFLcUZZaTBYbWE2VWx2NC1vdHk0aGZabDF2ZW9RQXdwalM1Sktfc3lLcktZWlE?oc=5",
+   "source": "IB토마토",
+   "source_url": "https://www.ibtomato.com",
+   "published": "2026-12-21T08:37:00+00:00",
+   "id": "ec747c5902",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "\"신약 팔고 무엇이 남나\"…바이오 기술수출 전략의 변화",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNT3JGenowczc0aWRHX0stSE56VkFwSlJXQ0tISlE2aktUX2RCcUg4U0o4WTl0V2NzcXliNVBPTVc1WmFLNFdKYTNpaTR6anpvdEhn?oc=5",
    "source": "데일리팜",
@@ -23569,6 +23999,21 @@
    "source_url": "https://www.dnews.co.kr",
    "published": "2026-12-20T23:55:54+00:00",
    "id": "e0f7ce56cc",
+   "tags": [],
+   "raw_tags": [
+    "development:retail",
+    "shinsegae:group"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
+   "title": "[유통딜리버리] 롯데마트ㆍ신세계몰ㆍGS리테일ㆍBGF리테일ㆍ세븐일레븐ㆍW컨셉ㆍ이마트24ㆍ무신사ㆍCJ대한통운ㆍ컬리ㆍ쿠팡이츠ㆍ배달의민족ㆍ신라면세점ㆍ쿠팡",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tSEl2MlhHdHgyMzVtczR5RnhydnRmNldXWUxSTnh1em9EekZmVUloemJxNXNsNU9wQld6OXRXRGFLZjJYZlZRaG5IWFk1WXIwazBVVzZ0MElBdW1NTXZSSlBUQU5kY2l1ZVRqWUhlSVRpN2s?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-20T23:55:54+00:00",
+   "id": "b8232bce76",
    "tags": [],
    "raw_tags": [
     "development:retail",
@@ -24810,7 +25255,8 @@
    "tags": [],
    "regions": [],
    "raw_tags": [
-    "shinsegae:group"
+    "shinsegae:group",
+    "shinsegae:property"
    ],
    "source_url": "https://www.tleaves.co.kr"
   },
