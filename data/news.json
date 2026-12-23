@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:38+09:00",
+ "updated": "2026-12-24T07:40+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,73 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1315,
+ "count": 1322,
  "items": [
+  {
+   "title": "1. 롯데백화점도 뛰어든 오프프라이스, 아울렛에 '마크오프' 1호점",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95cXRPcjNTWUJNYWE1UXhlTGpqSWE4OEVwaHRpWFM1MEE5emd6c2lEdWRza1J4X0ZEVXpvMkNqM3plZHh4VVJyV1FIclZ3YmtGcXk3RWtjME5kTUtUY09UeGxIMHdoa0l2?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-23T22:30:03+00:00",
+   "id": "3563484555",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
+   "title": "[군인공제회 성장과 환원③] 수익 다변화 넘어 미래 투자로…지속성장 시험대",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52RlQ3ck4yZVpKSlNWNkRTeGxNemlUbkE1UUgzNlpLVC1kTWZSSVRqakZ4ZGw3R0pqRE9nTEhad3NVU3ZKdGxKZzBqNTdSN3ZsdlRNUEZTSU1aMVA2UFE?oc=5",
+   "source": "뉴스투데이",
+   "source_url": "https://www.news2day.co.kr",
+   "published": "2026-12-23T22:04:35+00:00",
+   "id": "e7c0ee490d",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity",
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[만나봤더니] 박희원 알스퀘어 전무 \"기업을 읽어야 오피스 수요가 보인다\"",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hakg2dk43NUE0NjNTei16dWEwancwOWxYdVFNYTdtRFZrazhfSkFJRWpzSVFUeFhiU0JvUXg2WDNQNGptb2ltNUhsUGFjYnc?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-23T22:00:00+00:00",
+   "id": "a01793d85c",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
+  {
+   "title": "[2027 산업 대전망-③ 디지털 경제] 전력 없는 AI 데이터센터, 성장도 없다…인프라가 가르는 디지털 패권",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKcGN3ZUlXd0pINmVfZVdNa0tpQzdqakpvWkFILV9FZlN6eDVpSG1DSU5xRGFHdGFTOWxaVGRYa3ltOE8tUUpmb3FWN1RFV09xQW9Tb2k5NUM0YXcxdG16Vl93ZFFJRFpoSGh2bg?oc=5",
+   "source": "뉴시안",
+   "source_url": "https://www.newsian.co.kr",
+   "published": "2026-12-23T21:54:48+00:00",
+   "id": "de8aebff3b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
   {
    "title": "대형사 '수주 경쟁' 중견사 '폐업 걱정'…건설업 양극화 심화",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBESHNyVUlReVBORzZkQmRNNG9kdjNQWUY0Qmc0cjVjcU95T0h0Q2ZDVV9iOXJDcDloRHlDUUJrRmJHZ1djVGh6NTQ4eXJoeEdSWllRNDNxb0U5VUwzSHlURdIBeEFVX3lxTE1GaElqaDNPcTJ6RTVvSHBpVTBpa0dyRXppOEpseG15S2Z6MnZrTGRBZ1B1ay0xV19jZTYwUl9OdjltQzVfaFlSaEVKdUhpUDNvcHdoeG5PS1JwRGlJbTJ5TmdMS1BaVEJOdEVZREl3UW4wajhPZDNxdA?oc=5",
@@ -56,6 +121,24 @@
    "regions": []
   },
   {
+   "title": "[2026 금융투자업 결산-③리츠]리츠 500개 돌파 눈앞…상장리츠 찬바람",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJcU1kWVpOWmhPSFhIbzlUbE52MzdjUUVtWS1KMEk2NE0wWGZ6bUdwaEZPTkVNY1VtdjQ4eGM2b3I2bGpLdGdxUW1VS09VUXBsQVJRNzZERGp0Y0tMN0hYSEg5RDdQUmxEZ2hBc2pxN09KMWhZ?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-23T21:20:26+00:00",
+   "id": "919f922fc6",
+   "tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
    "title": "동서울터미널부터 센터필드까지…이마트, 부동산에 1조 쓰는 이유",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzU0NOc0Zza1RvQzM3QndxYlF3RzZqdHNLRE5hS3RJZFJtLTJEN2dUWXhwZFI5RFZ5NFE0Y1dIZEgwcDI2MDhqcG5fZlNCQXBKU2Fob0lTWnpCaWR2SVRF?oc=5",
    "source": "뉴스1",
@@ -63,14 +146,31 @@
    "published": "2026-12-23T21:20:00+00:00",
    "id": "6d1de30b52",
    "tags": [
+    "development:hotel",
     "development:office",
     "shinsegae:group",
     "shinsegae:property"
    ],
    "raw_tags": [
+    "development:hotel",
     "development:office",
     "shinsegae:group",
     "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "베벌리 힐스에 고급 호텔·콘도 개발 추진",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ldzItaTdxMkFkalB3SlQ4MkZwS1hJdFBDSFZkOUt1blB0eEU1WDFCbERUbHVoVklfV0tKNExoZkk4VXVvUjlVZzd1Wjl4ZFdPWTY2YXB1YkI2WE1QQ01IU0lndjA?oc=5",
+   "source": "라디오코리아",
+   "source_url": "https://www.radiokorea.com",
+   "published": "2026-12-23T21:14:32+00:00",
+   "id": "d077b5c995",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -15943,6 +16043,23 @@
    "source_url": "http://www.iminju.net"
   },
   {
+   "title": "신세계백화점 강남점, 국내 최초 연매출 4조 돌파 外",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MUnlGdTlNd2JOTUFMMDJSY3BkbUk0azlGN09YQU5tRjg0UlE0WVRKbjlFRE9KYzl2dzgtTGVHd1NpWE9hTWtyclEwUURvczFV?oc=5",
+   "source": "톱데일리",
+   "source_url": "https://www.topdaily.kr",
+   "published": "2026-12-17T04:56:00+00:00",
+   "id": "b043775dfd",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "강남"
+   ]
+  },
+  {
    "title": "[아유경제_부동산] 창동역 환승주차장 부지, 직주락 복합 공간으로 개발… ‘K-엔터타운 창동’ 관문 조성",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNUtOMHAzdkZsakg1YmVGckJyT2JpMzRuel81WXhlSUVRRDhDQVpwdTZHcERabGJuRWNlTjNmTHhyTUtJU283YUZaSHYzcmdYVURpQnczZzRQaWUxZlNpcVFydzJ5VDF3dXc?oc=5",
    "source": "아유경제",
@@ -20369,6 +20486,48 @@
  ],
  "hidden": [
   {
+   "title": "한국 내수 떠나는 PEF들…조 단위 베팅의 결말은 '0원' 평가",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjdEN2VEa3FKZ1h1MWFXR0QxbDlHOVFubmlqdVNHVVNGTHpqZFFaY0JBV0lHeEp3MW15S2ZtTGRZYmN3YmFLMDM5MWNwdFJVOGFoT291NXF3QzRYVFBvWjRzREVyTE1mbUdpbHdxRFV2WS1kbHB5VUFvd0R1c2ZHR3FqUQ?oc=5",
+   "source": "인베스트조선",
+   "source_url": "https://www.investchosun.com",
+   "published": "2026-12-23T22:00:20+00:00",
+   "id": "d4e90ae109",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "애물단지 된 삼척블루파워…포스코인터, 메리츠에 SOS",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSG9HNHYxRDI5RXVMQmE1ZFhqQXNLQms4Yk1Vb2czeVZTQzN1WGlkclFFbVhoZGVWMkV6c2lyMWdEWURoenk2QmRhLTRPUVU?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-23T22:00:00+00:00",
+   "id": "569a9441ac",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
+  {
+   "title": "최대주주 복귀 조원태, 3%룰에 묶여도 우호지분 '든든'",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tWWE4NFlmN1ZsR1FWWjZYTTk2QnNxMWlOTGVhQmdvZTE5SWU0SEdIeWhiOEFLOVk3dGRSQ0FKMnN5T2dfYk5pMjVDOGRNNGs?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-23T22:00:00+00:00",
+   "id": "7156b3647e",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity",
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
+  {
    "title": "링크홈 홀딩스, 259만 달러 규모 사모증자 계약…주당 0.70달러",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rbndqSXRQdVV6czdyQ3hrNFBZNnRGeFpBNURTMXd0Y0VnNVlEUUJ4dnplckRuVHUtajhmV2pnWkdTWEtiN2VDQXNxekxHeE5nak5aYXZjRTkwWENiSTYxSXlwU09HeHRJVUVCcFItUDZrMXc?oc=5",
    "source": "데이터투자",
@@ -20388,6 +20547,19 @@
    "source_url": "https://www.hankyung.com",
    "published": "2026-12-23T21:00:04+00:00",
    "id": "1886c544ce",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "日 방한객 400만 명 시대 앞당기는 워커힐…JAL과 협력 확대",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JOGlpYUF5QzdWeE0tYzBBQWFJbExsSnlCb2V0bXR2TnJXSVRXay0tMHRGdmpRRlhzV2FKMXo3eDBFSTloOU81dDNHWnhfSGg1OHUyaXJfb2M3SUpMWWRaZw?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-23T21:00:00+00:00",
+   "id": "2086578975",
    "tags": [],
    "raw_tags": [
     "development:hotel"
@@ -22617,6 +22789,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코오롱스페이스웍스, 본에이아이와 맞손…글로벌 무인체계 시장 겨냥",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pUDZWZUlUT1JUQkc1UFlUb2l3YVZNUmZMUjZPWE90c3A4TFZLaWdYVGlBLU5qSnY0WUQwRUthNkl0cTNhQkN2UHdXR2Q3UEJHMWlGbw?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-23T00:51:00+00:00",
+   "id": "6673b079ea",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
