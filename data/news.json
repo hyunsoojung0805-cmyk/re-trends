@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:47+09:00",
+ "updated": "2026-12-24T05:40+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,57 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1307,
+ "count": 1311,
  "items": [
+  {
+   "title": "1.5조 빌딩도 사들였다…자금 미리 확보한 펀드·기업의 시간 [빌딩 거래 '돈맥경화'③]",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tTTBMUVZlenJLaGpoRE1USDMxMmU1Nlctd0kyVGQ1WjQ5czFyM0d1RUtMRHJRX2VZRmQ3RmdQb0oyREprTXRjUDdFdmh2Z2lMQUYteQ?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-23T20:00:00+00:00",
+   "id": "bfc78d781c",
+   "tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "반년 새 대출금리 4%서 5%대로…임대료 받아 이자 내면 남는 게 없다 [빌딩 거래 '돈맥경화'②]",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80TGNiZF85aVlhd0tNMTViVWhmZzc3UTZCWkRXc3d1aVdtbVRZSll5MjhNWUltZWhqVkMwQkNrRnE5eGRTa2RrUlg2QWhxVXM4cFZyYw?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-23T20:00:00+00:00",
+   "id": "d76af513d2",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "인수자 찾고도 거래 무산·지연 1.5조 [빌딩 거래 '돈맥경화'①]",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FY0FIclNKcTNrdGg0S3d1RXBIWmdnV05RQVZTOVlGV0NvUjJrVW9wM2ZxY2JpVUpjY05iTnI2dHFmSk10WncwYV9EUWFqMHQ0c1B2dA?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-23T20:00:00+00:00",
+   "id": "6d329b5552",
+   "tags": [
+    "development:hotel",
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:hotel",
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "[The Numbers] 화려한 포시즌스 호텔, 이익은 뒷걸음질, 투자는 광폭 행보…미래에셋컨설팅의 위험한 '줄타기'",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzNElJZVd3Ym9ULVdsNFZPdlFpaTllNTZUMWVzNFdkb0lSTHlBM2lzNDFSdnF5VV9fdlhYSkFmX2Fnb3NKbEZBcEZ3YmppQXNYNUVsWk1ObEo1QUZlMnBLNQ?oc=5",
@@ -848,11 +897,13 @@
    "id": "405dbd4b09",
    "tags": [
     "capital:investor",
-    "development:datacenter"
+    "development:datacenter",
+    "development:office"
    ],
    "raw_tags": [
     "capital:investor",
-    "development:datacenter"
+    "development:datacenter",
+    "development:office"
    ],
    "regions": []
   },
@@ -16466,6 +16517,21 @@
    "source_url": "http://www.weeklytoday.com"
   },
   {
+   "title": "부동산 PF 연체액 5조원 넘어…대출 20조원 줄여도 부실 부담 여전",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbXhvZnRMMHFfUWEtTDNFS1E2UlVNbEhGZzJwalJKTUtIT19FN2MzNVJ2bWd2bHdubEd5VlVoZlVaNHQ0N3h1OXJIc3FkTjZyc1ltd0pUVzdTY1VBQ2lmVnZoeERxN2xHZVNGQ0R2OEFNcVVrTTFRdkVlSXpqMEE?oc=5",
+   "source": "한국미디어일보",
+   "source_url": "https://www.koreamedia.net",
+   "published": "2026-12-17T00:24:00+00:00",
+   "id": "ce3232f043",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
    "title": "[마트] 이마트, 오프라인 지도를 다시 그린다…9일간 3色 포맷 출점",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4bnZCY3BHZk0xY19VUTM2eTJUTUhpdTg2aDlGYUtHazlqcG5Vb2dIY0tSbHMtNTVNRmhlcVUwRDZZSEdFLTNlLUl5dmxvQzJwLXRCSGotYVZrblI4Yk5NSnJtS1prRzhNcXJ0U19CR1Y?oc=5",
    "source": "리뷰타임스",
@@ -20236,6 +20302,58 @@
   }
  ],
  "hidden": [
+  {
+   "title": "외국인 요금은 올리고 홍보비는 줄이고? … 부담 확 커지는 미국 관광",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zMDFxS3B6dzFkOUZIT0E3VFZ1c1liWGVlUEpQcjhyTUJIcTZRUi1jTUphY3pHMG80V3d6ek1tZTlxVGFkWkF4WDBITnBXRmRpUEE?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-23T20:30:00+00:00",
+   "id": "627c4494a1",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "금양그린파워, 연료전지 발전 108억 출자…“추가 투자로 지분 20%대 맞춘다”",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GdTM1R2t4TzRuV19uQlh2dTBuNm5xaUZ1eG5DbVFwQ1dEeXZrNTJGSHBqR0h2ZUppNEVsSzBUUGtDYkRXa3ZvcHlLOGMxSkhQZDl4SA?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-23T20:00:00+00:00",
+   "id": "6239e2a3ab",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kQ1pHSllVZjdOdkdOMlp5eHJhT0d4SlM4ZzNmX1pxNkxYX0ZiRzdNWFpOQ2NrT1huYkl6ZDM4VTdSclc4aC1KbzVlUzRDNE8xZUE?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-23T19:50:00+00:00",
+   "id": "5a0a75202c",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "키보드·마우스 없이 움직이는 컴퓨터 … 역대급 AI 신기능에 “미쳤다” 환호",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yaUlTOWpWR1k5bnIyb0ZwLVZmWUZoMGx4ZDFXZUdTc2dRaU1qZWZKRlU2UjdRZi1FVENEVjJoYTFlb0RsZHE4cHBxQko4c3pYcHc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-23T19:50:00+00:00",
+   "id": "e2dfdd0517",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
   {
    "title": "美 민주당 의회 장악 앞두고…UAE 측, 트럼프 일가 가상자산 기업 지분 49% 기부｜Global Money Club",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1samRtOTh1VE9ZQldCTUduYXVtUG55dmRjcnFIRk1iemtiM1JjV3JrVTBvcU1pWU1vWnQxQXVacXBnQ0dhOW1nVzdqOG85YVBqTl9OaGkwekJzQWM?oc=5",
