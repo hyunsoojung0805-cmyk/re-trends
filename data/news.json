@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:46+09:00",
+ "updated": "2026-12-24T03:50+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1305,
+ "count": 1307,
  "items": [
   {
    "title": "[The Numbers] 화려한 포시즌스 호텔, 이익은 뒷걸음질, 투자는 광폭 행보…미래에셋컨설팅의 위험한 '줄타기'",
@@ -52,6 +52,21 @@
    ],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "부동산 PF 위험노출액 168.8조 원, 2023년 말 대비 27% 감소에도 부실위험 여전…한국은행, 구조개선 필요성 강조",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9idHdiVWFRTFEzZ2lUeDExZEU0QVN3d2JCVFJ4V1NGMG1vQ2ppeXhKWW9DdHkzdElEVDJQQXhDSkVkdWg3YnNVMGp3cXRrRzlnSFBSdUFCTG43c3FGNTFyaVhGeUpPWDBDenfSAW5BVV95cUxNM0JLUU5Ickt5Y2VNTUpESW8ycmdNd3BqX3BBVEwzTTVsWENRQ2dQWVZ3eFR6SWVlUlRETUNROFdDbXJfeC1BWk1DNTR3WXpUOUJTUXB0bjRIWU9STXZ3QnFLWEEwelBnQXcxQ05xUQ?oc=5",
+   "source": "제주뉴스",
+   "source_url": "http://www.jejunews.biz",
+   "published": "2026-12-23T16:42:40+00:00",
+   "id": "b1ca0c9f5a",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -500,6 +515,22 @@
     "capital:pf"
    ],
    "regions": []
+  },
+  {
+   "title": "폴라리스오피스, 산학협력 확대해 미래 AI 인재 양성 나선다",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81QVFHRzFvdFlZNDREd0RVTGFLSTItNmtEeTR0R3ZIM2xyQzlNV3RoZ0ZYdExWaTI0Z3FJOF93R1g4NEdCaEk2azZaQkNIcVE?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-23T07:53:30+00:00",
+   "id": "54530998ea",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "새만금청, 현대차 새만금 AI 데이터센터 건축허가…10조원 투자 본격화",
@@ -20206,6 +20237,19 @@
  ],
  "hidden": [
   {
+   "title": "美 민주당 의회 장악 앞두고…UAE 측, 트럼프 일가 가상자산 기업 지분 49% 기부｜Global Money Club",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1samRtOTh1VE9ZQldCTUduYXVtUG55dmRjcnFIRk1iemtiM1JjV3JrVTBvcU1pWU1vWnQxQXVacXBnQ0dhOW1nVzdqOG85YVBqTl9OaGkwekJzQWM?oc=5",
+   "source": "중앙일보",
+   "source_url": "https://www.joongang.co.kr",
+   "published": "2026-12-23T18:07:03+00:00",
+   "id": "f818f36a8d",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "[패트롤] 이천시-경기광주시-성남시-여주시-용인시",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5RlBQaVE2UVd2UktCZUczRUZxZy1Nb1J2M2NYdVdRTlN6bDVpekxpVkVQVVJJZ2JCeU9seWZ5WUpqM0FpWHREXzlaSDBjV0dMdjQzem9NbnZxT3c?oc=5",
    "source": "에너지경제신문",
@@ -30435,6 +30479,19 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "파르나스, 양양에 39층 호텔 열었다…객실 90% 오션뷰·91% 스위트",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QOFBuak5wT0plNVNpNDNCaWQzZmV6VjNLQmhCNS1CdGJTcERTTHBZZnNNSnM1azRReGpYQk90LVBVR2h4UEFPQ1lIZDE4R1JSTVR4el8tdFlVaXgzRVNB?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-18T00:41:51+00:00",
+   "id": "de516fc829",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
   },
   {
    "title": "사람들은 왜 그곳까지 쇼핑하러 갈까",
