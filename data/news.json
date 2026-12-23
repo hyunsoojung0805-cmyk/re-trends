@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:49+09:00",
+ "updated": "2026-12-24T01:49+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1300,
+ "count": 1302,
  "items": [
   {
    "title": "“수도권 연결 넘어 산업·일자리 갖춘 경제도시 도약”",
@@ -8946,6 +8946,21 @@
    ]
   },
   {
+   "title": "현대차 9조 새만금 투자 ‘AI DC·태양광사업’ 집중",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GR0c3UC1BNVg5RVNxSXoxTUlOWVVIV0h0RmZIcHB6a0Rva1lvZUxFa3FfY2hsVElnR0Yzc0lTRGxuOTVyek5xbnVDM1Y0RUNpUjgtelYtczZDc2hfWFEwakw5X0hMNTNn0gFsQVVfeXFMT25tMS1ldHc4NmNsNkRMcktSeHNlOVBUZDMzUW1DMlZ4WXJld0FvOFh3bDNGbTRYejBzTk9ld3NPeGZXM2pyRC1IWU1yS3ZoRG9YdmhoX3hKVWFGYUZjalVKWVZOVnR5UWp6MzRV?oc=5",
+   "source": "정보통신신문",
+   "source_url": "https://www.koit.co.kr",
+   "published": "2026-12-21T00:16:23+00:00",
+   "id": "5352bd17bd",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "행정공제회, 코람코신탁이 추진하는 서울역 인근 오피스 개발 프로젝트에 투자",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92bmExcjlBNmxEeTBQMTdnd0F1Y2EtN0JYNXNxQmtFdFN3MmdJME4wVk83cUlaN0NqbFBtOUJKd21lY2syTk12UGltbzVPUFRkZ3MtWTR5WjhxN28?oc=5",
    "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
@@ -9310,6 +9325,21 @@
     "development:logistics"
    ],
    "source_url": "https://www.joongangenews.com"
+  },
+  {
+   "title": "폴라리스오피스, 글로벌 AI 영상 ‘힉스필드’와 파트너십…기업시장 공략",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UcGJDLVZRWXpoa0NlbzlZZDJJYk5uWDBHQ3ljeHdGUEVWU0QtZ0dhX3UtVklJVGhiRHFpNVIwNmJqWE5PdXdMMzNmZVZxdkhVREstRQ?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-20T23:41:00+00:00",
+   "id": "8f260d7cff",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "폴라리스오피스, 글로벌 AI 영상 플랫폼 힉스필드와 협력…기업 시장 공략",
@@ -12788,7 +12818,8 @@
    "raw_tags": [
     "shinsegae:group",
     "shinsegae:property"
-   ]
+   ],
+   "source_url": "https://www.joongangenews.com"
   },
   {
    "title": "현대차그룹, 새만금 AI 데이터센터에 10조원 투자…2027년 3월 착공",
@@ -15951,7 +15982,8 @@
     "development:retail"
    ],
    "raw_tags": [
-    "development:retail"
+    "development:retail",
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -20125,6 +20157,23 @@
  ],
  "hidden": [
   {
+   "title": "[패트롤] 이천시-경기광주시-성남시-여주시-용인시",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5RlBQaVE2UVd2UktCZUczRUZxZy1Nb1J2M2NYdVdRTlN6bDVpekxpVkVQVVJJZ2JCeU9seWZ5WUpqM0FpWHREXzlaSDBjV0dMdjQzem9NbnZxT3c?oc=5",
+   "source": "에너지경제신문",
+   "source_url": "https://m.ekn.kr",
+   "published": "2026-12-23T16:03:52+00:00",
+   "id": "e3c0302436",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "경기",
+    "이천",
+    "광주"
+   ]
+  },
+  {
    "title": "장보기 넘어 가족이 머무는 쇼핑 공간으로 즐긴다",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RmlYYnpUb3dqeTRNcTBkUG9DSlhnaEgtd25kSkMyeEROYVFIeFZHeGhXeVpuc1VJcW9FTmFLRkVkQm9uUzZyTGhTZmI1NFEyUFN0d0VB?oc=5",
    "source": "중앙일보",
@@ -20369,6 +20418,7 @@
    "id": "833d84773a",
    "tags": [],
    "raw_tags": [
+    "capital:investor",
     "capital:pension"
    ],
    "regions": []
@@ -20691,6 +20741,19 @@
    "pro": "더벨"
   },
   {
+   "title": "코람코, 2027년 정기 임원인사 단행…전문성·성과 중심 세대교체",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LMExnMG9HZHJrOFY4ci03WlY2Y2hTamlqN0pXamNBRW53Q2t3NDJ6clAtVzVFYnkzR2VlRnYtSmNzSW5kWHVGbUdyLVNzSDl0ZnpNWmdsTVNIQ29DU1ZrWENNaG80MkFqUlBrZUp0NC3SAXRBVV95cUxOMGFqOHRXTTZGbWVja1ZEc1RzNWU1N1JKaklkYWZ3MW96MmJtTzZ5TEtPd1Q2S09lWi1VS1VySEtEQ1FhTmFBUDlUS1Fqb1pfcjA3Ul9WOFlHM3lDeUVZMTNsQ3hrUDd2aDh2OTAzR3gtWmptUw?oc=5",
+   "source": "주간한국",
+   "source_url": "https://weekly.hankooki.com",
+   "published": "2026-12-23T07:07:52+00:00",
+   "id": "821bfd1702",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "농협중앙회 품은 전북…국민연금·국부펀드·공제회 모여 '금융 메카' 도약",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zbWFUVzhZeG5BVU9obE9JU3Q1eERheTdRbzlha0hLeDlLczFoSlNnWlc0eWtFVDFNZWlZYk1Fckdmbld3OFlBWklqVHlpemExamwzQTVCbDFCRnNtMm14MnRUYjFGV1JFaUNYbtIBb0FVX3lxTE1KQ0lPbDNJT2tiejNCdUpUemhaazBuRlozV2szQ19uRVpiSlN4bDNMX3NrZldDTW91R0pid2xnWkNpSmkzejdmTWVGMTRJTlNaV2UyS08zOTFKdmRKaVJVeDNQeE5rMXQ2aWRxbXdkWQ?oc=5",
    "source": "한스경제",
@@ -20726,6 +20789,7 @@
    "id": "4216c6ccf1",
    "tags": [],
    "raw_tags": [
+    "capital:investor",
     "development:office"
    ],
    "regions": []
@@ -21473,6 +21537,19 @@
    "source_url": "https://www.kukinews.com",
    "published": "2026-12-23T04:18:54+00:00",
    "id": "8719e1833a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“국민연금, 따로 신청 안 해도 통장에 쏙” 자동지급 서비스 추진",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RU0I2aXN4TUQybE9MY2xCSE02X0E5T0RhYnVjYW93Ukl0eFc4SmctbDBMdmQ5RUczU0JYRm5hRXJXU092TjF0d1ZEc25xTEFPVHV6OUNULXlTQQ?oc=5",
+   "source": "이투데이",
+   "source_url": "https://bravo.etoday.co.kr",
+   "published": "2026-12-23T04:12:00+00:00",
+   "id": "03d6946eef",
    "tags": [],
    "raw_tags": [
     "capital:pension"
