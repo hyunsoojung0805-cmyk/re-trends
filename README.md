@@ -17,7 +17,7 @@ Google 뉴스 RSS를 분야별 검색어로 매시간 수집해 `data/news.json`
 3. **Settings → Pages** → Source: `Deploy from a branch`, Branch: `main` / `/(root)` → Save
 4. **Settings → Actions → General** → Workflow permissions: `Read and write permissions` → Save
 5. **Actions** 탭 → `뉴스 자동 수집` → **Run workflow** 로 첫 수집을 실행합니다.
-6. 1~2분 뒤 `https://<깃허브아이디>.github.io/<저장소이름>/` 주소로 누구나 접속할 수 있습니다. 이후 매시간 자동 갱신됩니다.
+6. 1~2분 뒤 `https://<깃허브아이디>.github.io/<저장소이름>/` 주소로 누구나 접속할 수 있습니다. 이후 15분마다 자동 갱신됩니다.
 
 ## 검색어·분류 바꾸기
 
