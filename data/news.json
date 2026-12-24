@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:22+09:00",
+ "updated": "2026-12-25T01:20+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1477,
+ "count": 1479,
  "items": [
   {
    "title": "55년 전 성탄절 아침, 하늘에서 쏟아진 비명…'대연각 호텔 참사'[그때 그 사건]",
@@ -622,6 +622,21 @@
    "source_url": "https://www.insightkorea.co.kr",
    "published": "2026-12-24T06:31:33+00:00",
    "id": "667448da24",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한양증권서 ‘OK증권’으로 교체?…최윤 회장 ‘증권사 인수’하나",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MRHRYUlBBYXJxSUd5NlJ4SVRmcjRDa0ZxS1VSUFRMVlg0TmlKYm9Yd3dTXzloZTJRZFlTUDltMWY1M2NUQ09sY3dmUmVUSktoUFNnTEM3dmdIaWwtMWQ2RFRTQVFMTlB4MnZpc2IyQWZaTXfSAXdBVV95cUxNTzhUaFIxNHFBVERqM0tLeGpZLS04TXN2dDNHZjNnUld3VzZtVlFRdk9rcmZ5eGk1Q0UtSEtLZzVPUEZGcGVNckdjMEFibVdNVm1BVjJLejNfYkFxMXNZbloxWTVMRWEwMHNCcDBQWlVoeXdkRkx1bw?oc=5",
+   "source": "인사이트코리아",
+   "source_url": "https://www.insightkorea.co.kr",
+   "published": "2026-12-24T06:31:33+00:00",
+   "id": "18b6b0803e",
    "tags": [
     "capital:equity"
    ],
@@ -3730,6 +3745,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 동부화물터미널 620세대 복합개발·고덕강일 시니어 복합시설 건축심의 통과",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HdXRjdVlHWHFUWlR1SnZjQUxmNFpkeDhfcGFZM1d6aWhGNmtHVWdHUDRqMFVZMUlGQjZwenZGY3A5ZHpVQm5JTEl4STNkR0dBbkI5RlFoclYtYkgw?oc=5",
+   "source": "피디언뉴스",
+   "source_url": "https://www.pedien.com",
+   "published": "2026-12-23T04:13:08+00:00",
+   "id": "fc34df39ff",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -22933,6 +22963,19 @@
  ],
  "hidden": [
   {
+   "title": "한국교직원공제회, 강제 지방이전 전면 반대…정갑윤 이사장 “노사 한마음으로 대응”",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhcjhhY3g2ZXl5MkV0c0t0TjFoUmN0NzZIUnA3Y2Q3WTJ5cjlIaGhOX2tqWUc2OGhUR0dEYnhSMTB3S3hSclc3ai1LazFxcHc2N2dtQkRNU013NnZDOWdnNTJmM2U1eEhG?oc=5",
+   "source": "공감신문",
+   "source_url": "https://www.gokorea.kr",
+   "published": "2026-12-24T15:43:08+00:00",
+   "id": "bf2a875bf0",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "2027년 세금·월급·연금·복지 혜택 이렇게 달라집니다",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjNqdlNRNlphWHA2cG9MckRPZkFLQ2ZSVmtfQWV1VXpxblE2dEF0b2VBZk05dzJtTnhFUHk0TzNjZjVlUHdBM2R2cGttc24wS18tZjJnWkQ3aENRYm1PcUVCZDRtcjFFcXp5RTM4Z01rNVc4bUVFeDlyenVyLTVKSTQ2UFcxaGNucTdYSkFmUnlMY1VjbThCdDk1ZlVYdTQ?oc=5",
    "source": "데일리바이트",
@@ -22955,6 +22998,32 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금 내년 국내주식 비중 상한 24.8%로 조정…환헤지 1년 연장",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pVVJRQm5KcXZWQ0JFcWFsZXZUcXE5bG83OS14VWpNS1IzRW1CQkhKNHNNTUh0NnpoRE51Z1Z2QXA0Q2NuaWMxa1VtRmVYbXJ4eFBTbFdFc0pObklqbU5paEZIckVFQU5QQ0E?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-24T14:34:00+00:00",
+   "id": "2c6058faa8",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "호텔 대기업 IHG가 에어비앤비에 도전장을 내밀까?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tYkZPNV9udzZfNEVnWUEzUm1iRm0xM1pWdWdET1pnZDNqLUVKM1hMUHdnVFpNVVRINEluTGd0UXRiYXhQdlduOG5fLW1yN0F3eUpsT2x5N3lqTWh4R1BSTXRFRVh5OWxNbTZwd2JLbTdnUQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-24T14:33:31+00:00",
+   "id": "3964eed9a0",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -23154,6 +23223,32 @@
    "regions": []
   },
   {
+   "title": "국민연금 국내주식 허용범위 축소…환헤지 내년까지 연장",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xNlBVYWcyanJjQVJXcU5WWjZpTzZSSnlYMGVxQzB3U2dFWXc5T1Y1LThjdVlLZDhRNGVJTHk3RDJVWFVwaGtEa1pEQQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-24T11:53:09+00:00",
+   "id": "70f5e2b803",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 투자 허용 폭 축소 … 내년부터 ±4%p로 조정",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeXU2RnpZUjRaR2JZUzhnc1FHd3VPR2NMajctYTRkTkJpd1VGU242ZlllTnU0QzlydzZiZnBORU0zNmJDRlR2c1ZWcEczOWpOM3JkcTBTc0RUTW90VHBpdDBKdmd5Zk81VmlaS1dDNjhtYTkyVnA1S3NWc9IBgAFBVV95cUxNN0tNdkhYM1pJSV9FOUJPejVidlV1NWlCRzROVFZmZ0p1d213RldsTzIzNU94VklmdzZHcVVxb1JxclExN0pYQkk1RDFwd2ZETHN4Y2dERW1DVWFYRHZoRU8yR3pCang2UkExazUyLWdwUzZvOGE0Zy1ZcUJad0dGdw?oc=5",
+   "source": "뉴데일리 경제",
+   "source_url": "https://biz.newdaily.co.kr",
+   "published": "2026-12-24T11:40:37+00:00",
+   "id": "560588292b",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금, 국내주식 투자비중 허용범위 축소…환헤지 1년 연장",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lUnJqSENqekZnNnlxWGNXSmFZSVgwT1BMLWhCeTkyd0NiUGtLaGRrMU5XWHM2R2NiWE1iN1hJM0xxYWU5dFdnTW1OUGFFLVJ4ZVg0ekdlOVhVemPSAWBBVV95cUxQV0g3Z240eDRZWmFwRkJ4dXdhTlFDRUpDSGJfMWJNSC02cExTdEQxZEpqVnNuQXV3THdCLU5iZDZmczNtLWh1dXNFS0w1RHM3UENVZnBia3RpRjVVRlNuLVI?oc=5",
    "source": "연합뉴스",
@@ -23189,6 +23284,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[속보] 국민연금, 내년 국내주식 비중 최대 26.8%...한시 확대조치는 종료",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLbU5wYkU2SWpkNXl0QWpObFB2WHZxcWpCdVNUa0p4YXVySFdTdFB0M1dINGZpVF84WWgzTGJCZEhOZEVwckxsaVRpMWN5Z05xSnfSAVNBVV95cUxQclZaSXEtTXVMeE8ybHliVjZTZXIzUGUyMDVxUDZMT2ZzZDJiTkxoUTBUMllBbWFwYUh0UXVvLVI5VmVwVjlZSTNCaEs1LWNaSXBaNA?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-24T11:20:07+00:00",
+   "id": "f0dabaf079",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -24017,6 +24125,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트·스타벅스 잇단 노조 반발…'정용진 성과경영' 시험대",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sLVFSTHNoWWwwdlc0THNJMmVaWGdCUWFvY2dlVWtNVF9kb0lTVEhYa1Z4eTZPVEt3V2d2Y01uNG81aE1NYWdKc1poVXYxUy02RXdZbzNETGtaU0ExVWhVV042V1JmOFFJblFoN3ZHT2fSAXRBVV95cUxOLXZLRkNCY0tJUXl6dXJ4cGVxTTQ4TXF6UFJ0TnFBSjZsalpmcFJkVG1Qc3U5MVBYUzNoUWk0S1c3ejBtdm9hdXM0M1VkcUpaVlFmVlBJdWtPRXpkaUd2amNwTGZJV0xkLXZKTno0WDRJanUyMA?oc=5",
+   "source": "포인트데일리",
+   "source_url": "https://www.pointdaily.co.kr",
+   "published": "2026-12-24T03:30:00+00:00",
+   "id": "50df8b4329",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -34709,6 +34830,19 @@
     "development:datacenter"
    ],
    "source_url": "http://seonamtoday.com"
+  },
+  {
+   "title": "믿었던 동료 은행의 실수, 보증금 12억 날렸다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56c0V3V25tMWtxYjljVGlHOTdHa0tvSUg4NnY4cW9mMVhaeTEtQjl5N1haeWQ1TS1ERk9OTjZpeUhJT1RYN2NWMFo1S2I0TmQxQkFqMFB3?oc=5",
+   "source": "로톡",
+   "source_url": "https://www.lawtalk.co.kr",
+   "published": "2026-12-18T08:33:59+00:00",
+   "id": "ec6c6a011c",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
   },
   {
    "title": "스타벅스 사측, 임금 동결안 제시…노조 “수용 불가”",
