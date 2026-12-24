@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:20+09:00",
+ "updated": "2026-12-25T02:08+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1479,
+ "count": 1481,
  "items": [
   {
    "title": "55년 전 성탄절 아침, 하늘에서 쏟아진 비명…'대연각 호텔 참사'[그때 그 사건]",
@@ -136,6 +136,21 @@
    "regions": []
   },
   {
+   "title": "국민연금 거래증권사 1등급 '메리츠·키움'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41aXpWaUplYVZWdWV6LUhpQWJKbXExc1VOUHRwTklEMWVNamdaZ01udlFacVljNGpuNG43TUlhM2RScERyYzNNVjZ3M1M4ajROU2E3eVhsTVdwZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-24T09:10:55+00:00",
+   "id": "933a11bf73",
+   "tags": [
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "[AI 일자리 설계도(1)] 춘천의 4조원 데이터센터, 아마존을 벤치마킹하라",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IXzE4QnF6WWNHRUxhR2tiZXM4MXJrcmVlRDhCOVRyQi1jTldCS3Q4bDkyZ2tPSVRvQVlBYUlOS0FwWE5kYlNaRDFHU3dZREppNDNKZEViYjhwU29mN0E?oc=5",
    "source": "뉴스투데이",
@@ -170,6 +185,22 @@
     "여의도",
     "용산"
    ]
+  },
+  {
+   "title": "은행연합회, 대출모집인 5.9만명 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5ZGx1YVQxX0J0YkQtZkpFU2NBdlcyQk9BanFfaE5zT0c3eWZpalJ5NDFmdjU5M0pyNWhRY0daZHhYS196UlU5d1RJWEN4VDA?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-24T08:56:17+00:00",
+   "id": "f68d054d2f",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "서울 시흥4구역·신촌역세권 재개발 본격화",
@@ -23468,6 +23499,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교직원공제회 노사, 2차 공공기관 지방이전 전면 반대…공동 대응",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14NTAxaXNuYzdxN0pSaVVGTlpXaC1tOF83WXh2aXM3dXVkQjhLVlAyb2h3SjNoT2twMVc1RXg0RFpRR01hLVdsSkRDRHNtcWNESUtSbk14WE9HT2g2TVZfOWZSNUUwdFHSAWtBVV95cUxPdVVlTE1HRXhiUldnMjc2bGVyRENHU0hHUUdUQjNHYXFGelpCUWFzanJxT3hIWnNEcUVkWnJ4eEZTZTB2aUFvTUVOQ2FaNTBtX3ZRUU5yalBweThVMVp0REo0Zm1Ua01uV09xMA?oc=5",
+   "source": "SR타임스",
+   "source_url": "http://www.srtimes.kr",
+   "published": "2026-12-24T08:47:12+00:00",
+   "id": "7c69b62f46",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
