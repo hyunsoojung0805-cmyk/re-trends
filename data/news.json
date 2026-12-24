@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:58+09:00",
+ "updated": "2026-12-25T08:38+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1498,
+ "count": 1503,
  "items": [
+  {
+   "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FT2JOMGlNUXB2NXVHQXh4dnp2VS1wVHNsajN4cEd0eks1aDlKX2x4T0ktX1JVeUt4dHhsdGxhRTBueVh5MnVTRHRpcUVpclp5X0U3S1hCVUVoZ2hSM0RCZm40NGxqeUpW?oc=5",
+   "source": "FETV",
+   "source_url": "https://www.fetv.co.kr",
+   "published": "2026-12-24T23:00:00+00:00",
+   "id": "06de54f69c",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "AI 투자 급락은 성장 둔화 공포…\"데이터센터 수요가 공급 크게 웃돌아\"",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XZE1iYWVJM0FGNmRvdXJDY1N5SDJOTHl1ZGdKdTgxTHMxUFJTZVl1eExyRml4SVRqVUNlRWtTblFTdXZVal8tZ01JVFVEVzZqbXkzTlluS1FMVTdKekNTa9IBZkFVX3lxTE1qMm5KRGNfQlh1VEJyYk1rbTItM0pFcGJwVVpEVVRqTWdsR2M4Um1aT25iaHhGWktSV1dJSzBjYzRORzYwTnVLUE1FdWwxY3dtQ0g1MlRFaUhTMjdhQVZnb09HaHlpdw?oc=5",
@@ -52,6 +67,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2026 K-산업 결산 ④ 건설·부동산] 장부엔 흑자, 현장은 청구서…갈라진 PF·AIDC 문턱",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYkJtUUtDNkFBZjhDWGpEeC1talR2b0NocGY2YzFrcXNBR1BZY2F0Ulk0WGFXOXAtZmQyWGNYWXZNd1dMai1BR0xCOGxEWkhnRktCNTB1cmx1eEV6YjBZSDBoaVVkUDB4VnBFMw?oc=5",
+   "source": "뉴시안",
+   "source_url": "https://www.newsian.co.kr",
+   "published": "2026-12-24T22:07:42+00:00",
+   "id": "12a6961617",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -158,6 +188,21 @@
    "source_url": "http://www.mediatoday.asia",
    "published": "2026-12-24T09:54:00+00:00",
    "id": "cd2b48e8c4",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "울산시의회 홍성우 부의장, 역세권복합특화단지 개발사업 관련 주민 간담회 개최:중수청일보",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02aGplU05fckJPbXJWdTdoQmUyVmpNMmhSem1oWlh2ZEEzRmw1X2hyMXRLN0RUVFhpRlhMNUVKRFhQQ09LWTJwY9IBZEFVX3lxTE4xOGRadm5XTzVmZVZjZGxobkFfMkZETjl6RVUtZm9IVk9rSjhWTVUybE8wM3BPLU5RXzV2WUY4LXd6N19JMm9jbWVGdGxRaVE4bzlDWDBmNGROQzIzQjYxOTBYaEQ?oc=5",
+   "source": "중수청일보",
+   "source_url": "https://www.unionilbo.com",
+   "published": "2026-12-24T09:54:00+00:00",
+   "id": "70fdd3484a",
    "tags": [
     "development:mixed"
    ],
@@ -1962,6 +2007,23 @@
    ],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "HM그룹, 9241억원 상암 DMC 용지 매각 경쟁서 우위…서울 대형 복합개발시장 진출 가시화",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81Q1I4RUZmdndOUUxkR1VFRnZJaXZTTDJScTdDRm9iZTh0N2d2cXBLYkpNSTJoNW1fY3ZmYkNfSHhpNXY3UmVSeXlfLWZmVWY3aWJMc0gwXzlJMnd1MGgweUJ0cmgtTkN1NHEwRXNR?oc=5",
+   "source": "업코리아",
+   "source_url": "https://www.upkoreanews.kr",
+   "published": "2026-12-24T00:24:25+00:00",
+   "id": "787ce19f7b",
+   "tags": [
+    "development:mixed",
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:mixed",
+    "development:retail"
    ],
    "regions": []
   },
@@ -8082,6 +8144,21 @@
     "development:mixed"
    ],
    "source_url": "https://biz.chosun.com"
+  },
+  {
+   "title": "삼성물산, 3년간 도시정비 수주 증가율 '퀀텀점프'...1위 현대건설 맹추격",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rN0dSR3VIcFI5bTNKU3NKbnExRzVlU3pSUlQwTzhLdWNiTWJyd1dnWnlRdXNzYTF5VVZTTTd0RUtHOU1ZZWZJYk9PQ1RaYnQ4Zi1mVGxJNnBLb2E1bnl3aVlPMlU3YzNWc0ExOEQ2NnBlUU1yNkdKMzJ4OA?oc=5",
+   "source": "빅데이터뉴스",
+   "source_url": "https://www.thebigdata.co.kr",
+   "published": "2026-12-22T00:00:00+00:00",
+   "id": "1ea27c0033",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "[단독] 메리츠증권·KB운용, 8000억 대출 PEF 운용…올해 두 번째 규모",
@@ -23264,6 +23341,58 @@
   }
  ],
  "hidden": [
+  {
+   "title": "교직원공제회 노조, 지방이전 강력 반대…사측과 공동 대응",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wdU1KbWtydkIzZnFBR2liejM4RjhacTl3YS1fYklVajV1N1B2aGJpQ0pjVV9UMlRHd1dRWmNBa3UwXzRGM0dMRnV1ZVBYeFlpODR5a1dWbGlicGRkR2doal9GSFE0OXNHd01J?oc=5",
+   "source": "BBS불교방송",
+   "source_url": "https://news.bbsi.co.kr",
+   "published": "2026-12-24T23:28:32+00:00",
+   "id": "9d9d930254",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교육부 유관 기관도 줄줄이 지방행…교직원공제회·학계 반발 확산",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01dTBKd3p0d0tnekhTbzM2MnVzRUNNWGt6RmFuZmJ1VV9mS1F6NF9RRDJaamV4bmNmM2NpRnpaaG1hZGFYdVpDcE5BMzV5TnNFcHp0WkdtVXZmUQ?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-24T23:00:00+00:00",
+   "id": "ef47869d1a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금 내년 국내주식 비중 상한 24.8%…한시적 환헤지 1년 연장",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GX2xxdjVWZ1c0T2NLcmhYZ2ZTM0hoeHYwai0tUXRCUTdvQ2NfMXpNdnJ5MEE3SVlSckJxdTNteUM5bEpuN190WnZtTE1zUldpY05OenhmVE1oTThvRE53SXoyanc2dTFq?oc=5",
+   "source": "공감신문",
+   "source_url": "https://www.gokorea.kr",
+   "published": "2026-12-24T22:53:16+00:00",
+   "id": "ad22281ae2",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 연말 할인 이어 점포 확대…인력 재편 쟁점",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pODBUX2xlcnp2cTBaOUFRNUNvMWZ0RE9mOENPZ3BveUF0OUpydUJhUjRxbG9iRk1xbDF5VUlCRkZqcE4ybXotN2Utbw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-24T22:49:00+00:00",
+   "id": "a835c10ae0",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
   {
    "title": "한은 \"금융시스템 대체로 안정\"…취약 자영업자 연체율 12.5%, 집값 기대는 경계",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0VXJ6bVJwUjY1WHRHNnJYM1ZiX3RDN2xDSXJqcUlMNWZvaTlwdTd1Tk14LVljODJfZ2VYd3FqajJaUU1IaXBwakhKeGc1UDV3ZUdjeXY4eTVNUmVGRldma01QdkFpb0FQeDVr?oc=5",
