@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:57+09:00",
+ "updated": "2026-12-25T06:35+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,24 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1491,
+ "count": 1492,
  "items": [
+  {
+   "title": "[AI 시프트] LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kb2JQamVKXzdtYXRoRU1DZEpWdXVNQUxTQmttMkNpemx6anNDM3hYYnMyQkVHdHNFRWhqUm1XZWlIQTl6bU5DWTJfaGFCVWM?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-24T21:20:00+00:00",
+   "id": "521dc4f7f4",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
   {
    "title": "55년 전 성탄절 아침, 하늘에서 쏟아진 비명…'대연각 호텔 참사'[그때 그 사건]",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DZWRBR240WWl5RXMxa2pub1BWd3JkbzdhaDBKbFlGdFRqaklCRUhvZi1DWENZcVNCOWJoQVVUekl0c0FNaXBvb1ZYTlFKTzU5NXg1SHRzbWdQX3VOc1JOSNIBeEFVX3lxTE93aTk0STlhanA4UXlyMjEtUkpZbWJybTdCTlA3UXk5dEYxcXJZWmpRbzF2ajBJaEM4RWc3ZDA3X0lZSW0wWmpybnFNV3g3Y2xBTk1LQmtEWDRiY3VXY0RWbHRHRW50VlpGd0xPLTJfMUpjNlVHQUdNUA?oc=5",
@@ -23152,6 +23168,58 @@
  ],
  "hidden": [
   {
+   "title": "\"美 디벨로퍼들 오겠다고 줄 서\"…韓 인프라 공기업, 미국에 첫 거점",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jNGNyenVQVjJodndmXy02OGZ4RFJQMlZVS2Fkd1liTE5XQzRjRHhSVVo2Ty1pc04ydzZrTXJrWmxJUUlqUDh0TzhYamZMS3YxNlRULTNsUDQ5dzQ4d0F6ZA?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-24T21:30:00+00:00",
+   "id": "9b34add609",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5scjZIWGR6SzRmZ3Y3d2hJS2VCeHFjYWtMTEo1enhYTXNNM05hV04tWHV3VWoxTjd3akhXZ3pkTHRLeFVFcjFqRkliWktjM0ZJRFJWbm1TMVZPeVk?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-24T21:01:01+00:00",
+   "id": "f5592da12d",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "카카오페이, 동대문종합시장 4000개 점포 디지털 전환 추진…스테이블코인 활용도 모색",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aVGhKX0E2NENoLTFxLUN6WEJ5eGE0MGNCMmNzU254N1pDVDdwbGE0aFhZMkxJbm5Wa2JwSFVnT1ItMEVxTGFLX2RSWno1MXBDY0RSbHFkalRiMWkwdnR5NFpLX0hkSTJoZEtJ?oc=5",
+   "source": "라이센스뉴스",
+   "source_url": "https://www.lcnews.co.kr",
+   "published": "2026-12-24T21:00:00+00:00",
+   "id": "617ec71605",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "美 땅 사서 아파트 짓고 임대까지… 매각 차익도 노리는 건설사들",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXk3Z196aUgzeE1KY0ZGcGZwbGh4ZDdxVE5fNHRreWVvVmJJYkNoS3JzOE1UeEtfbWJRakxfU05RTjdNLWloMngzWGJsU18wMkJPQ09BVjRoOVRFZmFLT2lzaVQzX0lseEJOc0tEMU9ac3lIdDkwbVg5RXNwb1JUSTRGdktqcnJMdU5hT1l2RnV4N01uNFJUMtIBrAFBVV95cUxPM0dUM1FUQlFJYTlhbkpZQXg0QThGQnNlemhJOU42ZERMYkJ0MU9xY2Z1MEZzdjl4dzFKRThpV19oQlNYOWE4WFlFZG1GdXJsbWREeV9lemVsbEt2M3QtcEdtWng5ODRsaVJQTE1qQV9nOGpFTnJPTHhfTkthS1paaXNVYWpodE5RS2Q0SU9vUW91T3VkWTVBdXBkWHVsRGZKMEtmd181TUpTVjl6?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-24T21:00:00+00:00",
+   "id": "95ed5704c7",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5",
    "source": "매일경제",
@@ -23898,6 +23966,21 @@
     "development:office"
    ],
    "regions": []
+  },
+  {
+   "title": "현대프리미엄아울렛 대전점, 크리스마스 연휴 다채로운 이벤트",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jQkFQRzdMSmotUzlaWWVVY2lVWUpYQXVkUi1uSHFJZElnQ1BXakRUc2tQcXd0YTZySUw5WERZNEttNVVXa216X0hsbFdIbW9TOW1NN2lUci10b2JjYTNkTw?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-24T07:00:21+00:00",
+   "id": "cc82afae55",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "북클로징·윈도드레싱이란? 연말 기관 수급을 읽는 말",
@@ -26176,6 +26259,19 @@
    "regions": []
   },
   {
+   "title": "해운대스퀘어 초대형 전광판에 ‘내 모습’이 뜬다… 겨울맞이 ‘조곰이 매직쇼’ 가동",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvYndfUTVRbU1vMGNCSDJPbjFSbG9NSDdCYnZtSE5oOF9icU9TTHVLc1JvRlBvREJNNEd4TjR5dHJvYi1BYU5fSWxkU1NlR0NjbGhoT0lxSWZUczZEMWhyYjliZGN3QVk?oc=5",
+   "source": "지이코노미",
+   "source_url": "https://www.geconomy.co.kr",
+   "published": "2026-12-23T06:50:26+00:00",
+   "id": "6523612767",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
    "title": "LH 인천지역본부, 인천메세나 송년콘서트 성료… 지역 기업 50곳 상생 결실",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WWUFpc01ETDN4V3VmQW9Yd292SzVkZF9tNEVOZ04xM2pPRzE0ZDFhMkdZNVBYOHV5QnJNT0ZrSmlNbWgtZkdKQXU5ZFpCakJNQWRqN2RZdS14eWg5UnNIejBR?oc=5",
    "source": "경기신문",
@@ -28079,6 +28175,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 장기근속 사원·대리급 대상 권고사직 추진",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfOHNUdVJVWExJR1g1cjIzc2tVZEZvS0dWTmdNVXJweFdYa09MSnRWbFNPOWEwYldoRDNxQ1B0d0hCM2JTelc4VzZEVmN0MWdPUWdZRDRKQnFtb1F6dk5qZ0JzNzZBM24tMEtCY3NqVjREdW_SAXdBVV95cUxPakZtM1NlYnhmSk83WFJVM3dEc0NkVVVOMzFHQ2dXUUphR1ZkWHhaVDU1TnpKd2N4RXZFSllLY3NvVmVJWlRCNHRnQ3piMWFxYXRqS2lzSjM1ZmxtbTYtWnU2M0M1alVVU3lneHNHa3g3R3JOM1BGOA?oc=5",
+   "source": "스트레이트뉴스",
+   "source_url": "https://www.straightnews.co.kr",
+   "published": "2026-12-22T23:34:51+00:00",
+   "id": "6c369ad5d3",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -32254,6 +32363,19 @@
     "capital:investor"
    ],
    "source_url": "https://www.etoday.co.kr"
+  },
+  {
+   "title": "CJ대한통운, 물류센터 생산성·비용 검증 시스템 개발",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXZncWlPQlBQREtpTDFNZVR4MTNlUUVFYWxlVWRIdVF0eGNlYmw5bVltQ1EwbFdKdjBaTkpQYWE0SlBsSmlYMDdsZmRUNVZtSGhPb2JJYVlhMEx1MnBROWgwOWZaSFVOUFhrNkhZbU1sZi13TkpOamRfNXpGTERSS1lSaEpfc2xKQ2l1eDhFa1V1ZDgwNW1fQzNDNGNlX3FmQi1fbUF0Nm9FS0JN?oc=5",
+   "source": "Traders Union",
+   "source_url": "https://tradersunion.com",
+   "published": "2026-12-21T07:14:28+00:00",
+   "id": "36805ed73e",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "이장섭 청주시장 \"CTX 역세권 개발 구상해야\"",
