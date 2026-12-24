@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:52+09:00",
+ "updated": "2026-12-24T20:45+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1463,
+ "count": 1468,
  "items": [
   {
    "title": "국내 최대급 디지털엣지 부평데이터센터, 1.45조 3차 PF 연말 약정…기업은행 대표 주관",
@@ -57,6 +57,21 @@
    ],
    "regions": [],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "울산시의회 홍성우 부의장, 역세권복합특화단지 개발사업 관련 주민 간담회 개최",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zUW81VU5ReDRvcTRNNkU3bUZ4TWdJcEpPYmNFRmliQkxEa2pueUNBeXhITHloMDd4SU1QUzhreVV0OEd2U3dhR2RR?oc=5",
+   "source": "미디어투데이",
+   "source_url": "http://www.mediatoday.asia",
+   "published": "2026-12-24T09:54:00+00:00",
+   "id": "cd2b48e8c4",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "두바이 부동산 사상 최대 거래액…해외 투자 모델의 기회와 위험",
@@ -202,6 +217,21 @@
    "regions": []
   },
   {
+   "title": "청량리 전통시장 정비…역세권 최고 높이 110ｍ",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QS184dlA4VlNfakplbXl5Q2N2cGEwSFJ1SVVWTVBNMHF3TVpfTVMxSWtWTE5kbTVNdmphMGdWQWdUYVYxTnc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://m.mk.co.kr",
+   "published": "2026-12-24T08:22:11+00:00",
+   "id": "fb046193f7",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "신세계프라퍼티, 이마트에 1조원대 자산 매각⋯개발 실탄 확보",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83YTNKbjNDU0g3UjQyWmgxTHh5ZVl6SjAwWmR6RjFuUGpGMmplbER2a0tWSUNoLW1BWVdvZnpBcE5TRHVwYmNaLXF1WDdIaFNONUlmUVRXaDNodFoxQ05BR1FtQ3lTY1RMU1JFTXE0WQ?oc=5",
    "source": "엠투데이",
@@ -238,6 +268,23 @@
     "development:office"
    ],
    "regions": []
+  },
+  {
+   "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입…서울 신사옥 건립 추진",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBab0RGbktZUi1hdi1razBndUNoLTNMOTQxSEMzclEtVXhyX3BEMHJKejFiT1NoT1BYRzZfSkFzMFBKcFIycHpBU3BHVHZsSVJOeW5oV1RB?oc=5",
+   "source": "지디넷코리아",
+   "source_url": "https://zdnet.co.kr",
+   "published": "2026-12-24T07:40:45+00:00",
+   "id": "805d606e3f",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "공공기관 지방 줄이전에…내년 오피스 매물 15.9조 쏟아진다",
@@ -772,6 +819,21 @@
    "regions": []
   },
   {
+   "title": "오피스 품은 주상복합 상가 주목…서울 중심 '충정로 GL 스퀘어' 눈길",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OLTJfcnJ3ZUIyRUVYeXlCRVZjRVFuMGtJd1U2ZzdORTRGeEpFX2dMeEdvaXJwOFlFNmh5aVJwaTJTc2tXcWVPNTg0VXhMQnFUcXNRNjZEV1haVUQtdmhJTFhuNmdPdmpU0gFsQVVfeXFMT29ZbDhraVdYTUVsN1E0T0lZb0liLXN1RGQ4S2VQSnkzWFEwLUpXU2hjdjJCUXhzUy1zbDVqSFhLZ1dmcENpRWIwcTNCZWNQRUtKU0tueEpxMjhia3dLTDM3T3E3XzJETmlHaU9O?oc=5",
+   "source": "AP신문",
+   "source_url": "https://www.apnews.kr",
+   "published": "2026-12-24T04:53:00+00:00",
+   "id": "133fa09f4b",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "힐튼 부지 PF 1조8854억 만기 153일 앞…시행사·현대건설·이지스 모두 압수수색",
    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQclhGcjBMYjkwdnN5VWRMY1c0eWlVbER2UGFGZHJaUnk4UHRIRDE3bEExN1RUSHUyY2Jhc09YcGlMRzdZeVpnMTVQZkhubl9CNExHVUZ0cUdwTW13NjF5UzcxbHE3UmlXUUNLT1VwOThYZXJHYU56YzFzZmIycFQ1Tm1aVHRrdE5US0pWeHhPNTBxRUhESGpUdTFjc2MyNFpjQUZvelY2ZjA4aThycVdheGJKTFJCdGNXampoaFFiNFJFdUR0Z1RkQ1lvOXRKS0pCYzlsazJUaHpQemZlZjBzT1Rta3hRaFREdy1ZMnBJS2M4NnJJQkNVaWs0WDJBc05mMnM2WkxseFlSLXJ3emJtRVpwRUMtcVVXNE9La0F1VkVDSDZEQ3Z4ZGs0d0lJUGlwb1N6QXBsX0g?oc=5",
    "source": "뉴스필드",
@@ -955,10 +1017,12 @@
    "published": "2026-12-24T03:01:43+00:00",
    "id": "85ebb19fef",
    "tags": [
-    "shinsegae:group"
+    "shinsegae:group",
+    "shinsegae:property"
    ],
    "raw_tags": [
-    "shinsegae:group"
+    "shinsegae:group",
+    "shinsegae:property"
    ],
    "regions": [
     "하남"
@@ -1629,6 +1693,21 @@
    ],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한은·농협 옮기면 본점 땅은 누가 사나…정부안은 내년 2분기, 국회선 'LH만 매입' 추진",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tYktoMEszMkpjdWFhMHFaTkRKaVpVMXhlYkllVEJjQ1haZjN5TnNhWV9DT19SSDRSdUFUVUpHWFpIZFZ4WXJJZU8waFF1dy1mNDZMUjVRMV82Y1pOdWFRUzdtR19fUHNW?oc=5",
+   "source": "녹색경제신문",
+   "source_url": "https://www.greened.kr",
+   "published": "2026-12-24T00:03:59+00:00",
+   "id": "ae0bb52de0",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -22710,6 +22789,58 @@
  ],
  "hidden": [
   {
+   "title": "국민연금, 국내주식 투자 허용 폭 다시 줄인다…내년 ±4%p",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVek5ZYWY5dzZ5SHRWeF9PQzBsOW85bHd3YnduZWQ2bVF0aV9VZTVCOEVOMGh1UURUU0NPWWpDV25wQmF6a3ZXTDNVb01IZEx0czNKQ0wxb3BPMmtQWDR3?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-24T11:11:37+00:00",
+   "id": "efe13b61fe",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "주가 급등 때 국내 주식 한도 올린 국민연금, 하락장에 다시 내린다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84SFN0SFVZWThpUEJoRG94MGZZT3Z1QmdhODFwUVprdHZoN00zX0w2UnhWeUh6Y0xob1k5eXZHYmdmbXkxc2RRZUVQQUVrRlo1Q0w4RHFnYkNtVGVWdDFxYno2ZE83azFsZjQ2Nktn0gFzQVVfeXFMTld2UzM5TGhzaXlidE41SjhiNVJmSm41SGZBNFJRb1o5c2JTUUMxX2tEUzNlaUFGT1RRT05nOUx6OGMxbEJPU0VmOU9VWXBMbTFtNk9FOVMtaG5NYVB2dlY0Z0Y0cGZ0c1VMcjBGVjVQM1Aydw?oc=5",
+   "source": "한국일보",
+   "source_url": "https://www.hankookilbo.com",
+   "published": "2026-12-24T10:55:00+00:00",
+   "id": "1699b250b2",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "벌교농협 부동산 매입 의혹…보도 내용도 철저한 팩트체크 필요",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZLXFqc3c2cnYyUjJVNF9Fa3hNQnJnQTcyWVk0UHV0Tlk3MF9ZOHBiYWtiMnlRNHdaQzhOLXdxQjM2MHpNOEhnY3lpclc0NWh4dUg2U1NzQUJUdVFad0NVX0dZRVZfRllxQ0E?oc=5",
+   "source": "뉴스깜",
+   "source_url": "http://www.newsggam.com",
+   "published": "2026-12-24T10:49:30+00:00",
+   "id": "cbb93f22f7",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "도대체 왜이럴까, 벌교농협 논란 보도 의문에 의혹만 키우는 보도는 무엇을 검증했나",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tVU91WmtFejM5RUF6NHNnQmdocjF0VVotVVlMSHVjWDQtalB6U0kzLWM1amExSXJIN3E0NGFtWWlxWG9pbmFWcTJVbWtLcF9WUVE0aVVPa3Z1Ymc0bjU1d3hudV9keUNnM1FpcE9rdjJtb2vSAXdBVV95cUxNMWFCVjU0akI3X1RfZm40VW5zMHc5Q2JzWE1pWkhQemJpOWhXQXo2T01Gek93aC12QnRPNzJteWpYeF91bWpITmFFVnJKd2JIbVNrbjFnVG4tbmI5RUNsX2luc2dxQjQyMkY3czZRdkotenpmZGstVQ?oc=5",
+   "source": "뉴스프리존",
+   "source_url": "https://www.newsfreezone.co.kr",
+   "published": "2026-12-24T10:42:30+00:00",
+   "id": "d40eba561e",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "디지털엑스, 305억 유상증자 철회…미래에셋컨설팅 지분 97.84% 유지",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjZZbm5MZXNiX3FoV1ZQZzBmMm9MZGFQRkdvdWdIU25NT2o2ckVkZHpSNExaLUFZOHpWZGdueFUzbDA2SjVOVktfa1Q1cGNseFEwUVlObEttZ0lwbW82TDRab3RVTUFJTjJYLTVxdVpyeDZ6RG51M1h2aGtYbGtyOQ?oc=5",
    "source": "이데일리",
@@ -23296,6 +23427,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "춘천 수열클러스터 데이터센터 용지 공모 ‘코람코 컨소시엄’ 평가 통과",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQTGp5eEhBS3dfbWo5Q1lKaTRDN1JJaFl4UEg3dGFXQTdYUUJFQmRJSllNZ3drbzgteHhjWG9kajFOOXotMG5wbzNYci1vVkhMZWgxeA?oc=5",
+   "source": "타임뉴스",
+   "source_url": "https://www.timenews.co.kr",
+   "published": "2026-12-24T04:02:00+00:00",
+   "id": "af8d1b249f",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -27181,6 +27325,7 @@
    "id": "f64910d42b",
    "tags": [],
    "raw_tags": [
+    "development:retail",
     "shinsegae:group",
     "shinsegae:property"
    ],
@@ -32360,6 +32505,19 @@
    "source_url": "https://www.segye.com"
   },
   {
+   "title": "14년 만 ‘캄코시티’ 2132억원 회수…저축은행 피해구제 길 열려",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IbmYtYmNGZV84V1o1Yk02d3VXOEtldTNOQk1kSDFvZ3gtX0QxVkhFU0l5Z2RQX1V5RC1IbDJMYy1uM1VOMXhmQzNKOGhBMTlXMzlVS1B4TjNPV1RMZmcwbUpR?oc=5",
+   "source": "미주중앙일보",
+   "source_url": "https://www.koreadaily.com",
+   "published": "2026-12-20T20:22:00+00:00",
+   "id": "503f4c9911",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "서울 아파트값 오르고 청약은 양극화…리츠는 고금리에 발목[2026 재테크 고수 선택]",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2dHNrVlcwRXo2ZDl5d0pZSF9lUzBwNmJYZW50RklybWo5NFZaSjBieHA5QThPTHFxYTRuLWlOYVEtcWhHa1N0dDd4OFNWazBNVENVU2FrU0xSQllUY0xrRVdqa1k0UVJQekxIdg?oc=5",
    "source": "한경매거진",
@@ -33638,7 +33796,8 @@
    "regions": [],
    "raw_tags": [
     "development:retail"
-   ]
+   ],
+   "source_url": "https://realty.chosun.com"
   },
   {
    "title": "“내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까",
