@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:15+09:00",
+ "updated": "2026-12-25T07:58+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1493,
+ "count": 1498,
  "items": [
+  {
+   "title": "AI 투자 급락은 성장 둔화 공포…\"데이터센터 수요가 공급 크게 웃돌아\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XZE1iYWVJM0FGNmRvdXJDY1N5SDJOTHl1ZGdKdTgxTHMxUFJTZVl1eExyRml4SVRqVUNlRWtTblFTdXZVal8tZ01JVFVEVzZqbXkzTlluS1FMVTdKekNTa9IBZkFVX3lxTE1qMm5KRGNfQlh1VEJyYk1rbTItM0pFcGJwVVpEVVRqTWdsR2M4Um1aT25iaHhGWktSV1dJSzBjYzRORzYwTnVLUE1FdWwxY3dtQ0g1MlRFaUhTMjdhQVZnb09HaHlpdw?oc=5",
+   "source": "토큰포스트",
+   "source_url": "https://www.tokenpost.kr",
+   "published": "2026-12-24T22:26:12+00:00",
+   "id": "54a5670471",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "CK저축은행, 부동산업 여신한도 17개월 위반…임원 2명 주의",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wbVVZUUdVR25yVmxFaGhwMGJLbFdWSHZZaFVxcGRpaDRIT2w5LVFBNG9CRktKbExtaFlvM2tZM2lnUHo4dThQQjFfQjFEdmVKTGcxMUlVVWVENE1yeDJMTUFfaG85SE5qQ3Npcw?oc=5",
+   "source": "머니앤로",
+   "source_url": "https://www.moneynlaw.co.kr",
+   "published": "2026-12-24T21:33:58+00:00",
+   "id": "d703d3351b",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
   {
    "title": "[AI 시프트] LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kb2JQamVKXzdtYXRoRU1DZEpWdXVNQUxTQmttMkNpemx6anNDM3hYYnMyQkVHdHNFRWhqUm1XZWlIQTl6bU5DWTJfaGFCVWM?oc=5",
@@ -379,6 +409,21 @@
    "regions": [
     "강남"
    ]
+  },
+  {
+   "title": "'패션 아울렛 개척' 홍성열 마리오 회장, 대한민국 중견기업 CEO 대상",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GcGxaRjBsZzFDemQ5dF9wcFZxcmJmNFZtTml3SHNmcFczeEg1QlE4Mi11OWJJRGR0YUlBQ29qNEtmbDlxRHRPNVliX1VkWi1mWlZIdnRJcWhIQk96c1d3?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-24T07:35:44+00:00",
+   "id": "b40768a9f4",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
   },
   {
    "title": "공공기관 지방 줄이전에…내년 오피스 매물 15.9조 쏟아진다",
@@ -2523,6 +2568,25 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "신세계그룹, 화성 국제테마파크 조성 사업 자양해각서(MOU) 체결",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DZDBma3ZzVXEyYVRubWJkMVZCUVNVLWpnV1BwWWNQUkJ5c1MzdXV2d0x1ckpSUjlOS2FGNjF3eEl2WkQyVFlWV19oYnNDbXVTbzVvUDNvWUM1NUVXc3ZGQ0MwQ043SDYw?oc=5",
+   "source": "내외방송",
+   "source_url": "https://www.nwtn.co.kr",
+   "published": "2026-12-23T14:56:07+00:00",
+   "id": "833da0e427",
+   "tags": [
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "regions": [
+    "화성"
+   ]
   },
   {
    "title": "현대차그룹 10조 원 규모 새만금 AI 데이터센터 건축허가…내년 3월 착공 본격화",
@@ -10100,7 +10164,8 @@
    "regions": [],
    "raw_tags": [
     "development:mixed"
-   ]
+   ],
+   "source_url": "https://www.digitaltoday.co.kr"
   },
   {
    "title": "IPARK현산, 5596억 규모 숙대입구역세권 재개발사업 시공사 선정",
@@ -15244,6 +15309,21 @@
    "source_url": "https://www.epnews.net",
    "published": "2026-12-18T08:00:00+00:00",
    "id": "8128a81799",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "수색동 비행안전구역 축소⋯은평구 숙원 개발사업 탄력",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HdDV5Y2xDb1hRMVd0N0FRWnh0ZmtxQmdULUt4UlNycGtub2M0NlFhUWpxek5hTGxKWjFhSjFtei04eEtKTEQ2MzNycC1jTm0xRzhoNXgwS29WMjhCanlLbDBSaXpkR1U?oc=5",
+   "source": "은평시민신문",
+   "source_url": "https://www.epnews.net",
+   "published": "2026-12-18T08:00:00+00:00",
+   "id": "cda5ea98e3",
    "tags": [
     "development:mixed"
    ],
@@ -23185,6 +23265,32 @@
  ],
  "hidden": [
   {
+   "title": "한은 \"금융시스템 대체로 안정\"…취약 자영업자 연체율 12.5%, 집값 기대는 경계",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0VXJ6bVJwUjY1WHRHNnJYM1ZiX3RDN2xDSXJqcUlMNWZvaTlwdTd1Tk14LVljODJfZ2VYd3FqajJaUU1IaXBwakhKeGc1UDV3ZUdjeXY4eTVNUmVGRldma01QdkFpb0FQeDVr?oc=5",
+   "source": "ISSUE ON (이슈온)",
+   "source_url": "https://www.issueon.co.kr",
+   "published": "2026-12-24T22:38:07+00:00",
+   "id": "99d524d8fe",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "‘한국식 트리’ 본 외국인들 “와 너무 아름답다”…난리 난 ‘K-크리스마스’ 명소, 어디?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhem51OEpBWlhVamw2OUdULUVHSXhyczBZX0NBT1U0bzhQSlZEUG12TkJaa3Nsb3Ayc3BVZlVkV0lXX0tUZ3ptSS1vdHEwMV85clHSAVNBVV95cUxOal9BeEg5Y1hZRHR0Wk54b0dKYnM5SUo4YnJxZllOMUtUUE05ZGZLb2NZLWszLUtIM1ZUSjcwWkJZZExyTmwwYnh2bGtoc3p4N3I4SQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-24T22:11:18+00:00",
+   "id": "ce14391ac9",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트, 창립 33주년 행사 이어간다…먹거리·선물 할인 판매",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GeElHdFlFWUMyTXhzNkJDS21CaEFLZkpvYU84UUpSX2pQRjhEWE9JRVNWRlRKNG1IbzBOX056cU5YVDhrbTBmSURBLWRKbV84TlNBU3IyX3BTUmxUOXh6aG1oMWU4M20zTE0tZDNDOUQ0ZXPSAXdBVV95cUxPYl9aaGRYQW15S3UydlBuQWdJOG90LU95LWtNODFld2dVaVp4LVI5MFRLY1NJTWtoZ0o5c1hVa1I4T3RpUWpiajdvQjlUU0VVR2paLWxZWkN0dG1aMnVaQUE2YXFnZVQzX0h3MzJzUXJrNnUzTjBncw?oc=5",
    "source": "핀포인트뉴스",
@@ -24600,6 +24706,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel",
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "카카오페이, 동대문종합시장 결제 디지털 전환 나선다",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WTmdSTDNuTVlOZGt1bFltTTFNVlk3NncxaE45NXlyNUpDVjc4MEFCTWluS0xfRHZlRXhZbFpIZFNZdGppMlZmZVlxTy1JbmFTdXBVSHh4ZHl5SFJvRUZDQTh3U1A4YW80THM4bWdENEXSAXRBVV95cUxNX2tGOEtEa3VTMUFFTldIdnhpYk42d1k1dGtkMkpKOFRGMDVSRmhObHB5UFNDdjFDS21zMnhLSlp5Q1VscVV6UU8yczFIbjFReWZWLU1XSkk5bWViNFROSTRMQzJtWHV0MWdzTWFOcjRUamJ0VQ?oc=5",
+   "source": "포인트데일리",
+   "source_url": "https://www.pointdaily.co.kr",
+   "published": "2026-12-24T02:44:28+00:00",
+   "id": "bbb898bee9",
+   "tags": [],
+   "raw_tags": [
     "development:office"
    ],
    "regions": []
