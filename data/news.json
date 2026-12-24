@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:28+09:00",
+ "updated": "2026-12-24T22:35+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1472,
+ "count": 1473,
  "items": [
+  {
+   "title": "미래에셋컨설팅, 디지털엑스에 305억 출자 백지화",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rOXNteDFZelNCdjgzYU1DN1l1MFF0M3VtZ28yNVdWU1BMWElYYUFkRXc5NWl0WnhIdExmLW81aEpJXzE1eENqQXNQY1RraUU2R0HSAVNBVV95cUxObkdtQ1MxYXc5QVdSUkhqWWpjOGlHd2tmNXE4RGhuM3Z0VkVPNEJTdmFUSE5oRHdxUjU3YXdaUlBkZkpVdjJjLXpLZFo1S3BESk5lSQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-24T13:10:49+00:00",
+   "id": "e557ef2124",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
   {
    "title": "SK하이닉스, AI 펀드에 13조 출자…강남 용지도 계약",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xSzJZNkdGWHhMY2FhZzdiNG4wWnZoSlFNZExQQ2NKNUV4Um9HZ3pFdkhZMjNIaU5raFRlSlB1elhUbnBHb1ZZVWx3dmJ1RXN6ODR3OTMxanFLNnRoTEZ4LVFuVjB2ZWZVWnFpV003NUNZLXNfUllB?oc=5",
@@ -22857,6 +22872,58 @@
  ],
  "hidden": [
   {
+   "title": "국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8%",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93NzVRWUpCZWRHY3BqenNER0RYZlZPQ2w1OFNxRWFMZG01TzVoc0V0aFFNbXl0VkluR3R6TEcwOEUzNkFhS3FNM2swV2pmNnRRd1B5d0hHUkNrVDR0a3VjN1VtckJRbmow0gFuQVVfeXFMTzNEX3FTZi1JUmUzWEdzampuTDIwb1kyeG1GMDlpYjd0UXRaLU1UNmlneVBadjRuTU1kVGFCZGhMTGJpTDN5RlZ4MnFESzNrLVlFMGxrVV9yVWcxeTVHUWJYYmlKcEZXMUVKNDlwSkE?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-24T12:47:52+00:00",
+   "id": "2f0eab53db",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 투자비중 확대 종료…내년 상한 24.8%",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wZWJaNlJfNmt3cWRHbXQ5WkEwS1N4dEQtaXlUMGE2djNndktOZ1VycV8ydlZHdk0tb2RjTmo2ZGlBc1pXUnJqV21oWTVmV0RJVkRZbEJn?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-24T12:39:31+00:00",
+   "id": "8e84292d28",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 투자 허용범위 축소…환헤지 내년 말까지 연장",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XaldIUF9Qc3NndVJyc3lRR2I1dEFRaEdKb3Z5UmplZjdibHVlVVVKOUllcEF0Sm1jbkxhU2pFeGJldWE1ZmltQVM5X1BqMTJXajJCNXZweFZJUQ?oc=5",
+   "source": "아주경제",
+   "source_url": "https://www.ajunews.com",
+   "published": "2026-12-24T12:25:24+00:00",
+   "id": "bdd44ab849",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코스피 상승세에 부담 커지나.. 국민연금, 국내주식 한도 축소 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzdWVGb2daV1RUOTh0WTVXT0FfVjk0ZzhPSGtIeTFVWGFRTDhNYU0xZjRkaUdxaEh4and6aVJOakZyN0tXRjBlNHRqekRWOGs2aTFhSGRBTXpTLVRoUEZ6ano0dkM3WlhvMWhzNQ?oc=5",
+   "source": "지데일리",
+   "source_url": "http://www.gdaily.kr",
+   "published": "2026-12-24T12:22:00+00:00",
+   "id": "9cfd6bc044",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금, 국내주식 투자 비중 다시 줄인다",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdTlGUVp0azRhUW9GUXhqSjloN1owWnAxZ2R3Umhwd3dfcndNUnBHb29RcWJtRkV1NzFOaTRzbjE4a0FxajZKV19JTGZGZmJBXy1xSlBXOVdEZw?oc=5",
    "source": "파이낸셜뉴스",
@@ -22944,6 +23011,32 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "벌교농협 부동산 매입 의혹, 확인되지 않은 주장 확산…철저한 팩트체크 필요",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6TEtTekNGLVluOUJHcVVWWW45QnBDZmlJa2NuYV96bXpaLTJZTW8yZGxRcnJYSFl5NDJvRkRfRTZPSlNPaTB5am9lMmVDUTMwYjlZd2VrT2dhMlF0M0JyTXFiNzNRZ1Q2UjcxV09R0gFwQVVfeXFMT3NkRW5yQVlmRkVpdTRMNktDcFd0TnA0REhqZ2ZLVFU1Q3hTRW1MdVFOTGFmZE5nVlljT0hJVkcyNFc2TXV6V0lnMnM1V19nc3NINXVpb1NPTXNqVDhuZ1lhb1BrUm95QU5fdU0zLXdaZg?oc=5",
+   "source": "내외뉴스통신",
+   "source_url": "https://www.nbnnews.co.kr",
+   "published": "2026-12-24T11:34:13+00:00",
+   "id": "50c504ca13",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[중국 증시] 정보기술주 진산오피스, 약세장 뚫고 2.90% 상승 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFXzdqTERKVlBScGg2S2k5VXlRb0MtVjFUVkt1OTZNRWszdjBveER3c05rN0lPZWpMTGY5dDMyY0hLZkg2T1d4aGhGYw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-24T11:24:03+00:00",
+   "id": "10dc84358e",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -23354,6 +23447,21 @@
     "development:hotel"
    ],
    "regions": []
+  },
+  {
+   "title": "SK하이닉스, 옛 르메르디앙호텔 부지 매입 계약…강남 신사옥 추진",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd3k5eEhsMUlrZmdLN3I2R0hVVXlBOXNTaUJ2ZS1vYklkZlc5YUVLdWc3SzlMb05jYk5JdlFsMUNjeTkyUFdYTDJROVVCelJlT0N1aEFjMWFPMzVwZU5BVThvZFNHU19wbk1lc19qd1F4aC01T0ZvSHhfcjczY1ZWMG1mMjBLazN6ZGp1MXlvTk1vd0N2?oc=5",
+   "source": "Traders Union",
+   "source_url": "https://tradersunion.com",
+   "published": "2026-12-24T06:10:52+00:00",
+   "id": "19f432c774",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "반도체 공사로 몸집 키웠지만…삼성물산 앞에 놓인 ‘절반의 숙제’",
@@ -25559,6 +25667,19 @@
    "regions": []
   },
   {
+   "title": "SKT 사볼까...대신證 “AIDC 실탄 8조 거뜬” [오늘, 이 종목]",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QeVU5OFdlOUg5TTRUVzEtUTdRM1dKa1JNUXJVVEdnODlQNFdyLXpBNHB5ZU1FU2stZHhzTGxKTzVRSzR4Tmc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://m.mk.co.kr",
+   "published": "2026-12-23T06:28:15+00:00",
+   "id": "f801351499",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "[인사] 코람코",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mcy1WMDR0V1V3M3RhSkU2RjlrS2JtQ0pldlpRNHBuSjVDNzMwT1JLSUFOdFhuLUtDSFd1aGNnRFd2eVZSNEU1VXBKdHNyRl90QlVRZDhCSjhDelI1RGhYSGpZcUxWOWtfWUE?oc=5",
    "source": "서울파이낸스",
@@ -27060,6 +27181,19 @@
    ],
    "regions": [],
    "pro": "네이버페이 부동산"
+  },
+  {
+   "title": "‘실적 개선’ 이마트, 권고사직 논란…노조 “경영진부터 책임져야”",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lNWtRdXRjNEw0NTdydVBvRWU0blVqSXplUDRFNy0zUm5nOUxTQUpKbWd2aXZ1bE9SYnRDQWwwLUUwMDRnYUhnSGJzZnRzWElOUllGU0M0R285elhxMGxVUDBhTmVTbTd0SGlJOWFIc3BNbUthQ2FQQTZ1bGU?oc=5",
+   "source": "한국금융신문",
+   "source_url": "https://www.fntimes.com",
+   "published": "2026-12-23T00:34:33+00:00",
+   "id": "ebc99d628e",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "[임배근 특별기고] 1450만 개인 투자자를 카지노판으로 내모는 한국 증시",
