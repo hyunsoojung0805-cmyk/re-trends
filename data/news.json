@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:11+09:00",
+ "updated": "2026-12-25T05:57+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1485,
+ "count": 1491,
  "items": [
   {
    "title": "55년 전 성탄절 아침, 하늘에서 쏟아진 비명…'대연각 호텔 참사'[그때 그 사건]",
@@ -584,6 +584,23 @@
    "regions": []
   },
   {
+   "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEpaZXpCS2Q0MVRjWGVqSGpvcy1XX1dfUEtfYUZ6WFBIbjZVTHpHdHQ2dm5GeDdfN3NWY0QzOVJqbWM4WndObTkwTUpNTExZdEVqSndPMmdIQ3FkZWRfU1dySEg5dXBwTTNuVmdGQ0dZMGNycUUtSUE1bWFmWmp0N2puSC0?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-24T06:47:00+00:00",
+   "id": "1291910ca7",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
+  },
+  {
    "title": "정유경 회장, 부동산·라이프스타일 판 키운다",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85ZTNxRmJtM1NQd1JpMkttZWdqNUJxSk1DcDhzdzIxRkFnemJFR1VKYng4Y1paQUdDMElyYktsVGtnUkZjSEd2ei1yWlN3LTN0?oc=5",
    "source": "톱데일리",
@@ -1117,6 +1134,21 @@
    "pro": "디벨로퍼뉴스"
   },
   {
+   "title": "[아유경제_부동산] 미아동 698-1 일대 특별계획구역, 지상 29층 공동주택 468가구 공급 계획",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wMjNVMjlySUhhMUJiUm1LWVc4c2ZFUlB2YUo5Njg4TXU0NmFPc0F2TFZWd1FZWk9nZDNDdWpjQmh4N1NDdUJtRWtIUW8xTmtYb1AwVnJPRGJQZ2R0UEpiQUhiUDRQSnFtbFE?oc=5",
+   "source": "아유경제",
+   "source_url": "http://www.areyou.co.kr",
+   "published": "2026-12-24T03:44:11+00:00",
+   "id": "7e07f0ade8",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "송파 마천2재정비촉진구역 재개발, 창립총회 21일 만에 조합설립인가 득",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GbzIxT0QzcEdOUUJmWnVZTm9xMkdScFRMejBybFlydTgtOXJYM3dLa0psUkRaZThVSkpLMmF4OWVmZEhrc0JLQlFxYzBLY2ZRSlFNX01wZ1hzb3ZPbDF4ZHJWRUQyczg4enRGY0hsS0VnUWs?oc=5",
    "source": "하우징헤럴드",
@@ -1165,6 +1197,23 @@
    ],
    "regions": [],
    "pro": "더벨"
+  },
+  {
+   "title": "서울시, 서초구 반포동 59-3번지 일대 역세권 활성화사업 지구단위계획구역 지정 및 계획 결정(안) '수정가결'",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fRjdqamFCQ2NzMWpoaUIzR3pLUXBmRXhfbmtHWGg1NTc3cGE3SkZaM2lrZVVPaElMcXYxZ1FPbDBLSXhTbU1KNDRn?oc=5",
+   "source": "미디어투데이",
+   "source_url": "http://www.mediatoday.asia",
+   "published": "2026-12-24T03:05:00+00:00",
+   "id": "858c375fee",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "서초"
+   ]
   },
   {
    "title": "스타필드 하남 교통난 10년… 주민들 \"지하보도 재추진·3호선 국가정원역 신설해야\"",
@@ -1560,6 +1609,21 @@
    "regions": [
     "인천"
    ]
+  },
+  {
+   "title": "고금리·공사비 상승에 한인 부동산·건설업계 '내실 경영'",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hbkFZbHNIQXFIS21wZnNIck1RbG1zNjg5VG5UX2FNWWlBMnJZSzB4V0E0bnNSdDM4ZEEyRkw1OFpKSE5Pd0ZaN3lxMnlxempiN3JBVVJ1dTFCa19PRmw4d21R?oc=5",
+   "source": "미주중앙일보",
+   "source_url": "https://www.koreadaily.com",
+   "published": "2026-12-24T01:20:00+00:00",
+   "id": "dad9fc5aa5",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "청량리 전통시장 일대 21만㎡ 통합개발… 역세권 최고 110m 허용",
@@ -14500,6 +14564,23 @@
    ]
   },
   {
+   "title": "스타필드 하남 젠틀몬스터 새 단장…AI 안경 체험 공간 마련",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ONjdpNnBtMGVWWWo2bHhONUJZWUpJSXJ0ck1mWnpGYzFpZm1WQk5UYUpUSG5yWjdFYjlLOUR1RE5fbjUwbXNWSE9lMA?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-18T22:36:00+00:00",
+   "id": "8b1069564c",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "하남"
+   ]
+  },
+  {
    "title": "PF대출 위해 땅 넘겼더니…결국 사기죄로 처벌",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zRmhTWnhSWTI3bUdRa1pVOVlhekZOLVNuS1ZlNnRhVUpCdWVzX0dzRWVrQW9lZmVIMHptTktJY3V6TDBlY096VWpSMWg4VzNfQkRPbEFB?oc=5",
    "source": "로톡",
@@ -15122,6 +15203,21 @@
    ],
    "regions": [],
    "pro": "더벨"
+  },
+  {
+   "title": "49층 랜드마크 들어서는데 학교는?",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3d1BwNGtrMm9nb0xxNDdJQTNrbmJmN0xvaU5IYXJMZUZhSXdiMWJpSkZ1Q3JHamdNWEV0RHk0RDVXU1RWeWY0VkwyNlFsOURlMlhBbTZPUkpRelVZeTNVUEpwX2lFdkk?oc=5",
+   "source": "은평시민신문",
+   "source_url": "https://www.epnews.net",
+   "published": "2026-12-18T08:00:00+00:00",
+   "id": "8128a81799",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "하남 스타필드 교통체증에 뿔난 주민들…개발 앞두고 대책 마련 촉구",
