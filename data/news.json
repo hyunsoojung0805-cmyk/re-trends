@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:57+09:00",
+ "updated": "2026-12-25T03:43+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1481,
+ "count": 1482,
  "items": [
   {
    "title": "55년 전 성탄절 아침, 하늘에서 쏟아진 비명…'대연각 호텔 참사'[그때 그 사건]",
@@ -2009,6 +2009,21 @@
    "regions": []
   },
   {
+   "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-23T23:16:25+00:00",
+   "id": "8a30819cdc",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "[LP Scope] 1조 세컨더리 모펀드 출자 나온다…성장·신한·우리 경쟁",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqVmdhcWxkaTV1T1RVNDU4UmZKRy1ZaUJaTUtLMEFCT191RXIxbHpRanR4RGNJeDNLMDJ5VGNzMFFGem0zb29ObEhzWjNqNGs?oc=5",
    "source": "딜사이트",
@@ -2483,11 +2498,13 @@
    "id": "fc1950c0ba",
    "tags": [
     "development:hotel",
-    "development:office"
+    "development:office",
+    "development:retail"
    ],
    "raw_tags": [
     "development:hotel",
-    "development:office"
+    "development:office",
+    "development:retail"
    ],
    "regions": [
     "강남"
@@ -23152,6 +23169,20 @@
    "regions": []
   },
   {
+   "title": "[건설] 베트남 3대 민간 대기업, 공격적 투자 나섰다.",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuVnp0T0VFUmpvS3hWV0tScVRjTEpiTmV3eXhJeEphUnhvYlFMTFhkaUhEQzdLd1VDZUFYYnE2aFA0dWkzb2JqRFh0cDUxN29qbzM5UzVTazE1MHVOdy1tYmVKeThMbGRySGZpVnd5cmY?oc=5",
+   "source": "굿모닝베트남미디어",
+   "source_url": "https://www.goodmorningvietnam.co.kr",
+   "published": "2026-12-24T12:32:14+00:00",
+   "id": "194a25cbe4",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter",
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금, 국내 주식 얼마나 담을까…내년 투자 기준 바뀐다",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mSHZ1aXM1b21wbHl0SVkwelVtTUEyYkYyR1h5VTlNOFlTcElCWUoxQldqTi1RUm9KWEViaVJOQmVjeHlrb3VXb2EzZXZQVzNZNHlHRkFxOWtlTkppanVSa0xhSF8wNzZDUGVPWk9DZUpmbGZUTDhz?oc=5",
    "source": "한국경제TV",
@@ -23737,6 +23768,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Dat Xanh Real Estate Services (DXS)는 DXMB와 Cara Group의 소유권 구조를 재편하고 Tiptek에 약 2,760억 VND를 투자했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFN1SVlheDNJSWRSamVnMFpjTWhyNldfcEpWQjFMS3JDWTBzWkczbEJiY2xPMGVqWFExT2Vtb0pNcjNtaU00b3hTV2FwUFR4QUN0OTl3QjdvN0ZWME5ScXlwV3dIMUl0Wl9DT2gwbGd3YjlnOHhvSGo5WFU2SHNDb1ZpWU9oUW96dzMwcFJadVdEa2RLYnJyQzBSNTBOT2FVQ1lMTnJvejV2T2g1QjZjeXpJbFREaElqZ1A2UndfSjY3TXVRLVZ1bw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-24T06:37:38+00:00",
+   "id": "8465f0e2d5",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -27729,6 +27773,19 @@
    "regions": []
   },
   {
+   "title": "대우건설 ‘푸르지오 스타셀라49’, 초기 자금 부담 덜어낸 ‘계약금 제로’ 혜택 주목",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WNlBXQVJRbnlqam5fdnh6R09STHlyTVBhUDg2REpuZzk2RHNOOXBGYTdrd0hPOUlDV2FnWERvMWk4eEtWekVvakVxVEM1akFLb2xOYmJaMzNRMThhQ3RZcjVnTXpTODRoMk85dw?oc=5",
+   "source": "경상일보",
+   "source_url": "https://www.ksilbo.co.kr",
+   "published": "2026-12-23T00:00:00+00:00",
+   "id": "8fbc37c0b1",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "[2027년 눈여겨볼 이슈는] WGBI 편입 끝…외국인 국고채 수급 시험대",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjZk8xUVJ2NjhBMVZhUmN3N0NNM3NBM3R3SGZSUDhuckdhMjVmeFV1YW1PTms5T1g1bExuVl9xS2FnVWVqM01hOVJYemR5RWJheG9aWExTeGhydEJGdFoySTZITFllYmlDelZYOXNCVkdyZw?oc=5",
    "source": "KB Think",
@@ -31557,6 +31614,19 @@
     "capital:equity"
    ],
    "source_url": "https://www.datatooza.com"
+  },
+  {
+   "title": "신성통상 탑텐, 스타필드마켓 광명점 158평 확장 이전… 4번째 매장",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ja2hJVFllWTEyYXFNU1NkMldRV1FmTkgwZ1RrUmU4bnNKdlZBV2lZTFEwb203cU9fODJzdWdPTjdseXZOYnExcHJWT0o?oc=5",
+   "source": "테넌트뉴스",
+   "source_url": "https://tnnews.co.kr",
+   "published": "2026-12-21T11:42:20+00:00",
+   "id": "145746dc92",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "소매 부동산: 점유율부터 상업적 효율성 극대화까지.",
