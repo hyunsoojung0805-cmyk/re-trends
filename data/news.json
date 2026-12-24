@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:08+09:00",
+ "updated": "2026-12-25T02:57+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -22994,6 +22994,21 @@
  ],
  "hidden": [
   {
+   "title": "제주, 재생에너지로 AI 산업 키운다…40MW급 그린 데이터센터 조성 본격화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VMmVvV3NwLTJsX20xZGo4MDhfdGs5YndLU0pUVkl5MTFMYVlacUNBa0NEUC1Cc0J0djR5cThPdGdEYWpoTW5pLXZJYzhxYkdFRU1HV3N3akhqQkxQV2xLRUtvdzlRYklfcGlDSQ?oc=5",
+   "source": "뉴스N제주",
+   "source_url": "https://www.newsnjeju.com",
+   "published": "2026-12-24T16:48:00+00:00",
+   "id": "f40e845f39",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "제주"
+   ]
+  },
+  {
    "title": "한국교직원공제회, 강제 지방이전 전면 반대…정갑윤 이사장 “노사 한마음으로 대응”",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhcjhhY3g2ZXl5MkV0c0t0TjFoUmN0NzZIUnA3Y2Q3WTJ5cjlIaGhOX2tqWUc2OGhUR0dEYnhSMTB3S3hSclc3ai1LazFxcHc2N2dtQkRNU013NnZDOWdnNTJmM2U1eEhG?oc=5",
    "source": "공감신문",
@@ -23130,6 +23145,19 @@
    "source_url": "https://biz.heraldcorp.com",
    "published": "2026-12-24T12:39:31+00:00",
    "id": "8e84292d28",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내 주식 얼마나 담을까…내년 투자 기준 바뀐다",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mSHZ1aXM1b21wbHl0SVkwelVtTUEyYkYyR1h5VTlNOFlTcElCWUoxQldqTi1RUm9KWEViaVJOQmVjeHlrb3VXb2EzZXZQVzNZNHlHRkFxOWtlTkppanVSa0xhSF8wNzZDUGVPWk9DZUpmbGZUTDhz?oc=5",
+   "source": "한국경제TV",
+   "source_url": "https://www.wowtv.co.kr",
+   "published": "2026-12-24T12:31:00+00:00",
+   "id": "ff741782ba",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -25969,6 +25997,20 @@
     "capital:pf"
    ],
    "regions": []
+  },
+  {
+   "title": "[Company Watch] 자회사 상장 무산된 엘오티베큠, FI 지분 떠안기 '막판 조율'",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHc2NVBnVVVkbm9yUDFDLUZYY1V0akRTZTFwbjNIdkxvT0xOOVNkS3YxSVNLWWlmem02M3NMNWdGQ3BiM053dHZzbUc3OS1BWUJlOHNnakliUFNUXzV0ZXpMdm50djk2bGFGcExaNFJzZ3ZCQ2RNdHBHamU1RFo3ZTQxbjdERmZVSnc?oc=5",
+   "source": "thebell Free",
+   "source_url": "https://m.thebell.co.kr",
+   "published": "2026-12-23T06:45:13+00:00",
+   "id": "e8b8edcbcd",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "ESG금융 2254조원 시대…산업·에너지 전환 자금은 부족",
@@ -31177,7 +31219,8 @@
    "regions": [],
    "raw_tags": [
     "development:datacenter"
-   ]
+   ],
+   "source_url": "https://www.prestocknews.com"
   },
   {
    "title": "설 선물세트 고향서 찾으려면…이마트 오더픽 1월 27일 마감, 최대 30% 할인 조건",
