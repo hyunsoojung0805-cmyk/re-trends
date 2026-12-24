@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:35+09:00",
+ "updated": "2026-12-25T07:15+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1492,
+ "count": 1493,
  "items": [
   {
    "title": "[AI 시프트] LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다",
@@ -3408,6 +3408,23 @@
    ],
    "regions": [
     "강남"
+   ]
+  },
+  {
+   "title": "황인호 동구청장, 철도산업 집적지 대전역세권에 공공기관 유치 추진",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02cE40Nl9hNlpiRmlmTFRqNXdpZjIxckU3QnBpZTBseC1ydDhKdlAzcExyVUdEU2h4Q3FuWndSM0xWSGtJVUo0VzZjamg4NXhYbWxiSg?oc=5",
+   "source": "타임뉴스",
+   "source_url": "https://www.timenews.co.kr",
+   "published": "2026-12-23T06:37:33+00:00",
+   "id": "41c80997a8",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
    ]
   },
   {
@@ -23168,6 +23185,19 @@
  ],
  "hidden": [
   {
+   "title": "이마트, 창립 33주년 행사 이어간다…먹거리·선물 할인 판매",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GeElHdFlFWUMyTXhzNkJDS21CaEFLZkpvYU84UUpSX2pQRjhEWE9JRVNWRlRKNG1IbzBOX056cU5YVDhrbTBmSURBLWRKbV84TlNBU3IyX3BTUmxUOXh6aG1oMWU4M20zTE0tZDNDOUQ0ZXPSAXdBVV95cUxPYl9aaGRYQW15S3UydlBuQWdJOG90LU95LWtNODFld2dVaVp4LVI5MFRLY1NJTWtoZ0o5c1hVa1I4T3RpUWpiajdvQjlUU0VVR2paLWxZWkN0dG1aMnVaQUE2YXFnZVQzX0h3MzJzUXJrNnUzTjBncw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-24T22:00:00+00:00",
+   "id": "4bfb98c8a1",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "\"美 디벨로퍼들 오겠다고 줄 서\"…韓 인프라 공기업, 미국에 첫 거점",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jNGNyenVQVjJodndmXy02OGZ4RFJQMlZVS2Fkd1liTE5XQzRjRHhSVVo2Ty1pc04ydzZrTXJrWmxJUUlqUDh0TzhYamZMS3YxNlRULTNsUDQ5dzQ4d0F6ZA?oc=5",
    "source": "아시아경제",
@@ -25087,6 +25117,21 @@
     "development:hotel"
    ],
    "regions": []
+  },
+  {
+   "title": "[상법 대전환②] 행동하는 주주들…지배권 거래도 흔들다",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HaFNjOFNwX2hVaTExUVNELUI1T0pPRmJZdlQ5ZFZVdDRXYWphRlg5LWIwWVJTSWlmS3VRUzU5X0xIZ0NCVGZ4cUh1Yk45RG9Gdzh5YW4tRzVOMzFaS01jOW83cFBxakpMRENFd3p2Z3MwQQ?oc=5",
+   "source": "KB Think",
+   "source_url": "https://kbthink.com",
+   "published": "2026-12-23T23:40:00+00:00",
+   "id": "58450de654",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요",
@@ -28003,6 +28048,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2차 공공기관 지방이전 오늘 발표…금융권 재배치 촉각",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0WXZUY0Z4M25PQVBGNmRKaGwxdmhMZEo3d1ZBUDZpR0x3NmRYTWF3WDlwbWNoY3R1QVVGdWk3U3FCS3NIMXdFMm83S3pCbUR3TUdJSVduTmxUTjdjUExiWGpmbFdvLWY2aG9YT3J6Y0_SAXRBVV95cUxOTHhiV1B6aEVGR01WM01uOEVnZEw4eTFQeXk0Ui1iT2V5aktsWjE2TnpPSlhQb0hUU2hCUFBKdE5Ub2JFZlFOd3RpNDdaMXpsd1A2Y21ySTh4NExqS2xaYWxkMm9Qb2ZQaDIwRDhYeXhNSDZQYw?oc=5",
+   "source": "팩트인뉴스",
+   "source_url": "https://www.factinnews.co.kr",
+   "published": "2026-12-23T00:26:41+00:00",
+   "id": "97a61b84f9",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
