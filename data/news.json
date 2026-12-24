@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:26+09:00",
+ "updated": "2026-12-25T00:22+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1475,
+ "count": 1477,
  "items": [
+  {
+   "title": "55년 전 성탄절 아침, 하늘에서 쏟아진 비명…'대연각 호텔 참사'[그때 그 사건]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DZWRBR240WWl5RXMxa2pub1BWd3JkbzdhaDBKbFlGdFRqaklCRUhvZi1DWENZcVNCOWJoQVVUekl0c0FNaXBvb1ZYTlFKTzU5NXg1SHRzbWdQX3VOc1JOSNIBeEFVX3lxTE93aTk0STlhanA4UXlyMjEtUkpZbWJybTdCTlA3UXk5dEYxcXJZWmpRbzF2ajBJaEM4RWc3ZDA3X0lZSW0wWmpybnFNV3g3Y2xBTk1LQmtEWDRiY3VXY0RWbHRHRW50VlpGd0xPLTJfMUpjNlVHQUdNUA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-24T15:00:00+00:00",
+   "id": "45f99bb6ba",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "미래에셋컨설팅, 디지털엑스에 305억 출자 백지화",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rOXNteDFZelNCdjgzYU1DN1l1MFF0M3VtZ28yNVdWU1BMWElYYUFkRXc5NWl0WnhIdExmLW81aEpJXzE1eENqQXNQY1RraUU2R0HSAVNBVV95cUxObkdtQ1MxYXc5QVdSUkhqWWpjOGlHd2tmNXE4RGhuM3Z0VkVPNEJTdmFUSE5oRHdxUjU3YXdaUlBkZkpVdjJjLXpLZFo1S3BESk5lSQ?oc=5",
@@ -519,6 +534,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[아유경제_부동산] 청량리 전통시장 일대, 지구단위계획구역 지정… 최고 110m 허용해",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nMkJLNUVMYTNQRTJodFBDR3Vhb0VVVlM5OU1DYko4dGNDQW14MkhpTS1JX0xIVjlMeTVMY1BpZXdkTFYzeVFFeUpuNElQelZYbFBDcm90NHlCQ2NiM19JQmUyNTYxSHh0ZG40?oc=5",
+   "source": "아유경제",
+   "source_url": "https://www.areyou.co.kr",
+   "published": "2026-12-24T06:47:30+00:00",
+   "id": "75fc2af748",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -22903,6 +22933,32 @@
  ],
  "hidden": [
   {
+   "title": "2027년 세금·월급·연금·복지 혜택 이렇게 달라집니다",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjNqdlNRNlphWHA2cG9MckRPZkFLQ2ZSVmtfQWV1VXpxblE2dEF0b2VBZk05dzJtTnhFUHk0TzNjZjVlUHdBM2R2cGttc24wS18tZjJnWkQ3aENRYm1PcUVCZDRtcjFFcXp5RTM4Z01rNVc4bUVFeDlyenVyLTVKSTQ2UFcxaGNucTdYSkFmUnlMY1VjbThCdDk1ZlVYdTQ?oc=5",
+   "source": "데일리바이트",
+   "source_url": "https://www.mydailybyte.com",
+   "published": "2026-12-24T15:01:13+00:00",
+   "id": "7f3b865e82",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[기획-메르코스코프] 멕시코 수출 44.3% 급증…美 데이터센터 투자에 ‘특수’",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ySENkR1dnYURzbHBqa0F6dDJIYTl6Y3lIdUtKTTRuOTUwZDA1M0FsOW5CcmVYSzFDSGR5WVR6NjlvcWxIX0w5bWZ2RmNEQWU5S1Nhb2xZdERXWkpPNC11b0dHdlhIUDNP?oc=5",
+   "source": "국제통상신문",
+   "source_url": "https://www.intrad.co.kr",
+   "published": "2026-12-24T14:44:47+00:00",
+   "id": "91f9d69e27",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "한국교직원공제회, 강제 지방이전 전면 반대… “97만 교육가족 재산권 침해 좌시 않겠다”",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlRGdlVVVzdmd6WlF4Q0xDRHlPTHdaaExCUlc1WHh6Ylh1VERFTGp3WnowX2t1WkVsZGlDVURxRE0ydEFMVUpsbFNPV3NEWm9MYUVnb0R5NmdqRURSb2I1ejVmTWtsXzlPTW9RcWk1aw?oc=5",
    "source": "내외일보",
@@ -22935,6 +22991,19 @@
    "source_url": "https://www.hankyung.com",
    "published": "2026-12-24T13:36:54+00:00",
    "id": "95b1fcd733",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-24T13:36:54+00:00",
+   "id": "d9028398a9",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -24882,6 +24951,19 @@
    "regions": [
     "용산"
    ]
+  },
+  {
+   "title": "엘더스크롤 6 2028년 출시 보도에 의문, Xbox의 출시 전망",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRnRfWm0zU2VGaE5QS0EtYzhNeTlBMUVYODJoVUphWlAzRUZjZHRjQzVnMjlvdEFjTGppUXRVUHYtRXV3OXQxenVMNWprbGNEajBCTWFCR2VvdkVGS3JiWFF4cDVYbmNiVjVtaTZHVjBROWItUkJrZzRUQXV2RWluWHZQMUNXQTlVR3VwSUhMRmVHSW5rbm5UalJISDZsR19GZTRQT2FiNjVONW9CQzVwQ2Z3YlNjN1BKS25XRkN0OWEzS1A0OWRsdFhmbjhlSnhGUUh2azN0aHFZTVZ5ay1PR3F0YXo0R0l0anY0VkpIR1dBcGU0cGF3N3dTVQ?oc=5",
+   "source": "games.gg",
+   "source_url": "https://games.gg",
+   "published": "2026-12-23T13:32:05+00:00",
+   "id": "b7c1b91cd8",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "증권사·신탁사 불공정 약관 36개 시정…해외주식 면책·마일리지 일방 종료 제동",
