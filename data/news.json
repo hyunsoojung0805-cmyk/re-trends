@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:35+09:00",
+ "updated": "2026-12-24T23:26+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1473,
+ "count": 1475,
  "items": [
   {
    "title": "미래에셋컨설팅, 디지털엑스에 305억 출자 백지화",
@@ -457,6 +457,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[박진영의 비즈+] 메모리 호황에 쌓인 현금…SK하이닉스, AI 펀드에 13조 출자하는 이유",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hWjdVT3I3eTBLZHBxcWlHUUZaVGxBclhudEVTcnhVZ01KNE9CR2hDb1RfV3BxS1FmdU9jdUtnSkFzMGtSQXNUUV9QYnRoUmZmR0VSNmRaQ2hOUQ?oc=5",
+   "source": "아주경제",
+   "source_url": "https://www.ajunews.com",
+   "published": "2026-12-24T07:00:00+00:00",
+   "id": "3fa322d4f5",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -11190,6 +11205,21 @@
    "source_url": "https://www.bloter.net"
   },
   {
+   "title": "탑텐, 스타필드마켓 광명점 확장 이전…158평 규모로 키웠다",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fRVJSaW16RmpFUnB4Y0RGMkkzYURNazEtSkpjNVBlaTZza2h2aHU5TUJPWENXVHdvSDYzemN0MXhGaU1JV3cwQmlMRkVLY1BGblRxdWVIVVNZY3Z0bGxz?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-21T01:43:31+00:00",
+   "id": "4cc61eb8f1",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "CJ대한통운, 물류센터 시뮬레이션 시스템 개발...피지컬 AI 대응",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16ZFpiY2FlSXcwd2VVbXdhNVlYd0tmUXRzUWNCd01sVUp6OFlxemxZMFhwRXYtNkxQYVdTaGVVSll3Vl92clU3bkxrelVZNS1uNnNHR21uZzZZSVpfaFN4blE3dlZNOWR2dHo1MTR6ZmvSAXRBVV95cUxNX0pGeFZDc291dURJdWxuVVhFaDlsenNmd2x5dWxFZHU2ejZKbmhBUG04bEZvNHhWc1lsNEFXTHpQSDhfX2pqUWhPX1dmSU5tLW5OMkc5Y1pPNm5KU09PWG9sbEl5MTVuV0NnQzl0Tmw5cVZYRA?oc=5",
    "source": "우먼타임스",
@@ -14751,7 +14781,8 @@
    ],
    "raw_tags": [
     "development:mixed"
-   ]
+   ],
+   "source_url": "https://www.elderlypress.co.kr"
   },
   {
    "title": "프리미어에 안긴 한국펀드파트너스, 김영수·전동훈 공동대표 체제로[마켓인]",
@@ -22872,6 +22903,45 @@
  ],
  "hidden": [
   {
+   "title": "한국교직원공제회, 강제 지방이전 전면 반대… “97만 교육가족 재산권 침해 좌시 않겠다”",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlRGdlVVVzdmd6WlF4Q0xDRHlPTHdaaExCUlc1WHh6Ylh1VERFTGp3WnowX2t1WkVsZGlDVURxRE0ydEFMVUpsbFNPV3NEWm9MYUVnb0R5NmdqRURSb2I1ejVmTWtsXzlPTW9RcWk1aw?oc=5",
+   "source": "내외일보",
+   "source_url": "https://www.naewoeilbo.com",
+   "published": "2026-12-24T13:47:28+00:00",
+   "id": "4507ff4b94",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MZVQ3amg3MXlMTXpQeDF1VkNLRFZaLTFXYTBiMFp1X2dHc2VQa09maVVZN3kyRHZKZWxsdXBWbVdfVnR5Tzh3YzRhZTlWSzFPNEk0bEptSzN1QQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-24T13:37:32+00:00",
+   "id": "ac5d931acc",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 한도 낮춘다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-24T13:36:54+00:00",
+   "id": "95b1fcd733",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8%",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93NzVRWUpCZWRHY3BqenNER0RYZlZPQ2w1OFNxRWFMZG01TzVoc0V0aFFNbXl0VkluR3R6TEcwOEUzNkFhS3FNM2swV2pmNnRRd1B5d0hHUkNrVDR0a3VjN1VtckJRbmow0gFuQVVfeXFMTzNEX3FTZi1JUmUzWEdzampuTDIwb1kyeG1GMDlpYjd0UXRaLU1UNmlneVBadjRuTU1kVGFCZGhMTGJpTDN5RlZ4MnFESzNrLVlFMGxrVV9yVWcxeTVHUWJYYmlKcEZXMUVKNDlwSkE?oc=5",
    "source": "머니투데이",
@@ -22930,6 +23000,19 @@
    "source_url": "https://www.fnnews.com",
    "published": "2026-12-24T12:17:41+00:00",
    "id": "0ca21603c0",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44UHBtM0d6Sm1ZVUpwVmRORGpMUHNYR1g3RmJuallia2M1SXVWVHYwcEFfYUdpNHlJSWRZb1VPS3FhVUNVb05WLXJoVWU1SDV6U25UMQ?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-24T12:13:55+00:00",
+   "id": "c356cf6b77",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -23205,6 +23288,19 @@
    "source_url": "https://www.vietnam.vn",
    "published": "2026-12-24T08:51:09+00:00",
    "id": "35af4b1ca9",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "단일종목 레버리지가 남긴 피눈물…16조짜리 시장이 2조원으로 폭락",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNRWRJQUJJNm9QQVVjMTlFTUEzV01MOFlFcnFEb1hhYzkzSFBNRmMtWUd4TmR3WFFKcnhNb2p3Ym9xejBvcmtFNzREMm1nSzRpQ3B2bm1n?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-24T08:40:00+00:00",
+   "id": "3868c660ee",
    "tags": [],
    "raw_tags": [
     "capital:investor"
@@ -23664,6 +23760,32 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교직원공제회, 연탄 나눔 봉사",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uUXZ4S3lSbjl6ZGZmMi1YMUd6TVlqYkxpTF8tamNxN1ZLSENrZUNCTXVfOUFwdjBFQnUwdElCOFdiOThUdHpnRndJY1JrMGJmSkE?oc=5",
+   "source": "노컷뉴스",
+   "source_url": "https://www.nocutnews.co.kr",
+   "published": "2026-12-24T04:43:47+00:00",
+   "id": "633bc9b5e7",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "물류 뉴스 내비 [26년 12월 24일 자] 행동주의 주주가 J리츠에 동시 TOB, 저평가된 물류 시설 계열도 표적이 될 수 있을까",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRm9IQVZhaEV2VEJrZUhDTy16WDJsRmdnU0xjUXFfMXZyZlRSeWxXOWJNN3FyTGRkY3ZuR2ZkTUJiVktRVWJ5TURfS0MySjVNaWJVLW5mYXBZb2RoLS1TbUNONEZhQQ?oc=5",
+   "source": "note",
+   "source_url": "https://note.com",
+   "published": "2026-12-24T04:37:18+00:00",
+   "id": "ffef8e238e",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -24864,6 +24986,21 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "이천시, 도시공사 전환 본격 추진, 초기 출자금 70억원 계획",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ERm5YemtGRVZxTzRXTFJzcXVfMW0xbDdPQVhPcEhJSEZKMm9CaU5jWWlqaFh5RWxicV9HSld3OGgyelB6NkJTbmtWYV80amVIN1lxSi1fVzNpUnFfOGx4dTVqMTJXdjhTaHc?oc=5",
+   "source": "경기도민일보 미디어",
+   "source_url": "https://www.kgdm.co.kr",
+   "published": "2026-12-23T11:14:46+00:00",
+   "id": "0bd48792e3",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "이천"
+   ]
   },
   {
    "title": "[마켓인]한진, ‘A-’ 달자마자 4400억 빚보증…자체 체력은 BBB급",
