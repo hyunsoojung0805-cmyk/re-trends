@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:45+09:00",
+ "updated": "2026-12-24T21:28+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,25 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1468,
+ "count": 1472,
  "items": [
+  {
+   "title": "SK하이닉스, AI 펀드에 13조 출자…강남 용지도 계약",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xSzJZNkdGWHhMY2FhZzdiNG4wWnZoSlFNZExQQ2NKNUV4Um9HZ3pFdkhZMjNIaU5raFRlSlB1elhUbnBHb1ZZVWx3dmJ1RXN6ODR3OTMxanFLNnRoTEZ4LVFuVjB2ZWZVWnFpV003NUNZLXNfUllB?oc=5",
+   "source": "AMEET MEDIA",
+   "source_url": "https://ameet-media.com",
+   "published": "2026-12-24T11:43:53+00:00",
+   "id": "26113fd72d",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [
+    "강남"
+   ]
+  },
   {
    "title": "국내 최대급 디지털엣지 부평데이터센터, 1.45조 3차 PF 연말 약정…기업은행 대표 주관",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGhmcjN6LTBRT0dDaDBwSVJVNlJMQzk2NnZzSzBwdHQ2S0tqci1zdVJhZFdxbDhVU2NTQmR4dk9TemhBYXp1MVYyUS14Nm5rckZiQ25xZVBRNkFrSTVHNEtYOWNIVDlmUGdQYzJCc0ZXLW5MY2RYWnNxV1JTX01PZjBwM3BGdGdGN05uODZXN0UxbFJ3UXNLZm5XUXdNSzlUcS1HNVN3QTRoRWdIZGxKTnprb216Nk1kcDRNM25XQnJrV1Jmcl96aFBqV3VBQThLRHVIdw?oc=5",
@@ -315,6 +332,23 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "SK하이닉스, 서울 강남에 신사옥 짓는다…옛 르메르디앙호텔 부지 매입",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40aFZ4VGMtcGtVOUZtV3FIR1E1OHlaS2hxeHZUQmVfaWhVRmRac2J2eEk1eTdSN3hOZDNYOGRDQkF5X2VUdlBwTDNIcURFV1FpdmRVaHNSZ1Z3aDRua2ctWlhsTnBZWmRFYTQyRU5B?oc=5",
+   "source": "뉴스인사이드",
+   "source_url": "https://www.newsinside.kr",
+   "published": "2026-12-24T07:28:22+00:00",
+   "id": "b93c3c4e98",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "AI가 챙겨주는 투자루틴, 머니터링",
@@ -725,6 +759,23 @@
     "capital:pf"
    ],
    "regions": []
+  },
+  {
+   "title": "SK하이닉스, 강남 호텔 부지 매입...‘신사옥 건립’ 추진",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kckxNcWZReHJuSFRsY1Fkb1ByaGM5eHNXRkI3R1QyUk1SYkp0UWVLQ0oyOG9DdFY2c08yWndIT2hib0RwNHBEcnFNSjlBSmdWZHdTNmFhVGpIc3pBLXFrVVVR?oc=5",
+   "source": "CWN",
+   "source_url": "https://www.cwn.kr",
+   "published": "2026-12-24T05:29:57+00:00",
+   "id": "0102baa641",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "GS건설, 매출 11.26% 규모 중계본동 주택재개발 공사 수주",
@@ -1604,6 +1655,23 @@
     "development:hotel"
    ],
    "regions": []
+  },
+  {
+   "title": "잠실은 관광·양재는 R&D…서울 주요거점 개발 밑그림 나왔다 [부동산360]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFaXJTUVJCbkNRamRYYm15V2hjS21GUmxqTWJFa0d2cjRWMkZ0aXNmWFRVaVVuVkFUZXRhNmJMXzFWbnpURzJKcmc2eHlicjhhcUVPbXVB?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-24T01:00:00+00:00",
+   "id": "5601a6e6b1",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "잠실"
+   ]
   },
   {
    "title": "맥쿼리PE, 어프로티움 6500억 리파이낸싱 완료",
@@ -22789,12 +22857,116 @@
  ],
  "hidden": [
   {
+   "title": "국민연금, 국내주식 투자 비중 다시 줄인다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdTlGUVp0azRhUW9GUXhqSjloN1owWnAxZ2R3Umhwd3dfcndNUnBHb29RcWJtRkV1NzFOaTRzbjE4a0FxajZKV19JTGZGZmJBXy1xSlBXOVdEZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-24T12:17:41+00:00",
+   "id": "0ca21603c0",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSF9fSTRJbXRPelJFbC14ZHd0ODY4el9kcTJRbGRVb21ScTZLTDVKbFVWNlpnR3VCdmFmZ3A3czJRbWNWNXF2SzQtdGRQR2VEQ0hYMUthcWsteWM3U1prQnJnc0xoRUFSbzIteU9sX29pZThVc0tUTGtrekxIMnFZQmpLNUFINDA1?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-24T12:08:00+00:00",
+   "id": "d1bdcf4787",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금 국내 주식 투자 비중 허용범위 ±4%p로 축소, 환 헤지는 내년 말까지 연장",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80cUlNSzRjUEFxa3dPdDRsTC1FaTRiMHJzOUpDNW5hdTlSUTlpSUo2bVRHb3czN1kwZ0lQbUY0TnFsOFRHMHB0eTFPaldkR2xLM2gzdVFmMHNJd084X09wMGx3?oc=5",
+   "source": "매일신문",
+   "source_url": "https://www.imaeil.com",
+   "published": "2026-12-24T12:06:43+00:00",
+   "id": "47f86c8b6e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 투자비중 허용범위 축소…내년 1월부터",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTRkxpUWFvNHB6Y1VUUUp3dXBrNkhvX3VjakhINGtfNEt3SkFHam5UMXJLandYZ0VoazZmMW5fUjQxMXg3T1I5eXBJWQ?oc=5",
+   "source": "아이뉴스24",
+   "source_url": "http://www.inews24.com",
+   "published": "2026-12-24T12:06:31+00:00",
+   "id": "784d428325",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 투자 허용 범위 줄인다…환헤지 1년 연장",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsb1loZUFRRmMyOTVYNndHMHZsbHVGWlV6RHgyckRYbHk3ellhUkpvVTlSWVhlS0FsVG9JMlNfaWNQMnlDdEt4ZlA4d1NXdy1MQmZNZ19YeTJNWUZ0TF90TWNhWEd4Z2NORkFIcWprWQ?oc=5",
+   "source": "서울신문",
+   "source_url": "https://www.seoul.co.kr",
+   "published": "2026-12-24T12:03:55+00:00",
+   "id": "90626fd511",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 주식 투자 허용범위 축소…환헤지는 내년까지",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlLTRlUnJRQ1dhWTBjUE8yLTVDdm1CVXNqV2JRWHU2VTFRcklFT1dpcWhBY0hUVUF1YVBzRTE3cHdsUW5hMk1SMFF0VktFMGdudVkyNQ?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-24T12:00:00+00:00",
+   "id": "c87ae8a0ae",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 투자비중 허용범위 축소…환헤지 1년 연장",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lUnJqSENqekZnNnlxWGNXSmFZSVgwT1BMLWhCeTkyd0NiUGtLaGRrMU5XWHM2R2NiWE1iN1hJM0xxYWU5dFdnTW1OUGFFLVJ4ZVg0ekdlOVhVemPSAWBBVV95cUxQV0g3Z240eDRZWmFwRkJ4dXdhTlFDRUpDSGJfMWJNSC02cExTdEQxZEpqVnNuQXV3THdCLU5iZDZmczNtLWh1dXNFS0w1RHM3UENVZnBia3RpRjVVRlNuLVI?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-24T11:36:58+00:00",
+   "id": "438da1200f",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금, 국내주식 투자 허용 폭 다시 줄인다…내년 ±4%p",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVek5ZYWY5dzZ5SHRWeF9PQzBsOW85bHd3YnduZWQ2bVF0aV9VZTVCOEVOMGh1UURUU0NPWWpDV25wQmF6a3ZXTDNVb01IZEx0czNKQ0wxb3BPMmtQWDR3?oc=5",
    "source": "뉴스1",
    "source_url": "https://www.news1.kr",
    "published": "2026-12-24T11:11:37+00:00",
    "id": "efe13b61fe",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정갑윤 교직원공제회 이사장, 전북 이전에 유감 표명",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xMlN2Sm9KTnZiazkza3NtLVhfN3RLTDdGTXNGTmd6dmMxTmlTQy04YjBzSGtzYmNua1RDUHp3ZHRRbDd1c3JHWndEaw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-24T11:08:53+00:00",
+   "id": "0a727ab5b6",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -22863,6 +23035,32 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "디지털엑스, 미래에셋컨설팅 대상 305억 규모 유상증자 취소",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAySE9EbWJabjFnaUROOXd6OGVWVnlnSk1mdE9nUjNVbTBab3FiRTB5cXlpcWhfc3hSc0s0NlljbWFHR3lFdUI4dVlPY3pOeDVZal9BbXlRejR4ZWxJMV9YSDl4QmpFdw?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-24T10:09:29+00:00",
+   "id": "4e96ec9c00",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2027년 UAE 부동산 투자: 성장과 위험, 주요 동향 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQUF6WVpEdlByemNUbGNkVFl4RFhUVG81UjJoM1JvQmh2a0UwZGNXZ013OXBxcFYxYzhXTjVmOXhwYjZOdEpWQzlWT3ZicWdtbGhOaFlqemVSNU12QmVQT0pTdEJnR2ZYYUY3V0ozbDZjQ1Q5M0xqci13MmZZYXZ6cnF3?oc=5",
+   "source": "IndexBox",
+   "source_url": "https://www.indexbox.io",
+   "published": "2026-12-24T10:02:35+00:00",
+   "id": "064b5df1ec",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -27315,6 +27513,20 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "[AI가 다시 짠 산업지형]③ 이차전지ㆍ소부장",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51aGdNX3JTdk5xNzZZLUw5S1k5am9KNHhTbjdJTzh0QkJLV2hKOWhZRTdUcHhtdXRBNmgwNTF3amRqTmdvUExpTWRBN2c2dnNuNFRJcFFvaWdaZmRmZF9kSmpKbUZ6QmdtSjBGZk1SS0xCNlNa?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-22T20:40:12+00:00",
+   "id": "31dd64bf75",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "pro": "대한경제"
   },
   {
    "title": "AI가 장보는 시대…이마트, 1조 영구채로 ‘공간’ 베팅",
