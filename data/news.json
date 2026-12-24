@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:31+09:00",
+ "updated": "2026-12-25T05:11+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -23056,6 +23056,32 @@
  ],
  "hidden": [
   {
+   "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-24T20:00:00+00:00",
+   "id": "ea64a32592",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OSUh4eTExYTJ4ZExfdjIzQmw3RXJvVjFXZFMwVS0tY2l1NWI5QWJNRkJPU1FXRzU0cUlyN0xtZ0RaYV83eGhkQnViWDJJNlBvMmtHTw?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-24T19:30:00+00:00",
+   "id": "61ee6d9a97",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "제주, 재생에너지로 AI 산업 키운다…40MW급 그린 데이터센터 조성 본격화",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VMmVvV3NwLTJsX20xZGo4MDhfdGs5YndLU0pUVkl5MTFMYVlacUNBa0NEUC1Cc0J0djR5cThPdGdEYWpoTW5pLXZJYzhxYkdFRU1HV3N3akhqQkxQV2xLRUtvdzlRYklfcGlDSQ?oc=5",
    "source": "뉴스N제주",
@@ -23843,6 +23869,19 @@
    "regions": []
   },
   {
+   "title": "CJ가 중앙일보 경영 맡긴 '경제관료' 출신 이석준, 새 수익원 찾기와 편집권 독립 숙제 안았다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YY1JNSW5YclpCRkMxRXpvMnpZNC1vWmhmSGZRSWliczR0d2o0d21KblN3cHNFYmtJXzJXanRuVU5qdXRxS3p2Zy1EU1J1c2dZQlRmMkhEME5BUV9UMmxLZkl3cDJMUnVaU2NfamlLQTRPaG8?oc=5",
+   "source": "비즈니스포스트",
+   "source_url": "https://www.businesspost.co.kr",
+   "published": "2026-12-24T06:37:28+00:00",
+   "id": "2e44640059",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "베트남 기계 설치 공사의 토지 관리 및 자본 투자에 대한 검사 결과 요약.",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGxZY3E1UTVGNlhnS0UtNEdJc3dBMGRQc1FNd3NhTE55NjJsRlUtNlNBQ18yRmFSTHRvaDRMZG5sUHNzV3o1dGFXNml4NndzNjlqUkE0Qi1tTjFQT0xFTFFfMmtlSUFCdl9YS1RqdTI5SGYzdXdwM2ZHTERzTVdwV1E3c3NGcTBnRkg0UzNncE9yQ0dDNnk0bWxyN2F4WE1Ea0RjMU9xODdQMXJBakVKUw?oc=5",
    "source": "Vietnam.vn",
@@ -24299,6 +24338,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[8892]에스콘은 왜 매출은 그대로인데 영업이익이 95억 엔 증가했나? PER 5.5배와 배당수익률 5%｜さささ",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56Q04zVC12U3ZkZ2hlbmk0MTlRRExraEZDVDRocmkxYkFDNlg4QjU0cnJJNkRRQ1hXSTk1MUpzcVN3QlU3NVk5RkgxVkJqc2dFOE94OXBSY2RaQkp1b0xaTE5n?oc=5",
+   "source": "note",
+   "source_url": "https://note.com",
+   "published": "2026-12-24T03:28:20+00:00",
+   "id": "e037c629cb",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
