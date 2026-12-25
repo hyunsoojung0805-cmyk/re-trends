@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:23+09:00",
+ "updated": "2026-12-26T08:07+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1567,
+ "count": 1574,
  "items": [
+  {
+   "title": "영업익 두 배 넘는 자사주 매입…한샘, 자진 상폐설은 부인",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrLW9mQ0lCT2ZkeWduMzI4Qm1kc1ZiWjI2dVBhTC10bmVUV3N1cUo0UlZmOVMwRW5zbU40M0VZUk1OU0pLWl81M0toQWZuYlY5Z2FKeFU3bHRQeHpkeEtTdWI4bS1tN2otWXY40gFvQVVfeXFMTW5nVjJKLWtTcmN6eVRkSks1N1QtOEhpU0hXY1AxVXBKRmhkSDBjcU5jRGNMZnB3SEFkUXBtcF9MNlBvck1pdEloQm53Tlhnb0tzMDdmZTc3U2JBbWQ2STVUTzlLV0dBRmhyODQ5UkNV?oc=5",
+   "source": "더퍼블릭",
+   "source_url": "https://www.thepublic.kr",
+   "published": "2026-12-25T22:49:19+00:00",
+   "id": "0667253198",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "아마존 로보틱스, 누적 로봇 100만 대 시대…AI 앞세워 글로벌 물류 패권 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNRWNGcVcyR1k2TXk4Qmt0LXpxRWJWcW5vSTBxbEpoczZWRXkzdlV2cTlSbDJuYWtEcS1pMnlISVpUbVZqb3liRXZvTkRpSE9SdFp2d1pfV2NZdTN4ak1EWmpnaHVSdw?oc=5",
+   "source": "제민일보",
+   "source_url": "http://www.jemin.com",
+   "published": "2026-12-25T22:23:07+00:00",
+   "id": "a3d365dfb3",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
   {
    "title": "도시정비 영토 넓히는 코오롱글로벌···소규모 정비 넘어 대형 사업까지",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rTmMzbDZUMVNLUlV4UlJRRmVDelN0NXFkNlh1Q2V3aHNiT3hpZE5HY2FsUDZOaUFRMmwtUTVEWG9rVDFRVWtQOU9vQU1qbHZXSzhLaE92RUtEUG9LTHlrNDZSaUM4UUtfdXc?oc=5",
@@ -581,6 +611,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국내 주요 거점 복합환승센터 개발 의무화",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tTm0tUDNMQmpZVGJlTGVaSmljOWNZNXprcXBiekFJWW1MSXVwOWthal9EMDdtTnRHMzB6YlNnTU1rcEJLdWM5eTQyRFU4Q3lxMnZKajNETEJKeFE?oc=5",
+   "source": "교통일보",
+   "source_url": "https://www.tdaily.co.kr",
+   "published": "2026-12-24T21:42:54+00:00",
+   "id": "f926ffe29d",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -2035,6 +2080,21 @@
    ],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "‘AI 거품론’에도 돈 몰리는 데이터센터",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ISFgxYzBTU1Z5OEIyZGNwR0czMHFmc2c0SEdQT2JSSVJPTkx3Z1V3bmZqYUFuQWdVcTRsYTNNVFI3N2JERHVUdEZONW9JMXJwQjN0ME1R?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-24T02:20:14+00:00",
+   "id": "f2347713a3",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -10596,6 +10656,21 @@
    "source_url": "https://www.businessplus.kr"
   },
   {
+   "title": "CJ대한통운, 물류센터 시뮬레이터 개발…가상공간에 ‘리허설 무대’ 만들어 물류 최적화 실현",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15V1ZXTlFPVEFXQUlBeGZTOGdPTUhKOVdiQzF6MXVBQXBWaFViUkFTdGhLTWlCZnQ2djFKcVdmQUpiYUZXMmkxSmVsdzhwWFZaaWc0cDFPUlFmN2p1Rkx3a1VjNW7SAWdBVV95cUxPT1hvUG4tV01lLXV5Q3Fmb2J2RlRVRzVUMFFfbWcwcDRfOGdYa1ptRmZEaWU5YjhRV0NTdy1zalc5Ulc5STU0enlkaTVjM3ktSzZleFpaWGRILVZ4cGlKWlFnUkIwSWpn?oc=5",
+   "source": "리버티코리아포스트",
+   "source_url": "https://www.lkp.news",
+   "published": "2026-12-21T07:29:01+00:00",
+   "id": "41e06f02be",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발…설비·인력·로봇 배치 사전 검증",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16bFNaUXgyNnVXRnMwbkxZVE1oVVViRlZGeDFZMk5VbkZfUDBfR1V5X0ZmYWRObFYwU2Z0cm5fWHBHY2owR1NBTV9ZNlJiOXNQZTZRSDdnY0M?oc=5",
    "source": "바이라인네트워크",
@@ -11900,6 +11975,21 @@
     "development:hotel"
    ],
    "source_url": "https://www.koreareport.co.kr"
+  },
+  {
+   "title": "시흥시 인허가 행정 도시 발전 방향과 엇박자…관광지에 물류센터, 주거지 옆엔 공장",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URFlSV1k3eFZuS0VNYTdBSzlpN2EwLVlGZW9GbzQ1T3pncUprTlU1Z0huTkMxQ0I4MEdsUUlkYThtbXFLY0tDcHVyZmhUSjJhTFN0My1GQkctMlVkdUJKSU50Zw?oc=5",
+   "source": "쿠키뉴스",
+   "source_url": "https://www.kukinews.com",
+   "published": "2026-12-21T04:50:00+00:00",
+   "id": "ddaadd3768",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "AI 전력난에 데이터센터 바다로…해상풍력으로 서버 돌린다",
@@ -13850,6 +13940,21 @@
     "capital:investor"
    ],
    "source_url": "https://www.koreatimes.com"
+  },
+  {
+   "title": "네이버, 물류 인프라에 1조 투자",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TQVRuVHhnbXkyU1VLZ2xDMV9QdUUxQVNuMkdzalN2N0ZCS3VqcElDelFpaFl6ZDlIM2lSV3BOTDVmYktvY21oZnhGcURNaU1CWTR4QzdwMUtuWTRPVWJYNFhWZ3FpZ0FXN21lLUdUaGNPSHNWX2hqaA?oc=5",
+   "source": "어패럴뉴스",
+   "source_url": "https://m.apparelnews.co.kr",
+   "published": "2026-12-20T15:50:42+00:00",
+   "id": "67c980f831",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "LH, 학교용지 복합개발 속도 낸다…옛 공항고 부지에 270가구 조성",
@@ -24559,6 +24664,19 @@
    "regions": []
   },
   {
+   "title": "혁신적인 관리 방식을 도입하여 국경 검문소 인프라 활용 효율을 향상시키십시오.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3N1MHNzeXctYktad3FrMTFuRko2Uk9qbnZfbGlfd25VTzl5UVI2S1NtWUg3amREeFd6V3hQNy1FTkRxWVk0eERvR200VlJOZ3B3NXI3dzRoVUNVc2JBOXQ4b2pqZDFSOTlpczBFTGNEUkRxNlkxV2NxckZXZnFGazhSSnFVOVVmY0E?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-25T10:27:21+00:00",
+   "id": "0db8f48276",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "[The Numbers] 222억에 인수하고 121억 출자한 현대해상…정경선 사장 승진과 내부통제 시험대",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hQVN6enluVnhZbm4wQnhHYmJ6b3E3N1RURlVicG1zTWdCTW5nRlI3QjlRSWFkdVlLbjBTdHJHYTF6QWJmRHNZUHlrUXRMMmYwZmpmSzg0SWdJOWtvS1pXaQ?oc=5",
    "source": "뉴스스페이스",
@@ -24665,6 +24783,19 @@
    "regions": []
   },
   {
+   "title": "“대리직 버리고 신입사원으로” … 성과급 격차가 부른 인재 이동",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9weFpPRlJqLWhORHNQOHJsQjlzcGQtMjRfR2ZKVmZHUHBBM09ucjZ0SGxYTU5qUUZJWEw2bnR6dk5Ucl91Y3hieW1FUTFfZG1hRUlEV1Jn?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-25T05:24:40+00:00",
+   "id": "518e782ae9",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "美 뉴욕주, 2027년 말까지 데이터센터 건설 제동… 돈 있어도 '민심' 못 얻으면 짓기 어려워진 DC",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQODlfcW9hQmpLdU1qVHljQURoYkxzMUdUSjhxOW5JdEM0Ul9ndWhDMDZLVXNlWVBOc2F4dkNKNWxPWHlUUVBRZDZodVBmRTA5Rl9rODRNb0k5QkZZVmdzbzZsX3B5YmtaZHZ2SUVxRlFEdVZoLUl6RDBCVGhaMlJpZ19WYw?oc=5",
    "source": "조선일보",
@@ -24739,6 +24870,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "껀터는 병목 현상을 해소하고 국제 컨테이너 항로를 효율적으로 활용합니다.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2gwY09ndkNycHlGd0plQWE1MWRvazduazZHOE10NlRsa1BtSHg3bS1fMVFzajZxTHNESDVobkthMnZkVk9najVESV9BUUs5QlZZbThQUHJVaEo4UUtJRDZKcUJDTmZGWlNUQkFpVy1mdjNOWFdxUU54YS15T2Fsa2pVVjNPLXNsa2ZrTDB4SG1VRmdWd0czY3ZDYw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-25T03:36:08+00:00",
+   "id": "1750628d86",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -24908,6 +25052,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "카카오페이, 연 5조원 동대문종합시장 결제망 디지털화…스테이블코인 정산도 검토",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MTWlQNGhqVHI1NWZKb1BPaHZ0MTllT29sU0szaEFINnVndTR2VGVJZnk0UVl5Zm1abjY4WFdQN1hXeWRIVlhvcFdYNmRUcWhMNFlDSlRHOEFCeWFLUDdGWUU1ellzbjRHb3Jn0gFvQVVfeXFMTUpHZGRxNkoyekprcnZvUUwycElSMjF5NWwxMVZwWjRxWHNaUHlRcUs4RWF0OS1zZDE3UDl6emlaWTV3WGUtUGpHcG1INUpnajM0RTB6OVdlWmFVMmh4cHRtalR4YmFaQzQxWktpT3hF?oc=5",
+   "source": "더퍼블릭",
+   "source_url": "https://www.thepublic.kr",
+   "published": "2026-12-25T00:18:59+00:00",
+   "id": "d69d4c9030",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -26604,6 +26761,19 @@
    "pro": "딜사이트"
   },
   {
+   "title": "SK브로드밴드 분할 조건부 인가…5년간 통신망 투자 4조1700억 의무화",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9acU9XVG5pS3pvNUFTMkhRQ1BIM29sYUJweTRuSVhFTF9Sc2lTQURhQWV4cUoxTXMyM3NIeFQzM0MyU3ZibjJHU2tBTkd4UG9ZcHQ5NEhkWTBOajFmQU82VTFzRXJmdlJTeXJNZHlXLVIzZTJUOFR6Yjc0UHM0WGc?oc=5",
+   "source": "블로그",
+   "source_url": "https://m.blog.naver.com",
+   "published": "2026-12-24T04:28:50+00:00",
+   "id": "d5aa7f11ca",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "\"대면 된다\" 외친 네이버페이·동대문시장 결제 바꾸는 카카오페이 [핀테크 톡톡]",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WMGJGcTVjS015bDN0b2NwT2kyMmlNQVY2bVA3R2VHLTA2b2RxZEZMb2Vjd1h5Q0FmXzNJOU15SDBzMTVBVXdHUVdfQlJoOXJXaUdDUnRzeVQ3LVZTYVhVNVBZRnU?oc=5",
    "source": "매일일보",
@@ -27437,6 +27607,19 @@
    "regions": []
   },
   {
+   "title": "HEM파마, 암웨이 공동개발 프로바이오틱스 미국 첫 수출…누적 수주 약 145억원",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NZko1NWVjVUFtcm5zQkoxc1N5em54aHlIYVRmekpsVUFWNHpvbTN0OWlRUlprZnFzTkJxUVNQQXJHRFJNUWNQLVI0bWhTWG1jeW5EcA?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-23T23:23:00+00:00",
+   "id": "f070f45025",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "데이터센터가 바꾼 발전시장…민자 발전주에 돈 몰렸다",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56Y0hqallrZklPSXdmOFpjVndLeFpocXJpTWxpcmltY1VGMmxPdHRIZVA5c2N6M0dHVjJvZDRQY3NzNVlVT3N2OVNySlVzdnZnTXpZSFR2aTZ3cDE5SEg3OFFBdUx0SFJ0NDd1MVRNWlFTb2PSAXdBVV95cUxQVEM3bHA3UXp0U2FjOE94c0U3YkZLNHFCVGJvYXZ6SmpWdll0V2J2UzMtMVRqVy1uTlJRLVhCRGpvSG9aZnd0VVZMa1ZoRU5Hcm1Pc3FmQU40ZTdYRXFCbGVJeW15UzM5X252UUlXWHhtd2JHQzBEZw?oc=5",
    "source": "핀포인트뉴스",
@@ -27765,7 +27948,8 @@
    "id": "e2dfdd0517",
    "tags": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "regions": []
   },
@@ -28672,6 +28856,7 @@
    "tags": [],
    "raw_tags": [
     "capital:investor",
+    "development:logistics",
     "development:office"
    ],
    "regions": []
@@ -28715,6 +28900,7 @@
    "raw_tags": [
     "capital:investor",
     "development:datacenter",
+    "development:logistics",
     "development:office"
    ],
    "regions": []
@@ -29107,6 +29293,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "온천 여관부터 물류센터까지...日 노무라가 토큰증권에 공들이는 이유",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDR2Q05LcFpjbjVSemNrM2pwaFUzWUR3M0hzb2czRWs0ZmpNY1JUMjJSOUZmclFDZUU2WWtQVU10YTVic1hnYU1MSk0ySWJCNnllbzBNUUhzX0VwXzJFM1l3Q09rTW1qUTZodQ?oc=5",
+   "source": "플레이포럼",
+   "source_url": "https://www.playforum.net",
+   "published": "2026-12-23T05:42:49+00:00",
+   "id": "4b040e4381",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -30386,6 +30585,19 @@
    "regions": []
   },
   {
+   "title": "美 AI 데이터센터 전력난 현실화…원전 16기 규모 발전설비 부족",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FVkVfdHh1cFFsUjBtd2EzRGJaVlIyT29CZENSYmxMaERLd3NSWmZjU3ZpQkZLQzFFdG1tT3MybGJTaVRyeFFZeXJDbHdZZ3ZVNW9wQzBGZ0N4RWwyUjZScFhVbTNqeEZXMUI5SUdKc0Nwdw?oc=5",
+   "source": "중앙이코노미뉴스",
+   "source_url": "https://www.joongangenews.com",
+   "published": "2026-12-23T00:51:58+00:00",
+   "id": "3fb683e2b9",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "코오롱스페이스웍스, 본에이아이와 맞손…글로벌 무인체계 시장 겨냥",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pUDZWZUlUT1JUQkc1UFlUb2l3YVZNUmZMUjZPWE90c3A4TFZLaWdYVGlBLU5qSnY0WUQwRUthNkl0cTNhQkN2UHdXR2Q3UEJHMWlGbw?oc=5",
    "source": "이투데이",
@@ -31607,6 +31819,19 @@
    "regions": [
     "김포"
    ]
+  },
+  {
+   "title": "인터지스, 청주에 400억 원 규모 반도체·이차전지 소재 물류센터",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FUUplSTdhV3NGNF8yNmtMM0tpWS1tZVMyVzBaaWNFZHE1bXR3RjNSS3NsR01TQlRXd00xM3o1ekNubHpwMFZkSzgwVU1uUVVmSWNwMllkanVfUzF2U0hra2NXVENwbzlodjBDLWt6MA?oc=5",
+   "source": "경북일보",
+   "source_url": "https://www.kyongbuk.co.kr",
+   "published": "2026-12-22T08:34:48+00:00",
+   "id": "0a1bdf4723",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "인터지스, 청주 복합물류센터 개소…반도체·이차전지 물류 공략",
@@ -33014,6 +33239,22 @@
    "source_url": "https://www.econovill.com"
   },
   {
+   "title": "JDC-카카오모빌리티, 제주AX 대전환 및 미래 신산업 생태계 조성 맞손",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90bHJ5Y3ozZHBtMjV2WkJqZ19lTFJkdS1veC1LQ1h0VEE2clFEVEJYS3JEbmJybGVWWDJMSExaZHBNWlpJeWUwSDVFeHhIaWpSU1AxaFhmSnBIQ1pXdThUMFY0OXBlT0pLeEx4dw?oc=5",
+   "source": "일간제주",
+   "source_url": "https://www.ilganjeju.com",
+   "published": "2026-12-22T03:23:30+00:00",
+   "id": "8adefb6f1b",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [
+    "대전",
+    "제주"
+   ]
+  },
+  {
    "title": "제이알글로벌리츠, 임시주총서 이사후보 4명 선임안 부결...현 경영체제 재신임",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DS2djWTVqdWVVT1RzN2diZk82Qk1sSG9KQkxOakM4dDZFOXJubzJTZlFETVBxbWg2dEJxM3dIdHd5QmF4VlhUNHBBNDZ0X3g4UW1EcHUwcXczWloxSHFIWk5rYjdMRGlrQVVxd3E0X2M?oc=5",
    "source": "코리아리포트",
@@ -33835,6 +34076,19 @@
    "source_url": "https://www.kukinews.com"
   },
   {
+   "title": "남부 지역에 물류 공간 조성.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yZjEzdzdyaUhoOFViZXNwMHB1NndoSUlSYXpLdThSMmZBYUgtR1pHMUZaa3ZzelZFUmhQd2Q3VzdjNngwRExKTlV4Z0pMUEg3T3p3dFBPd2d3a2RTcnRGU2RTNXI1UTY1dlprSGhuVUttdw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-22T01:14:24+00:00",
+   "id": "b5486d19ca",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "KB운용, 국내 AI 데이터센터 핵심 기업 투자 ETF 출시",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aQmZoaDBqcFo4S0EtS3VQUm5BZGRMbkFxaUVDYzAxZUl3REtTZjhyZGRjTUNkU29DZzNqbGdrWThfVTc2Z0VYREhoVlRoRUlTZ1dqMG50MXU4NWRSZ0RSeDhRZ2J4Zw?oc=5",
    "source": "PRESS9",
@@ -34178,6 +34432,19 @@
     "development:datacenter"
    ],
    "source_url": "https://www.etoday.co.kr"
+  },
+  {
+   "title": "차례 유찰, 3차례 공모 불발…시흥시, 월곶 '빈 땅' 1만9140㎡ 다시 주인 찾는다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5bFVWT2d6UExGcjlvTmVJTGxPeEpCUWV6Mk1mMUdnUzhla1JyVmo1c1NXelNKZWFaWi1Fb24tei1WZFc5RmljalM5VEJIc0FEdS02T0R1MTJpNW8wMFQ2Sk9Ham5XaDJQckRv?oc=5",
+   "source": "경기타임스 e",
+   "source_url": "http://www.ggtimes.co.kr",
+   "published": "2026-12-21T23:52:32+00:00",
+   "id": "c4515cf276",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
   },
   {
    "title": "[확 바뀐 외환시장] 국경 넘는 원화…'규제 통화' 꼬리표 뗀다",
@@ -35122,6 +35389,19 @@
    ],
    "regions": [],
    "source_url": "https://economist.co.kr"
+  },
+  {
+   "title": "STMicroelectronics, AI용 광학 기술 강화를 위해 PICadvanced 인수 완료",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUt6VDlTVWVScnlEZkNyRDJZemgwV0pkRVdNRlVYNzZNWllhMmo5OXVRcTBBdnNVYWFoSWxoV0ZLbWV6VmlGNHRmN203X0xNVXMzRmR0QjV2NnBiSUt0RFpsN2JwUE9nZWVhM2RhYnNRN2MxSjlQN21lWkRSd3lsLUxXQ0h6dFJXZW9xZV9hT29jZTg0LWFHSTRxbmQ?oc=5",
+   "source": "Securities.io",
+   "source_url": "https://www.securities.io",
+   "published": "2026-12-21T07:21:02+00:00",
+   "id": "b29e9d89cb",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "증권사들, 해외 토큰화 자산 시장 각축전…'14조 달러' 신시장 겨냥",
@@ -37450,6 +37730,19 @@
    "raw_tags": [
     "development:datacenter"
    ]
+  },
+  {
+   "title": "창원 진해 항만물류대학 설립 추진, 진해신항 개발과 지역 일자리 변화 알아보세요 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBid2w2Yld4SFlZMWNBLUJ5WHZJYVZObkt1VHlMNEdMek9IWFlHdFBRMUVkTXIyTkVob1hoZ2VpSFNZOFJSMExzZ0pfeUV5SnJhZm5sV1dLVzhERmdDeEppQW9WcVRCVEtpeUtKcFo0SVg0ZG9rM3N4ejVvWUg?oc=5",
+   "source": "진해신문",
+   "source_url": "https://www.xn--z92b13lg5f73m.com",
+   "published": "2026-12-19T17:30:00+00:00",
+   "id": "f31007b819",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "285억 위약벌 약속, 법원은 70%만 인정했다",
