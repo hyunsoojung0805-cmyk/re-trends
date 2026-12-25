@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:23+09:00",
+ "updated": "2026-12-25T22:30+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,25 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1544,
+ "count": 1548,
  "items": [
+  {
+   "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입… ‘강남 사옥 시대’ 열리나?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PR1BwVk94ZV9zdGdXclR6d0pJQk5NNVhWVE52dHllZHh1b2duVUlMUUZHRk96bzh4ZTZKOVFHZ0R3eldoMl9nQ2Z4SVJfV2pHU1FwN0Z4c0JBdFBsMHVQNGlmNVhsYVFCbVF1dkNacHJaUQ?oc=5",
+   "source": "인더스트리뉴스",
+   "source_url": "https://www.industrynews.co.kr",
+   "published": "2026-12-25T12:35:52+00:00",
+   "id": "e21d1e41f7",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "강남"
+   ]
+  },
   {
    "title": "춘천 AI 데이터 거점 첫발…3.9조원 투자계획 통과",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pMWFHUHMzVE1DVVZlNXlkY2NQbHB3WmlQbmN0NU15czYwdnhnTS1NZ0QxU0pNTzVMQTNyN3FfNmFzSjA2U1pEdGh0VTNleTNCR1FRUy1tdUw1NmRhdERiM0drcFhmTTNNZ1BPbXpNQjRESWM?oc=5",
@@ -54,6 +71,23 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "블루보틀, 스타필드 하남에 신규 매",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjME1EQXp6QWlsVkNZZmxMSVZWOTNuMlU3Y2NEeFZ5ZU80QU1DR2ZFc2pqejhrZnZ2RERuMkZxUnRVWXlaNDd5NXVxOFhfNU1zdzl3OExDaUU1UjlPdlNwRHdIZHMtbmlJ?oc=5",
+   "source": "이투데이",
+   "source_url": "https://m.etoday.co.kr",
+   "published": "2026-12-25T09:51:36+00:00",
+   "id": "1a43813c50",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "하남"
+   ]
   },
   {
    "title": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가?",
@@ -97,6 +131,21 @@
    ],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[The Numbers] 담보금액 90.6%가 부적격…810억원 투자한 SK증권, MS저축은행의 21억원 부실대출 청구서",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kWVJMN0s1M1FLNzRWWUs2M2dmRW9WY0RWamlqLVlDWjVMblZPVEJMNUx4TVVmU01rMFJ5d2luOXNRbUI0QkQ1ZHFXWnlfMEJhVlFQcEE1d3g2aU16VjB6aQ?oc=5",
+   "source": "뉴스스페이스",
+   "source_url": "https://www.newsspace.kr",
+   "published": "2026-12-25T07:03:51+00:00",
+   "id": "89f21af031",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -5442,6 +5491,21 @@
    "source_url": "https://www.straightnews.co.kr",
    "published": "2026-12-23T00:19:49+00:00",
    "id": "d115e06a11",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한국 KPR, 25.8% 성장한 공유오피스 시장, 2025년 매출 1492억원 대비",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wcGlPeG5MSjJUUlBtMWcwU082Tm1HSDloVnhwUUdhUjBHcDhwaHhiVm9TWU1qM2xURGlrX0g1dkgwb3pDRXB3LUZIU3pVWVUtdGhUdklfaVhCWGN1N05BREVxWkg2Y2UtR1VQb0drNkpaTGs?oc=5",
+   "source": "스페셜타임스",
+   "source_url": "https://www.specialtimes.co.kr",
+   "published": "2026-12-23T00:15:53+00:00",
+   "id": "735dc06e70",
    "tags": [
     "development:office"
    ],
@@ -23982,6 +24046,19 @@
  ],
  "hidden": [
   {
+   "title": "美 원격 AI칩 통제에 동남아 데이터센터 260억 달러 지연·취소",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sZkd2MVdYLVFuclVKS3ZZbEV5ZUMtLXpQT2RvVG9ETHozYTRkaWZmUkhyOWtGNm5KelZmQnY2WW1oMTNpYkNfamxmSWlfbVJZN3RDVUlHMHFya0Y3YTBCMGRhU0tIRUJqb2c?oc=5",
+   "source": "https://www.sisaworld.kr/",
+   "source_url": "https://www.sisaworld.kr",
+   "published": "2026-12-25T12:39:37+00:00",
+   "id": "abda66e2a8",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "Hateco는 두 가지 차별화된 상품 라인을 통해 부동산 시장에 복귀합니다.",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzZyU1BQNTJQZ2xESzNqdTVmSGRzaUVFaG9WZmxRbzF2SmU2NW5IclJSek5iWXU4bE5JYlQ3ZXI2RmVVeXNzbUtkVU9MR1FsM280UlF1M1dQYWdldms2WjctcWVHYXBtR3V2LXB4a1NqbWIwbEItX0F5bkp0UXBzQXpwVFI4aHZldjE3V2tjQ2ZpakR6cnp3N3dyaw?oc=5",
    "source": "Vietnam.vn",
@@ -24227,6 +24304,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[이슈] 'AI 돈줄' 엔비디아 신용등급 강등…투자·보증 더 늘리면 추가 하향 경고",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wY3hwTjRHZTd3d3RjZWVqcXVkczdFT29ndzR0UHNXUE9oZ3dUNVo1UjRqR1IyazN4c3NTam1IUW95WVp2Q3hWa0MtbjN2c0FVaW1Ecm1WMnl5NUhDWGE5SzhwaFE?oc=5",
+   "source": "위런치",
+   "source_url": "https://welaunch.kr",
+   "published": "2026-12-25T01:04:13+00:00",
+   "id": "ac394fb6e3",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -25326,6 +25416,19 @@
    "raw_tags": [
     "development:retail",
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "유통업계, 홍성열 마리오아울렛 회장 중견기업 CEO 대상 수상·창립기념 할인 행사 진행",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JaEhJeEI4dHZpS09tUVJzcFJ4a2VaY1RQVzk4Z2U4d1l6eVh3TkFkVlV3bDlibVNpUkxWVGM5bmY2aGw1UUFGNHVRb25FQXJrZFpJUkM2MmxreVdvUTk4bU9vNDVkR3c?oc=5",
+   "source": "여성소비자신문",
+   "source_url": "https://www.wsobi.com",
+   "published": "2026-12-24T08:10:47+00:00",
+   "id": "c0d4418369",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -28126,6 +28229,19 @@
    "source_url": "https://www.thefairnews.co.kr",
    "published": "2026-12-23T06:18:08+00:00",
    "id": "5c92d56a1a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 창립기념 2차 할인행사…“홈파티부터 크리스마스 선물까지”",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QcFZhOG5HY3htTVctZE41SWFOaW9yVzRPeHRiWGczTllYMzBUS29mb0EyOGpTdm4xamxicjhkSXFfOUg5emUxNm1mNzBzVzNVUUlBOUxpalFqRFIxempCYVNYb0huNnlL?oc=5",
+   "source": "한국면세뉴스",
+   "source_url": "http://www.kdfnews.com",
+   "published": "2026-12-23T06:16:40+00:00",
+   "id": "7eb02fc510",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
