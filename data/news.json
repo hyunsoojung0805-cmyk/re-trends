@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:24+09:00",
+ "updated": "2026-12-25T13:30+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,25 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1518,
+ "count": 1520,
  "items": [
+  {
+   "title": "인천시, 계양역세권 4만 가구 신도시급 개발 검토…군부대 이전·그린벨트 해제가 관건",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQ2d1M1puTkxIOTd1VU5RUDJlUms1UGJ1bXp5ZFRhVkRUX2lsaW1JMHJYM1FrM2JTaHVQcHd6YzhLQURKOHQ3RWhDRzJ2bmlJY29VVjJBRW56V25rWTNV?oc=5",
+   "source": "자치의정브리핑",
+   "source_url": "https://www.jachiuijeong.co.kr",
+   "published": "2026-12-25T03:50:08+00:00",
+   "id": "cf2e9351d4",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
   {
    "title": "홍성우 울산시의회 부의장, KTX역세권 개발 주민 간담회 개최",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNE5WWjVESW5WTWpic1NVX0M0bFhOTDdtMmQtaGtlVGpINngtWFplRWMxZG1JUTdRTDFuRWhuajRUSExTdXZuZnlOT21CUU9GSWQ5djNpcU91VFpVZHhRblhwM3o3WXRJVEhHQXhn?oc=5",
@@ -8727,6 +8744,21 @@
    ],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "K팝 노하우 중국에 다 빼앗길라…SM·YG·더블랙에 손 뻗은 텐센트뮤직 [TEN스타필드]",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qVjRKNDRnS192RnZkLWctdkk4QzZxNWpCMm0zNERiUzNtSUNnZWR2anhiLV9FZFB1bk9QWlJQTTRIcm4wMVdUbGctUDYyY19PdnVlLUozejZVUnc?oc=5",
+   "source": "텐아시아",
+   "source_url": "https://www.tenasia.co.kr",
+   "published": "2026-12-21T21:00:00+00:00",
+   "id": "7484fa0a34",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -23582,6 +23614,45 @@
  ],
  "hidden": [
   {
+   "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZGdZQmxSRzJxYjd1Vi1mdkh3Mnc5T01lZkhwZ3hYSHIzRVhzMzlwV0ZXb0tjdkplU3NEaUhJZWt1dHR4d3Uta1pBN282bHdveGd6MGdYcHd2ekNZd0Z6YVRZcW5vM2F2UjBDd3BiUUk?oc=5",
+   "source": "연합인포맥스",
+   "source_url": "https://news.einfomax.co.kr",
+   "published": "2026-12-25T03:59:32+00:00",
+   "id": "5843338f06",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코스피 5000선 내려앉았는데…'큰손' 국민연금, 내년 국내 주식 투자 범위는",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vLURXV0hidW9zY284dGNZN2Y3ZUhtdlNZaGtHRHdONVk2eVlaV2JQRGFOUHVyalBseEZ0ckZ2c0FGWDdaaU00TEFTMWs0TXZVY21rclVCek1kOTMwblpLcw?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-25T03:54:54+00:00",
+   "id": "1b34328b47",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "뉴욕주, AI 데이터센터 규제 강화…전력·환경 비용 기업 부담 확대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03QUMxTEcxWVhlMktteEZMOGN3dFRfbFlISkItazV2akplem1jbUJGM3h4T1pISXUySWdhdTEwNWVTRzdpV3B3S05pSUtvV0EzQ2xMbF91OHZkN3RBNTZKNEhWWG5HMV9DUlBhNw?oc=5",
+   "source": "워크투데이",
+   "source_url": "http://www.worktoday.co.kr",
+   "published": "2026-12-25T03:38:49+00:00",
+   "id": "33ebd66f84",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "스타벅스 '탱크데이' 논란에 창사 첫 적자…두 분기 637억 손실",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UNHo2eHIxaFZNcDVqWXpKNzE2NGZtc0NPWnAxMk1kTGl4SGJCZnE4T0gxTDZBeEdTSUdsR2tEd05nZVR2Uk83RXZGWlQ3Q3NkeHZSMGNBT3dSSktBZklJWG0wcUppaDNw?oc=5",
    "source": "동행일보",
@@ -23601,6 +23672,19 @@
    "source_url": "https://www.hankyung.com",
    "published": "2026-12-25T02:30:13+00:00",
    "id": "bdd38b9bd8",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GVW9Bd1NCalpxWllzOUIydFh3Tk5DWDl2M0sxclQ0WUk2dHNEbmtSMW83bEVqTXZPZm55VVRyRnlrRWJMeGp5NVZMdE9qR1ltNDR30gFTQVVfeXFMT0ZVb0F3U0JqWnFaWXM5QjJ0WHdOTkNYOXYzSzFyVDRZSTZ0c0Rua1IxbzdsRWpNdk9mbnlVVHJGeWtFYkx4ank1Vkx0T2pHWW00NHc?oc=5",
+   "source": "서울경제",
+   "source_url": "https://m.sedaily.com",
+   "published": "2026-12-25T02:00:00+00:00",
+   "id": "42e0ef32cb",
    "tags": [],
    "raw_tags": [
     "capital:investor"
@@ -23656,6 +23740,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한은·농협 이어 교직원공제회도 반기···거세지는 지방이전 후폭풍",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56TXFtbm1SVXlFdVJxVk9kOUVReEh2V2N4T3hqRnVnWHJSNVRjM3BWSnBZal9rZVNUNGprcldYT0g3aDVld3RTeFJ5WXhmdXhDSGk2OVJ1TzczT2xpdG8zZGdHYi1OVDZSVEJWRw?oc=5",
+   "source": "한경매거진",
+   "source_url": "https://magazine.hankyung.com",
+   "published": "2026-12-25T00:40:00+00:00",
+   "id": "693ff96760",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -23825,6 +23922,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "보안 '비상' 걸린 유통업계, 정보보호 체계 '재정비'",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wZnl3VUlRNzRjYnc2VmpiNm01RFZoZEV1R0ZlblExdU0zZXkxV29aaXp1QmJKR2VRU2ZXeHdPQ3dyRWZjSERfbTR1R3owWUlZemc?oc=5",
+   "source": "노컷뉴스",
+   "source_url": "https://www.nocutnews.co.kr",
+   "published": "2026-12-24T22:00:00+00:00",
+   "id": "547c2ac132",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -24694,6 +24804,19 @@
    "regions": []
   },
   {
+   "title": "5개로 쪼개진 금융 거점…해외 큰손 투자 동선 부담 우려",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WY01QNUVCa1lqV0lZRTBXbDd5N0JjLXE1akVBcTVhSVYwcmtJYk5fNmktemRzTWdTR3c3bXpfQ3hOTEJBU0RkWG44Vm5RYUJDQ054RWtmTzFUbDJTT2xERUdoeVg?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-24T07:06:00+00:00",
+   "id": "410aac4ca3",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "현대프리미엄아울렛 대전점, 크리스마스 연휴 다채로운 이벤트",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jQkFQRzdMSmotUzlaWWVVY2lVWUpYQXVkUi1uSHFJZElnQ1BXakRUc2tQcXd0YTZySUw5WERZNEttNVVXa216X0hsbFdIbW9TOW1NN2lUci10b2JjYTNkTw?oc=5",
    "source": "뉴스1",
@@ -24864,6 +24987,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "무신사, 오프라인 편집숍 재편…핵심 상권 집중·전문 매장 확대",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaYkJkQTd6NzVFTGpGOUFObzBhaWx6OUhsVXlLa0kzS0NtSjh3MkV0aUlMcUZwVmtKbUh1aW1kdDgtd2wzb0lNZ3h4UHMxS2xBWEJCZ05sQXBlQVFqSmk5cEY4X0o0QlJl?oc=5",
+   "source": "한국섬유신문",
+   "source_url": "https://www.ktnews.com",
+   "published": "2026-12-24T06:04:54+00:00",
+   "id": "746c899851",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -30528,6 +30664,19 @@
    "regions": []
   },
   {
+   "title": "수지·이병헌·박서준·박정민…디즈니+ 2027년 라인업 보니",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TG0xMzJRWHdQa1NucmVxd1R6UWZ0eUVJUjRXMFBSYmIyM0hSZ2VhMHQ5QmtPWlFkVko0cmVnaXNTSm44cFBYWUlTWW5UQlN1VGZlUE9Uak0?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-22T06:46:17+00:00",
+   "id": "d5475fa130",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "대신밸류리츠, 삼성자산운용 지분 3.27%로 감소… 보유주식 1,955,820주",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JdlY2QVNwMmhtTTBpUTN6anhCM1liTjB1VXNsd0hSUEtRckN0NG5zMi1ZX0FwOTFRRHhrV0pHNkNqUnFvVXU0cENfMDZjT2U3SmlwSUtEVEdXUWdtSnJONzNHZEZCbURiZ25qQg?oc=5",
    "source": "파이낸스투데이",
@@ -32684,6 +32833,19 @@
     "development:datacenter"
    ],
    "source_url": "https://www.vietnam.vn"
+  },
+  {
+   "title": "동탑시: 무역, 서비스 및 물류 개발에 중점을 두고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnRDZmg2ZFpVOVNLLXpaR2FhYWFBczkySVdMNlYyUjZzVms4SGJJZEJxdDZoZkVhLVVNX3UyRGtUanZXTVlyek1OUW9USkhYX1ZBYW01czdMa01sQXo5M1JyLXlLTzlJU2lCMVVJMENzOXFCbHV6MHdnei1qMzBkbjJxOEFwSEJPVjdsdlVFdGxLZw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-21T18:29:06+00:00",
+   "id": "d977dc13e5",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "안성 별마당도서관이 1차 오픈했습니다 _ 노준철 건축사",
@@ -35026,6 +35188,19 @@
    "regions": []
   },
   {
+   "title": "23일 공공기관 2차 이전 발표...충청의 미래 걸렸다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lZkVLMEVTZVVRME9mSVJET0dwZkh1eGlmOXRCMUVBZ1MyWF9VVXNqdGtRRjMwcDMxN2pNQWVoZk5idnRnNUJoUjQ1OTNlOHE0UU9yNGg3eTRYN3FlbGNQTjVSSmFaRGxaQ0xz?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-20T08:00:00+00:00",
+   "id": "7daaede234",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "하루 2420억 벌어들인 '어벤져스', 글로벌 박스오피스 신기록 이면의 명암",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MNGw0U21SaEhjX2xlMTN4bTNCTy1qUms1SWFFOGM5MEFjZkw5UHVFamxnVjFFRkk1UDBkZUQ2VXVrWmZ1YkxIRmdxZEpKeTJTbC10SE13NlZXUGs?oc=5",
    "source": "데일리연합",
@@ -35791,6 +35966,19 @@
     "capital:investor"
    ],
    "source_url": "https://www.lawtalk.co.kr"
+  },
+  {
+   "title": "시마스시, 연말 ‘시마짱 핫팩’ 증정…5만원 이상 식사 고객 대상",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZSHRmemJRbENrUkc0cUFqa3cwTV90TVlWMUIyWFBVNGxfOENBZllWb3k4VG5BS09la2dBNTNydFFqTnhIQlcxdEFONWNvRWUyb3pibw?oc=5",
+   "source": "더밸류뉴스",
+   "source_url": "https://www.thevaluenews.co.kr",
+   "published": "2026-12-19T00:00:01+00:00",
+   "id": "d87026ea06",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "건설 매출 49조 증발, 일용직 11만명 사라졌다…얼어붙는 ‘내수 저수지’",
