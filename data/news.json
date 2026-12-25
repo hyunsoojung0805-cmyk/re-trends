@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:20+09:00",
+ "updated": "2026-12-25T20:04+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1539,
+ "count": 1541,
  "items": [
   {
    "title": "[2026년 결산-저축은행] 투자손익이 실적 좌우",
@@ -5274,6 +5274,21 @@
    "source_url": "https://www.newsis.com",
    "published": "2026-12-23T01:00:00+00:00",
    "id": "aaf20a0d61",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "홍대입구역 앞 20층 관광호텔 들어선다…지상 20층·290실 규모",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90TDdGZDhEMkZTUTlUN0x1c1c3am9OQ0FybG1aWFpHY0E2ZzhDcGVqaE9RS0VPRVJHNlVMLTVvb204aUR0d3Z2dXlLZlF4a0ZFTFNPNXFZN1N4UmM?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-23T01:00:00+00:00",
+   "id": "24f32415ce",
    "tags": [
     "development:hotel"
    ],
@@ -11297,7 +11312,8 @@
    "regions": [],
    "raw_tags": [
     "development:logistics"
-   ]
+   ],
+   "source_url": "https://biz.newdaily.co.kr"
   },
   {
    "title": "의왕시의회, 오전역세권 복합개발 '공공의 통제권 확보' 마련 추진",
@@ -13317,6 +13333,21 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "서울 동남권 지도 바꿀 수서역세권 개발 본격화",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04a1p3aWNfTmlJRFFjek84b1k0LXllY2VFcUlJNjRsWC0tQ1g0Mzktc1oteG5XZ3UxdWM3NGI1SF8wSUlESFlhdG9ZUHBYTnNSZE9ZaHRWUmloejEtQW4wQ3hKYXFiRTRaUWduWkM5MkhMbUdLMVEwNVpJZmVLQQ?oc=5",
+   "source": "스카이데일리",
+   "source_url": "https://www.skyedaily.com",
+   "published": "2026-12-20T21:00:01+00:00",
+   "id": "621b6a456d",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "[2026 결산] 외국인에 웃은 백화점, 홈플러스에 흔들린 대형마트",
@@ -23972,6 +24003,19 @@
    "regions": []
   },
   {
+   "title": "美 뉴욕주, 2027년 말까지 데이터센터 건설 제동… 돈 있어도 '민심' 못 얻으면 짓기 어려워진 DC",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQODlfcW9hQmpLdU1qVHljQURoYkxzMUdUSjhxOW5JdEM0Ul9ndWhDMDZLVXNlWVBOc2F4dkNKNWxPWHlUUVBRZDZodVBmRTA5Rl9rODRNb0k5QkZZVmdzbzZsX3B5YmtaZHZ2SUVxRlFEdVZoLUl6RDBCVGhaMlJpZ19WYw?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-25T04:59:00+00:00",
+   "id": "ab7525bc61",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FUnlnOThFaWNDRndxZmFDRVc4YWhpZHEwb2dlMnRCM1Ixd1IwQ2FDMzZlQlRLZDBJWU9TWlN3dzQ1SnAxVEw0aG9ma3pnRzIyWUkxbEpGclA?oc=5",
    "source": "매일경제",
@@ -24121,6 +24165,19 @@
    "source_url": "https://www.kbmaeil.com",
    "published": "2026-12-25T01:32:00+00:00",
    "id": "84c56761e5",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[기자수첩] 닫히는 지갑…이마트의 내수 베팅 통할까",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TSmpFcjZHNFVReXc2b1Nad1NFdW5rWlBjc09vbUJRUHFvenNNQ1lmZjdYYm9mb3U0MVF6WTltZUtodWtCbE5yMFRzWHpBcU1FUjFyS0ZOcGhwaHFIWGwtNmR4UlpJVS1ndGN2eg?oc=5",
+   "source": "미래경제",
+   "source_url": "https://www.mirae-biz.com",
+   "published": "2026-12-25T01:00:00+00:00",
+   "id": "5d646b812a",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
@@ -36689,7 +36746,8 @@
    "tags": [],
    "regions": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "development:datacenter"
    ],
    "source_url": "https://www.mk.co.kr"
   },
