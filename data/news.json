@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:42+09:00",
+ "updated": "2026-12-25T11:34+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,40 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1510,
+ "count": 1514,
  "items": [
+  {
+   "title": "K뷰티(더파운더즈)가 임차한 여주 걸은리 1만 5,000평 규모 물류센터 매물로",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnVzh0ZWtlbUY5aDZ5Z2ZzaDdsUU1oRWtCSlU4TFlleVYwV204aXpJTUV6emh3VWQyTVpFMlN6Zlp3eng0UkRLZjZ0cmIwXzNLbWhBV1RaZ2lWN0U?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-25T02:11:30+00:00",
+   "id": "df0999cf57",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
+   "title": "HUG, 주택공급 활성화펀드 운용사 공모",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWw4bGN1WGtFVnF2TzFzb3J3OHBIbjkzVEJUS1N6Y0NwdXhoSF9zaHJzVnRDWmdaNlpZV1pQRWNWd2RZRFFWeWNycWdiZnUxWm5YcTRvaDRLdU1fbTQ0dlkyeFJfeU1tXy1KU19Bclp0cF9LYjB3c3FpanBXSVB5T1RKLWlyN1dKZzZSS0tIVUo?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-25T02:00:38+00:00",
+   "id": "b0a8d43478",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
   {
    "title": "[단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxNjNDSXJ3NFVQRnVRaGF2T0tZc1dGVmROQWZERzRiblRqSkluZldsUmxFYWdOZjJFNWpKYTV0bDRmdWM2bHJ0WTZMRkhJVDZySUNELQ?oc=5",
@@ -3747,6 +3779,23 @@
    "regions": []
   },
   {
+   "title": "IPARK현대산업개발, 정비수주 6.7조 ‘최대’…11개 사업장 중 8곳 서울·경기",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14TG9oeFdCUk1wdUpiSC1KV2MyNHV0WmhJa2tSVHJQYUloNFRnWGpJY3hrdVRiZmVNMXZpQTVaVmtiM2EyWGgydDl1RmhITjBPV25GODEzVmFES3EyRXROSnBGR0R3NkduVEZr?oc=5",
+   "source": "서울경제TV",
+   "source_url": "https://www.sentv.co.kr",
+   "published": "2026-12-23T06:09:05+00:00",
+   "id": "b2d69a3e99",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "경기"
+   ]
+  },
+  {
    "title": "LH, 수도권 민간택지 미분양 매입확약 공고…\"조기착공 지원\"",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWTdORzhMZXJRamsxVWVXT3BvbWNxVTBsTElwT1hza3hTT0FaYVdjeE1xLW1uYXF0YUZJVjlPeExZaE9Ja0tZa1VfbUh0Uzc0MzltN3lxTnozMjV2a2FEVGVRSEltRVNsaUp2RFhjNmxhWHRwVEhuS1lycjB4UHV2aXVoMUxxMWIwNWRaOURMRUl4X092YkJnSVc0QjV5b1kxalF3LVY4OXQ4LThnWm0wdkNJTnhONWRPSTBPMUVPeU8xM3FiMHU1dXk4Mk5MR2laTlV3ZnFuNGl3a0VlbzR0bnJZRjRIOWhDck0wcnZGVm1XZk9WRmIxMGFEb3VDV3ZuM2t0VUozeHdEckVVTFE?oc=5",
    "source": "데일리안",
@@ -5914,6 +5963,24 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "서초 롯데캐슬 아트팰리스, 준공 후 700억 대출 조달…키움증권 300억 공급",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb1JNT1VrRzF5OXBBLU9fUkd1MDVjTHI3LUFnUTZiYkdtUXlzN0hWbHMtb3VwaTNUMG9YMkMyX0hDbXk3MWF0LW54UUhJY3Byalg0NWE2V0p5a3lQc3FEbXY2RkFxX3I1TzdXSmM3MGloQmkxRmdEcFJWeDBSUG9rU1l0anE3MkJ1SmVOc2x5aEZreERSSnh2R01RRlVqdGFlUV9MVldjbXdvNmhXYmdlSHd6UWtEcHA1MUdVZFhKNA?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-22T08:34:37+00:00",
+   "id": "88d68fdbff",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [
+    "서초"
+   ],
+   "pro": "딜북뉴스"
   },
   {
    "title": "포항 펜타시티 495억 부지 낙찰...‘이마트 입점설’에 동해안 상권 촉각",
@@ -23453,6 +23520,58 @@
  ],
  "hidden": [
   {
+   "title": "디지털엑스, 미래에셋컨설팅 대상 305억 유증 철회",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTEx1M2tOS2RvOFBHV1dsTTNMelBjejJMUGtYY0pRdFJSUW9aNW1VU09DYVp2blRIZGpLQzNxY0UtSU5KMzlkSUhjZklSejlFLXJMQjV5WjhtcnpBc1c3eDc4SnVfN3YwVmZOUXlILWx2YUk3Vk1NZDB1clE4VlJFa3ppeV9JZTdKSVhveU9icDJaaEs3MTNNNURfMzFIOVFnS2x0a3VKdlE2ZHc0RmFBSmRvRXpoQmQtMERmN2tybW1qT0s2X0FWemZYOFFRak1LV0VmajE0bXBpOEs3akJPMXhwUlJSa2duOXNCUGdoZ0JvNWhlU0FISnJfb28temVRZ1JnZm1YTk12dUxUY3c?oc=5",
+   "source": "데일리안",
+   "source_url": "https://www.dailian.co.kr",
+   "published": "2026-12-25T01:51:00+00:00",
+   "id": "42f99e73ee",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 에이전트 주식투자는 내 계좌 불릴까, 증권사 지갑 불릴까",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMb3NEbjNkZHJXc0dqWkNrV0hsLTRBSHlsUVE5YVlMVVpvQzN5V1hLSHpzUHZtRVpDeUxxdDdOSzJIN1VXc0R6dkVqUEtPUTM0bUhESEdvTkJQQdIBX0FVX3lxTE1kMk9NMFBaNl9tbkRIMHJaTjlwTnM0R2FKeVdmQUQ3UGtaYkFvWVNrQmNlbEREOWtlVTZ4U3cyOXRvamZNUXRiUXdwdWNxOXlwb2lxV01NLV9rNW0zSWgw?oc=5",
+   "source": "경향신문",
+   "source_url": "https://www.khan.co.kr",
+   "published": "2026-12-25T01:50:00+00:00",
+   "id": "110e3afc6d",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "1차 이전 당시 청사 매각 지연으로 16곳 부채 부담 안고 이전",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iaFI5Y3N2alhpc0NPZEdBT3dNZ3JWS0p6Zm1DODNBblVvdEZUUDR5Vk5NRThnZHFWRVQzOUJSRGU5Y2pER0dxalphanpJMkRYanRVM1NfZ1JHanVaZXJaenM3Q012dEk?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-24T23:40:00+00:00",
+   "id": "77d7d1e538",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2026 리와인드] 금투(증권·운용·가상자산)업계 10대뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCWHlsSElnM2Q4cUZRbkc0TWJROVRvSHZIZ0R6ck5vekpkM0pTX1hfaTdBZ3VOcFp2M0NiM3lBYVc5Y1lERzhLQWRKZ1dPMFdHa0IybUEzbnk0cUtuWk1jclhoRDEyQ3ZqMWZ1TXVCaVFHbk3SAXdBVV95cUxOcHFhWURxeWR2TnV2RmRraTUySlZUQ0c1dVZ4S2U5Ym92NE5VekpCOGVvSG1KR1N5dU43cjlFYURmU2h4Vkp2MVAyMExBdDZRTThyMVVzYm43SjVuSGF1RkpWN29kZjBxV0c1bnVwSFUwYmJmWXViUQ?oc=5",
+   "source": "스트레이트뉴스",
+   "source_url": "https://www.straightnews.co.kr",
+   "published": "2026-12-24T23:31:00+00:00",
+   "id": "304a081ab3",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "교직원공제회 노조, 지방이전 강력 반대…사측과 공동 대응",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wdU1KbWtydkIzZnFBR2liejM4RjhacTl3YS1fYklVajV1N1B2aGJpQ0pjVV9UMlRHd1dRWmNBa3UwXzRGM0dMRnV1ZVBYeFlpODR5a1dWbGlicGRkR2doal9GSFE0OXNHd01J?oc=5",
    "source": "BBS불교방송",
@@ -23825,6 +23944,19 @@
    "source_url": "https://www.hankyung.com",
    "published": "2026-12-24T13:36:54+00:00",
    "id": "d9028398a9",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 투자 허용 폭 다시 축소…환헤지 1년 연장",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MWHpENFlITy1CRFZXRUpCWEE1RUVhelhLeElWUW1hdWROd1FrMDd5TzJEYU5wcTZhY3VINGJHQzBtaXp2QjdMbC1SajJVUFZsMkE?oc=5",
+   "source": "노컷뉴스",
+   "source_url": "https://www.nocutnews.co.kr",
+   "published": "2026-12-24T13:20:06+00:00",
+   "id": "19dd7d5b13",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -24783,6 +24915,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금 가점에 전주 향하는 PEF…'간판 사무소' 우려도",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94dVZBS3VfY0FuMjZUV1NENFh5ZU1rVTRQazZoYmpnb0gtbElIVjRwSzAyZmE2YnJxc3dzRzZPT1J1X0ktTkdkN3RReThsT2pPZmhFQw?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-24T04:59:00+00:00",
+   "id": "a8a3f7ad8f",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
