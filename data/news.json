@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:01+09:00",
+ "updated": "2026-12-26T00:41+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1553,
+ "count": 1555,
  "items": [
+  {
+   "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CR3lwNDJXRmZfQU9QeFU0WDVPcEl6WmhxQi1NQnpZYTlINzhVY01lSjhNUklkVHlnTWp6Y0hacWE3Y1BBWHhyemt1VWExenNQNzBYUmxqek1HYnBCM1hfeVFBMk9SSHB4M2VUcUZyMFJYNjjSAXhBVV95cUxNVERZQzVFS2NIRGNFSDFIR2NNV3R1WG1NUWZYcHJlWHRWZFZfa0VXQlI2elR0dXdMTzlZYk1zUWM2a1NWSG5IU1hYeFdyNmpVOU1qRXRqLUtwT3VKNHZ1OGwtanpRSnVRX3d2Qmd5ZEJ1OFNiUGtiYVc?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://mobile.newsis.com",
+   "published": "2026-12-25T15:00:00+00:00",
+   "id": "361d53193f",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이정재 청담동 뒷건물 매입…월 2800만원 적자 발생",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Uc1BLNUxxZno3Tk8yVXkwMS1WcGxhbDAyekxlcE9pVHhiMkc0TVVFUUthdlY0UkFvQWYyeUZIalhfMXI0NmRjVWQxWQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-25T13:06:06+00:00",
+   "id": "ff4eb7c039",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입… ‘강남 사옥 시대’ 열리나?",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PR1BwVk94ZV9zdGdXclR6d0pJQk5NNVhWVE52dHllZHh1b2duVUlMUUZHRk96bzh4ZTZKOVFHZ0R3eldoMl9nQ2Z4SVJfV2pHU1FwN0Z4c0JBdFBsMHVQNGlmNVhsYVFCbVF1dkNacHJaUQ?oc=5",
@@ -24129,6 +24159,32 @@
  ],
  "hidden": [
   {
+   "title": "이마트·편의점 연말 홈파티 할인…와인 최대 72% 받는 마감일과 결제 조건",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3dHl3QzZULVNFaG1TajZEeEliYUF5R2RwMmlFV1o0bGQxMnM2M0VRNVcwVzhBandLeXlENktNOGRhSGFDbWNBc29pQ1RzRWdmWUwxWEQ4ZFdtTzdnQmI3WXlYZ3lfRnBhQjI4?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "source_url": "https://www.diarypoint.com",
+   "published": "2026-12-25T15:08:00+00:00",
+   "id": "f6b796a23f",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이수만, 현금 271억에 산 청담동 땅…'450억 엑시트' 가능할까",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rRGNuVVM1MmlFbUlPQWYyS19Ga0ZYRG96ZHdBZFhxZ3N3ei1FMFZ6QkpRZl96ZzBuSm1QTVlpZkdEMWxLZE80YTFDSEpRSDZOTmN0ZlMzLVc5RGNRbVZVOEw5OHNBaHVYMS1mTzFvbXpIdUHSAXhBVV95cUxQYUx5V2JCaU5TeWwyNEgtbk1rM1d0ZnptYjJoLU5reHVrU016STh3LU42eUk2dzJpZzd5R0x1eUs5OUlFNzJXSHFNMXFIRjFCT2pyVm90SDBKbDJreUtCTkgxOFhCbXhZQm42NFQ4RlIwOGM1T242V3k?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://mobile.newsis.com",
+   "published": "2026-12-25T15:00:00+00:00",
+   "id": "495df04b58",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "빈쭝구는 호치민시에 첫 번째 아울렛 센터를 건설하고자 합니다.",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1ozd3VPUTFKc2tIMVhTeGxjY29ueXJrVFNoWWlueVhSandXTmxYVl9FUjhvaE1hWHFUU3JFaVRaX0V1SnIzdTJYR3Q1MGNpQjVoTUF0R3hpWkhEdW1jeG9GVG8xT2xVclluZm5rVGt5QUNWZkJHUWhveGhVazFPMFdHX1BTRlpMYTlwNVNuT05DQnJSTm1oWWV3?oc=5",
    "source": "Vietnam.vn",
@@ -24335,6 +24391,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[12. 25|금요일데스크] 코인투자 사기 논란, 삼성물산 해외법인 안전불감 이슈 외",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VemlUWGdidmY4MnBCbXRIY3p0cVNwMVdXY25hWk15Q29UNElSNWw1OUlNYXltellVYUFJa3o4TTBQSXFZUS1EQXpUcjEwYlFsa1BhUV9R?oc=5",
+   "source": "르데스크",
+   "source_url": "https://www.ledesk.co.kr",
+   "published": "2026-12-25T03:00:37+00:00",
+   "id": "c48b6c45eb",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -32599,6 +32668,19 @@
    "source_url": "https://www.newsis.com",
    "published": "2026-12-22T02:42:01+00:00",
    "id": "7e1058e2dc",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "미소 짓는 염정아",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1dmF6VDJuVTZfc1RFZVJTdHBXOVJjYk5Bb1E2aFloSFRFZG9CVHRjT1pOc1hOSWRlNFNRS3RfcFRSWnhjVW8xZTRKOFBBaTFBM0Njd1VvUmx0bGUxZVpELQ?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-22T02:42:01+00:00",
+   "id": "ab669d8d08",
    "tags": [],
    "raw_tags": [
     "development:hotel"
