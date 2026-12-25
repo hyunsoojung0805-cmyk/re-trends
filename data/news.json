@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:34+09:00",
+ "updated": "2026-12-25T12:24+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1514,
+ "count": 1518,
  "items": [
+  {
+   "title": "홍성우 울산시의회 부의장, KTX역세권 개발 주민 간담회 개최",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNE5WWjVESW5WTWpic1NVX0M0bFhOTDdtMmQtaGtlVGpINngtWFplRWMxZG1JUTdRTDFuRWhuajRUSExTdXZuZnlOT21CUU9GSWQ5djNpcU91VFpVZHhRblhwM3o3WXRJVEhHQXhn?oc=5",
+   "source": "투어코리아",
+   "source_url": "https://www.tournews21.com",
+   "published": "2026-12-25T02:50:04+00:00",
+   "id": "171524b3a9",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "K뷰티(더파운더즈)가 임차한 여주 걸은리 1만 5,000평 규모 물류센터 매물로",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnVzh0ZWtlbUY5aDZ5Z2ZzaDdsUU1oRWtCSlU4TFlleVYwV204aXpJTUV6emh3VWQyTVpFMlN6Zlp3eng0UkRLZjZ0cmIwXzNLbWhBV1RaZ2lWN0U?oc=5",
@@ -71,6 +86,21 @@
    ],
    "regions": [],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "창동역 일대 주거·상업·문화 복합도시로… 노후 아파트 재건축 지원도",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44R1JVdHpjdW5HZWRYeDRBR0xnYTdSa3dmcmZIc3J6anpfbHgyUXhzMVB6eVdaa0puRW52RHRBUW9aVDlTMkpvbG1YWUxsMUpxcXp6czJSdDRHUHRqNEd0RTlTLXpEVjhn0gFsQVVfeXFMUHdGUGhQcXl5VGZEV2w1RmZreEVGa3pSUFY5TDk0dml3RDg4WlFEcUplX2xKV1pOYTZhOGtpNTJGcXBrOWcwaTB6RjQwdXIzaFVpLTZKTjYxamU1UWREcFdTelZrQlJMWjBfWlE0?oc=5",
+   "source": "리얼캐스트",
+   "source_url": "https://www.rcast.co.kr",
+   "published": "2026-12-25T00:35:00+00:00",
+   "id": "be51d2ad0b",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "[단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다",
@@ -8219,6 +8249,21 @@
    "source_url": "https://stock.mk.co.kr"
   },
   {
+   "title": "스타필드 빌리지 청주, 개장 첫 주말 방문객 몰려 주차 혼잡",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93UEZieDBUbHdjNk4tbFdXYmRic3IzWldkYmdlTE9Tdkw2QTFVTmN1M1k4RklhQnBkNWctc09JZWYxZ2Vvb09iYW9icw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-22T00:34:51+00:00",
+   "id": "6c78db4428",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "한국투자증권, '데이터센터 PF·GPU 파이낸싱 금융구조 설명회' 개최 · 주요 내용은?",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SS2o4aWFuZVRhT1hTV0lCOURBSzF0bmJHc29lNFV4Z2dmb2pPRlptRFpUQVBTbFN4WmQyX3M3c2E2Rjc1MDVsSzhNVmZnUWcyRGppaEJHa1lJU3Q1?oc=5",
    "source": "서플 뉴스",
@@ -15782,6 +15827,23 @@
     "development:logistics"
    ],
    "source_url": "https://www.klnews.co.kr"
+  },
+  {
+   "title": "BYD코리아, 스타필드 하남서 ‘크리스마스 빌리지’ 팝업 진행",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1udENvWTViUU9Oc2ZUZGQ0SHpsUjh3UnV2cU9DUmFHU2ZEWXo5SEl6c0xUVzN6M3huUmJJNC01TXBkd19vZDVnMjF2TDh5TFVaYXZRbzZn?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-18T07:22:37+00:00",
+   "id": "f84841553c",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "하남"
+   ]
   },
   {
    "title": "현대차, 새만금 AI 데이터센터 건립 10조 투자 확정...내년 3월 착공 목표",
@@ -23520,6 +23582,45 @@
  ],
  "hidden": [
   {
+   "title": "스타벅스 '탱크데이' 논란에 창사 첫 적자…두 분기 637억 손실",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UNHo2eHIxaFZNcDVqWXpKNzE2NGZtc0NPWnAxMk1kTGl4SGJCZnE4T0gxTDZBeEdTSUdsR2tEd05nZVR2Uk83RXZGWlQ3Q3NkeHZSMGNBT3dSSktBZklJWG0wcUppaDNw?oc=5",
+   "source": "동행일보",
+   "source_url": "https://www.dhilbo.co.kr",
+   "published": "2026-12-25T03:03:00+00:00",
+   "id": "c7684ff82d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "‘반토막’ 비트코인, 세금 안붙는 지금 손절해야 할까요?",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyakNBWEIwZlZhNGNEUWFwdHpsUF9yc0RxWnpxRUdid1RtTjBIT3RvcDhRWU1kdmtXZmNzd2VuUXFGMHZ1X1hfSUtyeG9ERkZlb1kxWDdTM09rUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-25T02:30:13+00:00",
+   "id": "bdd38b9bd8",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한국교직원공제회 전북 이전…운용자산 500조 집중",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TQWZheWRMbWJXV0pWbURocGlNZFM2MHVCcVMxSkZ1UU1hRVFQenM4U1NYNzRDYlBYRzI2cVZxS3NueUhiOWpGWFNvYw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-25T01:51:32+00:00",
+   "id": "d65a21aa51",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "디지털엑스, 미래에셋컨설팅 대상 305억 유증 철회",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTEx1M2tOS2RvOFBHV1dsTTNMelBjejJMUGtYY0pRdFJSUW9aNW1VU09DYVp2blRIZGpLQzNxY0UtSU5KMzlkSUhjZklSejlFLXJMQjV5WjhtcnpBc1c3eDc4SnVfN3YwVmZOUXlILWx2YUk3Vk1NZDB1clE4VlJFa3ppeV9JZTdKSVhveU9icDJaaEs3MTNNNURfMzFIOVFnS2x0a3VKdlE2ZHc0RmFBSmRvRXpoQmQtMERmN2tybW1qT0s2X0FWemZYOFFRak1LV0VmajE0bXBpOEs3akJPMXhwUlJSa2duOXNCUGdoZ0JvNWhlU0FISnJfb28temVRZ1JnZm1YTk12dUxUY3c?oc=5",
    "source": "데일리안",
@@ -23542,6 +23643,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "포항 '펜타시티' 495억대 대형 유통시설 거래...관계기관 공조 '실종'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQU9KNHBMWmprUEgtVjFpRmJzUzRFQW1rMUxid0ZMeVdXX2JTRjI1Ni11WDBKOXYwcHl2aEhhSVUyQVNtSlU0OEhCMFUxdWxfM1c4all6RFJtQQ?oc=5",
+   "source": "경북매일",
+   "source_url": "https://www.kbmaeil.com",
+   "published": "2026-12-25T01:32:00+00:00",
+   "id": "84c56761e5",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -23957,6 +24071,19 @@
    "source_url": "https://www.nocutnews.co.kr",
    "published": "2026-12-24T13:20:06+00:00",
    "id": "19dd7d5b13",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 내년 국내주식 허용범위 축소…상한 24.8%",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCM05pWDQ1S2hwTVBjak5rUk5qMzlMWGRvZEhMTGFPY05qRXJUVGJ1TEZmX1JjVGVCY2hTX193cGdhWlYxbDdBc1NKVmwwT2dpOGQtS2UxVW5XbHZESTJ0MkRNR3MtbEZ0QXExZFR6b9IBc0FVX3lxTFAxbTUyWDA1eHhuS3dYZGxndGMtbVRDSnYweTg2aVIwdzFqOThEX3BRd25MbV85OVV1WHViTnRkdS1hRXdzUUtPbnV6Qk1TVEhFdmlXbHF4VzJKSlVFSTFFelhXUWVmclhWcEo3eDUzcmdTaEU?oc=5",
+   "source": "대전일보",
+   "source_url": "https://www.daejonilbo.com",
+   "published": "2026-12-24T13:06:12+00:00",
+   "id": "c92ccc9d2d",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -24999,6 +25126,19 @@
     "성수"
    ],
    "pro": "딜사이트"
+  },
+  {
+   "title": "\"대면 된다\" 외친 네이버페이·동대문시장 결제 바꾸는 카카오페이 [핀테크 톡톡]",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WMGJGcTVjS015bDN0b2NwT2kyMmlNQVY2bVA3R2VHLTA2b2RxZEZMb2Vjd1h5Q0FmXzNJOU15SDBzMTVBVXdHUVdfQlJoOXJXaUdDUnRzeVQ3LVZTYVhVNVBZRnU?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-24T04:23:14+00:00",
+   "id": "be3bca8c4f",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "남양주미래산업추진단, 출범 3개월만에 회원사 55개로 확대…공동영업 강화",
@@ -26815,6 +26955,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"우리가 만든 우리 차\"…KGM, 체리와 합작 렉스턴 PHEV 공개 | 프린트 | BIZ 뉴데일리",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGNFF5bklDbzV2QV9PanlWZXQ3OFdLczZhLXRPaDN3TndHR2RtQ09FQVRKOGphbFNNVUk2Y2llb2lYU1lmcmFRTkFSWlg4MmZnTG5PS1hDS0xsVXR2aThPM1BfZHdTdXJlWlEwQ0R5U0hDblFO?oc=5",
+   "source": "뉴데일리 경제",
+   "source_url": "https://biz.newdaily.co.kr",
+   "published": "2026-12-23T07:14:14+00:00",
+   "id": "631ef55950",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -31133,6 +31286,19 @@
    "source_url": "https://www.newswhoplus.com"
   },
   {
+   "title": "[MD포토] 황정민 `스케일이 더 커졌어요`",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVOWxTUVdrc0pvcTBNMTJuZDA3RjFzZGs1YTdNdVUwVGdzWGZxUnAwaUVRNmdtUGZyR1ZyUFVrMHAzSnphZkZDc2NKTnFSYnFkVkZ2WUJpdWp0QVBXZlN5ZQ?oc=5",
+   "source": "마이데일리",
+   "source_url": "https://mydaily.co.kr",
+   "published": "2026-12-22T02:42:22+00:00",
+   "id": "110d741cc8",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "크로스2 출연하는 윤경호",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4RFp4UzkwVGxldmNpajdBQWxMR1J4WmNfMjZaOVhZdXJEMVRSbTJtOXFuNWx6OENHd2hoaGdVYk1yWmZrMlZzUndmblJGTlFPWEJla2FFdFQ0S3dJdXlYeFFUakJrQQ?oc=5",
    "source": "뉴시스",
@@ -32932,6 +33098,19 @@
    "source_url": "https://news.jkn.co.kr",
    "published": "2026-12-21T08:05:35+00:00",
    "id": "d3c35c9836",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "전재수, 북항 돔 아레나 유치 직접 나선다…23일 현장 실사",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIV1R5alRzUkhKNU1qaUNoX0xKaHpHXzMzVEhXNExURmFUb1JBQUkxeFhidXppSTg0RDhWMVpqVEVGRGZudHE3NFZjYkxrWEdPazltTnktaFlyYzJoNkhma9IBeEFVX3lxTE1tSjB2N0QzeHRNdUZmZm1ZUGRoUW5iMVJGdGxfZ3ZuVk15MHZyTDJoUlpwX015U0laQmhlZXQ3TUx2OXZvQmptSGE4V0NFazQxLWtrWVZBVWpDZUhMZ3hDMVpta0xnYzZiWVJzdGVhbHFlMXhhUVExdg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-21T08:04:24+00:00",
+   "id": "20a3dbbdba",
    "tags": [],
    "raw_tags": [
     "development:retail"
