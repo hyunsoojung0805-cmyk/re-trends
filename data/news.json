@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:04+09:00",
+ "updated": "2026-12-25T20:42+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1541,
+ "count": 1544,
  "items": [
+  {
+   "title": "춘천 AI 데이터 거점 첫발…3.9조원 투자계획 통과",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pMWFHUHMzVE1DVVZlNXlkY2NQbHB3WmlQbmN0NU15czYwdnhnTS1NZ0QxU0pNTzVMQTNyN3FfNmFzSjA2U1pEdGh0VTNleTNCR1FRUy1tdUw1NmRhdERiM0drcFhmTTNNZ1BPbXpNQjRESWM?oc=5",
+   "source": "동방일보",
+   "source_url": "https://www.dongbangilbo.co.kr",
+   "published": "2026-12-25T11:08:51+00:00",
+   "id": "335581dfd5",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가?",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oS0ROa1FKQ1E0R3FMV28zdUI4X0tUUnpyWWNBMndubi0tZGM5UXdSQW5iREVyak9uUDBMbFk5MWlFNnFTVWRMVEpLcmtWUmQ3VzYzai01RTJ6MXBwUkpndFgteVF0NlRTS1Qw?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "source_url": "https://www.moneystorm.kr",
+   "published": "2026-12-25T08:57:40+00:00",
+   "id": "1533231320",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "[2026년 결산-저축은행] 투자손익이 실적 좌우",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HXzZYcUJsV19QOUF6WFRwZFoxc2k3QkhnMXZLSjR0QnlCYTh6SnhOajlId0JwQ2pWWm1RWHIyeTFMeGJiUGVPWS10bEdMeHNHdDc4UkxzT1VGQ25EdEtLSWM1d05adVo5eHRqSNIBcEFVX3lxTFBFVk9vcWNsWEJoaU9uRVo5TmxfTXdBQmY1eEt0b0ZKaFQ3X1V1V0ZFZjR1VWN2cEk3Nl8tcFhMSkp6T0dyYkFiaGF1NGNiTUI0dTU5aEEweWxJYmdnclhYazhmTmxqbC1yVlJSbzJsZ3I?oc=5",
@@ -6950,6 +6980,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "물류센터 짓기 전 돈값 계산…CJ대한통운의 '가상 리허설'",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nMjZzUlcxNmtFT3B0Y0VWTnZGNVdRT0E5M181UE1VZVpYYkhvNTh6LXdXa0JISlJ5REhvbTFGSENKNUVDb1JaR2RRbmlWY1lZNDh4UW1pM1hUUVgyYWktMEJxYXQ0ckwxdi1JU0tzYWEwQQ?oc=5",
+   "source": "프라임경제",
+   "source_url": "https://m.newsprime.co.kr",
+   "published": "2026-12-22T06:29:19+00:00",
+   "id": "a4c47f3790",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -23936,6 +23981,19 @@
  ],
  "hidden": [
   {
+   "title": "Hateco는 두 가지 차별화된 상품 라인을 통해 부동산 시장에 복귀합니다.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzZyU1BQNTJQZ2xESzNqdTVmSGRzaUVFaG9WZmxRbzF2SmU2NW5IclJSek5iWXU4bE5JYlQ3ZXI2RmVVeXNzbUtkVU9MR1FsM280UlF1M1dQYWdldms2WjctcWVHYXBtR3V2LXB4a1NqbWIwbEItX0F5bkp0UXBzQXpwVFI4aHZldjE3V2tjQ2ZpakR6cnp3N3dyaw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-25T11:08:56+00:00",
+   "id": "baeb8f58bc",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "[The Numbers] 222억에 인수하고 121억 출자한 현대해상…정경선 사장 승진과 내부통제 시험대",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hQVN6enluVnhZbm4wQnhHYmJ6b3E3N1RURlVicG1zTWdCTW5nRlI3QjlRSWFkdVlLbjBTdHJHYTF6QWJmRHNZUHlrUXRMMmYwZmpmSzg0SWdJOWtvS1pXaQ?oc=5",
    "source": "뉴스스페이스",
@@ -29770,6 +29828,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 장기근속 사원·대리급 권고사직 추진…노조는 반발",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CMWxmSVJOWjVMMnFfR19yQzN6NmdhMHFtLXUzZEFrTl8wY1ZFZTd2YmlkNTI1R2VDTkZxWk5halA5T1ZBSFJMQ1JJVDZrdm9uS1ZxSDBB?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-22T23:39:58+00:00",
+   "id": "4d8ed8bded",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
