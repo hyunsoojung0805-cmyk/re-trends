@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:30+09:00",
+ "updated": "2026-12-25T14:28+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1520,
+ "count": 1524,
  "items": [
+  {
+   "title": "춘천시, 3조9376억 규모 데이터센터 조성 본격화",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wajYtU3NZRFlOZWRTX2g3WUZMbUhNWjZsR1F1LVpyMU90VjdiZWxIbEZrd19EQUZzM2NsSHZNeWtzWklBdW9fUXdnVURabFh4ME9mTFdfUUhuekVEeFMxMExOZlA2M1lLR1Q3OGxrU1Q?oc=5",
+   "source": "신아일보",
+   "source_url": "https://www.shinailbo.co.kr",
+   "published": "2026-12-25T04:52:37+00:00",
+   "id": "d27fdc5478",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "인천시, 계양역세권 4만 가구 신도시급 개발 검토…군부대 이전·그린벨트 해제가 관건",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQ2d1M1puTkxIOTd1VU5RUDJlUms1UGJ1bXp5ZFRhVkRUX2lsaW1JMHJYM1FrM2JTaHVQcHd6YzhLQURKOHQ3RWhDRzJ2bmlJY29VVjJBRW56V25rWTNV?oc=5",
@@ -352,6 +367,21 @@
    "regions": []
   },
   {
+   "title": "출산하면 성년 때까지 거주…서울 ‘미리내집’ 매입임대 86세대 나온다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pakhnblZ5dXg0QWNvOXNpeWFxSzdmejJzR2otX0hLUk9oRmQ1Rl9pQ1poTHpxXy1nSE5UbXZDV0Y5NlRRTi00VVlIS29FWl9rWENyckUzdTV5RlFVempTZWlqdExPQXRpQVE?oc=5",
+   "source": "청년투데이",
+   "source_url": "https://www.fnnews21.com",
+   "published": "2026-12-24T09:39:20+00:00",
+   "id": "01ced9b338",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금 거래증권사 1등급 '메리츠·키움'",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41aXpWaUplYVZWdWV6LUhpQWJKbXExc1VOUHRwTklEMWVNamdaZ01udlFacVljNGpuNG43TUlhM2RScERyYzNNVjZ3M1M4ajROU2E3eVhsTVdwZw?oc=5",
    "source": "파이낸셜뉴스",
@@ -430,6 +460,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "직원 70명인데 주차장 200칸…AI 데이터센터 '낡은 규제' 푼다 [절제의 미학, 탈규제 세계로]",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YQ1NLTkxPVmcyYjRud2dTTi16ZXpNNTYyMWRDUkYybXptM3Q3NVo0S29PRTFUR1Npdm5nV0hKRF83Y3FzZ3NHRy1NbUh3MjVmTkpr0gFYQVVfeXFMT3NPWFJzNl91RlQyOVA0NnppQml0RF9zMTNGc21sOURvclZCREdmS1JjMUhMejFlUEVURXhfaHp1LWhrUEdWM0hvZ2t0c3pZbVFrVjlJOGxNYg?oc=5",
+   "source": "SBS Biz",
+   "source_url": "https://biz.sbs.co.kr",
+   "published": "2026-12-24T08:51:00+00:00",
+   "id": "507a245736",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -5792,6 +5837,21 @@
    ],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신협, 투자한 기업에 대출까지…부실 땐 출자금·대출금 동반 손실 우려",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51THZnQzc0ZXZnOUJ3ZUVHMDZMcnBVaXJ4Qzhtbi1wX3Q4Z1FHYUtIMVZHRUpFSFZuaU11anZWRkhHZUVVOVVHbi11SUpCZjZhVHI4MU1FNnFWRnlFYkt2bdIBb0FVX3lxTFB5VVRCV0x2bmR4QmdoRmFKcnZGbE5YLUo0VDQwbU1qeWZENVZuZFI3VWVpRzlzMndqVGJ0Z3ZwZlNCakZscEQtR3hxZFF1ZERNZ0I2emFKbUgwWkNVVi1CVl9lS2w2cW9xeXo5NGxKTQ?oc=5",
+   "source": "토요경제",
+   "source_url": "https://sateconomy.co.kr",
+   "published": "2026-12-22T12:19:04+00:00",
+   "id": "e101693fb8",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -24778,6 +24838,19 @@
    "regions": []
   },
   {
+   "title": "인사/ 아산시",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IcGZOWkhISHE1bkF3UENJNE5kV1F1aVo2NllrbFdyQkVPWTM2cFN4OGFnTkRVbVl1ZFdCUWdwN29GS05lamRzaGJ0RlpCQ0NweDZEbldLWV9hLU5COVFXcDFyR1UyVDFDUXBV?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-24T07:39:09+00:00",
+   "id": "4e9bc98414",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "전력난에 美 떠나는 AI 데이터센터…메타·MS, 캐나다行",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wTEZhRUdGb2FvOXAwQ1NvbWFpUHk1SmYxWkIzb2N2TVZIZGU4WDFFdTN3NHZZWWdjNDRVZ2M1aUwtREhBTF8wSTJrdzVNcGNlOXlNb0JTZnd6UQ?oc=5",
    "source": "한국경제",
@@ -31119,6 +31192,20 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "[상장 VC 연말 결산 점검] 연말에 몰리는 지분법손익…코스닥 약세에 커진 부담",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hUkpjT2pYTGhVLUdrenY3Wnp2UHNPV3k2WEtCQXJCVEt6dE85OHgxNnRhblVSTUtHT1NIOXlNbHdaRTdXdXZBZ0JrYVdJNWRFdHBLTlVmSGJNZnk5bDM3U3RMNi1XTkc2VEtvcjNUVmI3OWFEWklURGZyMTl4QQ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-22T05:03:28+00:00",
+   "id": "c4d34c5922",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "KB금융, 오픈AI와 AI 전환·보안 협력…'데이브레이크' 도입",
