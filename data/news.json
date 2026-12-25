@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:36+09:00",
+ "updated": "2026-12-26T07:23+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1565,
+ "count": 1567,
  "items": [
+  {
+   "title": "도시정비 영토 넓히는 코오롱글로벌···소규모 정비 넘어 대형 사업까지",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rTmMzbDZUMVNLUlV4UlJRRmVDelN0NXFkNlh1Q2V3aHNiT3hpZE5HY2FsUDZOaUFRMmwtUTVEWG9rVDFRVWtQOU9vQU1qbHZXSzhLaE92RUtEUG9LTHlrNDZSaUM4UUtfdXc?oc=5",
+   "source": "뉴스웨이",
+   "source_url": "https://www.newsway.co.kr",
+   "published": "2026-12-25T22:01:04+00:00",
+   "id": "c561711ce0",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "\"개발보단 보존\"…클린트 이스트우드의 부동산 사업 스타일",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40NGpOMVZsMVJQd3lyWUhMbVJpdHRpMGJObVRCZkJuREZXZW5Qcmw4MkxFTkVqaFp2XzZWNVB3YmV0YW9lUWRtU0hOQkxURGxUelU0SV80THE2T2fSAWBBVV95cUxNZVBUSVQzanlscHpjZW40NHBScFVEZ3J3UThFdTVjWHgtaW8tSkc5YnYxVWJvZzZvbXhGSWpxNG9fRUxxY3FWLVJUVG1mOHhsWnlvb1VNLXppS0dWT1oydEs?oc=5",
@@ -4542,6 +4557,23 @@
     "development:office"
    ],
    "regions": []
+  },
+  {
+   "title": "대구신세계백화점 '산타원정대'…아동·청소년 230명에 선물",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KX1V6MTFLYWNqdVpmSGdObGUzTW5WdDNBZHJ1MkFGOE5wT0FUeTZJR21UMU1ydGRSdlNmZTJpQW8zd19SZ1JIaVNTZW14dkpiU0N1SjI5T0V1NjJueG1R?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-23T05:16:40+00:00",
+   "id": "2337f8fa0f",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "대구"
+   ]
   },
   {
    "title": "“금리 0.75%p 상승시 서울 아파트 가격 11% 하락”…가계대출은 지속 증가세",
@@ -13009,7 +13041,8 @@
    "regions": [],
    "raw_tags": [
     "development:logistics"
-   ]
+   ],
+   "source_url": "https://biz.chosun.com"
   },
   {
    "title": "CJ대한통운, 가상공간에 물류센터 ‘리허설 무대’ 만들었다…‘테시브 센터 심’ 개발",
@@ -14415,12 +14448,15 @@
    "published": "2026-12-20T06:54:55+00:00",
    "id": "69d3538a15",
    "tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "regions": [],
    "raw_tags": [
-    "capital:investor"
-   ]
+    "capital:investor",
+    "capital:pension"
+   ],
+   "source_url": "https://www.mk.co.kr"
   },
   {
    "title": "당진, 3조3150억 AI 데이터센터 첫 삽",
@@ -24323,6 +24359,21 @@
  ],
  "hidden": [
   {
+   "title": "신세계百, 부산서 ‘신인감독 김연경2’ 팝업 선봬",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12UGozdUc1NW9GZWcyMmQzb05iUVloR2tKbWpfY1RyakwtbWxMYngyVFlKSTNCOVIzVmhweHBMVHQzdVczWjd1c3BoeHl2Z0pHcUVjREQzdXV1eGRoV1lkZG8yZm94NHBuaVBLYm5kYnI4MjjSAXdBVV95cUxOUmFhOFZEbUdtVHRodzd1SXU3czlwa2FQMkxVX20zemlYV3VNTnEydDJJc3RuQjV5VkU4Qlowdm11S2tObENKaE9CazU1WjZYSlFyRHUxa01TT1o5ZFpMeEpRTGxLZEF0R0NuLVNQQjVVQXRLTldpVQ?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-25T22:00:00+00:00",
+   "id": "2d03d76db5",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
    "title": "‘영국 국민 화가’ 터너의 600억 로마 풍경화 … 로스차일드 상속녀의 신혼여행도 중단시켰다",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wa1VTUjBYcGJ0WmhnSm1Ia3FlTDFLVEFJM0JFbHFtU0RoUlRtWmV1WnJCNGpzT0otZWNPclVlWGhXTVBwdWJvRVRpVWJHNzhwZFBvcg?oc=5",
    "source": "매일경제",
@@ -24452,6 +24503,21 @@
     "development:retail"
    ],
    "regions": []
+  },
+  {
+   "title": "칸화성은 남중부 지역의 물류 허브가 되는 것을 목표로 하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGdmbHlhZmRud3FmdFE2NUxxRHhuNTlJNXRqX3NzYVYtUDREeHczd2ZoMkxEa2FwR3dwZTZJTG92RnBOR1R4RXlPanFaNEJzSEVBV05SMmdxNXRWeDBSSG9MTWFJVGxheXZjVlNZcU9taldXcV9jOEZzc3FkMExDQk1lN1pkdmM2YzNnQTZxU19rdV9Sd1JGcUVWYw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-25T13:20:29+00:00",
+   "id": "66b54f6f94",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [
+    "화성"
+   ]
   },
   {
    "title": "美 원격 AI칩 통제에 동남아 데이터센터 260억 달러 지연·취소",
@@ -24829,6 +24895,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "올해 크리스마스 케이크 “없어서 못 팔 정도”…마트부터 호텔까지 ‘케이크 특수’[식탁 위의 돈]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5obHVRSGtPMFFWaUlUUzRMOWRRY0tDemliRWwyZF9QTW5ZLXVSbTlYZGR3VVdSYlBkNldBd3djc0l6dTJrc2NWdGdoa0NJRDdrTDluLXJB?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-25T00:30:03+00:00",
+   "id": "6f99a8cb05",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -25933,6 +26012,19 @@
    "regions": []
   },
   {
+   "title": "동나이시는 물류 산업을 위한 고품질 인재를 양성합니다.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2pxUHhKMXNJdVdva2FqUXJPN0RPOFVEMGRtWHRqTFdNMG5xejlpSm9uVEtCVFVaMTFjZ0lWMHpXcEo2RDNaMzVKMF9DQ2I0dzh6OHI5bW1WSmhqcnVKQzdpNlI2akZ4bDNZOG5uQ0Z0bFZrSU5URlVaUEJaVEZGOWpaWVZYUmhVU2VHVkgyVW1KXzNSZmd1TVU1M0tDd1k?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-24T08:02:59+00:00",
+   "id": "3cae2dc385",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "사무실 공급이 크게 증가하면서 임차인들은 선택할 수 있는 옵션이 더 많아졌습니다.",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkVjT1JFX3pVZkFwS25mb1JsRGVJZ2FBY1NwQm5uRHJ0eTNIM3ZRU2pMN2M4SUFPdnFKOTd2eWlGVWdDdVdSTkd2MjRGVk9PYklPVERrWlBMU2UwdHNXbmFLWmNDTUgzdnNNRFB4UkpYRnVnbDM1b09qelowWU9mb2pVZ1d1QVB4emItTVlOdk5wZDBiR2c?oc=5",
    "source": "Vietnam.vn",
@@ -25942,6 +26034,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2027 글로벌 증시 전망…AI 랠리 다음은?〔뱅가드 분석〕",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zN2FpLUJ5WWNsaXYyRHVTSlJrUmhvUXNEdkVkbWNKM2VOMGx5OG1EQWtWcUljZDFPd1hyNmo0MEYwZDVFdElfWnN4UXVSQkN2SnhnRTh6TEJidw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-24T08:00:00+00:00",
+   "id": "1f5b1458c4",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -26577,6 +26682,19 @@
    "regions": []
   },
   {
+   "title": "SK브로드밴드 분할 조건부 인가…5년간 통신망 투자 4조1700억 의무화 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckZNdi1KaFhUaDBqM3g3bFUwX2lJQTlJMGVZY29wRmZQYTZZTXJUeGQzWGdCWFJsbHc0aTc0NzZLbzBLTGpYRFl5UDlOWHdfRHJldzZNNjJMV3Jfa0ctcEh2b1dNZk11WUViU25zTUc2RDFoQmcwbUdCMUIxMG5rcjdBM2RiTUg2TmItSTB3bw?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-24T03:59:48+00:00",
+   "id": "a695b2d5bf",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "정부 감사기관은 핸디코에서 일련의 위반 사항을 지적했습니다.",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXM3aGJfeHpEWlh1VTF3RUJsbFFwWUJkdzF2RGY2V0ROWXdHTHRSQmhfeWdQZ01yU1FCQWVvQ1d3QUstZTdlbXN5cWlEWERWeVNWWm5ZRmNTbVJOVEhMN3U4SU9FcVFPS1RyOUZSUFh2TUhBQXJpc3VlN3RRZGVSblVGWHZ3cW05NjlJVA?oc=5",
    "source": "Vietnam.vn",
@@ -26797,6 +26915,19 @@
    "source_url": "https://www.kwnews.co.kr",
    "published": "2026-12-24T02:21:21+00:00",
    "id": "78f0b37a92",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "현대차, 새만금 165MW급 AI 데이터센터 건축허가…내년 3월 착공",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WZGJmRGJhZEx1eUJZV1hWaDdqaVV4cmFMQjV5bUFDYlJkM2hWNE84b2xDd18zSVRybHUwbTc3OXN0X3V3TmZPbTU2QlMwYUpzV3Y3N1NrbS1OZFVSY0RpVWVaT3hPYk5kZGJv?oc=5",
+   "source": "솔루션뉴스",
+   "source_url": "https://www.solnews.co.kr",
+   "published": "2026-12-24T02:17:00+00:00",
+   "id": "cc770d71bc",
    "tags": [],
    "raw_tags": [
     "development:datacenter"
@@ -27042,6 +27173,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "카카오페이, 동대문시장에 스테이블코인 결제 도입 검토",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsamg1eWc2R1V1S2VrRkJIUF9hR0xyX24wY3FwY3VnQkh0dkp2bVZERGtVMHlybHg1MzdiX2JXWmZVSUdDU296dlcxbTZZUnVfTndDblYyMkljcUFWSGJBZW54LVQxZGZrbjJoN25acnlSdw?oc=5",
+   "source": "디지털애셋",
+   "source_url": "https://www.digitalasset.works",
+   "published": "2026-12-24T00:54:57+00:00",
+   "id": "6557a60d64",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -34366,6 +34510,7 @@
    "id": "01cf0c63ac",
    "tags": [],
    "raw_tags": [
+    "capital:pension",
     "capital:pf"
    ],
    "regions": [
@@ -34541,6 +34686,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[모빌리티 ON] 현대차, ‘일렉시티 수소전기 광역버스’ 출시 外 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdm9WTkZER3VncWdpaWwxRm1oZEZuU0NVWDA0V0gwT3lhQV9rRTI1dlBtZWE1UWRicjdRamtRR3dHVUJLeXRjc2U0TGg1NXljU2gxZWZQWVY4Qk0xMVJISC1nR0piRWtBWGZ1UUpPZHJ6Z3FsbmYyM1FxZVJNZlNSR21fWVlfdkNRVl9uWlppWQ?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-21T10:57:00+00:00",
+   "id": "3b2236f50e",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -37331,6 +37489,19 @@
     "development:datacenter"
    ],
    "source_url": "https://www.pressian.com"
+  },
+  {
+   "title": "푸토는 이 지역의 물류 허브로 발돋움할 잠재력을 가지고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVnUwLVRCMkFsQko5cldicTBYRDNvWWFPblpRamZQOERQWFg5RnBRYmRzUEh4OXdaNkdpYzBXd2VxMlMzTVdVSVhJRzNtZ2xSVlQ0OTFXVWc1dFRQbktyZW9lZGJMY1l3c1JwTE5ZNFVfX2hXZzBUbVBzX0E0aEZxeFpGWk9rcEcwZ1h3WmdR?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-19T13:07:35+00:00",
+   "id": "efae2116e1",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "강릉 AI데이터센터 발목 잡는 정치공방…투자유치 골든타임 놓치나",
