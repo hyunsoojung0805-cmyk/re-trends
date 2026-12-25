@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:28+09:00",
+ "updated": "2026-12-25T15:24+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1524,
+ "count": 1528,
  "items": [
+  {
+   "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qc1J0WEI0RGlfWUgxWXhTOV9kVzVNX1dVVERIOWpBRXRhcXNlajdSMUpsYThjZGhWeDFMTjdoc2ZpMUk4Ri1rMjhDSGlDWllJb1dTM21qMmZ1R1l6emVDeHlzMUJBZDZJdEhTaA?oc=5",
+   "source": "비즈워치",
+   "source_url": "https://news.bizwatch.co.kr",
+   "published": "2026-12-25T06:00:03+00:00",
+   "id": "6218777e90",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "춘천시, 3조9376억 규모 데이터센터 조성 본격화",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wajYtU3NZRFlOZWRTX2g3WUZMbUhNWjZsR1F1LVpyMU90VjdiZWxIbEZrd19EQUZzM2NsSHZNeWtzWklBdW9fUXdnVURabFh4ME9mTFdfUUhuekVEeFMxMExOZlA2M1lLR1Q3OGxrU1Q?oc=5",
@@ -71,6 +86,21 @@
    "regions": [
     "인천"
    ]
+  },
+  {
+   "title": "상암 DMC 랜드마크 우선협상자 선정…49층 아파트 들어선다",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xbTBBZ1ZGWnFCMEEzMzNuU1RHbVNBdzczTHZ5M2ZhdVpFekE0ZnpoUlUyS21DNU1QRlNENUJXN0hSVVdVMXVkeUVsaw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-25T02:51:20+00:00",
+   "id": "bbbf6f9573",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "홍성우 울산시의회 부의장, KTX역세권 개발 주민 간담회 개최",
@@ -118,6 +148,21 @@
    ],
    "regions": [],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0NDdpbUREbUxzX0N3TnZ4MG9iRFIzV0ZWUmJRWmNqR3AtcHBxSTY5RVZtRDRFSC0ybUM3NDRZaUREODRNNWRORHZwdG82akJtRjhta0QwN1NsZTjSAWBBVV95cUxOYXJEOHZJZGxlNVVMUXgzWERyT2c1aWw5MnkyVVIwbjl6UTVxandFdGQ4YkVHMmNXZnZQWDNNM0xUQkZJakJrMHl5RXRURGZPYW5sYXNXcUd6WDBoTHl1TGo?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-25T01:47:22+00:00",
+   "id": "1e0b61edfc",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "창동역 일대 주거·상업·문화 복합도시로… 노후 아파트 재건축 지원도",
@@ -15209,6 +15254,23 @@
    "source_url": "https://www.newspim.com"
   },
   {
+   "title": "젠틀몬스터, 스타필드 하남점 리뉴얼… 체험 공간 확대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xYkZVbU43Wklxd2NGdnNKUGtTZ1lVT0VfZnU4MTNSZXNybDR4eVZjSTVzaUNzcmlYZnE5T2ZGQkZFbVZGR3JicURaenhpMmtiQVd0ZC1aUGNTTW1leDZhck5JcVEzVWNhLWVF0gFvQVVfeXFMT1VTYXVOQzhacUE5eGN5OXBPX1psS3Jua1h1ZzVlaU9jMlNkMzhETURsZGxDcldGbktnSkE5MXJOWjNKaGNBTXhISWdTRUQ0WGlCeFc1cjlYQU5idlBpSHB3aFRTRF9jLVREY1JJcFk0?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-18T11:30:00+00:00",
+   "id": "3f0014d712",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "하남"
+   ]
+  },
+  {
    "title": "서대문구, 홍제역 역세권 개발 정상화…49층 사업 다시 속도 낸다",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VemRDdE9Cd3hvTjhBaGM1M2h5di1lTU5PNWNYMGZmZ2hUZGROU2FMbm5CcWVaVEpkYlRlMXNiNmdxRktuZHlOdkFna3lDWkxDdVE1OVdfaUhoanZxNWdZZmYzRlJMVkg5azMzS0Jn?oc=5",
    "source": "국제뉴스",
@@ -23674,6 +23736,19 @@
  ],
  "hidden": [
   {
+   "title": "세금 부담 커져도 '억만장자'는 산다…맨해튼 저택 1800억에 팔렸다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kZG8tSzV6Ry1aWk00bGFXOUdBS2M1VEdFemlacUJSS1BxcVM2b014ZnFNZExoQ21tM01hYmNjLS1tY3lBWUpuLWRxZTNEbERQYkl2azhRemdGdw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-25T05:56:43+00:00",
+   "id": "8c0ecf74c5",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZGdZQmxSRzJxYjd1Vi1mdkh3Mnc5T01lZkhwZ3hYSHIzRVhzMzlwV0ZXb0tjdkplU3NEaUhJZWt1dHR4d3Uta1pBN282bHdveGd6MGdYcHd2ekNZd0Z6YVRZcW5vM2F2UjBDd3BiUUk?oc=5",
    "source": "연합인포맥스",
@@ -24680,6 +24755,19 @@
    "regions": []
   },
   {
+   "title": "김민재 향한 유럽 9개 구단 러브콜…뮌헨은 매각 거부·재계약 검토",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01YWJtUUxSR0UzeUNUZ2p2dThjOExUUXdYMlZwWnVCMW1iUXFzSkVVXzRIdWdDemZSUmxrUm4wbGtWeDNDUVBiUVQ5bFltejBFYk9QV1E5NV82ZmlWRmc2d2pIQU4?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-24T09:02:00+00:00",
+   "id": "92eb1544af",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "유동성은 60~70% 감소했지만, 마진 부채는 460조 VND라는 사상 최고치를 기록했습니다. 전문가들은 두 가지 장애물을 지적합니다.",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUVtSDdsMHFWR1g2OHVVNnIxcElobGIyeEszVGdhRTZPNzdnQUVFYWNpUEFadjVkXzl1b0JWVjFiNnFLOFFqMGxWbGdQSjRrNTZhMkpCU29MMDVBNGtTOUZoT3ZlTU1ZOHNlNnRjUG5oVkVYc1EyUjluQXkxNHBoaS1nMGN0cHhTT3NYOElZamVxeFJJX3o5OEVUb2tBdE9EOVdHUW5NYXZncTFBYjFYOXZPOUZwc0c3UzlGMXpvQnVSTGgyaU1xejAtYw?oc=5",
    "source": "Vietnam.vn",
@@ -24702,6 +24790,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "무신사, 오프라인 매장 전략 바꾼다…핵심 상권 집중",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRVNFUlpEc2VTUWktaUo2WVZWUjI5RTBPSUgyT1FsUlgxRmk3Q0hBZGdoMUNyWWJRUHJUVzNkYVd1c0ZtWkVUOHRrTjdVZVluZWdxTHg4UFpjRXBYb2VlUHpIRUlLdXV3WjNoQmJsZzjSAXRBVV95cUxPRW44dGlLek5FWFJZVXotQjB3aVJOWGw5UDJieFhTU2x3U3ZuVFRsMEhsVTlyWDlVeTZnaDB0YnhGV2xvY3g3LWJjelhnbjBvZXlTWWdvdTZpdTd1NlBMWGxpSDNfZGMzcXNTZHE5MnlfU05seA?oc=5",
+   "source": "주간한국",
+   "source_url": "https://weekly.hankooki.com",
+   "published": "2026-12-24T08:44:25+00:00",
+   "id": "a5fc0d9bad",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -27207,6 +27308,19 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "중부권 정원소재 실증 거점 구축 시동",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5valVoUkdaankxaHpOUUhvOFY5RGt4VmZsd1FMbl9oN2tVanFGSmpkUllfYzdwQzBZYnJBdUpjd3V5bi1MTWR2X0ttaVktWHduMnY1ZlZoa29WeUZwaHc3M3NHV1pjSzNwd1BZ?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-23T07:13:02+00:00",
+   "id": "497a2d77b5",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "충북 산단 폐수처리시설 설치 전국 최다 선정",
@@ -30248,6 +30362,19 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "\"야구단엔 대규모 투자, 사원엔 퇴사 권유\"…마트노조, 이마트에 반발",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CV0R5LTBmZWF2Mlc1bXFBejFKQU02OTMtejViRjFtanhNbERmNzlmeXRyQzV4LWhBSkFpaFQyOEcySVVEWlU4UXd0d3ZzY2I3N0RwY29DbzFwdU5DZGtNTnpmeEt2U3IwUUE?oc=5",
+   "source": "피플워치",
+   "source_url": "https://www.peoplewatch.co.kr",
+   "published": "2026-12-22T08:03:33+00:00",
+   "id": "d4b77d357a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "[2026 건설·부동산 10대 뉴스] 집값 하락에 AI 데이터센터까지…시장·업계 재편",
