@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:19+09:00",
+ "updated": "2026-12-26T00:01+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1550,
+ "count": 1553,
  "items": [
   {
    "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입… ‘강남 사옥 시대’ 열리나?",
@@ -4275,6 +4275,23 @@
    "regions": []
   },
   {
+   "title": "[공공기관 이전] 황인호 대전 동구청장 \"환영…대전역세권 유치에 총력\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJUUstNDFPSjZ3V1dGamdWSTVFdHAxQXdrMGxuTUJaMG9XQTY2eVd5TlBXSV9zWnJTSjZVcmphMldGdUFCN3FJUnM3RnNHT01lZXFidDkwbnFKNDZjVmpybW5XbXpXM05taXc?oc=5",
+   "source": "충청매일",
+   "source_url": "https://www.ccdn.co.kr",
+   "published": "2026-12-23T05:35:00+00:00",
+   "id": "2d81fe93d0",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
    "title": "건설수주 급증에도 건설 체감경기 여전히 ‘냉랭’",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbHhzZXI0LW5yZkJzemVhUmhNTVhzVGNmUFRqVlMtZ0w0dXh5al93ZjVTVlV1aWNUTy0tcDFEZ2FOaGV4WjlYeDZVamNEblBqMWh6YnV4UTJLQ3BXZHdLZkVkOW4?oc=5",
    "source": "매일일보",
@@ -4533,6 +4550,23 @@
     "capital:pf"
    ],
    "regions": []
+  },
+  {
+   "title": "황인호 대전시 동구청장 \"공공기관 대전역세권 유치에 행정력 집중\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYmFrSXgyZTR6MDh2eVo2dWt0UUdwRWhRWFA1QTNrY0IzeThoM1kxZjllOVBhMXlEN2hZSC1nX0NkRkg3aVotUHI1RWhwVVZUajVtOXJTNWgxNmvSAVZBVV95cUxPQU1BXzJodjFLcU5hNTI2WFlRN3htLS1PYXM0UkUzVGtmdnZuNU02ZmZfZFVfQTd5ZnRpR3Vwb0g1dkt6YXQtWm9OdGRtVHlrQ1lrcUhKUQ?oc=5",
+   "source": "더팩트",
+   "source_url": "https://news.tf.co.kr",
+   "published": "2026-12-23T04:03:19+00:00",
+   "id": "12a818ad9f",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "앰배서더 호텔 3곳, 호텔업 등급심사서 나란히 4성 획득",
@@ -5515,6 +5549,23 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "1899년 개통 경인선 지하로…부평·주안·동암·인천역 상부 공원·역세권으로 재편",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUEp0ZkR0ZnIyOWxXYVdrbmxUVjNyS05XZmFpOUhkTTNEY2x4aVRnM0Z1YlViOFRpVk5qUmJyQ0pPN0JIUXlRNTJMY0x4M0NsYnJFOENfLTNyYzFyREd4WXFFTEtmQU5Lc2Fv?oc=5",
+   "source": "미디어인천신문",
+   "source_url": "https://www.mediaic.co.kr",
+   "published": "2026-12-23T00:26:49+00:00",
+   "id": "f445fb8ad1",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천"
+   ]
   },
   {
    "title": "삼성물산, 빌딩 플랫폼 '바인드'에 토스페이 결제 기능 도입",
@@ -24078,6 +24129,19 @@
  ],
  "hidden": [
   {
+   "title": "빈쭝구는 호치민시에 첫 번째 아울렛 센터를 건설하고자 합니다.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1ozd3VPUTFKc2tIMVhTeGxjY29ueXJrVFNoWWlueVhSandXTmxYVl9FUjhvaE1hWHFUU3JFaVRaX0V1SnIzdTJYR3Q1MGNpQjVoTUF0R3hpWkhEdW1jeG9GVG8xT2xVclluZm5rVGt5QUNWZkJHUWhveGhVazFPMFdHX1BTRlpMYTlwNVNuT05DQnJSTm1oWWV3?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-25T13:52:13+00:00",
+   "id": "0376f7969f",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "美 원격 AI칩 통제에 동남아 데이터센터 260억 달러 지연·취소",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sZkd2MVdYLVFuclVKS3ZZbEV5ZUMtLXpQT2RvVG9ETHozYTRkaWZmUkhyOWtGNm5KelZmQnY2WW1oMTNpYkNfamxmSWlfbVJZN3RDVUlHMHFya0Y3YTBCMGRhU0tIRUJqb2c?oc=5",
    "source": "https://www.sisaworld.kr/",
@@ -24180,6 +24244,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "수백억 동을 주식에 투자하고 자본 출자를 위해 부동산 소유권을 이전하는 경우, 투자자들은 무엇을 경계해야 할까요?",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGhxeVFfRURBdlFJd3JlODJoYlAxcHFfLURBTDdpcFFNQnlrcDRQQUdYRXdfRUt5bm9JaDVFVk52RE00bDZyMlUyX1FPcXRvWmQ4czlKQm9manhmVi1ENkxmVDNDR1lWODB4U3pSWFdEMHVtRTNmRTlqM1p3a0JtMWFnSXpRdW1OLU1BV3piUS1HdmJrUlkyUDJYTk9odE5oVGpHQnJsc1BURkVWU2ZYQzQ4Zw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-25T04:52:05+00:00",
+   "id": "f4208ad11f",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -25184,6 +25261,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코스피 추락에도 “이렇게 잘 벌 줄이야”…이자·수수료 장사로만 ‘25조’ 대박 났다는데",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JdFVCN0w5RWdZR1dQdmpmYUxvYllxdFliVE1VbThqQzQ1THczYWxEcUc0dktGMUdReEtuc3lPbFNUVDFYLU82V3FGVVhOR2g0V0HSAVNBVV95cUxNTWhXMGlWNDBaMmI4SFpIQmQxUEE0aEtPd2ViT3pQU29UYjJCeTlvbXRnaWRoejdOc3UxVDdFQklvSkJnUml1NTlETTZDWThkaGR3dw?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-24T10:32:19+00:00",
+   "id": "6580ee16a8",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
