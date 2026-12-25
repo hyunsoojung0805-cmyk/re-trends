@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:22+09:00",
+ "updated": "2026-12-25T10:42+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1506,
+ "count": 1510,
  "items": [
   {
    "title": "[단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다",
@@ -54,6 +54,22 @@
     "shinsegae:property"
    ],
    "regions": []
+  },
+  {
+   "title": "서울은 없어서 못 팔고, 지방은 있어도 못 팔았다… 2026 부동산 시장 결산",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4T3NoZjlrcW9rNzJ1cGhkaDRkYktidmJKbHhRNzFhWEVqNGIxR1BONmd6bnd4Y29iTE8wS0p5UXB4WjVqUVdwWkptOHhycGh1MmJZdnFxWlBPUTQ?oc=5",
+   "source": "네이버페이 머니스토리",
+   "source_url": "https://story.pay.naver.com",
+   "published": "2026-12-24T23:49:46+00:00",
+   "id": "e3b2360cbf",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "네이버페이 부동산"
   },
   {
    "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
@@ -920,6 +936,21 @@
    ],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[KT그룹 역할추적]① 박윤영 내년 MWC 기조연설… 계열사 대표들 사업 재편",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oMjhzd21XSEtiVjhOdmpLTkVXNGpTdXhXSVZmNlZWWTlRdmdTNGd0ZnVtQjBvbXVwd09fU1lwVGZxR25VanpsMTZhb1FPU0pJRlN0Wm5Mc201V1lPOGNxdHVxOE0xSlFrU0VfWTBCalHSAXRBVV95cUxQYU1FSjdzbjlpM0tEOXBqWVdjSTMxOHBRVndLWXRkeXVJTlJPWDZyQTJNaDAzYVBjeE1QY1JtOENubXJlR2JDVC02RnZacnkwM2VLMWc1RTljU3NCY0R6YlVrXzF0V05pTWhwUXkzWDJ5azBBMQ?oc=5",
+   "source": "뉴스클레임",
+   "source_url": "https://www.newsclaim.co.kr",
+   "published": "2026-12-24T05:50:00+00:00",
+   "id": "07db9ad84c",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -3482,6 +3513,26 @@
    "regions": []
   },
   {
+   "title": "현대해상-현대하임, 광화문 콘코디언빌딩 인수한다 .. 평당 4,200만원에 마스턴과 MOU 체결",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tRVJXNlRiSE81WWJFLTlfSE9oZFRseTNob01XTFVvWHA4LUJucEJtN0puclpvRWt0MWw4VHJ4N1A1c3EwdTZuSVc0VUVkTHM3Z1p4TUhRT0Iwakk?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-23T06:56:52+00:00",
+   "id": "dd5af915be",
+   "tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "regions": [
+    "광화문"
+   ],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
    "title": "대우건설, 도시정비사업 수주액 8조 원 돌파…창사 이래 최대 실적",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HWkg4UTN4RTU5OC1EQmV2WV9rNG0tZmdCU3JDYkdpSzY2VWs5OEtxQmhzVTBpbGtBYjZkNjc1My1tRVlCNFRZUno3dHNyT1NLMUZJeEhmTGhFVHF3RU9aa2oxeFBFX2tPTEE?oc=5",
    "source": "뉴스티앤티",
@@ -4733,6 +4784,21 @@
    ],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "앰배서더 호텔 그룹 3곳 나란히 4성 등급…머큐어 동대문, 개관 4개월 만에",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa1lfdUt1ZTQteTRyclpEa2FsSlNJYVhzQnBSc2ZBR2xTVFJBU1AyY2ZCVFF1N3pzNnBZeWtaRWVSdEl6VUlqeHZFaFd4WG16WWJsMDJIYnBnNTVvUHNNdGZNV3hhbUMyTm1Pb3MtM3lmckxzQlFwRVA2WjBCejVlUnplMEgtMDjSAXtBVV95cUxQY001Nkc1b3dLb2VEdHlVSHltSVh4bjRaYXByQU1RNkVXV0xuUmFSSklFQkN1VWZSdUFKNzFtN3ZjamNYd0hFSWRNb2tCb3VfQ3o1b2tpWU5WUkJkQWNIRG1tc1NEWjFsUW1Udng0ZGtDdkRzZHJWcl9KQ2s?oc=5",
+   "source": "디지틀조선일보",
+   "source_url": "https://digitalchosun.dizzo.com",
+   "published": "2026-12-23T01:43:22+00:00",
+   "id": "11b869ff24",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -23517,6 +23583,32 @@
    "regions": []
   },
   {
+   "title": "\"눈꽃 보고 겨울 바다 즐긴다\" 이랜드파크, 강원 겨울여행 패키지 선봬",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpeVR6ZGZ5OENLLWg5NWVhcTFtbVJGVWx1N3dkaU51LXQ4OVBEQlhMbzRCTURWUnkzYVJfRU9LRTYyWXQ4MTFvVWx4N05ReFZTT1VGWTZnU0M3ZzM4cFJaTNIBeEFVX3lxTE5lZE9reFBDOGpiUU1TVHFPZEdYTjhWN3YxeXNSQmhqd3NUUUxWVVV2aTNrTFptRW0wUEpJR19PSlZKbUg2UUNHYkt5TU40VDdWLVRGMTM5QVo2TVRhTkZxMDVIR0pNc0RDcE55TlZhaXVpQ2JjQ2lveg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-24T22:00:00+00:00",
+   "id": "66c97167e3",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "우상호 강원도지사 공소장 단독 입수…강릉 인공지능 데이터센터 논란",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XTWh1Zk1WVnBZcE5QVjBwWlVJd3VYLXN5a0ZNNTVHSmljanliV3FkUUdHZzN5T2tUdVJ0WnQ1Z0ZvT09hMlRRRWs4ZkVjX1V3Y0QyQ3pobmkzQXk2M0Jha3JhcmRoUQ?oc=5",
+   "source": "KBS 뉴스",
+   "source_url": "https://news.kbs.co.kr",
+   "published": "2026-12-24T21:38:00+00:00",
+   "id": "80b7b84b9b",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "\"美 디벨로퍼들 오겠다고 줄 서\"…韓 인프라 공기업, 미국에 첫 거점",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jNGNyenVQVjJodndmXy02OGZ4RFJQMlZVS2Fkd1liTE5XQzRjRHhSVVo2Ty1pc04ydzZrTXJrWmxJUUlqUDh0TzhYamZMS3YxNlRULTNsUDQ5dzQ4d0F6ZA?oc=5",
    "source": "아시아경제",
@@ -24118,6 +24210,19 @@
    "regions": [
     "강남"
    ]
+  },
+  {
+   "title": "[KT그룹 역할추적]② 이진형 AI 사업 협력·정제민 통신기술 검증… 실무진 업무 재편",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SVkNRMW9jbnptT0RITGRRT2YzQzg0S2pWeFdaVEdfaUZHQWRwY3E2R21qYkFZc2NzY01zNnFIcnNpNGZYQ2o3WEZ6a2tPS1FKZjNFeGRlVkQyQWRoam93dl9fYVJlb0YxLWFTZFJEVlbSAXRBVV95cUxPeWVDZ2NFUHluNV94VEg5bDRHRUdfeUk0QnBvM083MWhuNTV0UFN4OGhTTDc1S3lvcVdiNnFnU3I5akRrZXVwZmZGbmRkRlVfYnlGQ0ZCdGN0V2RxT2huV2pRXzItdE1ON21pYkl5dG1pbmdiUg?oc=5",
+   "source": "뉴스클레임",
+   "source_url": "https://www.newsclaim.co.kr",
+   "published": "2026-12-24T09:50:46+00:00",
+   "id": "086c6f0058",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "[포토] 정은경 장관, 국민연금기금운용위원회 참석",
@@ -24760,6 +24865,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[하나은행 인사추적] 3년 전 함께 본부장 오른 3인… 나란히 부행장 승진",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUjFlaXRycHV4NjVDTjlBRFZJX2wtZ0lwYVZidDdjWVpYNDY4TS1GTlN5NGl6MjFOUlJPTm41ZksyMDFFSWJZTkMycmpjczFQQnVraUo2R0dmYUtsTWxONk5yVm5oZUFvWGUtbnhkZjHSAXRBVV95cUxObmtxMzE2UXdBQWZETU5oMmNCSjN1TERuTXo5TkRmR0JiWTVMY09VMk52VVRrUGQ4VHpCUV9PQzRKU3NqeXpGaUlUaUo1Uk1ZLWtnN0R3YjdPRng1cVRodi1UOTRJb0Y3a285TjZ1UTZibXp0cQ?oc=5",
+   "source": "뉴스클레임",
+   "source_url": "https://www.newsclaim.co.kr",
+   "published": "2026-12-24T04:16:49+00:00",
+   "id": "17a2f6a0a9",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -25438,6 +25556,19 @@
    ]
   },
   {
+   "title": "한투證 \"호텔신라, 아쉬운 면세 업황 지속…목표가 20% 하향\"",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FaDNHUHFRZ3FaRG9BNFJ3bGFvN0ktcGdEQ0J2MF9USHE1OHFVc2tPaDMzTTZPWUZnWERNYWhNVDVPUFhENmUtc0dPdVhXbEg1RllzQkh6WWRqeFhDaDNV?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-23T23:58:47+00:00",
+   "id": "c27b9915fe",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "전주에 사무소 내면 국민연금 거래證 유리할까…성적표 뜯어보니 [fn마켓워치]",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZnBjUkowNEROanMzTHE4MFE1Tnp2YXBMdXVzaUtXemw3cmhubmxyaUFOaTk1eG5hWl8yQ1JLMFIxZllVODJZODgyMnVnTFFOeHFNLWhUNzVnQQ?oc=5",
    "source": "파이낸셜뉴스",
@@ -26025,6 +26156,21 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "[종목상담 주식민원처리반] 성수동 부지 대규모 복합개발사업 재심 기대감 '삼표시멘트'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xY0hsZzZQNXhRRThralBuZ29pc1R4N2RlMTJ2R29PNmtYd1NvV0VUYkRHVDZDWFBxZ0djbDkwU2tVMXBBcmtFeVQ4b3U0aVZsQWgxQ194QXVJaTc0c3k5aU9STl9hZmdk0gFuQVVfeXFMTUdmU1NtZHFzbTExMkRsRGkzSlQ1QUU3RjJnelFFelIwbl9meVF3SjVqOTBXTE96Y0ZMNHJKc1ZfZE91Sy1RdHctX05ocUNtbk5PRW1nSkhYRDlJemQ5VldtTGZBeDFzSEVGYVQ3OWc?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-23T10:11:08+00:00",
+   "id": "4eaed4d496",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "성수"
+   ]
   },
   {
    "title": "‘AI혁신’ 경쟁하는 금융기관들, 새로운 금융위기 가능성에 대비하나",
@@ -27051,6 +27197,7 @@
    "raw_tags": [
     "capital:investor",
     "development:datacenter",
+    "development:logistics",
     "development:office"
    ],
    "regions": []
@@ -32658,6 +32805,19 @@
     "capital:pension"
    ],
    "source_url": "https://www.edaily.co.kr"
+  },
+  {
+   "title": "\"탈서울 우려 억지, 전주에 큰손들 찾아와\"…국민연금 수장의 반박[마켓인]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2tIdFJmbmItclFEUVh2bEVITzh3bTVLcHZfTlNGMDZyRHg3WlVlTno5eXRXUVNVN25nazhhUnZkVlM5cG9PdWxSak5UR2tpN0tCUDlvSHRtVGcyV1V3Z2lEdW5pLWEtdkdBTko5eEJEaVdSdEl1VFdvZzB0LWVsZw?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-21T08:01:05+00:00",
+   "id": "f3321e2ff7",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
   },
   {
    "title": "탑텐, 스타필드마켓 광명점 확장 이전 오픈",
