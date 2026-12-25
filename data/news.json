@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:42+09:00",
+ "updated": "2026-12-25T21:23+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -11431,7 +11431,8 @@
    "regions": [],
    "raw_tags": [
     "development:logistics"
-   ]
+   ],
+   "source_url": "https://www.topdaily.kr"
   },
   {
    "title": "CJ대한통운, 가상 물류센터서 운영 검증…시뮬레이터 개발",
@@ -24256,6 +24257,19 @@
    "regions": []
   },
   {
+   "title": "“그 동네에 마트 있어요?” 공공기관 이전 수혜 기대되는 유통업계",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aWVdZZmkzbGcweHVELXJ4WjdBOXJnSVFxVDc5Zk14bGFxUGVqbnpYbnphN3lVN1dyYWpsT1I4dGVLWFJPRUgtRmxKRUkwaURPRGMwV2Vn?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-25T00:09:00+00:00",
+   "id": "97dc990fef",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
    "title": "“청약통장 필요 없다” 역세권 랜드마크…‘연제갤러리자이’ 선착순 분양 관심",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1McnJGTUgwNXZ4UUhtQnFYbnJlNWxDT2JqYmU0UzlQSk1SS2xwOG1OcFY3dTZGLU5tMm9oelF4THFRU3JoSjczb0RwRUFWRmlKcDVsLUlXLVRDSmQ1dG9oaVE4WXpONk9TNlBv0gFvQVVfeXFMTWpDLWJ2WGFuazBtdkZ5LTQ1NzJqbG1xdWxuVm5rNTBlMTN2MGlyc3k3WFBpRTkxUkJXZUZMS1I0SXdlZHZaV2tlZmdQMUo3WU9LcWtHblFveXdDZnpHaFhWLXotc1ZOZjVnRDRwcDhR?oc=5",
    "source": "뉴스로드",
@@ -28895,6 +28909,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[Epic Why] 이마트, 장기근속 사원·대리 권고사직 왜?",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zQkJNc29nc1JXSF9qcURBY1dFSVpiSzJjZjMxMjJJbnFnWmNVSFpLNG9nWlBSUU5JbWZpN09ZUTd6MHNYUWRDNXRfallUajNMd0J2b2lIRzlHNktZTnBuWDZMQWJjLVc3eTJoY1ZhcTBWYmVoLTZkdk5uY3g?oc=5",
+   "source": "글로벌에픽",
+   "source_url": "https://www.globalepic.co.kr",
+   "published": "2026-12-23T03:07:31+00:00",
+   "id": "3e4020e270",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
