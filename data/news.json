@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:24+09:00",
+ "updated": "2026-12-25T16:45+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1528,
+ "count": 1531,
  "items": [
+  {
+   "title": "결국 해 넘기는 오피스 매각전…스테이트남산·르네스퀘어 새해엔 결실 맺을까 [M&A복덕방]",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pSmJUSEJXNW5oQTZuaWc0ckNjRUtEOXc5dGxxdHZ5SWthelRjekx5Vm1KQ3VfNXZlOXRMbGtBVnAzT2NkdnVPTklONVZiUjZ1NDJGQVhzSE8?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-25T07:36:46+00:00",
+   "id": "55d80a6992",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFhOV2EyWmJlVE9sdGViNUphcEZuVkY1SFZ4RFVfWXhCQ0NFeVc4OXFLeDZRb3Y1aVpCa1RBLXlmWnlwWks0M1JVVjBTeXE1V09zRmFyUGtOZU53azdyY191eW5rc1U2TFU1QWFQNm5pQ3U1ZVRFcjV4eTlZa0hJcA?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-25T06:36:18+00:00",
+   "id": "0fa20aa58f",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qc1J0WEI0RGlfWUgxWXhTOV9kVzVNX1dVVERIOWpBRXRhcXNlajdSMUpsYThjZGhWeDFMTjdoc2ZpMUk4Ri1rMjhDSGlDWllJb1dTM21qMmZ1R1l6emVDeHlzMUJBZDZJdEhTaA?oc=5",
@@ -5927,6 +5957,21 @@
    ],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "인터지스, 특수화물 물류 사업 본격 확대",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qQmY5M3pENWpuZFItRExBQkNWeDNrYUl0T0lNU0ZVTVRPVms1emJDOUx6ZjVQdWxuVTlzNVVkZHF2eU5FYkctWDNEX2pkaDlLTjM5T3hObjVXV0ozQVh3MWhkN3ZrVnZtaEtOdXBDQ01rYk0?oc=5",
+   "source": "한국해운신문",
+   "source_url": "http://www.maritimepress.co.kr",
+   "published": "2026-12-22T10:46:43+00:00",
+   "id": "e9077f601e",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -23736,6 +23781,34 @@
  ],
  "hidden": [
   {
+   "title": "제주 재생에너지 기반 ‘AI 데이터센터’ 조성·유치 본격화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvRk1YeHdpZVNlQm0zbnFpRVUwR1JydGZZSFUyTFNXcGZRa2pKM3k4OVctdW54c3lOMjFjaWVvdGhmZExqLWJaeXM5VVpRQ3lTU1NxRVV0MUZWaDJHVXRuOElpRnF4MmhHVnpBaQ?oc=5",
+   "source": "제주매일",
+   "source_url": "https://www.jejumaeil.net",
+   "published": "2026-12-25T07:22:27+00:00",
+   "id": "350bf99939",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "정부 공제회 지방이전에 김경민 서울대 교수 '채용난 심화' 비판",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XZDBnaThmaVQ4Q21tUkIwbjZkOWVIQzU4TTN0QnVGUW5qaUdlcWZxR3NxSUdsWl9PZnB0dV9nOXp0VmxITlBnNkk5MA?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-25T06:19:49+00:00",
+   "id": "a28b3b9c61",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "세금 부담 커져도 '억만장자'는 산다…맨해튼 저택 1800억에 팔렸다",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kZG8tSzV6Ry1aWk00bGFXOUdBS2M1VEdFemlacUJSS1BxcVM2b014ZnFNZExoQ21tM01hYmNjLS1tY3lBWUpuLWRxZTNEbERQYkl2azhRemdGdw?oc=5",
    "source": "한국경제",
@@ -23888,6 +23961,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“청약통장 필요 없다” 역세권 랜드마크…‘연제갤러리자이’ 선착순 분양 관심",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1McnJGTUgwNXZ4UUhtQnFYbnJlNWxDT2JqYmU0UzlQSk1SS2xwOG1OcFY3dTZGLU5tMm9oelF4THFRU3JoSjczb0RwRUFWRmlKcDVsLUlXLVRDSmQ1dG9oaVE4WXpONk9TNlBv0gFvQVVfeXFMTWpDLWJ2WGFuazBtdkZ5LTQ1NzJqbG1xdWxuVm5rNTBlMTN2MGlyc3k3WFBpRTkxUkJXZUZMS1I0SXdlZHZaV2tlZmdQMUo3WU9LcWtHblFveXdDZnpHaFhWLXotc1ZOZjVnRDRwcDhR?oc=5",
+   "source": "뉴스로드",
+   "source_url": "http://www.newsroad.co.kr",
+   "published": "2026-12-25T00:00:00+00:00",
+   "id": "94eb259b53",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -24519,6 +24605,19 @@
    "regions": []
   },
   {
+   "title": "“감정가 102억→140억 매입이 비리?”… 벌교농협 둘러싼 의혹 제기에 ‘사실 왜곡·정치적 억측’ 반박 확산",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45c1lmc3c5bDcwb2R5bHBfQTdHY1U2WkM3aHdaZ19NU3AtYzdDR2Rwb283MDdJc2d6TUFTV3dOdG51NjF0YkhjQ29wSC1yV19ZQXVfaS1PcFJxUTBnQm54MFFRSW9XWm8zMi0w?oc=5",
+   "source": "비즈월드",
+   "source_url": "https://www.bizwnews.com",
+   "published": "2026-12-24T11:43:52+00:00",
+   "id": "a2f3fcf55d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금, 국내주식 투자 허용 폭 축소 … 내년부터 ±4%p로 조정",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeXU2RnpZUjRaR2JZUzhnc1FHd3VPR2NMajctYTRkTkJpd1VGU242ZlllTnU0QzlydzZiZnBORU0zNmJDRlR2c1ZWcEczOWpOM3JkcTBTc0RUTW90VHBpdDBKdmd5Zk81VmlaS1dDNjhtYTkyVnA1S3NWc9IBgAFBVV95cUxNN0tNdkhYM1pJSV9FOUJPejVidlV1NWlCRzROVFZmZ0p1d213RldsTzIzNU94VklmdzZHcVVxb1JxclExN0pYQkk1RDFwd2ZETHN4Y2dERW1DVWFYRHZoRU8yR3pCang2UkExazUyLWdwUzZvOGE0Zy1ZcUJad0dGdw?oc=5",
    "source": "뉴데일리 경제",
@@ -25028,6 +25127,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "춘천 수열데이터센터 공모, 코람코 컨소시엄 통과",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81X2RKTHhxTUxGamZDa2NVNk9wVGhCdU1WdFJqdVhNUWg3SFRKZ0Fqck1jakJPc1hOSHZ6SzdOSVk4UmFuNXhMRg?oc=5",
+   "source": "브레이크뉴스",
+   "source_url": "https://www.breaknews.com",
+   "published": "2026-12-24T06:53:00+00:00",
+   "id": "acd53a5ab7",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -26455,6 +26567,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 노브랜드, 세스크멘슬과 협업…유럽 샤퀴테리 일상식으로",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDbTFBSDk5TnFrNHZTN0JUbnJWZGJsYWdHSXBNWjF4UGRpSU96NVhzNEMtQnZvTU52WU5fY0ktcVVYR3NKRnh4UExVQnd0RkY0TldCUFRLZUxQaUJxRWp6SzhLMm1uUWV2UVE?oc=5",
+   "source": "한국면세뉴스",
+   "source_url": "https://www.kdfnews.com",
+   "published": "2026-12-23T21:00:00+00:00",
+   "id": "43109e277a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -29307,6 +29432,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[美 의존 보고서②] 미국 AI 투자 흔들리면 한국도 흔들…반도체발 충격파 경계",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52VWVCc19JZkMwbzdCdWQ0aGZUaVlhdE9vTHBGUTAxNk42cFJBV0NVemxVakhaUXFqN2oySUJ2TmpPWmdwcUpUUl9aZGxnanhFdWtqZU5kQlNGRExDWUxSb0Y5REZoZDRuNGR30gFvQVVfeXFMT2l3cmFXd2dabEZlRzBKZE9zTEowMno5akFHMDBKZ2dOMmpMMkE5VzNld0lCYTVLTURGaXRsWjFCSTR3NTc2cmRKODg0OXd4MG9UbnFzZV9UUGZ5Z2h5NzVfVmgtQURUQm5WclFXQnY4?oc=5",
+   "source": "투데이신문",
+   "source_url": "https://www.ntoday.co.kr",
+   "published": "2026-12-22T23:41:31+00:00",
+   "id": "388c4cafe2",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -35415,6 +35553,19 @@
    "regions": []
   },
   {
+   "title": "충북화장품산업협회 오한선 회장 취임 인터뷰",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kRVl6czRET3M5d0N6R2xULWY4RXVDRUVyMmR2NVdKcU5JNHZTVkh3VlpqNFUtVGhoMWd2VXdvYy1GZnlkZ0tBWk9CZHlLOVJBaWZMei1wSjBtTGllbERhazZvWFpINGFvWG9j?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-20T08:00:00+00:00",
+   "id": "f619e5fbbd",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "하루 2420억 벌어들인 '어벤져스', 글로벌 박스오피스 신기록 이면의 명암",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MNGw0U21SaEhjX2xlMTN4bTNCTy1qUms1SWFFOGM5MEFjZkw5UHVFamxnVjFFRkk1UDBkZUQ2VXVrWmZ1YkxIRmdxZEpKeTJTbC10SE13NlZXUGs?oc=5",
    "source": "데일리연합",
@@ -35492,7 +35643,8 @@
    "raw_tags": [
     "capital:pension"
    ],
-   "pro": "대한경제"
+   "pro": "대한경제",
+   "source_url": "https://www.dnews.co.kr"
   },
   {
    "title": "경주 '행복황촌 마을호텔' 혁신모델 선정…특교세 1.5억 확보",
