@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:14+09:00",
+ "updated": "2026-12-26T02:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1556,
+ "count": 1557,
  "items": [
   {
    "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
@@ -514,6 +514,21 @@
    ],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이정재·정우성 550억 청담 빌딩, 월 2800만원 적자",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44ZWZjSVE3N3NWYy1NSkJSblRiemQya3RXOVA0Zk00MExoVm40dGZObmtYeGRIbEpXTUZTNEJtekY2cFVKbGJJUkRzUHNrUHhaYi11Q3BpbGd4UldzV2hLedIBeEFVX3lxTFB1Q2VmMzZRRXJfQlVwdV91U0dheTFHNWdxWGdJQXZBdmJNeWF4QVJhRFR3UHQ4REdvbmFJN2tCaWMyN1pBckRWNWUtLUZnSmxZcWR3bDVfVTQ0T1pUMVU5NWNSUVBOQmthTUFRd3loQlI4UHFfMmE4Ng?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-24T15:00:00+00:00",
+   "id": "1a5c2b092d",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -24212,6 +24227,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 허용범위 ±4%p로 축소…상한 26.8% 조정",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPQlhOX1owaG55eFhVYVRManM1QllRVzR3dG8yd2dQZFVzcmluRGRxLV9qRllzZGFXWlgzN0g2eU1LVXgydTVzalBxVFBqYlB2YjRxbzQ0eDRoM0NPcTZvbXhtY0VqRHcwV3cwQw?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-25T15:04:00+00:00",
+   "id": "621b90db96",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
