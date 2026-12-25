@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:44+09:00",
+ "updated": "2026-12-26T04:30+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1559,
+ "count": 1561,
  "items": [
   {
    "title": "혼다, 닛산 지분 '수%' 인수 검토…전기차 배터리 협력 조건",
@@ -377,6 +377,22 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "KB라이프 자산운용부문장 조상용 전무…국민銀 인프라영업본부장 윤지원",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSk9XTnlfVkNpMi1ocEpLVVY5ZFoxeFFEV0YyUEY4NkR4bFZ4MkU4bVhiUFBHeFFVSFppU0NPVWVBVFNRNV9tbHk4X2dXVWxidXZzMFYwN3pJeHNQenY3T0NvQ2Q2bTFoQmRDdVJVVzc4d1J4UXJWamFmb0RseG1IWjRvWUdCTlFwT0trdWJJSTc5eVNUNHppV1JNaDRfVEN6eHJrVXIxbFZkWFY0M1ZjMEl3czZidWNiX1psbg?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-25T01:15:02+00:00",
+   "id": "69f7b6fdcc",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
   },
   {
    "title": "창동역 일대 주거·상업·문화 복합도시로… 노후 아파트 재건축 지원도",
@@ -900,6 +916,23 @@
     "development:office"
    ],
    "regions": []
+  },
+  {
+   "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입…수도권 신사옥 건립 추진",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95OFJXSjdBTVk0YTBuY3RPdWdnLXdHSWxWaVRSUFRvWTJ4bENCNFFaLWEzV1FZSzlPUXUwM1ZUcDFSdjFSNTNTcmtwYnlDRExCclVLa0xEeU5QZGZCNjRUSXgzbWI5SDJ3?oc=5",
+   "source": "Queen 이코노미퀸",
+   "source_url": "http://www.queen.co.kr",
+   "published": "2026-12-24T07:41:36+00:00",
+   "id": "4a911b42d7",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입…서울 신사옥 건립 추진",
@@ -27123,6 +27156,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "데이터센터가 바꾼 발전시장…민자 발전주에 돈 몰렸다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56Y0hqallrZklPSXdmOFpjVndLeFpocXJpTWxpcmltY1VGMmxPdHRIZVA5c2N6M0dHVjJvZDRQY3NzNVlVT3N2OVNySlVzdnZnTXpZSFR2aTZ3cDE5SEg3OFFBdUx0SFJ0NDd1MVRNWlFTb2PSAXdBVV95cUxQVEM3bHA3UXp0U2FjOE94c0U3YkZLNHFCVGJvYXZ6SmpWdll0V2J2UzMtMVRqVy1uTlJRLVhCRGpvSG9aZnd0VVZMa1ZoRU5Hcm1Pc3FmQU40ZTdYRXFCbGVJeW15UzM5X252UUlXWHhtd2JHQzBEZw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-23T23:16:37+00:00",
+   "id": "175f79ae1d",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
