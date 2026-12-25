@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:54+09:00",
+ "updated": "2026-12-26T06:36+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -24344,7 +24344,21 @@
    "id": "5f53a23a30",
    "tags": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "‘뜨거운 방산’ 다음 화두는 드론·저궤도 위성통신망 … 한국의 경쟁력은",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1cmFCLTNTenNha0lZTEh1UW9RM2VRbU9TNm5kVWw5bXZrSjl5VWJ0QTZBemtNQ0RxSXVRY0RmXy1nSUpHd19nZDFXa1ZJNTcySXc1YjBn?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-25T20:00:00+00:00",
+   "id": "5f4d2b386c",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -25113,7 +25127,8 @@
    "id": "ea64a32592",
    "tags": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "regions": []
   },
@@ -27272,7 +27287,8 @@
    "id": "6af837c651",
    "tags": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "regions": []
   },
@@ -27591,7 +27607,8 @@
    "id": "5a0a75202c",
    "tags": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "regions": []
   },
@@ -32237,6 +32254,19 @@
    "regions": []
   },
   {
+   "title": "[포토] 이마트, 설 선물세트 사전예약 픽업 서비스 선보여",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aTlcyVHhSa0hWc3NFeWdHNlBncTh6T3ZGdHhIeWdyUEhCMlpnWXgyZFFpU2xLU28yUGNPVWwtMVVoaHFqUHhhSXl2TS1yeEZGSFd0eEpDYjUxRHNqWEFTc28xUjNHSTVJa0d0VA?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2026-12-22T06:07:02+00:00",
+   "id": "f6bdad816b",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "제이알글로벌리츠, 이사 4명 선임안 모두 부결…현 이사회 유지",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONHZDdVFFR2VuMk9FWGpCVngySW9FaVpJTGxfcG5NWXVDZTFSX0hzMVctbGs0LUxieXFoRU9xWVRqc1F5MFJmUENUNmJmRDVzS1VSM2xHLXpBNnBJcXFMQTBMZDh0NzU5dkZCc2V0RDV4a24xVlNqVTZ6SWE4aU5qag?oc=5",
    "source": "이데일리",
@@ -36100,6 +36130,19 @@
    ],
    "regions": [],
    "pro": "더벨"
+  },
+  {
+   "title": "“연말 모임 준비는 이마트24에서” 먹거리·주류 상품 강화",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01NDVnNzdWRWhaT1ROTkpMdXhrWjZrbjJtYU9SaVQxc19vd0dyQnY4NW1rV1c0MHo4a3B5ZTVFS3YzRDBORkp4RkhOSXFSOFU0QzM4VVZDRQ?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://mbiz.heraldcorp.com",
+   "published": "2026-12-20T22:59:44+00:00",
+   "id": "34efa39358",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "어벤져스 둠스데이, 박스오피스·예매율 1위",
