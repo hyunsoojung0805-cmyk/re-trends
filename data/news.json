@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:30+09:00",
+ "updated": "2026-12-25T23:19+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1548,
+ "count": 1550,
  "items": [
   {
    "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입… ‘강남 사옥 시대’ 열리나?",
@@ -56,6 +56,21 @@
    "regions": [
     "강남"
    ]
+  },
+  {
+   "title": "시흥시 월곶동 995번지 1만9천㎡ 부지 개발 본격화… 시흥시 민간사업자 재공모 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PZ2c2SVZiOWk4Z1VyeHZnTlZZbjBkWG5WUDlaSDhpTk1xVjYzOUJFYjVWODVJbFAyWm5TbjNRSklhb25seGVIYlEtQQ?oc=5",
+   "source": "더코리아",
+   "source_url": "https://www.thekorea.kr",
+   "published": "2026-12-25T11:47:58+00:00",
+   "id": "eb6aad527e",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
   },
   {
    "title": "춘천 AI 데이터 거점 첫발…3.9조원 투자계획 통과",
@@ -206,6 +221,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신도시 개발에 깊어지는 주민 걱정…울주 쌍수마을, 안전대책 마련 요구",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CNnBkMjVhLWdSMjlsM1FrclNYWnZUTWJubVJmcDZVVF94ckZjV0RPNEEwX0c0N3ZmVl8zaFowV3J5WlBscllyM0l1V1B2SGZhUndrcW5OMFhycE5vcjBJSjRaWV9wQQ?oc=5",
+   "source": "잉크뉴스",
+   "source_url": "https://www.inknews.kr",
+   "published": "2026-12-25T04:43:53+00:00",
+   "id": "6f638cb6c2",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -3204,11 +3234,13 @@
    "tags": [
     "capital:investor",
     "development:datacenter",
+    "development:logistics",
     "development:office"
    ],
    "raw_tags": [
     "capital:investor",
     "development:datacenter",
+    "development:logistics",
     "development:office"
    ],
    "regions": []
@@ -25485,6 +25517,21 @@
    "regions": []
   },
   {
+   "title": "대우건설 '청라 아크원 푸르지오', 분양가상한제 적용 잔여세대 공급",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLN19NcWQyLVBJX1UwdHRVQU85ai0xdFFaUmZhYXV5VHhQYXhMYnZLR2JGa3VPZDN2M0VCemtrLXNMX1BKNTY1V2NXV0V4Vk96ZUYtQ1QzV2ZZdw?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-24T07:31:22+00:00",
+   "id": "5953c1e766",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "청라"
+   ]
+  },
+  {
    "title": "카카오페이, 동대문종합시장에 스테이블코인 도입 검토",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvV2NtMkFXV2x4RHFndlBxVUxMa1AxUmZTT1hhY2RjdjZMZy1STHRPejhxVmVvdE9rbEo4WEJQZnZzTjlqSkREZ3FWVGdITkQ3SXfSAVNBVV95cUxQOF9QODlTUmNmYUozVGJ1dFY5NlMyQ2tCZUFCS2MzVEJ5MTEtWF9PZ0FPWk9hUUdtY1JmTDhLV280T0hXbkxzd09EdzRSM2VHemdaSQ?oc=5",
    "source": "서울경제",
@@ -32545,6 +32592,19 @@
     "capital:investor"
    ],
    "source_url": "https://www.etnews.com"
+  },
+  {
+   "title": "[MD포토] 염정아 `드디어 크로스2 컴백`",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BM1FjQmhyQ3VFcWpGRTVDa2FIOFNaSWg3UENFUEpFLXRzaTJESFhqZWJJa3FhTFVWTFMwSHR2ZUdVcWplOWUzc2dTcUlBenpwOFJnQ0VDWU1GbGlZUndVUA?oc=5",
+   "source": "마이데일리",
+   "source_url": "https://mydaily.co.kr",
+   "published": "2026-12-22T02:28:00+00:00",
+   "id": "54bbf534b7",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
   },
   {
    "title": "[뉴스모음] 김정관, 美 삼성전자 지분 요구설에 \"허무맹랑\" 外",
