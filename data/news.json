@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:38+09:00",
+ "updated": "2026-12-25T09:22+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1503,
+ "count": 1506,
  "items": [
+  {
+   "title": "[단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxNjNDSXJ3NFVQRnVRaGF2T0tZc1dGVmROQWZERzRiblRqSkluZldsUmxFYWdOZjJFNWpKYTV0bDRmdWM2bHJ0WTZMRkhJVDZySUNELQ?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-24T23:55:36+00:00",
+   "id": "2f0c0c11cc",
+   "tags": [
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
   {
    "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FT2JOMGlNUXB2NXVHQXh4dnp2VS1wVHNsajN4cEd0eks1aDlKX2x4T0ktX1JVeUt4dHhsdGxhRTBueVh5MnVTRHRpcUVpclp5X0U3S1hCVUVoZ2hSM0RCZm40NGxqeUpW?oc=5",
@@ -82,6 +97,21 @@
    ],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "원전·AI 데이터센터에 힘 싣는다···'탈주택' 속도 내는 건설사들",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBteXh6OVMwTFpVVi1jUURsNlR2cUNGZDlDYVl4emhfeDllai01VVMzMW5leW9NY1JaOTAyZXJYdC14ekVfdGZWLWlOLUZqZGlKTTFqczh1cnVrLTV3TF9aZkx2QlhZM0xsa1E?oc=5",
+   "source": "뉴스웨이",
+   "source_url": "https://www.newsway.co.kr",
+   "published": "2026-12-24T22:01:44+00:00",
+   "id": "30c1aa24d5",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -13402,6 +13432,21 @@
    "source_url": "https://www.livebiz.today"
   },
   {
+   "title": "개장 첫 주말 스타필드 빌리지 청주… 안팎으로 '북새통'",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiZXhvZzl2UE9zTlF5Tm9JMnFnOW0zQlVORk8xb2MyT3p2Q25ZeUtBaVJ1VEI4OFVqYTVROHhGZFVLX0J6bUVKRkZZeW54ZDA5dlFTeE03dGttMXBlcXBlajVn?oc=5",
+   "source": "충북일보",
+   "source_url": "https://www.inews365.com",
+   "published": "2026-12-20T07:16:29+00:00",
+   "id": "48ac02d92e",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "신세계사이먼, 프리미엄 아울렛서 '크리스마스 홀리데이 페스타' 개최",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16Vk1lUEhnYzVQZV9MSFlKQmhQZVplZ2E2aE56clJvZkNxc1FOLTV5MzdkRU1PQ2dtNVZhOHN4Ymd6MlBqUG1SZ2xoWjNCbENpQlp1Z0ZOaEQ4akxh?oc=5",
    "source": "뉴스핌",
@@ -23355,6 +23400,32 @@
    "regions": []
   },
   {
+   "title": "과학기술인공제회, 과학관 소개팅서 ‘1호 부부’ 탄생...별 보며 시작된 인연",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xb25nUXNVLWh0UjM3YmxVVi1SaDc0cFgyOUhsM2Z4bnZ0UnVXQ1g2dk5mX2dxUjlrWElsTENtSnY1SWZ4YmtlYWtySXdZX05pWVVydjF6R1hTNXYyemJlVGdB?oc=5",
+   "source": "www.cwn.kr",
+   "source_url": "https://www.cwn.kr",
+   "published": "2026-12-24T23:20:01+00:00",
+   "id": "59091aede0",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "과기공제회 과학관 소개팅 1호 부부 탄생, 천체투영관서 인연 맺어",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1USjc0Y05OQzRGM2k1YWhnTzQzZENxUW93M3RHaUZoOGpXdldRS0NIMExaZHJkLWYwNUIyVmZNTW9mV3dVek96dVhqZkRXSjNtU2ZjbEtYNVk1Rmc4SktfUjMtdms?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-24T23:20:00+00:00",
+   "id": "e21a384599",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "교육부 유관 기관도 줄줄이 지방행…교직원공제회·학계 반발 확산",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01dTBKd3p0d0tnekhTbzM2MnVzRUNNWGt6RmFuZmJ1VV9mS1F6NF9RRDJaamV4bmNmM2NpRnpaaG1hZGFYdVpDcE5BMzV5TnNFcHp0WkdtVXZmUQ?oc=5",
    "source": "뉴스1",
@@ -23407,6 +23478,19 @@
    "regions": []
   },
   {
+   "title": "이마트 노브랜드·세스크멘슬 협업…연말 샤퀴테리 신제품 7종 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DUGVHcWNXVjFQLVI5S2hScXc0NkdvcDRlQWVzQ3NXMXVWcmpjVzlLR1QxS0lFZng0LTBzVzVvQ2t5RkItTnZpX3E0ZUxlUmduZlQzaFBTVjlOcDFXbnN6LWZfUEs?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-24T22:38:00+00:00",
+   "id": "0737f5644c",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "‘한국식 트리’ 본 외국인들 “와 너무 아름답다”…난리 난 ‘K-크리스마스’ 명소, 어디?",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhem51OEpBWlhVamw2OUdULUVHSXhyczBZX0NBT1U0bzhQSlZEUG12TkJaa3Nsb3Ayc3BVZlVkV0lXX0tUZ3ptSS1vdHEwMV85clHSAVNBVV95cUxOal9BeEg5Y1hZRHR0Wk54b0dKYnM5SUo4YnJxZllOMUtUUE05ZGZLb2NZLWszLUtIM1ZUSjcwWkJZZExyTmwwYnh2bGtoc3p4N3I4SQ?oc=5",
    "source": "서울경제",
@@ -23442,6 +23526,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "계좌 반토막에도 월 배당 770만원…93년생 파이어족의 생존 전략",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRc1ZLX0hldW03ZUx0d3hKRE1kSTZxcFJtcWpHZHRZNHpBVk1pSkZHRVdmNW9mem5Ycm1KazRRc0p4WjY0Y09EM3NCZXhaUlFHWUdLdFdIN3g4QU1VVmNrNHBPSnlDMWdrakE?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-24T21:24:00+00:00",
+   "id": "0448ab8017",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
