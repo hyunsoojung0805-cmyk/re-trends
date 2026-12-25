@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:45+09:00",
+ "updated": "2026-12-25T17:38+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1531,
+ "count": 1535,
  "items": [
   {
    "title": "결국 해 넘기는 오피스 매각전…스테이트남산·르네스퀘어 새해엔 결실 맺을까 [M&A복덕방]",
@@ -82,6 +82,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "혼다 닛산에 출자 협의…경영 통합 재논의",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ySzE4aklvR2s0ckxYLWprYUVIa0g5TWdRMVBrREhwb3ZrQ293MDdzamdhQkJUNmhDSmV3VGE5dTBoYy1xek9MR2hXcw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-25T05:43:05+00:00",
+   "id": "cf70bdcc4a",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -612,6 +627,21 @@
    ],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "춘천 수열클러스터 데이터센터 용지 공모, 코람코 컨소시엄 평가 통과 ··· 3조9376억 원 투자 추진",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HVU9aQ1FJSmYzck9JZlpEV1lteDJDQmVFbzVTZk5KYjVNWXZILU55ZUExRl9FNDZjekw4dkdUX3hfaTlCcEt5ZWk2akZvVnM1bzdESzkxaWFZSGxJQlRmNENjbjFqLV9KNlF3blk1akV5c213d09feEpn0gF_QVVfeXFMTnJmYlRYWmR2d3NlaV9UczlSZldLT3dPS0hQVnY3WGViRG1rVjA3Ui10Z2ZrOFV5TDNyOEEtTFFDYzVtRlVzWS1EaGozMWdDWWZDU1NkZjFzWll4SGZkc2dMOExHWHBxTlEtV1dUY2U1ZUU3dVJTVnpGWXpjQzAxYw?oc=5",
+   "source": "뉴데일리",
+   "source_url": "https://gw.newdaily.co.kr",
+   "published": "2026-12-24T08:35:15+00:00",
+   "id": "cc67c1f9b3",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -5174,6 +5204,21 @@
    "regions": []
   },
   {
+   "title": "언주역 초역세권에 15층 업무·상업시설 들어선다",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbkY0Tmg1Z1otcFlLa3pSVTY5aWhmMzI5VFlqQjNaZmUzSmx2UnBFUmVkM2VUY2FOclFGMnYybEQ5VFJ0Q001TWE4NG02Skd5R01HNDlIUy1PYnlzUk00T0g5UWlOU0U1OEg4R1ZhdTk3WHpNSGFQZGtCakhGTDNKQg?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-23T01:00:05+00:00",
+   "id": "4403ade5da",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "언주역·성수역 일대 업무시설 들어선다…홍대입구역엔 관광호텔 290실 [부동산360]",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMeXczVERON0ZZMEhveXYyTE1TbGFtVHhCQWJzeF9odXNMaWRnVmoyeHhmRDhMX0k4MlpDUWxhUHN1b2dIcWV6VkVoT0t2Z21pb2hoa3pn?oc=5",
    "source": "헤럴드경제",
@@ -7257,6 +7302,21 @@
    ],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "SKB AI 사업 분할…'SK호라이즌' 출범 정부 조건부 인가",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVRXcWJIalFsVzViWHM3Qm9FclAxUFNyYmhBTmdoYUwzZTJFMlN1b2RkdEltQ3BPWEZxQVZINE1IYmI3cEJyRXZfSHItMDZpOTlMSUVmYlRMd1ZmNW5aQ3VXTkstbW9OcmlqTHJXRXJvQkZMMUhsLTQtWFNMblZiTQ?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-22T05:21:16+00:00",
+   "id": "2ff186832b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -23781,6 +23841,19 @@
  ],
  "hidden": [
   {
+   "title": "[심층] ‘박현주 미래사업’ 디지털엑스 305억원 유증 철회…코인 급락·지분 규제 겹쳤다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFT3NscHhIYlRYSnlEektRQTJlVS1EOHl4dm5oYWVacmZ2U3FQMklmQUU1cWpRWE9MeEtZaFZqYlBteXNUczRnZnhSVkE4YjJiSzFTNkE2VGRKMVc5d1JtTW9KX3BwdnFmdk5sbUhR?oc=5",
+   "source": "알파경제",
+   "source_url": "https://www.alphabiz.co.kr",
+   "published": "2026-12-25T08:12:07+00:00",
+   "id": "72121d9a37",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "제주 재생에너지 기반 ‘AI 데이터센터’ 조성·유치 본격화",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvRk1YeHdpZVNlQm0zbnFpRVUwR1JydGZZSFUyTFNXcGZRa2pKM3k4OVctdW54c3lOMjFjaWVvdGhmZExqLWJaeXM5VVpRQ3lTU1NxRVV0MUZWaDJHVXRuOElpRnF4MmhHVnpBaQ?oc=5",
    "source": "제주매일",
@@ -24867,6 +24940,19 @@
    "regions": []
   },
   {
+   "title": "미래에셋컨설팅, 디지털엑스 305억 유증 참여 취소…지분 규제 부담됐나",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iaXY3RlIxLUdBbndVRHVrMXZKb3J3WS14VkxpWHZQeUZkVDF4STJmcDlFYUEtV21ZV3g5TVpZRWp6STlTd3RUamx1MU94S0tIa3FweW1BLUZhM0E0V2c?oc=5",
+   "source": "뉴스톱",
+   "source_url": "https://www.newstopkorea.com",
+   "published": "2026-12-24T08:53:26+00:00",
+   "id": "4a4698e72a",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "유동성은 60~70% 감소했지만, 마진 부채는 460조 VND라는 사상 최고치를 기록했습니다. 전문가들은 두 가지 장애물을 지적합니다.",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUVtSDdsMHFWR1g2OHVVNnIxcElobGIyeEszVGdhRTZPNzdnQUVFYWNpUEFadjVkXzl1b0JWVjFiNnFLOFFqMGxWbGdQSjRrNTZhMkpCU29MMDVBNGtTOUZoT3ZlTU1ZOHNlNnRjUG5oVkVYc1EyUjluQXkxNHBoaS1nMGN0cHhTT3NYOElZamVxeFJJX3o5OEVUb2tBdE9EOVdHUW5NYXZncTFBYjFYOXZPOUZwc0c3UzlGMXpvQnVSTGgyaU1xejAtYw?oc=5",
    "source": "Vietnam.vn",
@@ -25731,6 +25817,19 @@
    "raw_tags": [
     "capital:investor",
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 데이터 센터에 투자하기:",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByU09ON2Q0N21CMkk4QjlkdGpWd0NDYkxqbUZGUXJnYVhGZDZtd3VXWjgyNlp5cGVEQ2U4cWFlazkyb05IRnlablhBdkJhajRmaklPdWd0Q0RMR0pYdXJCaEJCNA?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-24T03:15:02+00:00",
+   "id": "d0e1773742",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
