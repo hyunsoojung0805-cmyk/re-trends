@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:41+09:00",
+ "updated": "2026-12-26T01:27+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1555,
+ "count": 1556,
  "items": [
   {
    "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
@@ -1466,6 +1466,21 @@
    "regions": [
     "강남"
    ]
+  },
+  {
+   "title": "[글로벌마켓인사이트]'2027년 핵심 투자 아이디어'",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jS2hTc3ZGQllyQ1Z4eUVDaVZmT0JzcWZjb2c5V0JxVDNLS2ZheXNwTjdmNnF3Y3JOY0NWTlR1ejIxdkxmX042ZHp6NU04N2pFWnhhYmJpZXVIdERjcjkzYllZTjFoVU9fNkdWZ05law?oc=5",
+   "source": "비즈니스플러스",
+   "source_url": "https://www.businessplus.kr",
+   "published": "2026-12-24T05:13:35+00:00",
+   "id": "de2cbc355c",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "GS건설, 매출 11.26% 규모 중계본동 주택재개발 공사 수주",
@@ -15519,7 +15534,8 @@
    "regions": [],
    "raw_tags": [
     "development:mixed"
-   ]
+   ],
+   "source_url": "https://www.kukinews.com"
   },
   {
    "title": "스타필드 하남 젠틀몬스터 새 단장…AI 안경 체험 공간 마련",
@@ -24159,6 +24175,19 @@
  ],
  "hidden": [
   {
+   "title": "공무원 노후자금 굴리는 공제회도 이전 \"투자 기회 줄어… 10년간 8조 날아갈 것\"",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOU1JTThLWVg1WXJQS19laUZsUC1SY3BwZlpXX2JmMmhRNGhWVko4dG53eEFLRUtCNDdRRjNyU0c3UXZDc1RBdG95eDFYdjYycUJsbHFIR2Y1bnZxMXdSVWxGUnJzTkVnQTN5QXpsOW03MEtaZVRvNEtOWE1DcGVpQ3FMcHhJTDBxODdyX2xB?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-25T15:38:00+00:00",
+   "id": "fbf7dbd285",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트·편의점 연말 홈파티 할인…와인 최대 72% 받는 마감일과 결제 조건",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3dHl3QzZULVNFaG1TajZEeEliYUF5R2RwMmlFV1o0bGQxMnM2M0VRNVcwVzhBandLeXlENktNOGRhSGFDbWNBc29pQ1RzRWdmWUwxWEQ4ZFdtTzdnQmI3WXlYZ3lfRnBhQjI4?oc=5",
    "source": "https://www.diarypoint.com/",
@@ -24237,6 +24266,19 @@
    "regions": []
   },
   {
+   "title": "고베는 도심에 일자리…포항은 외곽에 아파트",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoM1VqMFllZEk3NFROMExKdHNxcVlxaFhBZmJnRy10MXJwMko5VkNmRW1LYU5KYldUekd1eFAzTnF4ZGxYZ2NQN1Z1ZEpSOHZBS2xaWQ?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-25T08:34:01+00:00",
+   "id": "7cf3aac294",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "[심층] ‘박현주 미래사업’ 디지털엑스 305억원 유증 철회…코인 급락·지분 규제 겹쳤다",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFT3NscHhIYlRYSnlEektRQTJlVS1EOHl4dm5oYWVacmZ2U3FQMklmQUU1cWpRWE9MeEtZaFZqYlBteXNUczRnZnhSVkE4YjJiSzFTNkE2VGRKMVc5d1JtTW9KX3BwdnFmdk5sbUhR?oc=5",
    "source": "알파경제",
@@ -24274,6 +24316,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[The Numbers] 자회사 통해 222억 인수·121억 펀드 출자한 현대해상…정경선 사장 승진 앞두고 내부통제 시험대",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hQVN6enluVnhZbm4wQnhHYmJ6b3E3N1RURlVicG1zTWdCTW5nRlI3QjlRSWFkdVlLbjBTdHJHYTF6QWJmRHNZUHlrUXRMMmYwZmpmSzg0SWdJOWtvS1pXaQ?oc=5",
+   "source": "뉴스스페이스",
+   "source_url": "https://www.newsspace.kr",
+   "published": "2026-12-25T06:00:10+00:00",
+   "id": "5286147edf",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -30571,6 +30626,19 @@
    "regions": []
   },
   {
+   "title": "'지방이전' 공공기관 명단 오늘 발표…얼마나, 어디로 가나",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aelR5TjFhTjFZaTB2OXJGUXZDQzBiSEZ6MkstX0ZhZmkyT3ZZVWRYUnJ0YXdlVWhGcFVhbTlpOUw1TnFjc2FkV2NLSVhvd2dIZGY1RjBzRjU2SmFDSkFuedIBeEFVX3lxTE4ydndDVDQ5Yjk1VkNXSmMwMndaTDdtS2V6V241MmJENFdXVlhrNG54Q2gxVko3eF9oOXRRMnZITjNoaFJPVkJoRXBETzEyNjVhTHhueHJNaXdDZXVCYWlSUmJ4dFl2YVpZa2F6UHkyY3dGVk5nS2lpXw?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-22T19:00:00+00:00",
+   "id": "b20c6a9aef",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "해외 투자자 상대 130만 달러 부동산 사기 전직 변호사 유죄 평결",
    "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxNRUZIMWdENGR4Ni1xZldMYV9QN0M0TDZ4MElQOXFraDd0RTA0WjdYblJRT3A4RUZ6X2Nwd1dGT29hSnNsbHFEbDZIdmRtQUtoSGt3b2k0dGlhX3hQb0tfc21XSnhnalFILWVlclNsZ3ZrVTJqWTVnMzlZZGxaWV95SS0tU1EtbVJWMnR6WUxxREg2Zy1vNFktNzZtQWdCaVZidzlOUGVpRjZvdEQzWmczdTQtTEFTX04zZnhGUkJFSWRMdlVuM2daMXlDbVZGYVdGMUlFOGl2eUswVENmMG1sODVhZWNMTkMyQ2tvZXRmZ2tldUJBOTZEeU5LSFQ0bUJydzdUWWx4R0E0RGtIWGVCempqbjNiSFBfd19VYWp0djFBTGVaR0l3c1NlRm9CbS1lUFJEdV9LQXFrb2J0QmRsOGN5QUJBSEFFZ1ZfYXF4R3NZUDNZUWNsa1pZcm5SUVRTclZnaHVnUkUxMzZtZmdmN0ZUR3VjbmtzQWFrTUdVV3ltVDZTWlZQS2R4UHNnRDYzOGxSdjhEM2RaVS1JYTFoYldZMnAwMkYtSDh0YS01RHo?oc=5",
    "source": "Korea Times Chicago",
@@ -31396,6 +31464,19 @@
    "source_url": "https://www.1conomynews.co.kr",
    "published": "2026-12-22T07:48:19+00:00",
    "id": "5cc1f1cd2a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계百, AI 반려로봇 브랜드 ‘더퓨처샵’ 팝업 운영",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kRVNULUNDMm51S0tQNGNienFuSE5yaHJtMkJKN1hTUGdUa3FSeWlnR3JjWFBIaFBYZVJOSTBKRGo2Q2x1enN6Vk9YX21VdU9PVHRTTmVvVFl1RlBKSHM1dVZIajFBLXpPdzZsWE1VOW1rV03SAXdBVV95cUxOVzhCQ0JyZzFyYnNhbkNTYnJqWGQzVXMxUC1mX3lQY3E5Vm5oS3p3dllSS1hMWEJTZmpNbWdRZWhpaUJJcHFuNUJwemt1Wkk5QXd1cmg0TFlSakE0WUxQZy03bFctUDBDdzBZV0czZXdYRkZVU3hQUQ?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-22T07:46:31+00:00",
+   "id": "28f21c0f9b",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
