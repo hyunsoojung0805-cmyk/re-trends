@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:52+09:00",
+ "updated": "2026-12-26T03:44+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1557,
+ "count": 1559,
  "items": [
+  {
+   "title": "혼다, 닛산 지분 '수%' 인수 검토…전기차 배터리 협력 조건",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laHFRREx3ang5WFNPTmFDUGk5bVBBQTBZNkVwSzI5cVVrYW9TazhnZ1c0Z0FfTnYyS0N3V3EtZEplQVhpYkowQmhKYUdDanRpcjFiOWV4THBaN01TUWc?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-25T17:55:53+00:00",
+   "id": "9e4195ceb8",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
   {
    "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CR3lwNDJXRmZfQU9QeFU0WDVPcEl6WmhxQi1NQnpZYTlINzhVY01lSjhNUklkVHlnTWp6Y0hacWE3Y1BBWHhyemt1VWExenNQNzBYUmxqek1HYnBCM1hfeVFBMk9SSHB4M2VUcUZyMFJYNjjSAXhBVV95cUxNVERZQzVFS2NIRGNFSDFIR2NNV3R1WG1NUWZYcHJlWHRWZFZfa0VXQlI2elR0dXdMTzlZYk1zUWM2a1NWSG5IU1hYeFdyNmpVOU1qRXRqLUtwT3VKNHZ1OGwtanpRSnVRX3d2Qmd5ZEJ1OFNiUGtiYVc?oc=5",
@@ -386,9 +401,11 @@
    "published": "2026-12-24T23:55:36+00:00",
    "id": "2f0c0c11cc",
    "tags": [
+    "development:hotel",
     "shinsegae:property"
    ],
    "raw_tags": [
+    "development:hotel",
     "shinsegae:property"
    ],
    "regions": []
@@ -2093,6 +2110,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "주택사업 넘어 해외로…반도건설, 성장판 넓힌다",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XRFgxX0xjSmZ6SDVDQ1kxYjFPS0Z5M1FHMGY1Rjk3UTJsejd0bmt2RS15Nlo2TDdnYnRvVVZyVE1RWkZ1ZXVZYkFKR2F6cUxWNFNvb3UxWndiRkllTm5RSHdPejlBVE00TGxuVjhXSlNNLUM2M2dZNWN5clE?oc=5",
+   "source": "한국금융신문",
+   "source_url": "https://www.fntimes.com",
+   "published": "2026-12-24T01:43:17+00:00",
+   "id": "2ce251b11d",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -11224,7 +11256,8 @@
    "regions": [],
    "raw_tags": [
     "development:mixed"
-   ]
+   ],
+   "source_url": "http://www.fntoday.co.kr"
   },
   {
    "title": "도시정비사업 빅4 독식 심화…47조원 수주 신기록",
@@ -24192,6 +24225,19 @@
  ],
  "hidden": [
   {
+   "title": "한국교직원공제회, 강제 지방이전 전면 반대...28일에 본사 앞에서 야외 시위 예정",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUkNZSkJxbnhFa1JfU1lSQXlLel9CLWEzMDdXTXZJWi1PMURLU3pzcmQ1SFFxT3ZFeFNWdXhCbmlGZm9uSllSRHU4ODc2dnRkY1ZVRHE2Q3kzMVI2dWhKaGtqcHFPdW9abGN4Uw?oc=5",
+   "source": "데일리경제",
+   "source_url": "https://www.kdpress.co.kr",
+   "published": "2026-12-25T17:50:11+00:00",
+   "id": "096659a5e2",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "SK하이닉스가 산 미국 AI 기업 지분, 대금은 SK텔레콤 측에...미 증권거래위 위임장 분석",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42WU5vZWNqV3JRVFRQVHQ4a25rZjJNblZMQnBtVFJ1dVJEZlhUeEdFbFNFRFpkcC03VVFVU3RtNnFtai1xelpKS3ZsOEkxOVZPaDc0S2J1Q3lvSXRxckllT3JGQ1ZQa01vcFRLRFFR?oc=5",
    "source": "아시아투데이",
@@ -27563,6 +27609,20 @@
    "regions": []
   },
   {
+   "title": "공무원연금, 4억달러 대체투자 위탁 추진…자산군 통합 운용 검토",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdklObjlLV0kzUTdHcnNURWpVWmlVRG0yRFdkM1lIbDN4MXVCb0UyUlp1dHVPOXY4dzBzVndDV0s4OGYtWDBKTU56dlJWSHd1V2hseDY2MjR4T3BLTmRfT3hrMnBIZ1VueEtZeVk2Y0tFNDZPb2RNNXNZMFJYbUhnV0xWMDVqS0gzU1Q4c1owU3lxeEE5QmU0NVlCU0NSbjJVNUJvblZwV3BnWXluYkQw?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-23T11:49:01+00:00",
+   "id": "3f9cb80506",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
+  {
    "title": "[마켓톡스]2027년 금값 반등 전망…UBS·TD증권 “5000달러 회복 기대”",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSS1wandyMGVfUGQwa0oxUmtkd0FRa2hqVkx4cW1yWjV3b3dWenNCZTllUDNFMUlkRTh2d2I0WGYwNHRtQ2FuLXM2NmlNVnp2UjNDaGpFdUxhOE01UmpqOFBWRGNIZWVLdGpuNTRvMnU4WjAxVFFvYmkxcDdsaVd5eA?oc=5",
    "source": "이데일리",
@@ -30501,6 +30561,19 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "하나증권, ‘하나증권V’ 출시 기념 경품 페스티벌 성료 外",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EcHZIYjdTMFlMbG1rWm4xSGZhQkcwRXIyUklReVRIem5Kbl8zcGhULXRRVnZXVmo2Z2FyemRoY3NDbnFxc2dBbWwxbHdfSmNZR1RZUWk2eDJHdmVFUmR4YnRZemY2a0Vf0gFsQVVfeXFMTS1abDYtZEVDdnk0amNUc3pTczNCZkVTdU9fbDZtX21kSUJyUGQ1ZjJMQW1ONlByY3NrZmZSSDg5M2RDSzhuX19ieHFUa2ZfTFB0c18tLTdxRHFSeDVqWE1XaEVVSm8tX3RoeF84?oc=5",
+   "source": "리얼캐스트",
+   "source_url": "https://www.rcast.co.kr",
+   "published": "2026-12-22T22:00:00+00:00",
+   "id": "7012313793",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "신한은행, 신한갤러리 기획전 ‘데드 레터 오피스’ 개최…신진작가 4인 작품 30여점 선보여",
@@ -34754,6 +34827,19 @@
    ]
   },
   {
+   "title": "내년 일본 기준금리 얼마나 오를까 … 3번째 인상 이후의 행보는?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTDVNdVI1VlNsbEp4dTFlelktMnhEanV1anNENUVsamFWbFBhaFdzVVhuMHVJOGMxRXVGdUFrMHlaVlNia1I0UHJiNGJVTEdLc2c?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-21T07:05:56+00:00",
+   "id": "1d4a4ef734",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "[2026결산/증권] 역대급 증시 활황에 웃고 해킹 사태에 흔들린 ‘증권업계’",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40WUVpTFZFbEdTZk52N0F1dm5FcW1hM2tGbEc0dGdtN2Q2aDRrTWp2OUFZcEkzVmhzT290N3paeXRRM1VPLVR6bTJlbkJFZS0tUjM4bDBsMVZTVUNURlo3cGFrd3BJZUFERkZNRg?oc=5",
    "source": "스마트비즈",
@@ -36096,7 +36182,8 @@
    "tags": [],
    "regions": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "source_url": "https://www.mk.co.kr"
   },
