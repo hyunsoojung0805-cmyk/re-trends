@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:27+09:00",
+ "updated": "2026-12-26T02:14+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -9281,10 +9281,12 @@
    "published": "2026-12-21T20:00:00+00:00",
    "id": "246fba0602",
    "tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "regions": []
   },
@@ -24175,6 +24177,19 @@
  ],
  "hidden": [
   {
+   "title": "SK하이닉스가 산 미국 AI 기업 지분, 대금은 SK텔레콤 측에...미 증권거래위 위임장 분석",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42WU5vZWNqV3JRVFRQVHQ4a25rZjJNblZMQnBtVFJ1dVJEZlhUeEdFbFNFRFpkcC03VVFVU3RtNnFtai1xelpKS3ZsOEkxOVZPaDc0S2J1Q3lvSXRxckllT3JGQ1ZQa01vcFRLRFFR?oc=5",
+   "source": "아시아투데이",
+   "source_url": "https://www.asiatoday.co.kr",
+   "published": "2026-12-25T16:26:54+00:00",
+   "id": "ebd82c33e1",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "공무원 노후자금 굴리는 공제회도 이전 \"투자 기회 줄어… 10년간 8조 날아갈 것\"",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOU1JTThLWVg1WXJQS19laUZsUC1SY3BwZlpXX2JmMmhRNGhWVko4dG53eEFLRUtCNDdRRjNyU0c3UXZDc1RBdG95eDFYdjYycUJsbHFIR2Y1bnZxMXdSVWxGUnJzTkVnQTN5QXpsOW03MEtaZVRvNEtOWE1DcGVpQ3FMcHhJTDBxODdyX2xB?oc=5",
    "source": "조선일보",
@@ -28963,6 +28978,19 @@
    "regions": []
   },
   {
+   "title": "[미국 특징주] 캐터필러, AI 훈풍 꺼지자 '8년만에 최악의 해' 예고",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05NVNIV2hYY0NKbGIzZHJRTFlsbFpWZE1uSmY1VjNILXBkRms5V0M2dWRZTmY0UGc5cG1VaGpOZndxay1LbldRdTRiREh4VEluRUtzTzlYRi16REFv?oc=5",
+   "source": "뉴스핌",
+   "source_url": "https://www.newspim.com",
+   "published": "2026-12-23T04:56:00+00:00",
+   "id": "b0cb946412",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "농협중앙회·한국투자공사·9개 공제회 전북 이전···공공기관 15곳 확정",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN1dJNkdDVGZ4WkxQa192RnlBTFN1QlFVY3A2T2Q5ZjgtNmhQV1J0QmdteWdkMDZZOEtEa1hkYTBZNURNYzU4X1poQzlzSW9vWHJfdVJWQ1RZS2tvdk5vWjF0RklUQ04takk1NFV5N3UxOGIyYTZiRXo1TUt2eV9heVFBR0hEME5qSDNyM2NfR3B6VThtLVVZSFFoMGdWdWhYZ1U3UzNnWjRIQdIBX0FVX3lxTE9NWTVUZTFvU1VFY2pQX09xSWJoc3g4Z3ZYOEtqMEFoRzlETWNHVHRGM0RTS1hzX0R6SFlkc1lKV1FGQ2RRMURJeThOZGNwczg1YjFnaXk2cUNXdFFkdWpr?oc=5",
    "source": "경향신문",
@@ -30621,6 +30649,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor",
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신탁 전문가가 뜯어본 버핏의 유언장 … “한국선 절대 안 되는 게 있네” [버핏의 유언장②]",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YeEJabFBwVmFXbTJGcTJJZER0VEpzbTVmUnVDUXpHdUhhZ3pqQzJqd0xMNUxWYnVRMXA2NHpyX1FUUTdfWnQzMzNjMWk0cURtTHRqdA?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-22T20:00:00+00:00",
+   "id": "be75b0bfb7",
+   "tags": [],
+   "raw_tags": [
     "capital:pension"
    ],
    "regions": []
@@ -36894,6 +36935,19 @@
    "source_url": "http://www.jemin.com"
   },
   {
+   "title": "“양이 농민을 몰아냈다” … 사유재산권과 임금 노동자를 낳은 ‘인클로저 운동’",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LRnY3QXlic3p5WmNUZkhnWklFaHRuTkM1eE92WTY0NzdYYU5OQ2xxb3ZfNE16M1lIU2ZMeS1IWDhCNzFlRk9Lc1BGNTJQSmxya013cw?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-19T21:33:00+00:00",
+   "id": "aaa825d658",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "[국가채무 1500조] ⑤ 한국도 국채관리청 필요할까…전문가들에게 물었다",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kQlU3aHpWN1g0dUttcGlnOVRpTkh6aUVXYk01SDBZUmcwT3RJX0xtUC11WlhMWmhoQjR3WXJtc2NSX1gxRDZrVDk2TGZkcXFQNWdfdnA1SFFZTncw?oc=5",
    "source": "뉴스핌",
@@ -37274,6 +37328,7 @@
    "regions": [],
    "raw_tags": [
     "capital:investor",
+    "capital:pension",
     "development:datacenter"
    ],
    "source_url": "https://www.mk.co.kr"
