@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:29+09:00",
+ "updated": "2026-12-26T18:13+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -25606,6 +25606,19 @@
    "regions": []
   },
   {
+   "title": "벌교농협 하나로마트 확장 이전 논란…지방선거 연관성 확인 안 돼",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUkF3ajhQd2lKUHJ4aEViZmpjS3Qxc3d6bTZYV0RKdXlSVlRNVDdGUDhNWERBbEJWclJNT2tJeUNReUMzUlpOR0pGVFFTTnVHTXVNd1h5cms0eHfSAVZBVV95cUxPSGg3ZXJqQmFKLW9XRXRGS0I4a3RJQl9rZ1Y2RG9PdkFmM24wOEdWbnIxLUNwRTRTcEdWMVFWRjlMcXFnZ21PTUhYSXJtVmNWVlVQa1VsQQ?oc=5",
+   "source": "더팩트",
+   "source_url": "https://news.tf.co.kr",
+   "published": "2026-12-25T01:48:06+00:00",
+   "id": "6b77542c49",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "포항 '펜타시티' 495억대 대형 유통시설 거래...관계기관 공조 '실종'",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQU9KNHBMWmprUEgtVjFpRmJzUzRFQW1rMUxid0ZMeVdXX2JTRjI1Ni11WDBKOXYwcHl2aEhhSVUyQVNtSlU0OEhCMFUxdWxfM1c4all6RFJtQQ?oc=5",
    "source": "경북매일",
@@ -25784,6 +25797,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 권고사직 추진…노조 퇴사 종용 반발",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5eTR2U1ZYZ0M2dUN5cmUtTnhUQXliWW05aVVIRnU2S1owTHF6di1XVk4wVzZRX3lfaGZENnp5V0MxQ0RjQzZISHJsdw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-24T23:00:00+00:00",
+   "id": "e32aacc1b3",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -31760,7 +31786,8 @@
    "id": "f1b006ce1d",
    "tags": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "regions": []
   },
