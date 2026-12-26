@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:35+09:00",
+ "updated": "2026-12-27T05:05+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1619,
+ "count": 1621,
  "items": [
   {
    "title": "AI 호황 2027년에도 이어질까…데이터센터 투자는 수익성 검증대",
@@ -865,6 +865,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "도시정비 수주 60조 시대...10대 건설사 곳간 두둑",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTUg5NHZLaVNnS0M1WE1talFfMHpWYloxR01yaVdWTnFxdXViSXB5SFl0ZTJIOXd3aWRqOXo2SWZMZExQRE11QWtLWUFCazZYdWd0bTJQN3VKd3V3bWU5aEFnbmFmdXV4RUE?oc=5",
+   "source": "뉴스웨이",
+   "source_url": "https://www.newsway.co.kr",
+   "published": "2026-12-24T22:01:29+00:00",
+   "id": "7eb35f2abe",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -12814,6 +12829,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "CJ대한통운, “가상 물류센터에서 설계·설비·로봇 운영까지 검증”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HNEdsdFI3X0ZkQ3g0SlcxWWZleC11VEhmalVmMlhraDkwLVdDekROalU5MGhYb2VHUTFxc1Bsbm5NOVdjb0JIZVhSZF9LRWo4Q3hHV2FEUGtYeEJXVVZiNW4wOGZ2VEhLSkFJ?oc=5",
+   "source": "물류신문",
+   "source_url": "https://www.klnews.co.kr",
+   "published": "2026-12-21T03:54:17+00:00",
+   "id": "7cbcfeb1fb",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -25180,6 +25210,32 @@
  ],
  "hidden": [
   {
+   "title": "“데이터센터를 위한 토지 수용으로 조지아주에서 집을 잃었다”",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44TW5vb0NRUEhKcHR1ZlV6Y3hnSXZUUmkzLXNJLWp5Q0RSa0g4OFdndkZxUFFOblNGd2hvUXQwaEd2SzF1NjRMbkZrbw?oc=5",
+   "source": "GeekNews",
+   "source_url": "https://news.hada.io",
+   "published": "2026-12-26T15:35:33+00:00",
+   "id": "347caf53f7",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "BMW 동성 모터스, 명지 스타필드 전시장 리뉴얼 오픈",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qaUdlQTNrYTNBcGhFMHU2UHFtRjY5aG1HWUYzYkhEMHk0bXUyM3JNdkZGU3JGWF9RUGUzWXVOOTRrM1FZT3JHZVdyQzNCdmVFYjJFQnJ0bkhMZ28wY1E?oc=5",
+   "source": "다나와 자동차",
+   "source_url": "https://auto.danawa.com",
+   "published": "2026-12-26T15:04:50+00:00",
+   "id": "070b58553f",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "구준엽, 故 서희원 신혼집 매각…매입가 대비 8억 원 손해",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVmk0d05GOG5XUVgxZS1zRVdfcEFnbHBTNnE5NEtKWmpzSnVnYU5SMXdBQTZRUkg3TXpoUTZVVEhUbEtid3d5V05yeHNkbVpEMVhQR09DdTZaZ0pZaDZCSEhxY3E?oc=5",
    "source": "Dosya Haber",
@@ -32425,6 +32481,19 @@
    "source_url": "https://www.edaily.co.kr",
    "published": "2026-12-22T22:38:49+00:00",
    "id": "e99b30aa1e",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "美 대중 수출통제 충격 확산…AI 데이터센터 관련주 줄줄이 급락",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybGk4eFRyRDFENlhaZmxhTVFjcDZLWWNzUnpmaVRrYnlyOE1qVUliZzM1OUNsSUdXYVJLS0JydjVCcm1uRm9oS2F5dGJHV0lzbjlaamZB?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-22T22:25:08+00:00",
+   "id": "547167e846",
    "tags": [],
    "raw_tags": [
     "development:datacenter"
