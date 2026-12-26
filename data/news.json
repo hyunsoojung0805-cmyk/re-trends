@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:08+09:00",
+ "updated": "2026-12-26T23:51+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1604,
+ "count": 1615,
  "items": [
   {
    "title": "이마트, 동서울터미널과 센터필드에 1조원대 투자하는 이유",
@@ -101,6 +101,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "BTS 온다고 입국심사까지 간소화…인도네시아 호텔 예약 524% 급증",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEQUxvNzVqQkE2aXhzY3h0T1VGUUlQZTVDU3pueEdmajVfbWRkMnhKdXRla1FFYlNrQkRpaEFfYUpzUkQxQkxMQUtLME1pSHJRczZVbE12MUEtQXNaOGxBdNIBeEFVX3lxTE5sMjQ1UkV3UF80V2YxQXB0NEc4TnRjdUdUNVhCN3hyVnBqcExBVFJhUVBldjRydnotY0V5bEI3NzFUeDlGWldCWWNBczBEQ01uZXF4blhEUE94WDJVU2lMWktRenBDczFJQ0lLVjY1eFNybFI3WjVTSg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-26T07:12:01+00:00",
+   "id": "3742c6004b",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -2278,6 +2293,21 @@
    ]
   },
   {
+   "title": "신월곡1구역 재개발 착공, 17년 기다림 끝에 주거환경 개선 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wQndiclU4NkVyZzNsSFlxNEdkSktWMDNCSEFyQ3htbF9sVElLbHFCZFdYVzd2YjZPTlVOem9Ha0djZTBfc3FWbnZYLVF4S25XWmxENHRRT2NMQQ?oc=5",
+   "source": "시사프리신문",
+   "source_url": "https://www.sisanews.org",
+   "published": "2026-12-24T03:01:00+00:00",
+   "id": "7ff48d5213",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "[IB토마토](크레딧시그널)신한캐피탈, 자산 13조 회복…여전한 PF 부담",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pbVpKWVlkb2I3SGQySUJJYVY5Y1BuZk1naTFQRXVKM29VWmhnWC00QmVobUpfWHkyd3RGWGtVOE9xbUVNNXVvU3cwQ3N5Vi1ZamlOaUpabms1RXFuRVJCcw?oc=5",
    "source": "뉴스토마토",
@@ -2919,6 +2949,23 @@
    ]
   },
   {
+   "title": "‘20년 숙원’ 인천항 내항 1·8부두 재개발사업 23일 첫삽",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Rd2hYQm1zeDYtdzhBSExLeWtpRWJQR2t0bV95dUs4M3B1VkExSnBnSUNEZWNndkFKVWphNkM2ck1uZkdHbEpEc04wX1FWbktvclZkNDZpNUtKbUNsM21DVEVLQm9JVXZRSzhkZE5Tdw?oc=5",
+   "source": "기호일보",
+   "source_url": "https://www.kihoilbo.co.kr",
+   "published": "2026-12-24T00:59:49+00:00",
+   "id": "f988e1b117",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
+  {
    "title": "맥쿼리PE, 어프로티움 6500억 리파이낸싱 완료",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1Z4aXlzVktPQkQySExPUmNTMlpubHY2RUp6emZadU4zRWJleDE3OVRjZllxandXWGdKbmdwUUlPay1UNElVbkNmbHk5R0xqVUtuZlJPYlFsekxHY1FEZDNzWHhRT2ViSnpuNC1xNkZoN0FWYWx1aXBTRXZJTTEzVWhmcUdIeUpUc1pF?oc=5",
    "source": "더벨",
@@ -3507,6 +3554,22 @@
    ]
   },
   {
+   "title": "[2026 도시정비 결산]①중위권 6개사, 36조 수주…소규모ㆍ지방 ‘틈새’ 파고들었다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RZnVkS3pVcFBtRnpIVnNUaXJhSlRmOEo1ZlBmWjExQlB1S2MzYmg0VlZPOXg3ZUQ4dzQwRUlCZUxaQWl1emY5TnFDd2ZpRTE2YmQySVl4QjNaVjBvaFgyclhxMGxOdkZFQU1xeEx0b0dlcXFY?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-23T20:00:25+00:00",
+   "id": "0d5a455b9d",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
    "title": "1.5조 빌딩도 사들였다…자금 미리 확보한 펀드·기업의 시간 [빌딩 거래 '돈맥경화'③]",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tTTBMUVZlenJLaGpoRE1USDMxMmU1Nlctd0kyVGQ1WjQ5czFyM0d1RUtMRHJRX2VZRmQ3RmdQb0oyREprTXRjUDdFdmh2Z2lMQUYteQ?oc=5",
    "source": "이투데이",
@@ -3763,6 +3826,23 @@
    "regions": []
   },
   {
+   "title": "용산 원효로3가 2-3구역 단독 개발에 일부 소유자 반발…\"통합 재개발해야\"",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50U1B4dExKOGNTOGFBNkhhU0NqNnNrYVJBWXFMVUhVTUQyRV9NZEpDWWZua1lEbWJfTFRTbmNubmtzUU1yY1duN3ZraHZvamtDcVhUdjV5QnI0TlNmMEsxMXZFYkc?oc=5",
+   "source": "베타뉴스",
+   "source_url": "https://www.betanews.net",
+   "published": "2026-12-23T09:46:47+00:00",
+   "id": "bc407b7032",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "용산"
+   ]
+  },
+  {
    "title": "이천시, 도시공사 전환 시동…역세권 개발 탄력",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoV3dSWlJGakRQaFc3aG9jOVhIQm12cm15ZS1sZVdfN25JbzdESkNyMHlndlY5TllyZGlnUnJ0cDVzdFZMWGEyZ1RrNU5DTldkWUM5OGtpOUlwTDdHZWk2RDBJd3F5Rk9NMV9N0gFvQVVfeXFMUFZHT2FScG1KQ2E0MkFCZUxpWllaRVNFSkFjX05VUkZEb25ZbVk0cnVaUjdOOFBUTGc0SkJaUHQ1YW83dTNjNlY5dEtjQ1hxVTJYa0VnVksxRUk2UDFBTkhkeXZHbFhxVlc4blE5SjU0?oc=5",
    "source": "뉴스로드",
@@ -4002,6 +4082,23 @@
     "development:hotel"
    ],
    "regions": []
+  },
+  {
+   "title": "시민 품으로 돌아온 인천항 1·8부두... \"콘텐츠 개발 급선무\"",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVjNxdjhSWklxQWp4ckhncE1QZWk5R3FBRlFELWV6d0szRFJrZDNsQVB1R0plcE96RFVMV3pqOG9MMEdjaWpuaFdCSzctQ1lXVjFBbXJpVmVMM080MlJCZThvMC1Ha0U0VkNrZg?oc=5",
+   "source": "인천in 시민의 손으로 만드는 인터넷신문",
+   "source_url": "https://www.incheonin.com",
+   "published": "2026-12-23T08:23:32+00:00",
+   "id": "24e410a8b0",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천"
+   ]
   },
   {
    "title": "\"주택부터 도시 개발까지\"… SH는 진화중",
@@ -6915,6 +7012,23 @@
    "regions": []
   },
   {
+   "title": "해수부, 인천 내항 1·8부두 재개발 착공…6371억원 투입",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yLTJ6V0J6ai04el9YRmtGM1lYSUVNd2diQVVuTkdoSjQ1NVNCU29ldjl0VVFJNWFtb3VlQ3kwRzNURi1NRkV6WGlULVJoSGt0NC1SZlpKZnE4RUdQTWhVYW52VQ?oc=5",
+   "source": "국토일보",
+   "source_url": "http://www.ikld.kr",
+   "published": "2026-12-22T12:02:24+00:00",
+   "id": "259b37821e",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
+  {
    "title": "시흥시, 10년 묵은 월곶동 공공부지 개발 재추진⋯민간사업자 공모",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvak5GdS0zNjJOdlNUZ2xYTGlWaTF1MEFxZkh6LXFFYUhhVkI2VkZsSG14N1dockRsWWtGaEN4dlRxRXlnd2tMVDlNVlU0WGI0UmVOTU1OdzM?oc=5",
    "source": "국민일보",
@@ -6988,6 +7102,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[IB토마토](닫힌 정비시장)③수주 독식의 후폭풍…대형사 '착공 리스크'",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mM2lNT3VseVZXN0xvblVJQ3hZUnM1VHczTUJ1Um9kbVdIcjFfcGM1dE92NkxVS2tNM0NVcmFGV2RYTVlaWWVxSS1GSVRmTUY3ZDZtb2tnT2VxVVNZYnFxbQ?oc=5",
+   "source": "뉴스토마토",
+   "source_url": "https://www.newstomato.com",
+   "published": "2026-12-22T09:42:00+00:00",
+   "id": "2cd9181c2c",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -9043,6 +9172,21 @@
    "pro": "대한경제"
   },
   {
+   "title": "현대건설 정비사업 8년째 1위…삼성물산 29일 막판 추격",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwQzMtSmZJR3YxbTZoM0dJbDhaU1h0T3l5ZGhWSjZIM0ZzaWx5TlVEV240ZHJIcHNpMkYyQThmSDJiTThaXzNUVVUwRk01d2Jxb3d5SjUwZ0hoWW9icmllcUVEbFJlYV8w?oc=5",
+   "source": "자본시장뉴스",
+   "source_url": "https://www.jabon.co.kr",
+   "published": "2026-12-22T02:00:00+00:00",
+   "id": "abf6558755",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "코람코자산신탁, LH와 손잡은 개발앵커리츠 1호 투자처 마포 상수동 확정",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CX3RwUlhXbnhNMDRNeGUzazJFRlVMbHBYTXBUalhScDhXLUFqWFNUbkhVSUhvTUcyanNPb2JCajJqXzhkWWZaQjNYaXNaWW9DMVEwb1dvVDNFYjVQSF9iY2UxdXZpWXJ6a1E?oc=5",
    "source": "nbn 시사경제",
@@ -9868,6 +10012,21 @@
    "pro": "서울프라퍼티인사이트(SPI)"
   },
   {
+   "title": "정비사업 3곳 하루에 시공사 확정…공사비 2조7천억",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQaVZ0cXJPWDB1QmJ0WWVubmZXTDNmT0RFaHkzLUNLVWRZMWl5aVVCTFJ0SG1nMk5kZTlzVXcydHljZ0xEMFQ0OHR6dk1hTFZXTXhnSnhQUGZhNUdjVmYxNXozZG1kZjM1dnRF?oc=5",
+   "source": "데일리 이코노미",
+   "source_url": "https://www.enewstoday.kr",
+   "published": "2026-12-21T22:02:00+00:00",
+   "id": "9193b1a695",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "[워크아웃 졸업반 태영건설] PF충당부채·미정리 사업장 13곳 '분수령'",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15MFhfNTRHNk1WR2JLeGNEQ2l4cHVCUk9PUm15TEVzSFZPbjZUYmJWZWVmamxLZjZqd1RqYmpndmJxNC1rVm9IdzVPdGtGQjQ?oc=5",
    "source": "딜사이트",
@@ -10179,6 +10338,21 @@
     "capital:pension"
    ],
    "source_url": "http://gdaily.kr"
+  },
+  {
+   "title": "GTX 금정역 품은 대우건설, 도시정비 수주 8조원 돌파 ‘역대 최고’",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pRHZxc1F5VURabUpVTDdIWE4tU3JHSVRoWWhvUEVsaVJabHA3cGNjSVhQcloxMWJZNGJYdF80WVhST3lEdU5PYUIzN3pwV1p0d0E2TDlvY3ktUkFKRjVzV2VtY1dRZHpUem9vWnFXVEpTempI?oc=5",
+   "source": "헬스케어N",
+   "source_url": "https://m.healthcaren.com",
+   "published": "2026-12-21T11:16:05+00:00",
+   "id": "1e8dc25b04",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "세계 AI 데이터센터 투자 경고등, 장성군은 안전한가",
@@ -24998,6 +25172,19 @@
    "regions": []
   },
   {
+   "title": "하정우·차정원, 첫 크리스마스 사진 공개…120억 신혼집과 건물 4채까지",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtQ1o3ei1QRUZCWUhtQlo2ajNCNGFjYTMySTlWZnJTeXZqSWhkbHFnaG4ySXVPTktwN0xXSHZzRlpxRklYVU5HeDgyUXNlLUFfOVNWWWZvSXIybTVrQ1RySFFWRTA5ZFU2dzRv?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "source_url": "https://www.diarypoint.com",
+   "published": "2026-12-26T05:33:43+00:00",
+   "id": "1a26edba62",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "[윤은기의 직설] 김어준 시대의 종말, 정체성 대신 실체가 드러났다",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lVkh2M3ZfOFA2dnNldXppQUNKYWFXQlp0OW85cEhkbl9LWk5ySmJrSXdrVmRXUUxpSTQ0a2R2NW1XTFBBa1V4a2RGZE96eFZVSk5vWU9QMElEdkhXSHlsOTBaYTRocmlq?oc=5",
    "source": "한국NGO신문",
@@ -26897,6 +27084,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "청량리 전통시장 정비…역세권 최고 110ｍ 개발 승인",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0td2pkSWF1Nlp1T2RvNm13ajA1T25US2hnWDc3bl9NQ0laVDl5OTNLRTlhS1lIT1VkOURjSTBORmtUT0huVlBLRFlldU9TX0gtUFhFU3dWMTM5UFJRY0UtakhLNGRUOFk?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-24T09:28:00+00:00",
+   "id": "c95465eb32",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
