@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:34+09:00",
+ "updated": "2026-12-26T20:06+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1596,
+ "count": 1599,
  "items": [
+  {
+   "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeWJHUUZINXVSVGItUDlCOU1LWlVSWTJmT3UtbUxhNTVjSFdJZmlzaWI5azdIMzYzMWNrMGUxcDNMUzBtd2JsSnl0RHJMX0tybE5LZnBpN0ZzamEwQlhuZUc0NTctM2hnRUE?oc=5",
+   "source": "AI타임스",
+   "source_url": "https://www.aitimes.com",
+   "published": "2026-12-26T10:46:47+00:00",
+   "id": "05f77ec57a",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "오라클, 2027년 AI 투자시장 시험대…데이터센터 확장과 재무 부담에 쏠린 눈",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiSm5sSkRCZ3lxdWx3M21Fc0ZraWh2ckhLMV9tb3hvSmE3ZWNBeFRzdWhPaUszVkZyTUZoQWdiaEg3OTZGeElZY1ZMaGdRXzBEc2NxazdqRngyQTc4ZTdtNWVIb1dtZjA?oc=5",
@@ -5409,6 +5424,21 @@
    "regions": []
   },
   {
+   "title": "제이알글로벌리츠, 기존 이사회 체제 유지",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1cml6SEN3S2tIS1lDQ2JDMmJiZUxhbWlvVk14dnFmX2JOQ3VWcWdtRWpsemxLVEMxeWU3bnFrT1d2RXVfNDZYYVZubkVMdVJl?oc=5",
+   "source": "문화일보",
+   "source_url": "https://www.munhwa.com",
+   "published": "2026-12-23T02:43:38+00:00",
+   "id": "f8a74a6d33",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "SK텔레콤, AI 사업 키운다며 회사 분할…투자금 61%는 자신이 챙기는 구조",
    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNb0lWTHVnZWt3emNDOV95SnhsSzJvVnB2dDBXd3VqNFVURG1hMHowcy1OcFN3b2M4cUl2RG9iRjdGZkF5OWtBSjhWVWRBUlNWcXhMRG1rZnRfUWRiQ3RWZ2EwUlNzaXVTN3NkeC04Z1A4MGJaOG5OYzQzTkFMcUFSOTBsNnl1bU02bDQ5NlczRkNsYk82QVhnOEZNU3ZndC01aGthVU81YkxxOTFqS250SVhzYnBKemlyNlp1bHpLaG40M0lqNDVSLXNranZZRkUzY1JBRFVFT2lNR0JRVGFHeWJSZmRsLVJtUzA1NWRRQVQ0ZEZCd2QzSW0zWV9YcUtMUm1nVEZ0S3JnUXNrNDgtZ2s4RXdodjJMZUdrQjlFZ2o4N0w3aXdUSndDcEozY2FS?oc=5",
    "source": "뉴스필드",
@@ -8658,6 +8688,21 @@
     "development:office"
    ],
    "source_url": "https://m.ddaily.co.kr"
+  },
+  {
+   "title": "숙대입구 재개발 수주 성공 IPARK현산, 다음은 강변강서 재건축",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jUkYta2o2S0dMbm9ZaU1HLXlENUhzVVRwblFqaHhLR3VHdWhVOXR5VXoxZ2FWQkFkTk5GSDJDX2xXMFpjWkdqSWFkM3pRNlBkd2M0OHRUejF4WkdjYVBOU2x1M3IxU2NYNGlFcGIxTHpZQ2NQWlAyYUtIVzhlNHfSAXNBVV95cUxOOG5KS1JuQ1Q2NWNDcEQtN2RPb1VWN0FSTV84bDFrbU91ZmMzeEdMaUtYdzRSbDRrSFNhclpqSXg0VXd6U21MX01LeDhmc2hFZk8tLXh1cDRKS2licF8yRWE3MHFPVWtveUdhZXllNGtxTnYw?oc=5",
+   "source": "땅집고",
+   "source_url": "https://realty.chosun.com",
+   "published": "2026-12-22T03:21:47+00:00",
+   "id": "4a356e09d5",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "데이터센터 선택한 용답동 예스코 부지, KT vs 코람코",
@@ -29686,6 +29731,7 @@
    "id": "cee3225e94",
    "tags": [],
    "raw_tags": [
+    "development:datacenter",
     "development:logistics",
     "development:office"
    ],
