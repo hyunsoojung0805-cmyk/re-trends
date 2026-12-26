@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:42+09:00",
+ "updated": "2026-12-26T17:29+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1589,
+ "count": 1591,
  "items": [
+  {
+   "title": "오라클, 2027년 AI 투자시장 시험대…데이터센터 확장과 재무 부담에 쏠린 눈",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiSm5sSkRCZ3lxdWx3M21Fc0ZraWh2ckhLMV9tb3hvSmE3ZWNBeFRzdWhPaUszVkZyTUZoQWdiaEg3OTZGeElZY1ZMaGdRXzBEc2NxazdqRngyQTc4ZTdtNWVIb1dtZjA?oc=5",
+   "source": "제민일보",
+   "source_url": "https://www.jemin.com",
+   "published": "2026-12-26T07:55:41+00:00",
+   "id": "9fef4a1279",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "코람코운용이 매각하는 400억대 청담동 ‘휴젤빌딩’, 유튜브 채널 운영사가 인수",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zTF9ZOUl4amdzZnNpZGlDZWFwQ295UWh3ano5YTE3d2Zpc0ljZXFRenBQTFAydUwybF91bWNhdUxjNG1JbTh3TEJOZGE4cmlYekd3ZlYxSGRpU1k?oc=5",
@@ -938,6 +953,21 @@
    ],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "GS건설, 올 도시정비 수주 역대 최대…중계본동 1조4025억원 계약",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rNFVzUE9JWUFGakpMSTgwa3plY1RWSDVlRWhXRUQ5b1Jhc2NxenFscUtlb0NWQ0ppakQ3S0pnSnFrd25ZZzdaVGh5RVAxSy1QUG95QnBvWldINzNDWWlSM3ZOa3g?oc=5",
+   "source": "포쓰저널",
+   "source_url": "https://www.4th.kr",
+   "published": "2026-12-24T09:23:36+00:00",
+   "id": "c833465205",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -24712,6 +24742,19 @@
    "source_url": "https://www.vietnam.vn",
    "published": "2026-12-26T06:12:22+00:00",
    "id": "e93871a0a4",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "해외 투자자들은 베트남 부동산 데이터에서 무엇을 중점적으로 살펴볼까요?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTg5dVZsN0pRWGROZlhJN3BwcUw2cVRGNkxxNThGdWsyVEVqelJna1ZxM0FFUUFOdWxkdzdlTTVqeWVkUjYxVDVaelJGcmx5WXZFMldGOUJYTHJPSWVWQ05BVVlxVkRCaEloWE1URVU3NnhwMVRqampoMUV2Wm5ubXpnbTFJcldtanNaTw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T05:42:50+00:00",
+   "id": "27c624d426",
    "tags": [],
    "raw_tags": [
     "capital:investor"
