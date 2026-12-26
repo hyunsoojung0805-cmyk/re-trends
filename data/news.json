@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:39+09:00",
+ "updated": "2026-12-27T06:17+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,25 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1621,
+ "count": 1623,
  "items": [
+  {
+   "title": "총수도 없는데 '대기업 딱지'…노후자금 굴리다 날벼락 맞은 공제회들[부동산AtoZ]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oWWVFMF9MMmxabzV0S0J4dEltVG1sdXljTHl5SWlOdndCeWowTmVGbWpWU1M4VVdIQVRKNHlTT1JxcEZUS2lxVU8tZ1lST1o2bWw4dDRmdXUxam9RNXRMdg?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-26T21:00:00+00:00",
+   "id": "8fb7eacb21",
+   "tags": [
+    "capital:equity",
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:equity",
+    "capital:pension"
+   ],
+   "regions": []
+  },
   {
    "title": "AI 호황 2027년에도 이어질까…데이터센터 투자는 수익성 검증대",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5NjlEakJGU3JSRlZvY1RmLXE3cjA0bUgwSWJzUkNkMFZWN0l2dm1fa0hxeDczNzg1MTB6UXJGQl91V29JN0VFYThsR0VsRkFhaHJrNVlkeFc3QW52X09zd9IBeEFVX3lxTE1mUDU0ZXNHYkpHTV9hQms2UGFVNzZkc04zSXhrY1h3WWh5bkdYd3U4MVVITE5ZX1VEb3JNc1VLelVMc1dDMlgwOFFsYjl1MXRSbHRNTzZsTnVpb1NEbC1SSjBHT0NBWGpnUWRYUzdIMXI0S3RfRUNjWg?oc=5",
@@ -990,6 +1007,21 @@
    "regions": [
     "강남"
    ]
+  },
+  {
+   "title": "해남군, 축산기자재 종합물류센터 준공… 농가 경영 부담 완화 기대",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5pUkVRbVlfZnZxVWZvRVNudmdYdmo5XzNfQlVkX1o0YlRTWlRoT3l6eUFQaFE3VTRPWnhoNlRNV0tBeFpQ?oc=5",
+   "source": "일등방송",
+   "source_url": "http://www.ibnews.or.kr",
+   "published": "2026-12-24T11:03:00+00:00",
+   "id": "35e53adddc",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "국내 최대급 디지털엣지 부평데이터센터, 1.45조 3차 PF 연말 약정…기업은행 대표 주관",
@@ -25210,6 +25242,19 @@
  ],
  "hidden": [
   {
+   "title": "이제 설날 준비할 때...신세계百, 선물 400종 사전예약",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sdWVKOEh4NmxVVndqVmQybUh0T0RzYzRndVFMY2VhOGg3TEF2akNIdWNLRlYyM3BRWGtUYTdIOWc0QkFjWEY2MTJyRTV0WUJNcVlOamZHcTZwTnUwcGw5bW1JU0lGT1M0OUZ3YVhB?oc=5",
+   "source": "이코노미톡뉴스",
+   "source_url": "https://www.economytalk.kr",
+   "published": "2026-12-26T21:00:00+00:00",
+   "id": "7732933f37",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "“데이터센터를 위한 토지 수용으로 조지아주에서 집을 잃었다”",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44TW5vb0NRUEhKcHR1ZlV6Y3hnSXZUUmkzLXNJLWp5Q0RSa0g4OFdndkZxUFFOblNGd2hvUXQwaEd2SzF1NjRMbkZrbw?oc=5",
    "source": "GeekNews",
@@ -25679,6 +25724,19 @@
    "source_url": "https://www.mk.co.kr",
    "published": "2026-12-25T20:00:00+00:00",
    "id": "5f4d2b386c",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "공무원 공제회 이전 추진에 '10년간 8조 손실' 우려",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSjFsNmZzVnlWTU5Hb2prX3VZOVlXdXFuc2tCdmxaZ0N1SWNDWF9PZ3BvX0tISVhWSkVnMWptclltdnIxVHN3QlhHcGU0NDh1dXBYeW1vZWt1RUxqWm5PRndIaU5mZWs?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-25T18:20:00+00:00",
+   "id": "4d1b334430",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -27939,6 +27997,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "강원 대형 개발사업 추진 동력 확보",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLV2Y3dkRpVWpSencydmpwT1Jrb0NjZzB1d0VHV2M2ckIwZFhUMkJiT2VlNkN4c3l4TTJUdFI3TmZyeVRpbzhJQndYM2d1STBvQlc4c2p3b3NDWDRmdGhn?oc=5",
+   "source": "MTN 머니투데이방송",
+   "source_url": "https://news.mtn.co.kr",
+   "published": "2026-12-24T05:29:01+00:00",
+   "id": "6b12e22fe9",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
