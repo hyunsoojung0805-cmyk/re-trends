@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:34+09:00",
+ "updated": "2026-12-27T02:09+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1616,
+ "count": 1617,
  "items": [
+  {
+   "title": "AI 호황 2027년에도 이어질까…데이터센터 투자는 수익성 검증대",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5NjlEakJGU3JSRlZvY1RmLXE3cjA0bUgwSWJzUkNkMFZWN0l2dm1fa0hxeDczNzg1MTB6UXJGQl91V29JN0VFYThsR0VsRkFhaHJrNVlkeFc3QW52X09zd9IBeEFVX3lxTE1mUDU0ZXNHYkpHTV9hQms2UGFVNzZkc04zSXhrY1h3WWh5bkdYd3U4MVVITE5ZX1VEb3JNc1VLelVMc1dDMlgwOFFsYjl1MXRSbHRNTzZsTnVpb1NEbC1SSjBHT0NBWGpnUWRYUzdIMXI0S3RfRUNjWg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-26T15:00:00+00:00",
+   "id": "0638e4473f",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "이마트, 동서울터미널과 센터필드에 1조원대 투자하는 이유",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40MkNKaldzWDl5dllFcTBBNmFkS3ItQ3lRNTlLRUlJeVI3VG4xZ3R0blVheGJwMG0yYUR4eVVyc2dsdl9sWVp2OHJ2X3Q?oc=5",
@@ -32569,6 +32584,19 @@
    "source_url": "https://www.news1.kr",
    "published": "2026-12-22T21:00:00+00:00",
    "id": "c84c1fdae7",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 창립 33주년 할인 행사 진행…구이부터 완구까지",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9raTNwQlR6T3NrZVRSb1VfZnJoU1F4ZWdLQ1NVMVFvRWpXd0V0bTFKTkRvb2hEVVlLaFF1SHJwSmwtTl9iOXA3T3kyMEZ2VEdMVXR4eHhPZmE3SjNKckVzTFBfZWxBUnpEU1HSAW5BVV95cUxNbGxFMWdLM3NfNVdfVmQzVmdRMGpBUG03VGQ5N2VDbU5Vd2tQUjRmdHZjdUttMnhEeFYwUDgwMC12WUdzOVN2WDFHT1NCdXZwa1p5eklhY3dLaEdhYlFyd3dMWUtXV2hBanZYS2ZCQQ?oc=5",
+   "source": "파이낸셜투데이",
+   "source_url": "http://www.ftoday.co.kr",
+   "published": "2026-12-22T21:00:00+00:00",
+   "id": "3e0708b29c",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
