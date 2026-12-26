@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:24+09:00",
+ "updated": "2026-12-26T23:08+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1603,
+ "count": 1604,
  "items": [
   {
    "title": "이마트, 동서울터미널과 센터필드에 1조원대 투자하는 이유",
@@ -12379,6 +12379,21 @@
     "development:logistics"
    ],
    "source_url": "https://www.mirae-biz.com"
+  },
+  {
+   "title": "대우건설, GTX 금정역 재개발 수주…도시정비 수주 8조 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05T3lUQ25MVXdtbU96MzJvOG95NFk3Z0JUOGRjTGM1T3BOT2tIbFpxV0pweHBXUzFfSGktdlkzWWFEUmJXU2ppazFndnEtbC1jcUxEdFRJTm5PdDhwY3lwS9IBeEFVX3lxTFBHWXV3TTZJR1dFQnVSSHRNSnk1NEtKUUp4TEpCTE11VTVQTGRPMDhNRXBYQ0w1SnRPbGsxcEtiU1lDeWljWXRSeVVrUGJ3Z3FVWXZ1dE56WkRSbDM0Tkpyd1pMNGZ2VlF5N01VeWdGME14cGRLTkpZNQ?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-21T04:54:07+00:00",
+   "id": "3734199e7a",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "[르포] 장보는 곳에서 머무는 곳으로…정용진의 공간 혁신, 스타필드 마켓 광명점",
@@ -31758,6 +31773,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "삼성전자, 메모리 공급과잉 우려 제한적…현 주가 저평가-IBK",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SZ1ZwNTlLSmlrNDZBRkNka2RrQ0YyLXF1NUxiNkF0cXpEeTBnSmEtbzhJRXpUUEwtS0ozM2VPeV93Z09zZVVQQURjZm04dGNNU2tlRk5vOGF6U3Q5UjBUdE1hZ2VkcHlLUElwRU5aLU4tRmVQWWc?oc=5",
+   "source": "인포스탁데일리",
+   "source_url": "https://www.infostockdaily.co.kr",
+   "published": "2026-12-23T00:26:11+00:00",
+   "id": "998d96a519",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
