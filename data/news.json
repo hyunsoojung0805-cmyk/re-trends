@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:17+09:00",
+ "updated": "2026-12-26T14:56+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1586,
+ "count": 1587,
  "items": [
   {
    "title": "AI 데이터센터 투자 경쟁의 그늘…S&P 신용평가에 기업 부채 부담 부각",
@@ -142,6 +142,23 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "호텔로 바꾸고 오피스로 고치는 건물들의 생존법[0과 1로 보는 부동산세상]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFJsSG5janU5OFZTLTlEWTh6OUpNMnhJT3lFQXVMeGsydVQteU1GeEhDRnVhYUtySDQtU1JfZHpSZVhTdjI3R3ZiVzVvazRSTVlBWlpUWWJBbWFSbEtkLTc4Y0RiX0tzR05SZTc3SXlJa2ZMRGlCX1JQQVFQZllZMw?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-25T22:00:03+00:00",
+   "id": "93d019f31c",
+   "tags": [
+    "development:hotel",
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:hotel",
+    "development:office"
    ],
    "regions": []
   },
@@ -4361,11 +4378,13 @@
    "tags": [
     "capital:investor",
     "development:datacenter",
+    "development:logistics",
     "development:office"
    ],
    "raw_tags": [
     "capital:investor",
     "development:datacenter",
+    "development:logistics",
     "development:office"
    ],
    "regions": []
@@ -24648,6 +24667,19 @@
  ],
  "hidden": [
   {
+   "title": "[윤은기의 직설] 김어준 시대의 종말, 정체성 대신 실체가 드러났다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lVkh2M3ZfOFA2dnNldXppQUNKYWFXQlp0OW85cEhkbl9LWk5ySmJrSXdrVmRXUUxpSTQ0a2R2NW1XTFBBa1V4a2RGZE96eFZVSk5vWU9QMElEdkhXSHlsOTBaYTRocmlq?oc=5",
+   "source": "한국NGO신문",
+   "source_url": "https://www.ngonews.kr",
+   "published": "2026-12-26T05:11:14+00:00",
+   "id": "3e38a2ad02",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "주택경기 꺾여도 잘나가는 美…집값 하락에 신음하는 中",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VGxZT1RiRF9WWnB6VHJ2Qkt5Yl8yam5HOURNQ2hJUGU2ZnJSa2ZXVm9QVlI0Vng1a0xJdzE5cVB0U20tUDhpZk51NmY0T296RENCaU14bFo0UQ?oc=5",
    "source": "한국경제",
@@ -24661,6 +24693,19 @@
    "regions": [
     "경기"
    ]
+  },
+  {
+   "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VGxZT1RiRF9WWnB6VHJ2Qkt5Yl8yam5HOURNQ2hJUGU2ZnJSa2ZXVm9QVlI0Vng1a0xJdzE5cVB0U20tUDhpZk51NmY0T296RENCaU14bFo0UQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-26T05:00:02+00:00",
+   "id": "c3d2b927b0",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "전력 6배 쓰는 데이터센터…일본 주민, GLP 상대 첫 소송",
@@ -31839,6 +31884,19 @@
    "regions": []
   },
   {
+   "title": "이마트, 창립 33주년 2차 할인 행사…한우·모둠회·완구 할인",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tbC1xVmtNWGxUYVlrZUtTOEtwUmZXUllJR2xrSDF1UGtLQkFXMDRZTk1PajJ6OEdCejFxVEhsNng4LUI0azNMMEgzZWpiZzBYamltR2xZenJuWElIVUpN?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-22T21:00:00+00:00",
+   "id": "c84c1fdae7",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "[AI가 다시 짠 산업지형]③ 이차전지ㆍ소부장",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51aGdNX3JTdk5xNzZZLUw5S1k5am9KNHhTbjdJTzh0QkJLV2hKOWhZRTdUcHhtdXRBNmgwNTF3amRqTmdvUExpTWRBN2c2dnNuNFRJcFFvaWdaZmRmZF9kSmpKbUZ6QmdtSjBGZk1SS0xCNlNa?oc=5",
    "source": "대한경제",
@@ -32659,6 +32717,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "산업통상부는 다낭항의 물류 인프라를 조사하고 있다.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckFudU96WHpBbzdpSUxGLUd1WUw5XzBncVdlWDFXREJGa1ZqX0tMTDdSN1hvUnJlVWdkTkFPU1NsTmZrUEU0Q0lVNXNJUVZhWHNMcmRXOTZLelJQbENUZ3ZxZmVZb0ZyeU11TFNRWnZ5amZDamRsYXpDaWxfRlNHMlJFRGR1REZoWWdBQQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-22T08:02:51+00:00",
+   "id": "91453ff850",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
