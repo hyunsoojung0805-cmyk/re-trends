@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:04+09:00",
+ "updated": "2026-12-27T08:32+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -25302,6 +25302,19 @@
  ],
  "hidden": [
   {
+   "title": "[청년 머니센스] '쪼개 사는' 주식 투자...소수점 거래, 편리함 뒤의 '숨은 비용'",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBX1JwYXQ3ZEhmWE1Kd0dTREotRTRMQVVXM2ZfYXpxX3g5U2tOaW5KUGV6YlRnLWZyWnkzdE1neHZjS3pDTV9Cei12dzJmT3hrRWpDODk4NWhOTE5FRmVueWdsTGdKYTBkeGc?oc=5",
+   "source": "청년일보",
+   "source_url": "https://www.youthdaily.co.kr",
+   "published": "2026-12-26T23:00:03+00:00",
+   "id": "4ef7317566",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "엔비디아, 올해만 700억 달러 투자...AI의 '중앙은행'",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFYTh2T1N6aDZQRmlKSkllLV9qWFBIa2xKbGU2Mk5uUW1RbnoyangyOXRtWFZVX1dNSUFlVldXVGZHNzdqc2dxbUEzUzBXcFV4bmYzUUdzYWRCYzNZbHVF?oc=5",
    "source": "헬로티",
@@ -28700,6 +28713,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "칸토: 재생 에너지와 물류가 새로운 성장 동력입니다.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYzdLWW1nbTl5NVJUckxjOEZ0QUgyV1k2VlZEZDJUOWo2bzhCSXI0NUJBTGxqQXNDVW45aTZjSnktSHpwWlBpeVR6a3lMTTBKUUt2Z1U4bVRGc3ZXTzFRSUxWcmppbmZhc3ZxVjVRTVRHU2dDVUxGTnBaamN2MTAwd1p6ZnladDBhZXF0OFFDQXU3ekpJWHFLZw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-24T02:07:43+00:00",
+   "id": "a29135ddb1",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
