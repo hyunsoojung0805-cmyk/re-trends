@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:28+09:00",
+ "updated": "2026-12-26T11:19+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1582,
+ "count": 1583,
  "items": [
   {
    "title": "잘나가던 재건축 날벼락 맞았다…상가가 애물단지 된 까닭 [이슬기의 새집다오]",
@@ -137,6 +137,21 @@
    "source_url": "https://news.mtn.co.kr",
    "published": "2026-12-25T20:00:30+00:00",
    "id": "41bcc0adc8",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "금호아시아나 사옥 ‘콘코디언빌딩’, 현대해상이 품는다",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfeDgzMUJDZkdRUWFjUlRkSndndTg0UTRPOU4tUjN2UExxSmFKdEdjWEI2Ulgtd3hKM21JUDh6SnNCMUhINXdzRjIxRmxzbTJWTnZGNUotQ3BSb3dZZHRv?oc=5",
+   "source": "MTN 머니투데이방송",
+   "source_url": "https://news.mtn.co.kr",
+   "published": "2026-12-25T20:00:30+00:00",
+   "id": "541ae7e790",
    "tags": [
     "development:office"
    ],
@@ -24588,6 +24603,20 @@
  ],
  "hidden": [
   {
+   "title": "펜데믹이 가져온 급격한 변화, 미국 오피스 시장은 어디로 가고 있을까",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WmJBby1rUzVvSm5HLXJWQTVDbXc4QmE0M0lJNmh6ZURxTUlOMmZxR2NzSG5vbVNBT1p4M3ZJQ3pBR19jaUdRdnFFS2luZ1pOMElrUXhmcnRNbGc?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-26T02:11:20+00:00",
+   "id": "9b7593bc2c",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
    "title": "카카오페이, 동대문종합시장 4,000곳에 앱 결제·스테이블코인 추진",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TS3RXYUxlZkNUNDFTTVRQVzVMMi0zTVg1NUtNWDdJa0k5bWgzd1RXYlBHZjdZbGdnTFkydXlqeEtxdGNNTk50UUpLM3hDVTB6b3VMTlpZQjdsTk1ERkc1dGJCS0Y?oc=5",
    "source": "위런치",
@@ -24656,6 +24685,19 @@
    ]
   },
   {
+   "title": "교직원공제회 노사, 전북 이전 계획에 반발…28일 본사 앞 집회",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qc1pJMXZ1bUdHbUtMQVk3OHltbTdvWTd5SEx3dXFiV196NHU4cmVzRVp0aDU0MWZWWUk1NHBXdjQ1dkdfWFRlaHRrMmJUNkVsVlR5V2hhZlBNcjd0cmExSmI2VUk?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-25T21:40:38+00:00",
+   "id": "5b25151478",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "“다음 월급날까지 얼마 쓸 수 있을까” … 은행 앱 속 AI 금융 비서의 작동법",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mdG5UQjFyQXJ1YTk5MUNnbzJQWVM2bnE4dmJYLU43cDRCM2I1djlnRE5yZ0hGY2lqcEtjY2EyVzdZZzNXT25RSlF6ampQUQ?oc=5",
    "source": "매일경제",
@@ -24665,6 +24707,32 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "MC몽이 14억 손해본 가로수길 빌딩 산 노홍철..'매달 이자 5000만원' 극복전략?",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZWkx1SXc1cEF0NUZFLXQ5NUpaZEdXX0VmQTZuemxjZnZMOFJscTFvOUdZaENEUEJZLTkxOThDQmNodWltVERlYWNwUEhFZFhseWp5ZHdYZ1FjM0VuMXMySVkxWV8xbEQ2cHU2M3BhV0FtY3hFLXRfQVdfeVpuTWPSAXNBVV95cUxPU2dWc2YzaVowU1hJUTFDd0FGRDFzemozTnE5NkJ6VS1HdUJTTHVodDFYUTNDRXhEMUJLMFUxVFg0R2F5cXY4ZnJNNk9YNGowWnJwSFFaY3NUNEZ0TEZiQVJhOFlHU09TTzNoeGtzRTNmeUg0?oc=5",
+   "source": "땅집고",
+   "source_url": "https://realty.chosun.com",
+   "published": "2026-12-25T21:00:00+00:00",
+   "id": "254ad376fe",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 26일(토) 대형마트 영업하나?",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11QTNyLV8xVVFodGttdEhYaklxU0VhOGs2cHlLZUlFUEo1ZTRfVzIyOXljbEQ1MHJKbDI3MUxHRmRNVTU5RW80RmFGamM2WGRUTjlHbEdzVzJPOVJmM1JGYmszckxTbzhEbmxIdlBKejQ?oc=5",
+   "source": "한국강사신문",
+   "source_url": "https://www.lecturernews.com",
+   "published": "2026-12-25T21:00:00+00:00",
+   "id": "7c30208bb3",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -24722,6 +24790,19 @@
    "regions": []
   },
   {
+   "title": "‘어벤져스: 둠스데이’·‘듄 3’, 인도 박스오피스 신기록 견인",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fNkZMWDczWFRBWkFUb09abjk3b2czcnFicnlGUUlMY21BT3UtQlNPOTFlUzFmU3daa0NhMmczVkM0U1gxVnNIWkVOT2d5S3M5VjVYaXptaWRWUGPSAWBBVV95cUxPWHdOVXJ0VWNwcktHT1M2VVFkbEMyUXJVOTIwTjFmU1ZxOEw2em0tNVUtdDhXTVZURUFhWlRIX2h6MVVMdi1BUlJWeTdsNW1LdVZKSDVzSGZKaFNTMlpDUnk?oc=5",
+   "source": "필더무비",
+   "source_url": "https://feeelthemovie.kr",
+   "published": "2026-12-25T16:48:09+00:00",
+   "id": "06e7128dd2",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "SK하이닉스가 산 미국 AI 기업 지분, 대금은 SK텔레콤 측에...미 증권거래위 위임장 분석",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42WU5vZWNqV3JRVFRQVHQ4a25rZjJNblZMQnBtVFJ1dVJEZlhUeEdFbFNFRFpkcC03VVFVU3RtNnFtai1xelpKS3ZsOEkxOVZPaDc0S2J1Q3lvSXRxckllT3JGQ1ZQa01vcFRLRFFR?oc=5",
    "source": "아시아투데이",
@@ -24744,6 +24825,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 30일·편의점 31일 마감, 와인 최대 72% 할인받는 결제 수단은",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3dHl3QzZULVNFaG1TajZEeEliYUF5R2RwMmlFV1o0bGQxMnM2M0VRNVcwVzhBandLeXlENktNOGRhSGFDbWNBc29pQ1RzRWdmWUwxWEQ4ZFdtTzdnQmI3WXlYZ3lfRnBhQjI4?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "source_url": "https://www.diarypoint.com",
+   "published": "2026-12-25T15:15:26+00:00",
+   "id": "c8d3172f4a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -25151,6 +25245,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 장기근속 직원 권고사직…기본급 40개월분 지급",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFY3dTT3l5c0NrT2VkY0Ixbmpkczd6V2ZjVC1CcDNYV21QQVRNQ1Q0QmZaZmZEam1yMVNFZGRsRjhBbG9aTjFSTlRlQVViYVdqaFHSAVNBVV95cUxNbjZxV0FCbW9OV05FRE5mWUJFa1VNbDZ6cWRSVEtfV25BQ3dJbWdhenRyZnhjaG5qemVFdFJZczE2MUlYVjgzczFUVGNvcXRBY1dGTQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-25T02:00:00+00:00",
+   "id": "a3a26725f9",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -26571,6 +26678,19 @@
    "regions": []
   },
   {
+   "title": "KIC·9개 공제회 전주 이전 추진…자산운용 집적 기대와 분산 우려 교차",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FZ3pDMWVwSXZybUNCZUNWRi1CZUtRTk5La2VOQnY1cm80eHVHQURjUEhrOEFjUU03Q0NrQ0hkc0xzbmFRZlA0YnlmT21DaUJUNVdZdm9OMVJ4b3lveGUzU0t4MnlLWUV0NHlKSQ?oc=5",
+   "source": "데일리경제",
+   "source_url": "https://www.kdpress.co.kr",
+   "published": "2026-12-24T06:39:16+00:00",
+   "id": "1153419db2",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "Dat Xanh Real Estate Services (DXS)는 DXMB와 Cara Group의 소유권 구조를 재편하고 Tiptek에 약 2,760억 VND를 투자했습니다.",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFN1SVlheDNJSWRSamVnMFpjTWhyNldfcEpWQjFMS3JDWTBzWkczbEJiY2xPMGVqWFExT2Vtb0pNcjNtaU00b3hTV2FwUFR4QUN0OTl3QjdvN0ZWME5ScXlwV3dIMUl0Wl9DT2gwbGd3YjlnOHhvSGo5WFU2SHNDb1ZpWU9oUW96dzMwcFJadVdEa2RLYnJyQzBSNTBOT2FVQ1lMTnJvejV2T2g1QjZjeXpJbFREaElqZ1A2UndfSjY3TXVRLVZ1bw?oc=5",
    "source": "Vietnam.vn",
@@ -26838,6 +26958,19 @@
    "regions": [
     "용산"
    ]
+  },
+  {
+   "title": "편의점업계, 점포 2.1% 감소···신선식품·즉시배송으로 전략 변경중",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xYzE5dVVGNkxMdXVDY0ViQVpTcFBYTXo5SVN6M0M0NXVtc190WmYtc1hDYkJxbmtNLUJMaDhMdUd0ZTNLSnNNSUZONVh0M1NDbmUzV0k3amFfVEZL?oc=5",
+   "source": "뉴스핌",
+   "source_url": "https://www.newspim.com",
+   "published": "2026-12-24T05:07:00+00:00",
+   "id": "c50b4c0c0a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "경북 첫 창고형 할인점 포항 상륙...‘이마트 트레이더스’, 펜타시티에 둥지 튼다",
@@ -33856,7 +33989,8 @@
    "tags": [],
    "regions": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "capital:pension"
    ],
    "source_url": "https://www.mk.co.kr"
   },
