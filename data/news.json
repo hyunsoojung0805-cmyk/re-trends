@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:49+09:00",
+ "updated": "2026-12-26T21:21+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,27 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1601,
+ "count": 1602,
  "items": [
+  {
+   "title": "이마트, 동서울터미널과 센터필드에 1조원대 투자하는 이유",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40MkNKaldzWDl5dllFcTBBNmFkS3ItQ3lRNTlLRUlJeVI3VG4xZ3R0blVheGJwMG0yYUR4eVVyc2dsdl9sWVp2OHJ2X3Q?oc=5",
+   "source": "한국AI부동산신문",
+   "source_url": "https://www.kairnews.com",
+   "published": "2026-12-26T11:50:33+00:00",
+   "id": "cb8fa602ab",
+   "tags": [
+    "development:mixed",
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "development:mixed",
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
   {
    "title": "할리우드 전설의 반전 이력…클린트 이스트우드는 부동산 거물이었다",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bmJPYjJTR3Mtd2N2UHM5RDNWdE9felA2SG0tWHZuRlNlS29wVVlDdnQ4SnE4cWhWUnlvdFl4RGJHUGhvVlg2RUFJNFNaZ1F1NGg4bVkxRThPTjBjMXJ0Vw?oc=5",
