@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:56+09:00",
+ "updated": "2026-12-26T15:50+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -1251,10 +1251,12 @@
    "published": "2026-12-24T07:28:22+00:00",
    "id": "b93c3c4e98",
    "tags": [
-    "development:hotel"
+    "development:hotel",
+    "development:mixed"
    ],
    "raw_tags": [
-    "development:hotel"
+    "development:hotel",
+    "development:mixed"
    ],
    "regions": [
     "강남"
@@ -24828,6 +24830,19 @@
    "regions": []
   },
   {
+   "title": "[딥:뷰] 美 데이터센터 건설 차질 확산…삼성·SK하이닉스 AI 반도체 수요 변수",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SktpYXVpb0JqVEFoRWZwQ2hCbGxnT0dvNzFKRUpXa0pRTWFZMW81elZjVHUtR2NCMkxqR2xfSm9MUDNZNnpMVVF1SzRwbzJoZ082bHVYVXpnZlUxdm5FUTdHV09oR1Zf?oc=5",
+   "source": "포인트경제",
+   "source_url": "http://www.pointe.co.kr",
+   "published": "2026-12-26T00:00:00+00:00",
+   "id": "91546ef929",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "2027년 새해 맞이는 호텔에서 어때요…프로모션 '다채'[주말&호텔·리조트]",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BQWZrLTk1TndRMlQtdU9SZDBTbnZMSVE1UHBXMWE2c2VrOGZXSjVTS2RGbDBXLXk0TS1jR01jZUNQVXBFd0lxWFA4SnZIeF90TGliSVpIeXVmVXlIMzhFcdIBeEFVX3lxTE5aS1BqSXh6cFBoaDhTYzByNEZKVm1lNHd2cEl2QzRSa3ExUHVhdUxidjh3UDNDdC1HeVVkeEhjaV9WOEw1dTlFNE91YVlCYUdDejJQa25OUzZSSVpDUllXVDNPNEVTR2kyN0Z3SF9HNHBhbmc2dTJGeA?oc=5",
    "source": "뉴시스",
@@ -25141,6 +25156,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "고소 6년 만에 기소된 조국 5촌조카, 1심 면소…포괄일죄",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92OVhDNndKZGwyM1ZmTk5pOWxOMHRydVhDM09VYlNZdFhtd0Fqa3FSU2k5ZW1SMDlWdzhyaExVMHdVa2lUcHRiZ2tERW9oRlJYQkU4aFln?oc=5",
+   "source": "미주한국일보",
+   "source_url": "https://www.koreatimes.com",
+   "published": "2026-12-25T10:07:06+00:00",
+   "id": "7dd870671f",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -37534,6 +37562,19 @@
     "capital:pension"
    ],
    "source_url": "https://www.segye.com"
+  },
+  {
+   "title": "홈플러스의 추락, 롯데·신세계의 반등…유통가 명암 갈린 2026년",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9acGllSlVSS2xIejM3NUJ4SV84QWE0RzEtVndQUjU3bjUyR19JMzFMeFNYTEhDUUFoR3gzdzh0VngwZEZfYmFqZ0k2dWNEb1VoV3lZeG84Q09OTUxNbGNr?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-20T20:30:00+00:00",
+   "id": "fe66296797",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "14년 만 ‘캄코시티’ 2132억원 회수…저축은행 피해구제 길 열려",
