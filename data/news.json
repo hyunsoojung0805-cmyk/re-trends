@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:05+09:00",
+ "updated": "2026-12-27T05:39+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -25288,6 +25288,19 @@
    "regions": []
   },
   {
+   "title": "“Mở khóa” các dịch vụ giá trị gia tăng",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8teVFZY0VCaFlmT3I5a1FOV0N5b1JvWl9ac25RV2dvbjF4WjZjNUhTWWFScG5IczdvT200NmVxOHZhaUx0ajRRYkx6b0FsSjhCbFZ3OU1pRTdKOHlmalJ0bGEwVHpiTFpGMzhHVW8tVQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T08:33:53+00:00",
+   "id": "110f88ec73",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "엔비디아·마벨, AI 반도체 저평가론 부상…월가 목표주가 50% 이상 상승 여력",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzcTJldnA1d1E0alNYUlFfZ1MzSVY0Z3J4YktqdjVZc09kNjF6d19oYXJiTVhVQW9jM0lxZVZOempSUWwtOTQ2OFN3Z0wtSThxNDR3LW1LOVI5Qk1TaGFUNTFHZjhubU0?oc=5",
    "source": "제민일보",
@@ -36435,6 +36448,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "크리스마스 대형마트·백화점 문 열까… 25일 정상 영업·27일 휴무 일정",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ScldtVW1BaHZ6Skw3WF8xRFhsZzJGRGpWcGVwc0FEVlE0dnFOUXNTU1k4Y0hjRjFZdEYyZDU5dWRDdE8yeGR2NWROU28wNUY1aW1FT09ESDBaVzJFQUJ0TDZTaWYzNWtmWi1B?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "source_url": "https://www.diarypoint.com",
+   "published": "2026-12-21T18:10:00+00:00",
+   "id": "b8172ad937",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
