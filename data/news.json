@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:51+09:00",
+ "updated": "2026-12-27T07:33+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1625,
+ "count": 1626,
  "items": [
   {
    "title": "총수도 없는데 '대기업 딱지'…노후자금 굴리다 날벼락 맞은 공제회들[부동산AtoZ]",
@@ -1748,6 +1748,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "춘천 수열클러스터 데이터센터, 3조9천376억원 규모 투자 확정",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vaDUyZDQ0S0ZKN013R3c3WW51ZVUxem0wbC1ZSV9iaW9BQVBaUjZLZWpMRW1iempXR1ctdm45dTF3T0VfZVVMYWtCbjU4TzNFVXdGem94clFhbkR6YXlhdXVzU2dzMno1?oc=5",
+   "source": "공감신문",
+   "source_url": "https://www.gokorea.kr",
+   "published": "2026-12-24T06:42:25+00:00",
+   "id": "be97531f68",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -25272,6 +25287,19 @@
  ],
  "hidden": [
   {
+   "title": "엔비디아, 올해만 700억 달러 투자...AI의 '중앙은행'",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFYTh2T1N6aDZQRmlKSkllLV9qWFBIa2xKbGU2Mk5uUW1RbnoyangyOXRtWFZVX1dNSUFlVldXVGZHNzdqc2dxbUEzUzBXcFV4bmYzUUdzYWRCYzNZbHVF?oc=5",
+   "source": "헬로티",
+   "source_url": "https://www.hellot.net",
+   "published": "2026-12-26T22:00:01+00:00",
+   "id": "f18b68e7b9",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "이제 설날 준비할 때...신세계百, 선물 400종 사전예약",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sdWVKOEh4NmxVVndqVmQybUh0T0RzYzRndVFMY2VhOGg3TEF2akNIdWNLRlYyM3BRWGtUYTdIOWc0QkFjWEY2MTJyRTV0WUJNcVlOamZHcTZwTnUwcGw5bW1JU0lGT1M0OUZ3YVhB?oc=5",
    "source": "이코노미톡뉴스",
@@ -25281,6 +25309,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[금융 직썰] 사모·세컨더리 펀드도 인정…증권사 ‘벤처 투자’ 길 넓어진다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CNXJ6QktpenlFZ21SUEJRLTFfZUlFRjNHcWlWM0RucTFiRk15MFNBUGNZSGRkRTBpR2JaTDlKRlRaOXFsd3A3NkpqbWo2WFJSZ1B0ZlRmeHM0NGRxNFAyUEJlQV8wUUVI0gFsQVVfeXFMT2plZG0yZm1jQ21DVTlBSVlaTkJ3dG1Ec1drS0ZHOFpSZ0M1M1VKZnR4UXF1b1ZiWjdjNmJmSTUzTzNKSkZhQk5Bd2N2N0NQakdYQnNUVG5zRTJXYnl0TmViZDZiSHhWd3NXRkpN?oc=5",
+   "source": "직썰",
+   "source_url": "https://www.ziksir.com",
+   "published": "2026-12-26T21:00:00+00:00",
+   "id": "8b2ec79df0",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
