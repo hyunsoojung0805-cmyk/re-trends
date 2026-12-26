@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:53+09:00",
+ "updated": "2026-12-26T19:34+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1593,
+ "count": 1596,
  "items": [
   {
    "title": "오라클, 2027년 AI 투자시장 시험대…데이터센터 확장과 재무 부담에 쏠린 눈",
@@ -3682,6 +3682,23 @@
    "regions": []
   },
   {
+   "title": "황인호 동구청장 \"대전역세권에 공공기관 유치 총력\"",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUa1MzRmE5TWZqLTRCUVllV2l6aFp0U1RNTVU3ZXY1UkxkWll4ZHZkcmYzNXBTcnFJZExtS3JlQ3hxZWF2c0ZMeTBuR09PLU4yV3QyeU5QUmdiZk9UcFdiS3JJN3p0SDRocVlZ?oc=5",
+   "source": "현대경제",
+   "source_url": "https://www.hdnews.co.kr",
+   "published": "2026-12-23T10:34:14+00:00",
+   "id": "c297bccca3",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
    "title": "주금공, PF 리파이낸싱 보증 첫 지원… 마포 사업장에 930억원",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wY2VGaEdjT2ZITzlVcFRJTkV0ekUwNkxFT2YzemY0N0VCWk13WndUWllpR3B6MjBCX3hrbXFVc25BSF9DSWlEYXhacnhOTHhEVmF4NkZadVhRYmFjblRkdm9TRzJzWjNKSUZkTmw0LXE?oc=5",
    "source": "비즈트리뷴",
@@ -4155,6 +4172,23 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "대전역세권 공공기관 유치 총력",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aYUlXX3pwRFljdmZMNFBiMWJEM3BTMzdMMUFkYmlCSTB4Y1o2ck9jQW1TVDZLM05UenFncGx4Z2N1MEoxZ2tIMEl3RFU3QUhIUDEzRGI4QXZmZ3g3RllIOFN6S1FNNXRqbVI4VQ?oc=5",
+   "source": "충청도민일보",
+   "source_url": "https://www.dominilbo.com",
+   "published": "2026-12-23T07:47:05+00:00",
+   "id": "67d2f9ee50",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "[단독] 관광공사, 20년 만에 ‘베니키아’ 호텔 사업 종료",
@@ -5173,6 +5207,23 @@
    "source_url": "https://www.timenews.co.kr",
    "published": "2026-12-23T03:33:05+00:00",
    "id": "ef56c100b9",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "황인호 동구청장 대전역세권 공공기관 유치 총력…원도심 부활 기대",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42R21LbTVraS1mbTFhNEluZGpKbWdRZEdjajVZblZsS3Fkd2VNT0R3SktWel8xdUQzRk5DUDVSc1JYRC1xdGRFazFVSFI2blBJY1Z3dXJVWUduRHJJVkFkSk1ya1I3RE9FNFQ4YkVIWjg?oc=5",
+   "source": "충청일보",
+   "source_url": "https://www.ccdailynews.com",
+   "published": "2026-12-23T03:25:19+00:00",
+   "id": "db688b6816",
    "tags": [
     "development:mixed"
    ],
@@ -11490,7 +11541,8 @@
    "regions": [],
    "raw_tags": [
     "development:mixed"
-   ]
+   ],
+   "source_url": "https://www.fnnews.com"
   },
   {
    "title": "IPARK현대산업개발, 도시정비 수주 6.7조 돌파···용산 숙대입구까지 확보",
@@ -26989,6 +27041,19 @@
    ]
   },
   {
+   "title": "춘천 수열클러스터 데이터센터 용지, 코람코 컨소시엄 평가 통과",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wME5IZlhLUXFSWUJYLUF4amY3Z2U4SC1UdXNHTG85MUJvUHpHZFBHQXJnS0g1WXdGbUg2R1k0dUtIWUVhVUtvMWQ2QWNqbVRGZ2NJbG9yY2ZBUTZWWDAxSU1qNDNsYmI2NjJrMjZDcFp2QQ?oc=5",
+   "source": "웹이코노미",
+   "source_url": "https://www.webeconomy.co.kr",
+   "published": "2026-12-24T07:18:37+00:00",
+   "id": "ecc840a230",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "HEM파마, 암웨이와 개발한 유산균 美 첫 수출…올해 수주 145억",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wQ3Rza3k2d19Zc2lRbENFOW5IcFd0bkljamZiS1BuSTVEbTh4VkZnMzkzWGVfYjdWRDFRZG1xeW8yRmxxMUNLbmx5WV8ycEZUeWZXVmZLQU44UQ?oc=5",
    "source": "한국경제",
@@ -36976,6 +37041,21 @@
    ]
   },
   {
+   "title": "김포 풍무역세권에 인하대 부속병원 추진…2031년 500병상 준공 목표",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JV21lc0ViSzJWdWxSNWp2UTkwY0RlcE5YblRZei1NRzBwakpNWDRpdGNXRFhqTGh0YTVKd29JM1VZazhQbldRTUpjTXFMV3Q0cmEzX1RDVmMxM1Ni?oc=5",
+   "source": "블로그",
+   "source_url": "https://m.blog.naver.com",
+   "published": "2026-12-21T02:30:53+00:00",
+   "id": "d4acd2bbd1",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "김포"
+   ]
+  },
+  {
    "title": "미래에셋은 홍콩, 한화는 중동…토큰증권 ‘해외로’",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41MUhWNG9Jc0xWdFI2bU93TlNPUVBlU1ZxUVFRaWdsWHpTUDMtdThHbDdVay1FSkZualN5bndpQldHX1loQmJyLWRSY3R4VkFHMm5FZzlNWDV1blVHTGU0OVJ4cHNQYXFGa2Rmb9IBcEFVX3lxTE9YRFdKQTB1ek41Q2xBdDFXZkpiSWQ1SDZMamJYRXlGZUJ2aXBPeEVlR2FmeEFodW45RFM1QzlBU1B6MThSN0JpTUZpM2diQnpXdTVZWmN5M1BhNWh5TExjaHRwR0hpcHlWT1lWTXhZS2c?oc=5",
    "source": "DFT 대한금융신문",
@@ -38658,6 +38738,19 @@
     "development:mixed"
    ],
    "source_url": "https://www.idomin.com"
+  },
+  {
+   "title": "쿠팡, 딸기 전용 트레이 도입…연간 온실가스 138톤 감축 기대",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzdm1wU1pwR25ERHlJNGZmT1A2UmdpZXV4V0FhenhjS2czR0FuZDYxZWVsTUdKc2VmMUVHcjZ1Q3NJMGlZRUpOUGJ2clpWQQ?oc=5",
+   "source": "전자신문",
+   "source_url": "https://www.etnews.com",
+   "published": "2026-12-20T00:08:16+00:00",
+   "id": "e4efe96a68",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "[핫이슈] 베트남, 2027년 7월부터 외국인 주택 소유 ‘아파트’로 제한",
