@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:50+09:00",
+ "updated": "2026-12-26T16:42+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,42 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1587,
+ "count": 1589,
  "items": [
+  {
+   "title": "코람코운용이 매각하는 400억대 청담동 ‘휴젤빌딩’, 유튜브 채널 운영사가 인수",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zTF9ZOUl4amdzZnNpZGlDZWFwQ295UWh3ano5YTE3d2Zpc0ljZXFRenBQTFAydUwybF91bWNhdUxjNG1JbTh3TEJOZGE4cmlYekd3ZlYxSGRpU1k?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-26T07:10:00+00:00",
+   "id": "bc21cb83dc",
+   "tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
+   "title": "한남1구역 재개발, 외교부 부지 해법 찾았다…‘先구역지정·後부지협의’ 추진",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fZ0UyS01ieURBVDlrWlkxMEhFcU1tOEZ6WVBzLXhJNXRTNkc4MWNQekVraUdxaDdESDFhNEdsMzhNYndqR3ZrVG1wTDlZZDVnQVk2UmI0YkUwOVI4ejZtMGhXM0JmeFdQ?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2026-12-26T07:05:28+00:00",
+   "id": "dcc4b6a921",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
   {
    "title": "AI 데이터센터 투자 경쟁의 그늘…S&P 신용평가에 기업 부채 부담 부각",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BaTlZdE9RX1EtZVQwc3dWSkJQLUtXSlpwUml3THFlbVhCTXRtME5jOHNmbVhtRlN6OHk3d2l0WnJOSTJOOUsyRFV3ZGc2SlJKeHJTYkt5ZlU5dGpFU3hHcGZVNGU4QWc?oc=5",
@@ -7275,9 +7309,11 @@
    "published": "2026-12-22T07:25:00+00:00",
    "id": "71f409735d",
    "tags": [
+    "development:mixed",
     "development:retail"
    ],
    "raw_tags": [
+    "development:mixed",
     "development:retail"
    ],
    "regions": []
@@ -12514,7 +12550,8 @@
    "regions": [],
    "raw_tags": [
     "capital:investor"
-   ]
+   ],
+   "source_url": "https://busan.fnnews.com"
   },
   {
    "title": "[마켓인] LG·신세계 이어 삼성도 '픽'…파지티브호텔, 70억 투자 유치",
@@ -24669,6 +24706,19 @@
  ],
  "hidden": [
   {
+   "title": "12,400헥타르가 넘는 신규 산업단지 부지가 매물로 나왔습니다. 해외 투자자들은 청정에너지 생산지를 선호하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVViSkNqeDhZZlNvdW12SWVOUzlUZnNva3FMOUN0algwNWhmbW1CU1hhWGFXRHZyVFA0YW1fUTRaaGR1c3I4R014aFJxTXpfeW5GUVRLMEo3TGYwOUJnNUVGUlNtZXVleGtNOWptRVg3MEdxSkpGMVpmNzk4OWpqNUJjNXpDWkFab2RFQXlqTWtvRnBweW9B?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T06:12:22+00:00",
+   "id": "e93871a0a4",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "[윤은기의 직설] 김어준 시대의 종말, 정체성 대신 실체가 드러났다",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lVkh2M3ZfOFA2dnNldXppQUNKYWFXQlp0OW85cEhkbl9LWk5ySmJrSXdrVmRXUUxpSTQ0a2R2NW1XTFBBa1V4a2RGZE96eFZVSk5vWU9QMElEdkhXSHlsOTBaYTRocmlq?oc=5",
    "source": "한국NGO신문",
@@ -27793,6 +27843,7 @@
    "id": "4f609d7cbf",
    "tags": [],
    "raw_tags": [
+    "capital:equity",
     "capital:investor",
     "development:hotel"
    ],
