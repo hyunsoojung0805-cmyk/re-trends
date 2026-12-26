@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:05+09:00",
+ "updated": "2026-12-26T12:47+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -24645,6 +24645,19 @@
    "regions": []
   },
   {
+   "title": "글로벌 신평사 피치 “내년 신용시장 대체로 안정적…AI가 최대 변수”",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jazg0VHM2TjJiZzA0Tl8wVVZZbngwWXZMdmtkLXB6a3QwZWhFbmN4RHJYbFoyNHZ2SlZBVENaVUxJa3ZMeVFCZnJoQUFNZw?oc=5",
+   "source": "전자신문",
+   "source_url": "https://www.etnews.com",
+   "published": "2026-12-26T00:58:08+00:00",
+   "id": "77b821546d",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "호치민시는 국제 물류 허브가 되는 것을 목표로 하고 있습니다.",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hWWNTcGpobEg4c1BaZzluQU5Td0hSeFd2dXdxdWZuaU1HMGtTbmtIUjRMazlPSjJqYnlCOVZNMzBjbHByYzBrZ2ZIV09SSjF4U3F6ZG1IT2F1dU91LURjRDRXZW9nby1Kb1VzWWtqUHo2amZmOFFJdg?oc=5",
    "source": "Vietnam.vn",
@@ -25676,6 +25689,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "뉴욕주 법, 대형 데이터센터의 판매세 감면 혜택 폐지",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazZPeWJOZG5pUTFPcnFLRk1naTVMZWxKMkc3MDhiOUdRazFfX3pKMzJXbFlFYzVTNXdUS1VVWmJyeVowWVZELVpkbEhXbmJaU3RQWV9IYVhwWlNrZ0g3YUpzak5QTmxTVEFjaFB4ampidnl4MWZyNFpGMS1sa2FWWVhxd0ljNzNBZ0N2UW81dS0?oc=5",
+   "source": "Securities.io",
+   "source_url": "https://www.securities.io",
+   "published": "2026-12-24T20:11:02+00:00",
+   "id": "bf2e38fcb3",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -32017,6 +32043,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "끝까지 막는다…美, 자국 내 中의 AI 원격 이용도 차단",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52ZVdFeUJEWnBiRXRtM0VmdlZ3UWpTN0RKdWFRZnFsaU5PelVIb05yVlhJVlpTd2Vxa0hRM05IYnVTUDFpQ0ZIQ194REthdDhfMklaNTZR?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-22T10:00:00+00:00",
+   "id": "89f6bf4bc5",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
