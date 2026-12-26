@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:47+09:00",
+ "updated": "2026-12-27T03:16+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -25179,6 +25179,19 @@
   }
  ],
  "hidden": [
+  {
+   "title": "[만나봤더니] 박희원 알스퀘어 전무 \"기업을 읽어야 오피스 수요가 보인다\" : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWtlUHNPTjN1Mm14NGQ5Tjd0Z291MEdhYklxdlZmVTBycEpxR3Fqbzd3dkpxb292enRCLUNjY3ctWGI5ZmxCbWpISEEtWjZnWXBjcEZvbWg4cnotZVYzdklieFBIZDlwZ19haEU5alFIMEM3Uk9kRFRyME1SclhWaGttZ042blhYT1hDdU1haw?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-26T11:53:44+00:00",
+   "id": "a243e53d07",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "Vingroup, Sun Group, 그리고 Vietjet은 베트남의 인프라 개발을 위한 다양한 해결책을 제시합니다.",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTBIVWVMSEtGR19SV2E4RXNmdWdIOVhxcWhWODlQNFN1WTRJWlhVdGVxUW1rbWJna2ZiWGM1Yld5SGZ5Y3YxbDB4bHR2MUpySE1SazB5YnZvbk5NeVY5TG1uX242RVJaNHFyNDV2ZjZEN3gtNmMwbkQ0SE1qaVBMTzdfOS1KdWI1UUJjdm5LR3JwdFA2cFdhbzZpaDFKVnlTSTQ0ZFdB?oc=5",
