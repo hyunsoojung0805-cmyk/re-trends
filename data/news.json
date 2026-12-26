@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:47+09:00",
+ "updated": "2026-12-26T13:31+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1584,
+ "count": 1585,
  "items": [
   {
    "title": "잘나가던 재건축 날벼락 맞았다…상가가 애물단지 된 까닭 [이슬기의 새집다오]",
@@ -47,6 +47,21 @@
    "source_url": "https://www.hankyung.com",
    "published": "2026-12-26T01:00:02+00:00",
    "id": "bdeaaea2a2",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "새 상가 말고 돈으로 달라니…은마 재건축 덮친 '9000억 복병' [이슬기의 새집다오]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tZ2FLZUJvNk11cVpYS2dBVGFRVU1NR3FSdWpSNkx3bXZFN21sRFhPQ1dodWVOXzFEV1RXWkJNLXJDcThVdUpDRnJOTkhNY0VlMGd6WUVtOUhHUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-26T01:00:02+00:00",
+   "id": "2582472378",
    "tags": [
     "development:retail"
    ],
@@ -24617,6 +24632,59 @@
   }
  ],
  "hidden": [
+  {
+   "title": "전력 6배 쓰는 데이터센터…일본 주민, GLP 상대 첫 소송",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZXNxaTltc08tREhlX09lTkhhZHA2SUJIMG9nXzJGN3E4MW9iSXBEZld4UjFmOUZhalUxdG1lX0l0VHZhNnFTS1N3WTRrbGdEY0tQclpMdmhFMHpaV0twRURKdTBWY3B3akZndW9WRFNVa1hqZE1qQ0MzckZ1RXh2bA?oc=5",
+   "source": "글로벌이코노믹",
+   "source_url": "https://www.g-enews.com",
+   "published": "2026-12-26T04:00:06+00:00",
+   "id": "ce4cffa2f6",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter",
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "태광산업 7776억 손에 쥐고도…현금 곳간은 되레 줄었다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZZkhmS1dta2FITm44RFk3d2RjNVF6cTZUMjFlYzNkTW9iTVU2U2hidDhjMnBWX0dPUHl3LVRzUTlxZmhwd1dhTklFZVZiZWo4VWhRaU1oTHRwVmdRbkQzVlVWakpRS0hY?oc=5",
+   "source": "자본시장뉴스",
+   "source_url": "https://www.jabon.co.kr",
+   "published": "2026-12-26T04:00:00+00:00",
+   "id": "4ffe2e973f",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "빈쭝구는 호치민시에 26헥타르 규모의 첫 번째 국제 쇼핑센터를 개발할 계획입니다.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW41VVFrUlgzYi12SUVMdXBaUzNfTjFDZlEyaDhJWnlXdHZIZFJpMTNyemZNbXFOWWQxZVJ6SGV6b0JfdEFIQmJNS2pHbjByNHZJampNQVl6S01DOWhfYWt3VWlSMTJBdjR6eUIzSkE0cU95UGlxTEJUZnJaUVhCMjdpUEY0TUk1MFRLZ0hLb01lNFA2NVlScmcwTnFfYlkzamc?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T03:55:34+00:00",
+   "id": "8eb24d19e1",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "노홍철 152억 매입 가로수길 빌딩…호텔 전환 추진",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fNV9FUURpUEpuTzNRblVWLXgyVnYzS3dmczZkWVFGVW1oMVh5cEcwbGc4SzRiX2VxR1Y4TnJKUnBoaFl2RG1kVWlubw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-26T02:56:28+00:00",
+   "id": "6f8241c056",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "펜데믹이 가져온 급격한 변화, 미국 오피스 시장은 어디로 가고 있을까",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WmJBby1rUzVvSm5HLXJWQTVDbXc4QmE0M0lJNmh6ZURxTUlOMmZxR2NzSG5vbVNBT1p4M3ZJQ3pBR19jaUdRdnFFS2luZ1pOMElrUXhmcnRNbGc?oc=5",
