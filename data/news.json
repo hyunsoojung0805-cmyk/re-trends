@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:59+09:00",
+ "updated": "2026-12-27T04:35+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -25180,6 +25180,19 @@
  ],
  "hidden": [
   {
+   "title": "구준엽, 故 서희원 신혼집 매각…매입가 대비 8억 원 손해",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVmk0d05GOG5XUVgxZS1zRVdfcEFnbHBTNnE5NEtKWmpzSnVnYU5SMXdBQTZRUkg3TXpoUTZVVEhUbEtid3d5V05yeHNkbVpEMVhQR09DdTZaZ0pZaDZCSEhxY3E?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-26T13:58:00+00:00",
+   "id": "0fee813ddb",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "[만나봤더니] 박희원 알스퀘어 전무 \"기업을 읽어야 오피스 수요가 보인다\" : 네이버 블로그",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWtlUHNPTjN1Mm14NGQ5Tjd0Z291MEdhYklxdlZmVTBycEpxR3Fqbzd3dkpxb292enRCLUNjY3ctWGI5ZmxCbWpISEEtWjZnWXBjcEZvbWg4cnotZVYzdklieFBIZDlwZ19haEU5alFIMEM3Uk9kRFRyME1SclhWaGttZ042blhYT1hDdU1haw?oc=5",
    "source": "Naver Blog",
@@ -25189,6 +25202,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "농협중앙회 전북 이전, 새만금 현대차 투자…북전주 광신프로그레스에서 본 일자리와 철도",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aVjJkZ2tndVR6NGRlYmc1MzZuSm1hTTlReGxkTHBDeFBvcnRGaml4aS14SHN2SGNaUnpEaDBvclhxeHExdWVaNk1FZjA?oc=5",
+   "source": "한국AI부동산신문",
+   "source_url": "https://www.kairnews.com",
+   "published": "2026-12-26T11:50:33+00:00",
+   "id": "ea546826a4",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -33083,6 +33109,19 @@
    "regions": []
   },
   {
+   "title": "이마트, 장기근속자 권고사직 추진…‘2년치 급여+알파’ 지급",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kdVMwcng5cDVTcFRnOW1sbHlXY01DX0hQSV9UY0lOMGp0SXhXZVNZLXhsM3RMR2R3WFFDekE0WG1ucERGaFprUHhfMVJ0SkhBTGfSAVNBVV95cUxQakRkOTNtTmpnX1lGUlNXZ0YwRWFWcUowY2M0d2wwZS1CYkt2eWdSV2tld0JRMDJBMVJLYVFja0txOTVyMXd2N2ktMDJVLTU0eTZoOA?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-22T09:29:24+00:00",
+   "id": "17220ceaf7",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트, 희망퇴직 2년 만에 권고사직 추진…노조 '경영진 먼저 책임져야'",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HRjlVX25VZFlwYjFEcFpkaklxQ3BEMmI3VnQ5Q3dsbVUxdUF3R3ltVEgzZjlObzR4SVRodVpvd3pBX3diNVpHbC1DRWdRa2lVdGtyUTBDTFRyRjlPQlhrZDJRZmw?oc=5",
    "source": "Dosya Haber",
@@ -36327,6 +36366,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "`차정원♥` 하정우, 결혼하고 첫 크리스마스인데…설마 혼자 보내려고?",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QYnA2RnMyaG0yeV8wdnhkcXBGLXZtd2RPRVBwVzhtUlI0eURjVXBlNEpWMVFFMGpsdTMxVWUyS0Q5TGNpUXZoSThpMGVFazAwbDNUVnRXcXByR09lbFlnZQ?oc=5",
+   "source": "마이데일리",
+   "source_url": "https://mydaily.co.kr",
+   "published": "2026-12-21T16:01:00+00:00",
+   "id": "7572918260",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
