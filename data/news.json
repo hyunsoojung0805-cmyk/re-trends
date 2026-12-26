@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:13+09:00",
+ "updated": "2026-12-26T18:53+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1591,
+ "count": 1593,
  "items": [
   {
    "title": "오라클, 2027년 AI 투자시장 시험대…데이터센터 확장과 재무 부담에 쏠린 눈",
@@ -684,10 +684,12 @@
    "id": "2f0c0c11cc",
    "tags": [
     "development:hotel",
+    "shinsegae:group",
     "shinsegae:property"
    ],
    "raw_tags": [
     "development:hotel",
+    "shinsegae:group",
     "shinsegae:property"
    ],
    "regions": []
@@ -701,10 +703,12 @@
    "id": "e3b2360cbf",
    "tags": [
     "capital:pension",
+    "development:datacenter",
     "development:office"
    ],
    "raw_tags": [
     "capital:pension",
+    "development:datacenter",
     "development:office"
    ],
    "regions": [],
@@ -5723,6 +5727,21 @@
    "source_url": "http://nyjnews.net",
    "published": "2026-12-23T01:58:00+00:00",
    "id": "fc281896bc",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "양정역세권 28만㎡ 걸쳐 ‘조경 설계’",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81bWE1d3NDX1BRYVNUVGw2cnh5VnpFZHdFWUlNVE1OWGVBczFNX0c2QTYxbVhzZERJc2xRRlZPcUJZU1ZCTFdibi1iU3ZCUQ?oc=5",
+   "source": "남양주뉴스",
+   "source_url": "http://m.nyjnews.net",
+   "published": "2026-12-23T01:58:00+00:00",
+   "id": "de59384ddc",
    "tags": [
     "development:mixed"
    ],
@@ -13116,6 +13135,21 @@
     "development:logistics"
    ],
    "source_url": "http://www.newspost.kr"
+  },
+  {
+   "title": "로봇 배치부터 출고량 예측까지…CJ대한통운, 가상 물류센터 구현",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yVEVfbDFrZ1RpZ3ozUTd5cmFvM2p5eFh4NW1lQy16SldnMnlkUjRSZnl4OUNsUDZNYXBEMUZtSVpFeGkzc2VEQ1V0N2daUQ?oc=5",
+   "source": "전자신문",
+   "source_url": "https://www.etnews.com",
+   "published": "2026-12-21T00:52:02+00:00",
+   "id": "7974463b06",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "CJ대한통운, 가상 물류센터 시뮬레이터 개발",
@@ -24736,6 +24770,19 @@
  ],
  "hidden": [
   {
+   "title": "국민연금, 국내주식 투자상한 26.8%로 낮춘다…수급 부담 커지나?",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FNmVJUlJnV0QxWDY1VlZwX2M1YVpuS1hHOG1mV3BCQWxBZXFkM0k1UkhlQnV6RzZ4Y1pYYmZWR0t4cDZSZS1SaUJhemcxOFhFdGN0NWpGTXBhWFIybVR2YUVrUnZUQW1nTHpKcA?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "source_url": "https://www.econovill.com",
+   "published": "2026-12-26T06:40:00+00:00",
+   "id": "86d8cbfe5e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "12,400헥타르가 넘는 신규 산업단지 부지가 매물로 나왔습니다. 해외 투자자들은 청정에너지 생산지를 선호하고 있습니다.",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVViSkNqeDhZZlNvdW12SWVOUzlUZnNva3FMOUN0algwNWhmbW1CU1hhWGFXRHZyVFA0YW1fUTRaaGR1c3I4R014aFJxTXpfeW5GUVRLMEo3TGYwOUJnNUVGUlNtZXVleGtNOWptRVg3MEdxSkpGMVpmNzk4OWpqNUJjNXpDWkFab2RFQXlqTWtvRnBweW9B?oc=5",
    "source": "Vietnam.vn",
@@ -26546,6 +26593,19 @@
    "regions": []
   },
   {
+   "title": "MB는 선샤인 그룹의 4개 프로젝트에 대해 5년간 연 5%의 주택 담보 대출 금리를 적용한다고 발표했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGlQN2FlVzJxc0JJeEp5OTdyY2ZfcTNwZ1VGRG1nX3NDVktDbTJNam5xcXZfSjRqdWZyZTNSYVpWVUhyX2JsY3hOMl9pc1ZtdWRVeWhrRk15aHRoSjFfUHYtN2p3Z1QwR3UwaGZobG81dXhPcU0tZy1nNGtQa08wRGdreFUyUVZXVlNILTlxQ3RUUWZYb1FUUFVOekhUSW5HNTh4Mg?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-24T10:27:30+00:00",
+   "id": "53c4534810",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트앱 포켓몬카드 2000개 10분 완판, 접속 오류에 사과",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HSUQ0RnA3S1BpcjlTdDh0VzdWdTU5ODFGS0FlbUJLaTJ5SmEwR3dueGROdEZBZEFvZmNZWHpiWGhtMDBqQWI4TmpfLWlaaFIyZS1hZ1liMTJ6enVIREdOWlFDazZsbmE4aVc4?oc=5",
    "source": "https://www.diarypoint.com/",
@@ -26927,6 +26987,19 @@
    "regions": [
     "청라"
    ]
+  },
+  {
+   "title": "HEM파마, 암웨이와 개발한 유산균 美 첫 수출…올해 수주 145억",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wQ3Rza3k2d19Zc2lRbENFOW5IcFd0bkljamZiS1BuSTVEbTh4VkZnMzkzWGVfYjdWRDFRZG1xeW8yRmxxMUNLbmx5WV8ycEZUeWZXVmZLQU44UQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-24T07:16:30+00:00",
+   "id": "7f0354460e",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "카카오페이, 동대문종합시장에 스테이블코인 도입 검토",
