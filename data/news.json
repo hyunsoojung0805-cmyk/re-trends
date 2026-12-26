@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:17+09:00",
+ "updated": "2026-12-27T06:51+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1623,
+ "count": 1625,
  "items": [
   {
    "title": "총수도 없는데 '대기업 딱지'…노후자금 굴리다 날벼락 맞은 공제회들[부동산AtoZ]",
@@ -349,6 +349,21 @@
    ],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 데이터 센터의 성장이 앰페놀(APH) 투자 논리에 변화를 가져올 수도 있다",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTI0Uzg0R0U4cmd5TWpseERzc0U3NHQxWUtGdXQ3NEtsNUk5UXY5NGt6U1dZNXVNS1ZRRDdLT1dneE51NW40YmsyMlg4dk5hSXNLSlRLaHk3UjJxYXlBM3ZoX2FvZkQyNjZJNFpYSHRuYlRlOU1tOUg2dlFrUmtiRGhVeGNxZ9IBiwFBVV95cUxOVU9NT2Y0NlItVVpxbzhHc245dndsdlFFelJyVTl1Zm1MTEdZTnNPTVFSWWo3SENVTzhKaWk4OTVUNEtuM09lMmZlNi11aHI2VmZzdENTMTBJTTlnS1NKWGQ2ZVloTlFVMGJiWjdyWDRqU1ZiNWxfaW9FbkRrRDRkU1g1NDhGUmZJQXZj?oc=5",
+   "source": "Simply Wall St",
+   "source_url": "https://simplywall.st",
+   "published": "2026-12-25T19:12:41+00:00",
+   "id": "79b132045b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -10165,6 +10180,21 @@
     "capital:investor"
    ],
    "source_url": "https://www.sedaily.com"
+  },
+  {
+   "title": "매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YR0tpVnduT05nQl95enllcE9nQzhrZ0t3eUVPOXhwMFdEWlExeDE3Z1FDZGlWaXV5NGpBUl96TU9zUU5jaTBxOVV4aTZTZEFRTTFEMU04b205QQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-21T21:00:09+00:00",
+   "id": "29cac251df",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "주택 70% 민간 몫인데⋯시행사 위축에 흔들리는 공급 기반 [집 지을 사람이 사라진다③]",
@@ -25465,6 +25495,19 @@
    "regions": []
   },
   {
+   "title": "“미국 주식 팔고 코스피 사” 파격 혜택 줘도 안 한다…‘서학개미 유턴’ 반짝 그친 RIA…37% 급감 [투자360]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSNUJNLUYyV0IxdkVjU2tocFRjY3RLeGU0bkhrRkhHekNBLURMNWZvSHB3QVhCZDNrMWpndFRqblJsenl3TGtkTFdmY0NqUzdjNHlNZlhZWkxsZw?oc=5",
+   "source": "헤럴드경제 미주판",
+   "source_url": "http://heraldk.com",
+   "published": "2026-12-26T04:40:00+00:00",
+   "id": "f08bea52f4",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "전력 6배 쓰는 데이터센터…일본 주민, GLP 상대 첫 소송",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZXNxaTltc08tREhlX09lTkhhZHA2SUJIMG9nXzJGN3E4MW9iSXBEZld4UjFmOUZhalUxdG1lX0l0VHZhNnFTS1N3WTRrbGdEY0tQclpMdmhFMHpaV0twRURKdTBWY3B3akZndW9WRFNVa1hqZE1qQ0MzckZ1RXh2bA?oc=5",
    "source": "글로벌이코노믹",
@@ -26680,6 +26723,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[美증시 특징주] 데이터센터 테마 대체로 상승…아이렌 등 클라우드주 주도",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iWTBDZnB6RVJLYXMwZ2tGTGtuQXJRVjM2VFNHQjV4SFo2ZlBsOWg2QlA3b1hqQUFTb3ZYckJCbGlpTFAwU0prZExIQXJNYkk4eGVyaNIBWEFVX3lxTE1vbEtQOEVPbm9KVjNyWlRnTWZGQ2loNjZUajhsRGNtelUyU05XUVdZZFl2dmFFX1pIS0ZnQzBFMVFJeE1NRFlBVTRCSnN5dF9FYVZqXzhHSWU?oc=5",
+   "source": "미디어펜",
+   "source_url": "https://www.mediapen.com",
+   "published": "2026-12-24T20:17:19+00:00",
+   "id": "c5d1b4b05b",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
