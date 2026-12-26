@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:19+09:00",
+ "updated": "2026-12-26T12:05+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1583,
+ "count": 1584,
  "items": [
   {
    "title": "잘나가던 재건축 날벼락 맞았다…상가가 애물단지 된 까닭 [이슬기의 새집다오]",
@@ -172,6 +172,21 @@
    ],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "EU 인프라 훈풍 탄 국산 건설중장비, 2년 연속 수출 증가",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KUzRDU0pNSlVEUHNXQ0NMTVM1S0VRUHpGMy1keFROTzFlNTN0TlBzbXdIYXBUcXo1NHEyZU1abDNxNEhpTk9IQmliek40TmhFeEtQUFlnRFdaa2VZVEsxd1lBYw?oc=5",
+   "source": "더구루",
+   "source_url": "https://www.theguru.co.kr",
+   "published": "2026-12-25T15:00:32+00:00",
+   "id": "cb615e9745",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -27657,6 +27672,19 @@
    "regions": []
   },
   {
+   "title": "[단독] 단일종목 레버리지 신규 교육 이수자 38만명서 6000명대로…반년 새 98% 급감",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6NE83LWIzN0pjM2xVNV9VdkVqaUo2V0dKMW0tbGxBOHBqT3VOcGtFTEtBaGtrZXFDa0NSX19SWkZQV3V1dFB3YktYZjBaQ2NYOTFNVzlBMA?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://mbiz.heraldcorp.com",
+   "published": "2026-12-24T01:19:18+00:00",
+   "id": "841d0899e0",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "신선고, 17억원 투자 유치…AI 데이터센터·콜드체인 시장 공략",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IblViUTFCdkRwM0M2c1VHSTJCTUotR3JDcXlKM0ZKTTJMXzVwaVFIX1lRMi1aSERXNF9HV0lJY21qRkdzTzdRVmRlcU44OGJvMnNEaVFSTDI4ZU9mTS1DUTI1eGJZT1dPRWVR?oc=5",
    "source": "내외경제TV",
@@ -33128,6 +33156,19 @@
    "regions": []
   },
   {
+   "title": "이마트 “앱에서 주문하고 고향 매장서 픽업”…설 선물세트에 ‘오더픽’ 도입",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YbU0zYnR4ZnpBZ0dxRzNNcUtiNUV4RUpQeklpV1N5Q2xvX2ZvdmtPUUhKUE9ROWY1QTNwMmlsTFN4VHpkcmtlZ0x2R2QwVnBpakHSAVNBVV95cUxOSVA4MGZRbjR6WWx5SDU5M2JJN09hLVlOX3I1YXJINXVsMEJuZlBvWm5qVFJBdFRtbFFSRndwcGVoVUpMMEFvWHhwQ05pYW1CZC0tQQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-22T05:56:38+00:00",
+   "id": "ffe9e68970",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "KB자산운용, 코리아AI데이터센터TOP10 ETF 출시",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUl9rdENmWUwyS2FLZ2FaYkxnWmw3cUtlTTlMRWFoU3NYZXdUblEyZExYWjg2ZDhxd05jVFNTZ3ZKemhhbUhISzdCNXc1Ymt3WkpMVnNqck5SdE5mU1l2bkR1ZUYxTWlr0gFrQVVfeXFMTTB1NXQzb1RWUTJRWlk1Vzc3eFV3WFVXTEhhdENmS1VGSnFrV18xWmhIb3ZONUtTVkE3UlJtOXV4YURRM01YbnJvUDBxNE5NdWJJc1NOUU91NDJRRVdncl9LNHdUZ2R6RWNfcjA?oc=5",
    "source": "현대경제신문",
@@ -33504,6 +33545,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 설 선물세트에 ‘오더픽’ 첫 도입",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlUkNMMUdQamIzalFCa0xPeVVQdTl3NVNBaTg5enQyMUF6YV9LcXVwMjBpeGVtLWV6ODFuMGtyRlc5cUZPMWRFNEw1OA?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-22T05:00:12+00:00",
+   "id": "52f813d91d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
