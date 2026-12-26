@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:06+09:00",
+ "updated": "2026-12-26T20:49+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1599,
+ "count": 1601,
  "items": [
+  {
+   "title": "할리우드 전설의 반전 이력…클린트 이스트우드는 부동산 거물이었다",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bmJPYjJTR3Mtd2N2UHM5RDNWdE9felA2SG0tWHZuRlNlS29wVVlDdnQ4SnE4cWhWUnlvdFl4RGJHUGhvVlg2RUFJNFNaZ1F1NGg4bVkxRThPTjBjMXJ0Vw?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-26T11:19:47+00:00",
+   "id": "5928f282c1",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeWJHUUZINXVSVGItUDlCOU1LWlVSWTJmT3UtbUxhNTVjSFdJZmlzaWI5azdIMzYzMWNrMGUxcDNMUzBtd2JsSnl0RHJMX0tybE5LZnBpN0ZzamEwQlhuZUc0NTctM2hnRUE?oc=5",
@@ -3966,6 +3981,21 @@
    ],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"주택부터 도시 개발까지\"… SH는 진화중",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hbXhySGdMZXRFNUlZQ1hibWdFeHVzZUxLa1FDUkJHOUx1OEtMMGQ5RzdlYkdrRUp1TS1EdHRvcWsyY283c0NWal9TUzZqOUZES1FwNHJHUVA?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-23T08:16:37+00:00",
+   "id": "4d80d6f376",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -25093,6 +25123,19 @@
    "regions": []
   },
   {
+   "title": "도쿄 주민들, GLP 상대 소송…일본서 첫 8개 데이터센터 건설 중단 요구",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0ZvSTFVYTlWbm9xRG1ObjF0aktxQl9OM283VjF6d182NUwzazVqdWp0RzA0c2xwRnFCTVJxTnJwcjQ2bGItejBTWTlBYUVIYW9qbUJsd3hrWjZYXzhTUUtJY2oxQkNIM3pfeV9nZ2dodVpqT2h4X1E5a3hTUlVvN1VB?oc=5",
+   "source": "Cryptopolitan",
+   "source_url": "https://www.cryptopolitan.com",
+   "published": "2026-12-25T22:52:11+00:00",
+   "id": "9f2ccc09aa",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "신세계百, 부산서 ‘신인감독 김연경2’ 팝업 선봬",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12UGozdUc1NW9GZWcyMmQzb05iUVloR2tKbWpfY1RyakwtbWxMYngyVFlKSTNCOVIzVmhweHBMVHQzdVczWjd1c3BoeHl2Z0pHcUVjREQzdXV1eGRoV1lkZG8yZm94NHBuaVBLYm5kYnI4MjjSAXdBVV95cUxOUmFhOFZEbUdtVHRodzd1SXU3czlwa2FQMkxVX20zemlYV3VNTnEydDJJc3RuQjV5VkU4Qlowdm11S2tObENKaE9CazU1WjZYSlFyRHUxa01TT1o5ZFpMeEpRTGxLZEF0R0NuLVNQQjVVQXRLTldpVQ?oc=5",
    "source": "핀포인트뉴스",
@@ -36007,6 +36050,19 @@
    "source_url": "https://www.gnmaeil.com"
   },
   {
+   "title": "[전문가 기고] 바다의 프런티어_삼성중공업, AI 해결사 되다 (3)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZQ0oyeGk4bU5NQ00zc3RYOVFCTFdyUmVyMVh6VXM1Q1lOdjkyRjlEeDlWOFE0Ny1KM1J6ZjhCV0YzSVhSSmdpYThQQXRrN0wteVh2NTdhSkluMjUySVE?oc=5",
+   "source": "부산경제",
+   "source_url": "https://www.bseconomy.com",
+   "published": "2026-12-21T12:10:32+00:00",
+   "id": "075a35bf34",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "블랙스톤 디지털 인프라, 아마존 계열사와 50억 달러 규모 데이터센터 합작 지분 인수 완료",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LdGVKcXRVTGxNeWlhQkYzWjRMMW1BQlRlazBsYS14di1sUzBaU3FWd0VkRGtNc1RTUkRxUEl1aFdwSVZJcnoxR1JYazQ1SXZyYmlWNFlITDhBR3VMSURISlJQdEJ2dGtRM05kY0xrSEdSNnM?oc=5",
    "source": "데이터투자",
@@ -38773,6 +38829,19 @@
    "source_url": "https://www.m-i.kr"
   },
   {
+   "title": "이마트24 초저가 택배 통했다…올라잇택배 이용 38% 증가",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JTFJzQXY4WWFNaWJrWnF4d1VoZ1ZGUTgyM19WV09UQURaVl9jQnB0WDBBNWZKb09FZnphb0JxVVI5Y1pHaUt6QjVValoxVmFzRGFMajNGYU5FNkxTLWFKQ1prUEpoelBjREtyQVRkUEItTHPSAXdBVV95cUxNWHdHb3dEZG9ZRHBjOUktb2N1OUc5TEdEaHlmZE1mUmdWaXN5NEtfd2xrOWJjNm0zaEdyaWVKVDhGZHB0cVlDQTNENklsNVFwXzRkRTVzUl9LQXkzVG9wOW56Z2Y2VW0ydHdDOGk4c3U3Ynp2ZWwtSQ?oc=5",
+   "source": "스트레이트뉴스",
+   "source_url": "https://www.straightnews.co.kr",
+   "published": "2026-12-20T00:15:00+00:00",
+   "id": "f564cb8d20",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "고성군의회, KTX 역세권·읍 구간 지하·교량화 촉구",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83WkhNdmdkck9DenpWSXE1R2xpMloyWmRNU0JtQ3laUERNMjQ5WVNxa0JuZmx0Z29KT21xdkQ0RGZMUGNpamdFQjF1MC1UR1RkbFNEa0Q0RkVULXh4ZFkybDVqNjNTR0ptd0E?oc=5",
    "source": "경남도민일보",
@@ -41242,6 +41311,7 @@
    "regions": [],
    "raw_tags": [
     "development:datacenter",
+    "development:logistics",
     "development:mixed",
     "development:retail",
     "shinsegae:group"
