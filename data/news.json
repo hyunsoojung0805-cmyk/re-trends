@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:09+09:00",
+ "updated": "2026-12-27T02:47+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1617,
+ "count": 1619,
  "items": [
   {
    "title": "AI 호황 2027년에도 이어질까…데이터센터 투자는 수익성 검증대",
@@ -792,6 +792,21 @@
    ],
    "regions": [],
    "pro": "네이버페이 부동산"
+  },
+  {
+   "title": "새만금, 현대차 9조 투자로 재시동…내년 3월 AI 데이터센터 첫 삽",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5M3lYTEt4MXVEUnpldkEwMDdJNDZUdXNqQ3hBUU83WWxMVmd4VFJkQUc2eF80ZGxWRmxST3A3UTR2WjBkVHgzN1pkVDg?oc=5",
+   "source": "한국AI부동산신문",
+   "source_url": "https://www.kairnews.com",
+   "published": "2026-12-24T23:24:50+00:00",
+   "id": "d7d0d7d040",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
@@ -1718,6 +1733,21 @@
    ],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2026 도시정비 결산②] 서울 알짜 핵심지 시공사 선정 ‘시동’…건설사 선별수주 강화",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12MjQ3bjkyR2I5Zi14bklnYVNTWG9kT3ZlbDNDLV9PNUdRNXFPbW1qVEhwd21RYzJTOGEtWlQyY2o5dzFiOXVJRHRQbjJYNVZac0tXR3AwTXZuNXBuVUprN3BsLWJQeWQxUW130gFvQVVfeXFMT0pUeG5KSzdOQ3N4bDdZamUydUJEUXhQUTFPVmFPS2c4VTQzcEt5TEVWTHRfRlRnNEJXZFU4RmxkZzJVMVFYdXNGYlVDSWpfSHY1RWRBQkxZU2VnNktlWDZXUDJJSGljRkZBeHJaaVM4?oc=5",
+   "source": "한국아이닷컴",
+   "source_url": "https://www.hankooki.com",
+   "published": "2026-12-24T06:23:12+00:00",
+   "id": "4bd42fdfb1",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
