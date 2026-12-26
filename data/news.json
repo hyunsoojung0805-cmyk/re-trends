@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:21+09:00",
+ "updated": "2026-12-26T22:24+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1602,
+ "count": 1603,
  "items": [
   {
    "title": "이마트, 동서울터미널과 센터필드에 1조원대 투자하는 이유",
@@ -14550,6 +14550,21 @@
    "regions": []
   },
   {
+   "title": "서울 영등포 '이레빌딩' 매각 시동…젠스타메이트·삼정K…-증권플러스",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ucmota2g5MXNQa1dGZ1BkdFdzc0ZNTkNZOXpmNmtZUF9CSlJfbER6UUxUU0hyNkQxcWtXT2xoYXRJVWpINFlSbTNpUGFGb044a1phenBzOA?oc=5",
+   "source": "증권플러스",
+   "source_url": "https://newsroom.stockplus.com",
+   "published": "2026-12-20T12:45:00+00:00",
+   "id": "b9384315bc",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "부산저축은행 부실자산 매각 성공…14년만에 2132억원 회수",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wMmo0cjNuVTd3SmlfVFdGTkxzTGJINW1YaV9GNldUVnphRHB2LUZpeDVCTXFQbENtTkNILWxSUGxiUTFpZ2NtZzY3MlNIc3VyTXhxR3d6UlFUdUt1QmFZbTdGa0ZMVF9XWlkwcHVRQUV5eWVZVnfSAWZBVV95cUxNUGRudHVzWl9HQW5lcV9oVEZSeXQ3VGxPLWhHby1kcTRVWkRnTEYxaHlKbTAyRzduRHk5b0I5RTUwaXNENEJkZXIwYW5mdEtwVTFMYW95dEFKeFQ1TXR3aHJqMTJOWkE?oc=5",
    "source": "동아일보",
@@ -24915,6 +24930,19 @@
   }
  ],
  "hidden": [
+  {
+   "title": "Vingroup, Sun Group, 그리고 Vietjet은 베트남의 인프라 개발을 위한 다양한 해결책을 제시합니다.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTBIVWVMSEtGR19SV2E4RXNmdWdIOVhxcWhWODlQNFN1WTRJWlhVdGVxUW1rbWJna2ZiWGM1Yld5SGZ5Y3YxbDB4bHR2MUpySE1SazB5YnZvbk5NeVY5TG1uX242RVJaNHFyNDV2ZjZEN3gtNmMwbkQ0SE1qaVBMTzdfOS1KdWI1UUJjdm5LR3JwdFA2cFdhbzZpaDFKVnlTSTQ0ZFdB?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T11:05:06+00:00",
+   "id": "b58b69053a",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
   {
    "title": "국민연금, 국내주식 투자상한 26.8%로 낮춘다…수급 부담 커지나?",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FNmVJUlJnV0QxWDY1VlZwX2M1YVpuS1hHOG1mV3BCQWxBZXFkM0k1UkhlQnV6RzZ4Y1pYYmZWR0t4cDZSZS1SaUJhemcxOFhFdGN0NWpGTXBhWFIybVR2YUVrUnZUQW1nTHpKcA?oc=5",
