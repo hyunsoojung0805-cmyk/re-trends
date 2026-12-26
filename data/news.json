@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:48+09:00",
+ "updated": "2026-12-26T09:19+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1574,
+ "count": 1578,
  "items": [
   {
    "title": "영업익 두 배 넘는 자사주 매입…한샘, 자진 상폐설은 부인",
@@ -831,6 +831,21 @@
    "regions": []
   },
   {
+   "title": "동부화물터미널 49층·620가구 복합개발",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sQkNab0RDTEdJZGY0T25veGE1T25Ra19EWlo1eGYxWHdZQm9Rem1xWFlrZGFqdDQ5U1ZMTkEzcmVhdkp2di16SmphWjlQZm1uWDZWUUhYMzhzU0ZBa3hsNnZvbmstOG8?oc=5",
+   "source": "국토교통신문",
+   "source_url": "https://www.itbs1.co.kr",
+   "published": "2026-12-24T09:05:52+00:00",
+   "id": "6f39f72a94",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "여의도·용산 公기관 땅, LH가 사들여 주택공급",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBudTFESWM1Z0d2T1l1eGpzUG54UmNjRElOQ3MzTkZzS0w0RE1UZlVDN254d1pBeVQ3Wmx4ekdteWJYVlRfZFFSSW1xa3FVbFYtWEJCWU9ETGlLdw?oc=5",
    "source": "한국경제",
@@ -1150,6 +1165,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "삼성전자, 내년 반도체 초호황에도 완제품 사업은 ′살얼음판′",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3YUNCTDlBRXlFX3ZqM09Fc1hYd2VqOGlmTWhjUVBVTG9RQlFUTjZNRzI3T2RzSWtHNkhFVy0xM1RPbHQtVmxCalFOWDB4TlFhR3g1UkRYQdIBU0FVX3lxTE4yLVNMak5nMGRnRUFpbFNmNDFMT0pCUGlvQzZGM3ZsUFh5MnE0SWlvMDRaOUtDR2tFOTVQVllSY1BPWHltdWRhaVl6cTFGX3BRaURn?oc=5",
+   "source": "KPI뉴스",
+   "source_url": "https://kpinews.kr",
+   "published": "2026-12-24T07:23:48+00:00",
+   "id": "459d960c68",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -3857,6 +3887,21 @@
    "regions": []
   },
   {
+   "title": "AI 인프라 시대의 새로운 변수…전력주·반도체주 옥석 가리기 시작된다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54Q1VTd3dlZ0UxOUVxUlBTMWx0SUY3VklTYXNDRjY2TUt4ckRuUEZRS2hMdGplbFZkTHo0dEhFUks3YXRTb090ZkZsX0Y3YnhuZTdibjZDamlWY3hVOUo5Z0thY3pwMzRGemRDRnIyYjgtUE3SAXdBVV95cUxOU01nR1Y0Q0dmcWwzWHZxRnhWZklteGZLU09sdnBuMmp2elZoeUg3RGNkb2JJQnFuY295b0VBZjk3WndRX3N0TzBkczF2V3hWUVNvRlJ4MXA0dFJNbzJYNnpTNVVHaUFzUmRxc2p3dzkzbVUtRHBfYw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-23T07:54:46+00:00",
+   "id": "cc45ec3900",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "폴라리스오피스, 산학협력 확대해 미래 AI 인재 양성 나선다",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81QVFHRzFvdFlZNDREd0RVTGFLSTItNmtEeTR0R3ZIM2xyQzlNV3RoZ0ZYdExWaTI0Z3FJOF93R1g4NEdCaEk2azZaQkNIcVE?oc=5",
    "source": "딜사이트",
@@ -4795,6 +4840,21 @@
    "source_url": "https://www.energydaily.co.kr",
    "published": "2026-12-23T04:24:01+00:00",
    "id": "ccb6dd9326",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "SK호라이즌 출범 초읽기…전문성 강화하고 투자 효율 높인다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6Mnd2cFVrendYeHFDdnNNQTJ6U2ZnaUJ5WW9zN09JSU5TREFzNzh5Q1M1UE13LTRfWUw4YVRKZEZTemZSbXl4TkhqUXNJeHVLMkxvM24wLTMwUdIBVEFVX3lxTE96Z04xZFI1QVM4eEY5MWprSnVGVHF4SDBaZ1duNHhpYW5PVXZ2aUdQLVQxaDJ2YkI1U0lhbER1aEE3NGhHUG9lclg3Y0RLM0xSRWJmZQ?oc=5",
+   "source": "더팩트",
+   "source_url": "https://news.tf.co.kr",
+   "published": "2026-12-23T04:14:14+00:00",
+   "id": "c21ba231b1",
    "tags": [
     "development:datacenter"
    ],
@@ -24492,6 +24552,19 @@
    ]
   },
   {
+   "title": "“다음 월급날까지 얼마 쓸 수 있을까” … 은행 앱 속 AI 금융 비서의 작동법",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mdG5UQjFyQXJ1YTk5MUNnbzJQWVM2bnE4dmJYLU43cDRCM2I1djlnRE5yZ0hGY2lqcEtjY2EyVzdZZzNXT25RSlF6ampQUQ?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-25T21:00:00+00:00",
+   "id": "0aebd55ff2",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "‘영국 국민 화가’ 터너의 600억 로마 풍경화 … 로스차일드 상속녀의 신혼여행도 중단시켰다",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wa1VTUjBYcGJ0WmhnSm1Ia3FlTDFLVEFJM0JFbHFtU0RoUlRtWmV1WnJCNGpzT0otZWNPclVlWGhXTVBwdWJvRVRpVWJHNzhwZFBvcg?oc=5",
    "source": "매일경제",
@@ -24712,6 +24785,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "엔비디아 투자 148건으로 급증…이수페타시스·한미반도체에 '쏠리는 시선'",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOTdsUnB6bVJrSHltRVNOdGZZa1R3NlFKR0NXUnBjQklhekN4TmpKSlJxRFdfTGhaMmxLODhlLUpfV2xJQi1FcDZlYjlMd0ZQNG5hYzJlbmlaaWlyMzMtZHF3MjNjX04tRWU0OVZNLTRkbnfSAXdBVV95cUxPaTZtbkNDTjdVekltQkVaa0FUMnlJMXNPQlJZX1gtc3Z4UC03VVpic2ZnWFdwdFNpSE8tQnFJc3NaY0VSZXJjYWVFTTZJblFFS05zT296ZElwZDJZRTRGeWlPSkZDUUlVS2tyclRscldRbFd5RERsYw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-25T08:32:33+00:00",
+   "id": "4e1b5268a9",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -29912,6 +29998,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "에머슨, 아시아 성장 동력으로 한국 반도체 산업 주목",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uRWRmWmFGNWJjSDJ0N3N0WFgwQi02cmdYRjI0VU9tTF8wa2tXN0Rfc1VMRmlTMm9TdEJjeDRvbktyOUFsTDhqSWI3VWxwUUlWT3VrbGEweWpzQXhHRDZNS191TGI3UXp10gFsQVVfeXFMUE9YWWx5WUFxazdwVkRmbHo3RnZveFdDNW5NSDk2RFNudUhyRFAzUW5zTGdKdzItMGF0SGRfRG56UUk1UEphVU9mdG5YMlg3NF9IWG9oUFBNS1hsazBybmVkam52VlEyeXNaek9f?oc=5",
+   "source": "스타트업엔(StartupN)",
+   "source_url": "https://www.startupn.kr",
+   "published": "2026-12-23T03:28:06+00:00",
+   "id": "d024441e87",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -35126,6 +35225,19 @@
    "regions": []
   },
   {
+   "title": "구리 시장에 번진 비관론…AI주도 흔들리나",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZFFLYWR5RmtwbFRPWERsSWhWSE1abE1LUnhFa2lzYVVuLV9SV3E2U0w0dVdZNnpWRHZCZkpBZWVFaktkdVVzbWZlVHk3R3NoWmpNQjNlM3g5UkZMZ1MyNmEyQ0RNZk9UOFlVcWhOaElsZVJyYmtMUjNlYU45LVBoNQ?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-21T09:03:22+00:00",
+   "id": "40f126e7e8",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "청주 트레이더스 온다…청주TP 복합몰 착공 임박",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xN0JYUjdNSE5xNUgxOFEtUkc2RW5mVm5WN0lTSHIzb0U1QjdhSHktSzBZbm80ZDZQdWk4SnVkdllkbjZxOU50b1hxZk9rMWpTY0Zlel9ybHNGZ0ZyaVo2eDZmdmhsenVDbkhVWnRR?oc=5",
    "source": "충청투데이",
@@ -37833,7 +37945,8 @@
    "regions": [],
    "raw_tags": [
     "development:logistics"
-   ]
+   ],
+   "source_url": "https://www.vietnam.vn"
   },
   {
    "title": "스틱인베, AI 데이터센터 설비 업체 이온에 700억 투자 : 네이버 블로그",
