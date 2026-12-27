@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:48+09:00",
+ "updated": "2026-12-28T03:18+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1687,
+ "count": 1690,
  "items": [
   {
    "title": "아이언디바이스, 오디오 IC 넘어 전력반도체로…AI 데이터센터 시장 공략",
@@ -101,6 +101,21 @@
    "regions": []
   },
   {
+   "title": "아일랜드, 나라 전기 23% 쓴 데이터센터…“재생에너지 80% 직접 확보하라”",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnVi10RE83ZjlLZVYxbmEtRFN1M2ZoMGpkTWpZejNKMVEzbHFuUWJUUEdNeHQtOXFsSWpGUVJFeGV0ZExVMEJGRW1lb0FjVnc2cm5zdFA0LTFuQ2s0N19PLVRIcXpnM2VHTmc?oc=5",
+   "source": "OBC 뉴스",
+   "source_url": "https://www.theonetv.kr",
+   "published": "2026-12-27T12:25:37+00:00",
+   "id": "31e9e7f8dc",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "강변강서아파트 공공재건축, IPARK현대산업개발 시공사 선정",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cWt4VDI5dG1OZ0YtWmVNV0tGa0t4d05RUlBOTkNwdlhDTjM3UVZRMU9LMXhia3FUeDQ0czJsVi0xMVlKRlpKQmVGLW0xWEN5blAySXI1WWI1cGgzT2hOTHhQQnNYVmtS?oc=5",
    "source": "디벨로퍼뉴스",
@@ -147,6 +162,21 @@
    "regions": [
     "하남"
    ]
+  },
+  {
+   "title": "미 투자은행 3곳, 내년 AI 클라우드주 주목…변수는 설비투자",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40dE1IT3dFXzI1c0ZHUUN5c09hNzY5VXQ3Tml5VWZKa1Z2YXhHeXhmbkJWN0F6TkJHYWhPT3lrc3kyaHhHdXI2a1I3ZHVRZnpFRmE4UnJlNDZubmV2ZU4xN3NuYkJRcmlnU0VnYQ?oc=5",
+   "source": "머니앤로",
+   "source_url": "https://www.moneynlaw.co.kr",
+   "published": "2026-12-27T10:21:56+00:00",
+   "id": "afba0ef38f",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "코람코 과천주암 데이터센터, 주민 반발에 인허가 난항…대토리츠 사업 지연",
@@ -449,6 +479,23 @@
    ],
    "regions": [],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "구미, AI·로봇으로 산업 대전환…삼성 19조 투자계획 뒷받침",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sN21BczFWeGFsTHFwaFhFSFNvMFRlaGV0aHZ4V2lDWkFBZ0E3NHI2UktOYk1yTVJ4Y29WQWUzS1VERU83aC1IUmIxQ19ORzVzWmVnMzdOdmlpMFF1dEszRkR4U3hhM0dYWl9j?oc=5",
+   "source": "영남투데이",
+   "source_url": "https://www.yntoday.co.kr",
+   "published": "2026-12-27T01:08:44+00:00",
+   "id": "fe37664fed",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "서울교육청, 옛 공항고 부지 공공주택·체육시설 조성",
@@ -26579,6 +26626,19 @@
    "regions": []
   },
   {
+   "title": "꽝찌성은 약 400헥타르 규모의 친환경 데이터센터 단지 투자 방안을 검토하고 있다.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd01DelJ4NlZoUERQZ3NQajJ5OWxQa2JZVDdfaTZBTG1wQTJ1czFrZ1A3Q0FJNG5CZ2tQazFEUnIwNEZzZ2ZvNmx6cVdWTUlPcjBvY3VmbkZQdDhyM003a1Fza0dPYjNoUmZodkF6U3hTZzNKTi1GVG5XY3VwUXlYWDV6cVU3YlE1ZUNVNjd1dGJaN2JXMnpjQjB3?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-27T06:47:19+00:00",
+   "id": "4bad81574f",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "“국장 투자만 하라는 것 아냐”…개미 해외투자도 존중하는 日 정부",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tbjl3S21RR0lqbk1ETEh6SkVDZHVBSlJDM1RqSkxibVU3VWNxUHd1MEw3VjJMSEQ2OHZIUGVQelFhWkVPZ2V6N0VFRWpwYV8xaXdyVA?oc=5",
    "source": "매일경제",
@@ -27151,6 +27211,19 @@
    "source_url": "https://www.vietnam.vn",
    "published": "2026-12-26T11:05:06+00:00",
    "id": "b58b69053a",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "껀터시는 가공 및 제조업 산업축과 산업단지 조성 방안을 연구하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEdtUWh4TzRYaExlanZXMUs0SHVyckRQbXppck9Ib01RTVY4b3lTLUpNdTNCVEt5WlFISjJMLWlEclc2RG1ZTE5Xcjl3Y3UzcGpiVFVKWUNqWHI2Vk5wdFdUTXpTZC1Hc2lSYlcxRklUNnVGNTdpbFRfZlFnQWlvRGZfbEE5cmdDcEVaYTNSQURyQ1dIa2NZZzNpMjFWampuMzZMMmVXMnI?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T10:33:02+00:00",
+   "id": "65b048f2ca",
    "tags": [],
    "raw_tags": [
     "development:logistics"
