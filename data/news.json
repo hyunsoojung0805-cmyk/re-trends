@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:42+09:00",
+ "updated": "2026-12-27T18:22+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1659,
+ "count": 1662,
  "items": [
+  {
+   "title": "AIDC 투자 붐 꺼지자 반토막… 동남아 개미 계좌도 '파란불'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZSkNoTFFMUTBXMmlRbUk1NU5mdTNGTlNrTmhwOF84eTVwTjhQX0xLVVpTNVRkcVRGZHpaeHNnVUNKZ29sSkhQT29SclQzNFhmYTNZTmcxblBLdw?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-27T09:07:59+00:00",
+   "id": "d9efd0c37e",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "월가 내년 AI 주도주 주목…초대형 기업 1877조원 투자 전망",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nOVZUYTFRODRkaW96Qmx2MXM5NU5WcTdwY0ZrTGo0eFY5RVRPZ2Q4RzMwQ2NFU1JZSTUzeUNUcGtpaGp0YV9pUzlCODdPb0FRbWNmYzdBc0Q4NzFId3ZOWUtDSFRST0NvOUtoZ19jNA?oc=5",
@@ -447,6 +462,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "청담 빌딩 매입한 이정재…임대료 웃도는 이자에 월 2800만원 적자",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NM3JmMmRNSUpXRF9xa0tiSmZxekVvM2tEc2JUSm13RjBXdGk2dHptaUg5Y0JMbWRSa01uekxxYktlM3RLazNZbWtYZjBhT3FKbFh4MzhtQdIBXEFVX3lxTE1faVd0YURMci1iSHNUNFZxSHFQamg1aFpXbGEwX2JVZUc2VEFmWGR5UmFoWGowRWdWakhZeS1pcVpPYmxFU3Nxc3laY251bWRROTZqbXFUSHgxR2do?oc=5",
+   "source": "기독일보",
+   "source_url": "https://www.christiandaily.co.kr",
+   "published": "2026-12-26T01:22:21+00:00",
+   "id": "c3b62b50fd",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -3783,6 +3813,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01NG1IMTYwbkl1dXVpNzRORFlBSmlSU1A2Qm5wS3VDT000eXNVU3NPTHRfRnVNMWUzdkRWWi04Sk1KVzFzZldub3RKVkp1and4RS1B0gFYQVVfeXFMT1YzVmZsdWdaUmJSdDNYQWZRaWRwbl9rVTVqNDdMSzc0OXdqUDV2LS01bkxKNkRXMjRKdlNJZFNYSjQtWDVVOGhiSTBHZXU4cFlfdXE3aXV4eA?oc=5",
+   "source": "SBS Biz",
+   "source_url": "https://biz.sbs.co.kr",
+   "published": "2026-12-23T22:47:00+00:00",
+   "id": "b5e05b3dfb",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -25798,6 +25843,45 @@
  ],
  "hidden": [
   {
+   "title": "25억 빌딩 사서 신축한 최용수…가로수길 성장에 차익만 '190억'",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvbF9hTGRiSGZQY080RWhjZ2hRajkxdUEwWUE5NmxhTDZWNzIzYU1nSkdyNmRsYlFGb05NUXFUNFl0WlF5TnJjX24tWHhrTFNRcEFzdUVRRWJrQk5JX0ZvZNIBeEFVX3lxTFB6NlFXRVVvSEtFTC1SWlhHZGJJZ3RLRUVTNGRFNWw4aVlMQm9RWFM3VmFYVjlDNC1sLWtWV2hYYzdPWTZYS0ZFbEF2aHJ1Tmh5dUpRdlk5VFhkLXZ5bEcxc2pkcjI2TVA0OHNYekg4dmtJZmg5MWlpVg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-27T09:13:00+00:00",
+   "id": "e3ed875248",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "대미투자 1호 사업 일감 가시화…HD현대일렉트릭, 美 변압기 수주",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FdmtZVElZekJoU1gzUFZNU09mQUlwOEpZeG1RaE9oTFh6cHpSaUZZNl84TDBza2hNbC0zRnlLSHRwTVhHOGFtT1BkRUdIYUFLVTBJcg?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-27T09:03:00+00:00",
+   "id": "01ef26ab4a",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“차라리 전 직장으로 돌아가겠다”…금융 전문인력 이탈 조짐",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8taFpvQ01aeXpRQU9HVkRXN0FSMUVJa3E5SWdSZ0pBTW9iQTBsN3BQbEVaVDBjbVNUakR4cWwwUjlUcEZ5V1ZuaHJqaUFOdjhuOWfSAVNBVV95cUxPT21QWU5lTW1YR3luMEZvUGdhbXRIQThhX0RYWmlYcFhPTlMyaUlGTWI4Z0VKVlFTQmpuSExfNW1rWXVPa3hpenl5ZW9vaXNVNFA2cw?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-27T08:44:29+00:00",
+   "id": "72c90bc37e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "[단독] HD 변압기·두산 터빈…텍사스서 일감 챙긴다",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zWDJaLTdsM09DWWFYdzNIU1pYR2xfYTBia0UtbmhfUVRtMmVvQ1NJSTZJRU9nY05FSngyTVV0UmtBV3JJbm1jQ3lVSUVfQUZMRm1RT1ZR?oc=5",
    "source": "매일경제",
@@ -25991,6 +26075,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "음성군, 내년부터 전입지원금 개편…대상별 혜택 달라져",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aQWRNb1REeFNOWkFqUWY1SGowUXJIbTVYanJoWFpCcGtDSzN3WFJFMXNsZi1jWHZ3UnFfcTE3MkNLRVQ4MFRvZ3M1bWFDcENiN1RKQ2l0UHRfRnVFZFhZcGlOcXRleUV2cWhN?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-27T04:54:10+00:00",
+   "id": "e3bce90580",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -26333,6 +26430,19 @@
    "source_url": "https://dosyahaber.com",
    "published": "2026-12-26T13:58:00+00:00",
    "id": "0fee813ddb",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "까마우시는 2027년까지 총 106조 VND의 사회 투자 자본을 동원하는 것을 목표로 하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3dDdE9Ial9Vel8tT0tfVkpQTW9DMjdxeHRUVjVObnN6NUpja0JjVTJ5bE9PUVhVOV9reFoxZ09rbjhkY3NBNkMxcGNEOURwZ2dXNDdnU2E5bnR1X0E0ZE1zTC1HVHVJcUNJYzBEMmJ5WG44SF80cXN0ZkVoenVtVHg4ZEF2ak1qalJwQVdSZ21TZXZxSDJfWQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T13:21:19+00:00",
+   "id": "b717549f5c",
    "tags": [],
    "raw_tags": [
     "development:logistics"
@@ -27349,6 +27459,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "백화점 빅3 인사로 본 2027년..상품 경쟁력·전문성·미래사업 강화",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MDBoNy0teHFCNFY3SU1PYW4tUHk1QXFpbWpyZkdubGo1aW1LOFJLSzlVTmtzaWNDY0tOODRHMG9ncUhzaXNNVTV5T2hUTDNfSUE?oc=5",
+   "source": "한국정경신문",
+   "source_url": "https://kpenews.com",
+   "published": "2026-12-25T02:16:21+00:00",
+   "id": "4429c3f8da",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
