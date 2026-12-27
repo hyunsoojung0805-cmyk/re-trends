@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:15+09:00",
+ "updated": "2026-12-28T05:51+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,58 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1693,
+ "count": 1696,
  "items": [
+  {
+   "title": "[2026 분양시장 결산]①대출규제ㆍ금리인상 속 수도권ㆍ대형사가 시장 주도… 지방은 미분양 확산ㆍ침체 지속",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HbGlMQ0t0cmd4dUstZjhfS3NjRmhHMktna0k5SjFyOWt1aEpxb1ZQcHlja1JpN0tVdUNrbXJkZmVhLW1IVUZtclVXMVgteElrOTY5aDJJNWpJbEVyblUwS3d0XzNpZlBIa2VJWjhqSjhJLWV4?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-27T20:00:33+00:00",
+   "id": "8e80164fe2",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
+   "title": "[대한도시정비포럼 전문위원 칼럼] 위반 건축물 양성화, 재개발 조합원 자격과 종전자산 바꾸나",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zS0pfZnVxRHd2ZlU1NzIycG9Zem9rV0FyWm52M1Fscy1XOGFQZ3hHcTNhVmdNcHdaYjMtUFktV1hZLXRpVVVweExUdjAybEZYdFhRMjBhN1JXNG9DODJ6RTd1VVljbmU2MWtMc1BLa0o2U2NW?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-27T20:00:30+00:00",
+   "id": "a9123eaec1",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
+   "title": "[이번주 재개발ㆍ재건축] 광주 신가동 재개발 시공사 선정",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EaFRMV0RUVnlZS2hwWmRmUm1zOS1pZHZCbGc3dnE3ZzI5OHdaXzZsRHBXLXdGQjZDMF9RYnZuMjR2TDBtT1dRNWstOXlTMEFHb3h0ekc2bngwTW9LbGhxYlZIdW5sbzdwNGwyZ01ZYWppR3M3?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-27T20:00:20+00:00",
+   "id": "14c99f3447",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "광주"
+   ],
+   "pro": "대한경제"
+  },
   {
    "title": "아이언디바이스, 오디오 IC 넘어 전력반도체로…AI 데이터센터 시장 공략",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mRVpCczdzeXQ0MjYzZXFSWmdva2dHa0stU1YxUHQ3SEltZzY2UTRCX00ySEZYcTMtQmlEY1dXXzZ2MXNoUGJGSEE1eW4zejhxZDY3U1pVTUdmTEFUXzFjNUlwbEJjbU5qQ0FLVi1UY2N5OXfSAXdBVV95cUxOa0o1ME5uaGRQRkhjTkg1OTVzbzN4RGZMVXR0MGoycjB5Yno0QVFuMTdqT0Z0WlhnUFBvY1J0YmZMRlRMSlVkc195NXZ1V0d2bl91VGc4VERRTXQ1aTRFejRTTVhZbGVLMGNrU19JYThreXBncVlubw?oc=5",
@@ -13835,7 +13885,8 @@
    ],
    "raw_tags": [
     "development:mixed"
-   ]
+   ],
+   "source_url": "http://www.ctnews.co.kr"
   },
   {
    "title": "광주, 역세권2 감사원 감사 청구",
@@ -26455,6 +26506,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "레스터 시티 구단주가 클럽 매각을 모색 중입니다. 현재 상황을 정리해 보았습니다.｜Hiro",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZEI5T2N6eDFpSDR1Z29BYlNQbW9uMGlLSW5UVVNReThKUnB3TXB1R0dTQzY4eGdRcG4tc0ZsRDhlQUlXOV9NRmhfeGxIdGJmdDNKOWU1Ukp4QQ?oc=5",
+   "source": "note",
+   "source_url": "https://note.com",
+   "published": "2026-12-27T11:58:09+00:00",
+   "id": "de4627dd55",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
