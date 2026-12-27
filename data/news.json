@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:21+09:00",
+ "updated": "2026-12-27T15:03+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,73 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1649,
+ "count": 1653,
  "items": [
+  {
+   "title": "용산 청화 재건축, 17년만 창립총회 '성료'…'정수연 조합장' 체제 출범",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01YlNoMjdJYkJsVmNKQ2c4M0M5ejhSMk1VZXd2VEszckhfSDUzd2w4WkViNWE2cTVTMEdtNENiYmNTYms2VUlzX3dGcnVYUUtHR3RNbHlHU0gyRHdsRDZMZEZzcHdBdmZy?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2026-12-27T05:53:10+00:00",
+   "id": "c9d864eacd",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "용산"
+   ],
+   "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "호텔 미식으로 보내는 2026년, 맞는 2027년 ②더블트리 힐튼 판교",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zcDJQLTduc25GOGswVkNEM1BXZmdrYTVSOGdNNjJzZzJCNjdrdmxOUTkzU3dBMmZpZWFHX2s3V3JCeV9QaXVRaU90NFpoOVRTRXYyS3VUVmI3a0tVM3Y2cNIBeEFVX3lxTFBXM3ZRa2wtX080b3VKMUZpOW5ROEs5T2lBRjJNVzIwTnptSk5WTVdMdkUxNHdwTFVJTmRhTXc5ejBSSldVY29PdnJLNkJqUk5PVHRqOEM4TFJBTjZ4VlpqWlgxZVAxS2d2Sng4YXBFaUdhb2V5VjFJYg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-27T05:40:33+00:00",
+   "id": "1e5c34b480",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "판교"
+   ]
+  },
+  {
+   "title": "크래프톤, 올해 투자처 살펴보니…모빌리티부터 AI 데이터센터까지",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WTXJVT3JFN1RuQXA5M3dDV0hoZzQwQWNReGtTY0FxZ0lZZmRTMkxpbmtoaFIyNnFfRGJyV1dIVVNqUjZHb2NNekd0SUNvTW1yYzcxckJB?oc=5",
+   "source": "지디넷코리아",
+   "source_url": "https://zdnet.co.kr",
+   "published": "2026-12-27T05:31:48+00:00",
+   "id": "46e9585ee4",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "구미시, 반도체 도시 넘어 ‘AI 제조 수도’로...삼성 19조 투자에 산업지도 바뀐다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TWHNJcjVNa3BuZ0pUT0kyWDVaTkhXcS1iMjNCRDNjR2F4QmdzakQ4LXhpdzFFTzVMZ3Y2Ym81Q3dDX1VWTGZOSGdVUy1WOXBaamFGaHNKQzIxVk9oQm94SGFfM0JTSnpQV1hB?oc=5",
+   "source": "프레시안",
+   "source_url": "https://www.pressian.com",
+   "published": "2026-12-27T04:44:11+00:00",
+   "id": "befc07eed4",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "138년 전 태국 왕실 세관, 럭셔리 호텔로 재탄생… ‘더 랭함 방콕’ 개관",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oSU40aEtOYm5NUmNSZWxFajdXNEFlWVVHejkxNldzaEgybHd1b09pRG1PZzEyZ0ptMDh4MFNHUU84VGw4aEpoaWRuWFc3Mk5RZ2UzWWJaVTgwcV9nQzU5c2R3?oc=5",
@@ -2573,10 +2638,12 @@
    "published": "2026-12-24T03:01:43+00:00",
    "id": "85ebb19fef",
    "tags": [
+    "development:mixed",
     "shinsegae:group",
     "shinsegae:property"
    ],
    "raw_tags": [
+    "development:mixed",
     "shinsegae:group",
     "shinsegae:property"
    ],
@@ -25639,6 +25706,32 @@
  ],
  "hidden": [
   {
+   "title": "구미시, AI 데이터센터 특구·집적단지 유치 나선다",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wWHZUVTBSVnlUZURQYkRjaXRRUGJPTHJpeU9ES2x5SVNrMFpFclpNSk53T0kwdjNmbmlqQkIwQXZJM0RYNlZPMVp0TDdGNWlTcHBGc0dfWFdvZHBpMDFobEtn?oc=5",
+   "source": "매일신문",
+   "source_url": "https://www.imaeil.com",
+   "published": "2026-12-27T05:29:44+00:00",
+   "id": "3f43b41226",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "내년 전국 민간 아파트 분양 18.6만가구…수도권 54% 집중",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16QXVReHc3cUlkbVU4X2dkbmRQcXpDWjVRZlprUmNRZVk0RXdwRWlUam1MbldlQVNYRGo1T21IOE1JVEZibXQ4ZVU3SDVhZlVmLUZWVkZZcUYyVHVMTy1jdWVqOVdDam9ndUY2LUd3?oc=5",
+   "source": "아시아투데이",
+   "source_url": "https://www.asiatoday.co.kr",
+   "published": "2026-12-27T05:16:16+00:00",
+   "id": "303494a4a4",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "하이닉스·엔비디아 ‘역대 최대 자사주 매입’의 함정, 주식은 거의 안 줄었다 [매플 인뎁스]",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPSE9TbV9abkEtcDhMNUFJWW9oWTdGM3QyUFV3ZDcydG5EZ2lRWUJ0NjJNaFVZNUo0U3RsTXplS24xUVJMTjJFUlRMQlpIalZQelE?oc=5",
    "source": "매일경제",
@@ -25674,6 +25767,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "장 속 블랙박스 개발…세균 스스로 DNA에 기록",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85d2hxclVRSjlQN1FGRVkwTllkdmlSdG1ZQjJqNUdxY0NsZDl6WkExZUZEaUdZMEJ1ZXNkNkJMR2Y3bFM1ZEViajFrS1BEejdGTFlBQVFLdjRlM0RTTE9sTHJlYm5EUFJsYUhz?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-27T04:53:57+00:00",
+   "id": "a7ff55791d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -25741,6 +25847,21 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "배준영 의원, 국정감사 ‘국리민복상’ 2년 연속 수상…인천공항세관 부실 대응도 추궁",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZa2o3SmdIaHVUUmFPekt1NDhLZFpVRzJtSEF5STdRbGRkaW4xWGlxSEoyOUdxeE1KUUVZMVF6S05ITVN5SDFSYlZvdVM1M1lnWUZERFNMeldzZTBBd2dWdGYtYm5hTHBhTDNqMQ?oc=5",
+   "source": "영종뉴스",
+   "source_url": "http://www.yeongjong.co.kr",
+   "published": "2026-12-27T03:16:00+00:00",
+   "id": "5411bb7e7f",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [
+    "인천"
+   ]
   },
   {
    "title": "교직원공제회, 전북 이전에 노사 반발…28일 야외 시위 예고",
