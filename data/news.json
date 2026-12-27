@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:47+09:00",
+ "updated": "2026-12-27T12:33+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1639,
+ "count": 1640,
  "items": [
   {
    "title": "개발 중심에서 코어 물류로 확장한 와이드크릭운용...엑시트가 관건",
@@ -2536,6 +2536,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "GS건설, 자이 전용서체 개발…내년 1월 무료 배포",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtWUcxQkY2SU16TlBqRmswdGRuYlBHRjhRb1ZMNmt5S0wyQUEwSXJhOXU4bDJ0UFAzT0tSWVNlNC1wRTI3X0dMeFVBeUlwM0l1NkZPSXF4bGZkRER2bmVOclZXNFNQLXVjTXh1LWNTUEg?oc=5",
+   "source": "코리아리포트",
+   "source_url": "https://www.koreareport.co.kr",
+   "published": "2026-12-24T02:45:27+00:00",
+   "id": "888482788a",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -25489,6 +25504,19 @@
  ],
  "hidden": [
   {
+   "title": "교직원공제회, 전북 이전에 노사 반발…28일 야외 시위 예고",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hMndZejMtMEMyVUVlYV9RTjNQOThuYTFfcmR5SHBjQ0ZVeThNNzVuOTF0TGZtd3JENWxQV0lvanpsZUxBSzhiY0dZNzFkQWVzd3B2SmdfZXVGYlBab05sVENEMkNfdDFsSWJOWQ?oc=5",
+   "source": "아시아투데이",
+   "source_url": "http://www.asiatoday.co.kr",
+   "published": "2026-12-27T02:59:01+00:00",
+   "id": "c0fbdb28fd",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "“우리 동네에 데이터센터 8개?!”…뿔난 日 주민들 결국 소송",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45YVNPMWtIaHBjQUpidnQ2dnVtNjZNNHZBdGpMOENoNXNITVpCUDVSTktaRzktUjhJVjBUckdXcEdjWk5rZkFJaTNxRzVwdw?oc=5",
    "source": "매일경제",
@@ -26069,6 +26097,19 @@
    "regions": [
     "부산"
    ]
+  },
+  {
+   "title": "알에스오토메이션, 2026 올해의 대한민국 로봇기업 선정",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSeTRjNTRJZUZsLTQ1ZjE2STZXSV9Xck9fcFl2WGtZamUtME1HalpqUXFxMEk3a1A1ZU8tbVZENENqQ01UWHd0X3BvNTloRDJtMFpQdC1Fd0tfcmxjUUV6MGJjeVhpT0dt?oc=5",
+   "source": "FETV",
+   "source_url": "https://www.fetv.co.kr",
+   "published": "2026-12-25T22:00:00+00:00",
+   "id": "4004116006",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "교직원공제회 노사, 전북 이전 계획에 반발…28일 본사 앞 집회",
@@ -29788,6 +29829,19 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "현대차, 자동차도 로봇도 선두에 선다...아틀라스로 ‘로봇리더십’ 각인",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mY3I4ZWl3eUxHd2d4MHQ1NnVqbGFQN05qczlKS2x2T3ZKU2xYaVNBeV9BcTlWUkdrUmRnbEJWbDNLS3RINEw3elBTT3RscHBJN3FvWXhR?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-23T21:47:38+00:00",
+   "id": "de51d70a31",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "듀오스 테크놀로지, 스트리터빌과 5000만 달러 규모 약속어음 발행 계약",
@@ -35389,6 +35443,19 @@
     "development:retail"
    ],
    "source_url": "https://www.koreadaily.com"
+  },
+  {
+   "title": "[단독] SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에서 차세대 메모리 검증",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGF5c19sOXE2SEgxTi1oMktJNWhRQ2k4S1V5SWlNaF9CcWh5Y1Fxd1Vta2lfNWVNLTFZcHFGU3lqRzNFR1lfMjJCNzRVLU0tR21kUVF0SjlvRjA0VVIzWWd4Mi1xamJUVEUwMXVqVHNSdWQ5elRFV3RTX29ILTdVbVUyRQ?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-22T04:45:35+00:00",
+   "id": "b285fde65f",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "\"데이터센터 싫다\" 민심 들끓자…트럼프가 콕 찍은 美 3곳",
