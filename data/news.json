@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:05+09:00",
+ "updated": "2026-12-28T01:41+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1680,
+ "count": 1683,
  "items": [
   {
    "title": "AI데이터센터 공조大戰…빅딜의 삼성 vs 기술의 LG",
@@ -85,6 +85,21 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "울산 KTX역세권 복합특화단지 개발사업 주민 간담",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LUWF6V0NzMnd3RnhOZnNlRUhTOXdjaGp0X2NfODFDQTlLZ3BXdUN6bjZEempmVXNXRlVSS1B0cWhSMTlDRW5RRzVyNUJGMVBhU25KeTdFaWZhOGs0V1VIdTE3X2NIQkhCd3RoR3l30gFyQVVfeXFMTWFkeTJwS25XRVpQUXBkelFjTkt2WG91aTVIM2J6Zy12LUM1S0xpaGkxckRkbktVOXMzSGttcXBaRW1NaGpuMUVMeXhiaFFCOVM5Y3NBclpJZ2ZnWmw1LUlyOTZMMm5fbzBoYloyWkVlU05n?oc=5",
+   "source": "울산신문",
+   "source_url": "https://www.ulsanpress.net",
+   "published": "2026-12-27T11:10:00+00:00",
+   "id": "8c4af4e6be",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "르노코리아, 하남 스타필드 ‘팝업 스테이지’ 성료",
@@ -404,6 +419,21 @@
    ],
    "regions": [],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "서울교육청, 옛 공항고 부지 공공주택·체육시설 조성",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YVWZ0dGdWZGlXbnRvaW53TV9xQnp5RzNNcTk2NTRSZTdUNTJXNmNvWFBnaDU2U2trUFQwQ0szbzdCWXNTbi1XMVdyUjdLQlZaSF9jbGszQzZHU2pK?oc=5",
+   "source": "교육연합신문",
+   "source_url": "http://www.eduyonhap.com",
+   "published": "2026-12-27T00:57:00+00:00",
+   "id": "13a2039714",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "[PF 인사이드] IPARK현산 파주 운정 분양 90%…후속단지 채비",
@@ -1891,6 +1921,21 @@
    ],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "해남군, 김·고구마 대박상품 성과보고회서 개발 제품 11종 공개",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSDkxM3pOZjY4eHpiUWVVY1dfQnI2M2JzS0YxQXYtNE5WdERPVFpfTDdJcTdpQkhrdUExcTg4SVRxN21MSi11RnUyUXV3UDdmU1VRM2xGSndydnVZazBHRXpubnh1Ujg0Wm4zT0pMSVLSAXRBVV95cUxPS1FtNFl1NDFZejhqSmZNTGhRYXk4SlVtakRMN2dPbGtMcTlKVElHYU1HVUdZbnloZmR5YnVOemVtS1d0a19CUFUyR29ZdFRvSnZtU2FIOVhPaU44NkRoR2N2bl9yTm15cmVYU0p5ak5fWGQ5cg?oc=5",
+   "source": "뉴스워커",
+   "source_url": "https://www.newsworker.co.kr",
+   "published": "2026-12-24T07:50:32+00:00",
+   "id": "9c4143eb24",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -26126,6 +26171,19 @@
   }
  ],
  "hidden": [
+  {
+   "title": "\"데이터센터 건설 중단\"… 日서 첫 주민 소송",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUl2T3FORnN5Y3N2REI1UEU1aGh6dmkyWGdacEU3Y0tFc2dVbnhzRy1nUjlZNGFZWVFiNkJPMkNKOF9NQ2o5bldrYXJCcWduVnR4RzBXZW95SERPTTkzbXpHaXpGV3lYMnNtdTNLWFltMS0ybFRSUnFORENsSm5McXg2MA?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-27T15:34:00+00:00",
+   "id": "5dc0bc6af0",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "금융권 생산적 금융, 에너지·AI·지역산업에 집중… 기업금융 심사체계도 변화",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15Y1NrMmMzeHlCRlYxQ3R1ZlE4SHA2ejlETjg4QkZBVU40SndiVlVrNEpOLXlZT05kaTVjblhhb2o3bEQzTUE5dVdDQm53dEtXQUxTUGRYQnFnendnb1V5X3BZWTM1eTdIWkc40gFvQVVfeXFMT0ZGOTJZM0xVZGwyRzFVbUNXVWtGUGFOX09nc0xhRzZLX09sS1Zwd1hxeTNoQ3hXZGd2ZnBLR05RRGpzVkFWRTFLVl80bWEycm14aFo5ekFselJ2SGJIOEJpZU9mMEdJcVhwQ3V3NnNZ?oc=5",
