@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:52+09:00",
+ "updated": "2026-12-27T16:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,40 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1653,
+ "count": 1657,
  "items": [
+  {
+   "title": "20년 넘은 대구 택지 18곳 '한꺼번에' 정비한다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CcVo4TndwZU55d1BlZkRlQTBfTW4zeVlkOWl3WnNzeUFteXpuOXJrQUFvcnA2T0FWV3VuLVZhZkF0VFZnUUlGbUpkd2FkeUkySEtYVHN0M0EwWGVDNWpvV01ZSmhVTS0ySmFiclpB0gFzQVVfeXFMT0JKTTl5azhvOEJJcXhtQ2c2c0E0Ukl6RnVxVmMxTElJbmpsTTRPSXZ3bTVEYjRpbTZtOUI0bGxZdFc3U0dRa09KN01IblphYWU3YU4wRnlDVmRpV2tTVjZLX1htUkUta21LRFV5MV94V2RfZw?oc=5",
+   "source": "한국일보",
+   "source_url": "https://www.hankookilbo.com",
+   "published": "2026-12-27T06:50:00+00:00",
+   "id": "9db5660627",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대구"
+   ]
+  },
+  {
+   "title": "1500억 써서 지방에 신축 호텔을?…\"빈 방 넘쳐날라\" 우려",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SVWZITHVwbUl4d3M0ZnRyUnVKN2F0azR0Xy0wZk9EcWx3d2hzQXpZaEZsWEVNTkpCc3Eya0EweEVKb1M2cnY0bFY5cnlLUHpBNmwyU2M5cksxdnY4R1diUkZ2Mm9oODlyUlZv0gFwQVVfeXFMUFVvdTVNT01UbFVsblFfRV84QnFGV3NMSEJaOVJJY1ltbXU0cXNoUFRnbUtJQzB6N3VpRlZCYW1IcHFEd0VqOVFPVDdHbGs0bTlBSlRYMTB1WUlpV05jZUNjMDFEY0FqZmp0R3M4d2JSeg?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-27T06:35:46+00:00",
+   "id": "95ead4a90f",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "용산 청화 재건축, 17년만 창립총회 '성료'…'정수연 조합장' 체제 출범",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01YlNoMjdJYkJsVmNKQ2c4M0M5ejhSMk1VZXd2VEszckhfSDUzd2w4WkViNWE2cTVTMEdtNENiYmNTYms2VUlzX3dGcnVYUUtHR3RNbHlHU0gyRHdsRDZMZEZzcHdBdmZy?oc=5",
@@ -76,6 +108,21 @@
    ]
   },
   {
+   "title": "홍성우 울산시의회 부의장, KTX역세권 개발 주민 피해 최소화 주문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DMTJVZXdXZUUzUFN3ckw0QVB5SW45ejdmeWp3TWFBN0JOYzNsSmNRcHJ5Tk95MmM0QnBEVl9jQzJYQXNSdjBDY1JOcGh5Q0k4aWw4X1kzZHB1bnE4ZWQyZDdLQzZ4V2pWckHSAW5BVV95cUxPNFJReGRLTGk2Qi1sTXZwVDNpMWRUOWhRT0Mza1BaLWZlREVkYU80eFB4TU9XN0dCTjdtSm53WXFadEdYQmQ5bHZzcmh4LU5PTWpaWE1zNUxIQWdydWYyaFZHS1RORlNLZkY2enhfQQ?oc=5",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
+   "source_url": "https://www.iusm.co.kr",
+   "published": "2026-12-27T05:40:15+00:00",
+   "id": "7abb03ccae",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "크래프톤, 올해 투자처 살펴보니…모빌리티부터 AI 데이터센터까지",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WTXJVT3JFN1RuQXA5M3dDV0hoZzQwQWNReGtTY0FxZ0lZZmRTMkxpbmtoaFIyNnFfRGJyV1dIVVNqUjZHb2NNekd0SUNvTW1yYzcxckJB?oc=5",
    "source": "지디넷코리아",
@@ -102,6 +149,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qYkszNHF2NE1TM3RnbFh3dV9jOTVhZm5zcl9oSVV5UlB6OXk4WmlhMlFqZE9sVUF6WHRaWVYxeTgxSGp5TjhFNTRyWDBJYXhHZlpEWUkxQmhCdw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-27T04:36:02+00:00",
+   "id": "273aa74a45",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -25706,6 +25768,47 @@
  ],
  "hidden": [
   {
+   "title": "블랙핑크 제니, 동빙고동 옛 이라크 대사관 부지 200억 원 매입",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvT2RGZVU5dVZtRnVtbjRWNmllTzM0N1RzVmJrSUNyenI4VDFwa0tpal9jX0M2MVN1czJXNE1VLVBEUGk4djk3SVRieFNtZWNGNU5Kc0l4MmNWS25MRUZZaVJ3ZnNmSEs0bXVaNg?oc=5",
+   "source": "메디컬투데이",
+   "source_url": "https://www.mdtoday.co.kr",
+   "published": "2026-12-27T07:25:38+00:00",
+   "id": "4806defc6d",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "제주 특화산업 인공지능 전환·청년 일자리 창출",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UUllad3JwZ3RqUjlzeGg5TnJzeXVvREFsUUpBN3dxdXdrQkV3WllkazdsRklrSnAzamNtS21Oamk3THRkNy1xQWV3cVN6Rmk0Z3NiTGFXV3hCRHVBY3lMSlhBQlREcmRrMl95d9IBcEFVX3lxTE9CbDFTeHczdjR5akVMTmJnM2ZDUU8yeGtCd01wMFFnWGNZVnNBcXZ2M25VTS1KLUhsUVRZcE13enZOUzM1cjk4UmV6aWJacWItVzUtZUdnS3k0NHN5QTVkMl9FOER4WjlRNzgtcUJPdjY?oc=5",
+   "source": "삼다일보",
+   "source_url": "https://www.samdailbo.com",
+   "published": "2026-12-27T06:54:31+00:00",
+   "id": "854cc81a78",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "청주 덕암·보은 북암·음성 무극, 농촌용수개발 대상 선정",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BYzRuTzJCUTNoYlVscGdMSHJZQy0yMVBhc295UUJCOVRqenNJZWtpdmxMYVBuY0IwMWRXNUpldWEwX1pXUV9fejdpc3dMY2dqQnJ3RDFoNERMUkhqaXc5ZE9PaDFsT3JzZm5z?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-27T06:47:22+00:00",
+   "id": "9a33a37662",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "“국장 투자만 하라는 것 아냐”…개미 해외투자도 존중하는 日 정부",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tbjl3S21RR0lqbk1ETEh6SkVDZHVBSlJDM1RqSkxibVU3VWNxUHd1MEw3VjJMSEQ2OHZIUGVQelFhWkVPZ2V6N0VFRWpwYV8xaXdyVA?oc=5",
    "source": "매일경제",
@@ -25971,6 +26074,21 @@
    ]
   },
   {
+   "title": "[2026 대구 유통 결산] 마트 문 닫고 배달앱 바뀌고…2026 대구 유통지도 달라졌다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BZHktOHdUTG9YNGNkanNoRDVYMHpxZG13anpnSVhVMm5PSTFqa3pkTGpEd190V0FEZllmSHpFSjBYemxLbHhWU2g0WXhFNEc0LTUyVlhxLUlzaS1LU2QycWp3VGhoY0pPYmg0?oc=5",
+   "source": "영남일보",
+   "source_url": "https://www.yeongnam.com",
+   "published": "2026-12-27T01:05:24+00:00",
+   "id": "3e81906d66",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "대구"
+   ]
+  },
+  {
    "title": "김지원 ’63억’ 논현동 빌딩, 5년 만에 재평가…”입지·사옥 다 잡았다” [MHN:픽]",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TbHItZ045N2FvLXNCaHY3UGgzVERjQjdTc1V4Y1A5Qmc1dG5oSWd4V2FaMmFpTk1Za3RFT2JnMDNDUDNyN2lfdHd6UGo5Y29lZno1a09lSjdodWhudVZ5b1FJOA?oc=5",
    "source": "mhnse.com",
@@ -26029,6 +26147,19 @@
    "source_url": "https://www.youthdaily.co.kr",
    "published": "2026-12-26T23:00:03+00:00",
    "id": "4ef7317566",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“매수 아닌 고배당 예금 가입” … 삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OcnEyOE85aDcxeDFuUWVESEw4N0p5cS0weTJmeXd5dzNHR214VlMyRXNjZm9KVHpOcnJDSHJZaElaenBjQ0piUVM5M19CUE5NTmlmZw?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-26T22:30:00+00:00",
+   "id": "f56f40bc58",
    "tags": [],
    "raw_tags": [
     "capital:investor"
@@ -29148,6 +29279,19 @@
    "source_url": "https://www.etoday.co.kr",
    "published": "2026-12-24T04:59:00+00:00",
    "id": "a8a3f7ad8f",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금 '퇴직연금 등판론'에 소환된 증권가 담합 의혹",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83YnN5dDI4YmMwN05CTVQwLW9ZVlpYUUVUV1dvVE0xTjFadk44SlNhSFJyLWlpV0ZTbG5XaDllM3VXQ0Y2S28tNHlmeG1QZm5KazRvWmQyQ1JCYjlCQTNtSFRPX3RYUDdaemEwRnUxSlNPZw?oc=5",
+   "source": "KB Think",
+   "source_url": "https://kbthink.com",
+   "published": "2026-12-24T04:58:46+00:00",
+   "id": "a865794d14",
    "tags": [],
    "raw_tags": [
     "capital:pension"
