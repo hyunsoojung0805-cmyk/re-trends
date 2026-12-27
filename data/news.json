@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:33+09:00",
+ "updated": "2026-12-27T13:27+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1640,
+ "count": 1646,
  "items": [
+  {
+   "title": "AI DC로 영역 넓히는 K-중후장대…내년 수주·사업화 시험대",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4SEJSVFZzQUpNMTd0T0dzNGhWU29sbFJoTDUwT2NWeXR2bG9QQjBsM1dJVkRpVGJuck9uRFRRR1RfSnBLQlNMTnFyUmx2RkE5RU9iOHd5Y0t3Q0JiRFNScE0xMHU?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-27T04:00:00+00:00",
+   "id": "4c994e3991",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "개발 중심에서 코어 물류로 확장한 와이드크릭운용...엑시트가 관건",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEczdC1fY3NVcmRUNkltQzFQeU1HbkpUcUxNTHBIQ2R4NDR1dm1ZeXBPOWhwYm5GOWtBLUNaYzZ5aV9lWHlJVF9oQy1HQWFtNk84UWo1OElKSFNHV0NldmViMGpvRjFsRWt6VXdzWG40MEdKQk5Xb0lJQ1pYWV9iUTZ3UEE4akVnWV82bmRWeVNzS2J3SUE?oc=5",
@@ -1909,6 +1924,21 @@
    "regions": []
   },
   {
+   "title": "10조원 현대차 데이터센터 '건축 허가'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fVU52NlZoalRFU1VRZlJ3Z0Y2WFh4SFpINElyTlUwd2JTV2pyNUdIcF9yVUNWV0F4NGJ1RV9IOHB2NTdNVVZTMmRQYWp5azU2aUwxQjNhVUJudw?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-24T06:30:35+00:00",
+   "id": "8929c77fb6",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "[2026 도시정비 결산②] 서울 알짜 핵심지 시공사 선정 ‘시동’…건설사 선별수주 강화",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12MjQ3bjkyR2I5Zi14bklnYVNTWG9kT3ZlbDNDLV9PNUdRNXFPbW1qVEhwd21RYzJTOGEtWlQyY2o5dzFiOXVJRHRQbjJYNVZac0tXR3AwTXZuNXBuVUprN3BsLWJQeWQxUW130gFvQVVfeXFMT0pUeG5KSzdOQ3N4bDdZamUydUJEUXhQUTFPVmFPS2c4VTQzcEt5TEVWTHRfRlRnNEJXZFU4RmxkZzJVMVFYdXNGYlVDSWpfSHY1RWRBQkxZU2VnNktlWDZXUDJJSGljRkZBeHJaaVM4?oc=5",
    "source": "한국아이닷컴",
@@ -2140,6 +2170,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "안양 경부선 철도 지하화, 국가 종합계획 신규 사업(조건부) 반영 최종 고시…“시민 염원 담은 16년 숙원 사업 추진 본격화”",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rTi1LdzFTclBacXdyS3dFdVVKdjVqbmhwcEJZNVNlRW9TUVhUREpILUl1ajhKak1FNlczVXJ6Q1c4OUs3ZF90d3JYQnd3QXVxZ1FiTk5xMFUwakp1M2M5Z1gtX0cwQjRYV1Nqemx2MA?oc=5",
+   "source": "일요서울i",
+   "source_url": "https://www.ilyoseoul.co.kr",
+   "published": "2026-12-24T05:32:56+00:00",
+   "id": "d2c0559fe0",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -3829,6 +3874,21 @@
    "regions": [
     "인천"
    ]
+  },
+  {
+   "title": "08화 나는 건설회사에 투자한 적이 없는데?",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uQXlYY2RfREVlaGo0Y20wOFJ4ZjA0cHUtQ3dnV01zZUpZd2JKQ0VtUmNHZHBXZ1R5RUVsaFM3R2U5b0hZUENCSGVFVTA1dGQ5Y3Y0?oc=5",
+   "source": "브런치",
+   "source_url": "https://brunch.co.kr",
+   "published": "2026-12-23T20:18:43+00:00",
+   "id": "2376bc812d",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
   },
   {
    "title": "[2026 도시정비 결산]①중위권 6개사, 36조 수주…소규모ㆍ지방 ‘틈새’ 파고들었다",
@@ -6021,6 +6081,21 @@
    "source_url": "https://www.etoday.co.kr",
    "published": "2026-12-23T02:15:00+00:00",
    "id": "5ee280c251",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동부화물터미널 620세대 복합개발…고덕강일엔 410실 시니어시설",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hTmctQ0dEdnk5NGJHN0R5OUVwUnVNRC1RZkdselh3VnU4WW1HN2k4SDVOemlScEhVZWU5MFEtWEg2MzJ5cU5PTGhJU3NwZjFsOTJ4WEd2dE9NOHZzMXJXbg?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-23T02:15:00+00:00",
+   "id": "cad2e8c02b",
    "tags": [
     "development:mixed"
    ],
@@ -14581,6 +14656,21 @@
     "development:mixed"
    ],
    "source_url": "http://www.inews24.com"
+  },
+  {
+   "title": "CJ대한통운, 가상 물류센터서 운영 시뮬레이션…설계부터 운영까지 최적화",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQnl5STlWZFFsWkphX1RiTmdWUHM5c3NTZXdOSlo1clVlVUJTSXdnWVRhTVZPamhOSU0wWVZzM1BENDdwUWg2a0t4dWZiWkFvZ1lEUTVSZFFFeDJ0RWttWEpVLWEtMEdmWW95eDRyUlBrV1NwcmFuQ0JTa0t6aTZ2MTd3?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-20T23:12:00+00:00",
+   "id": "35cca675f5",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "현대차 새만금 AI 데이터센터, 투자 10조 원으로 키워 내년 3월 첫 삽…태양광 200MW도 함께 간다",
@@ -25504,6 +25594,32 @@
  ],
  "hidden": [
   {
+   "title": "“94만 교직원 노후 문제인데”…91조 굴리는 공제회 지방이전 반발하는 이유",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LMVBZd2R0VDhqX1ZhWmlKa2xJVmdNZEhsanpwTFpLRlhSbkdvb05GTjdDZzA0SFZMT0daSWxxQk83MzhESmdBQ25vWlhvSnBzMXc?oc=5",
+   "source": "매일경제 마켓",
+   "source_url": "https://stock.mk.co.kr",
+   "published": "2026-12-27T04:08:00+00:00",
+   "id": "b222528e0e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[인물포커스] '글로벌 투자통' 임동준, ETF 너머 찾는 한화자산운용의 미래",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tU2ZIVWwyOFBLanFCdGNCS0lvU29HLV9qYWtyNGJOaXk3U2I1Yjd2bFJoVjhOOGRxdENyajRKZ25UZ3NKd0J6dnNteWVPRHRQMEtTc1ZEQjdsWktXUkFwQ1d3bTZjcTRwYnBJNUpHNzlBTDQ?oc=5",
+   "source": "오늘경제",
+   "source_url": "https://www.startuptoday.co.kr",
+   "published": "2026-12-27T04:00:00+00:00",
+   "id": "21ef48407f",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "교직원공제회, 전북 이전에 노사 반발…28일 야외 시위 예고",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hMndZejMtMEMyVUVlYV9RTjNQOThuYTFfcmR5SHBjQ0ZVeThNNzVuOTF0TGZtd3JENWxQV0lvanpsZUxBSzhiY0dZNzFkQWVzd3B2SmdfZXVGYlBab05sVENEMkNfdDFsSWJOWQ?oc=5",
    "source": "아시아투데이",
@@ -29736,6 +29852,19 @@
    "regions": []
   },
   {
+   "title": "[밤 사이 해외 뉴스] “전쟁 끝나면 원유 쏟아진다”…월가가 찍은 내년 유가 ‘75달러’",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tWllCVi1Fc1lIcWxNRFBVd3V6WXBWSWlYc3FYQm94dlRjbjJVZG5mM2IyUGxFTnFfQng0c2JFU0ZKaE9oa2xpTTc2UzZWbGJHYzlIanpIZ0pjZw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-23T23:06:16+00:00",
+   "id": "03fc2d9b66",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "교사·군인·경찰 노후 자금 굴리는 공제회도 지방행… 수익률 하락 우려",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM2dXOFR3b2tNM3IzTUItNlpNSHdpZEpuN3FaUmJUSUlnMExEWjVTQUJfcW1uaXdaTjJldW9HdkVGbnlKRTZNRV84RnpDR1czSmZwdy1TLW1xQjJhbEw4SHU4NUkyeUFLTE5RcmlnWjFwSjFWNlc5MmVnTGl2SzduZW54UE9OVWNiOXpUOVlB?oc=5",
    "source": "조선일보",
@@ -30998,6 +31127,7 @@
    "tags": [],
    "raw_tags": [
     "capital:investor",
+    "development:datacenter",
     "development:logistics",
     "development:office"
    ],
