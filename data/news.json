@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:52+09:00",
+ "updated": "2026-12-27T10:54+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1629,
+ "count": 1634,
  "items": [
   {
    "title": "[PF 인사이드] IPARK현산 파주 운정 분양 90%…후속단지 채비",
@@ -79,6 +79,21 @@
    "source_url": "https://www.asiae.co.kr",
    "published": "2026-12-26T22:33:00+00:00",
    "id": "2f298b9edb",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "세금 혜택에 매매 자유까지…리츠 배당투자 판 바뀐다[주末머니]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSVQ3eHNIYl9aWlhZNm8td2VPWTdDMFFVNW5Nc2VjY3hhRi1vY1I5LWhXTzVibUh3TUQ2dHBQajJiUVhXUjU5NUVrWjItb1FmYjFtV2h3Rk1lVDNUc2RkTA?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-26T22:33:00+00:00",
+   "id": "8c5724cba2",
    "tags": [
     "capital:investor"
    ],
@@ -2705,6 +2720,21 @@
    "source_url": "https://www.kmecnews.co.kr",
    "published": "2026-12-24T01:59:17+00:00",
    "id": "a261de3d3f",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "양평호 시의원, 한강버스 선착장 안전검증·천호공원 개발 촉구",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aWGJEdXczbWVpOFJOZGFtVXoydXJHVlRBbnhRdFhJOFU2U3JjUGJwYmxweVFnQW5qel9vbW1xU3I3X1k0eWxMcUNFRGxKanhBbjEwMzZxeWEyRElMR0xTZzluWUJNWmFvNFRB?oc=5",
+   "source": "서울뉴스통신",
+   "source_url": "http://www.snakorea.com",
+   "published": "2026-12-24T01:57:38+00:00",
+   "id": "ad243075cc",
    "tags": [
     "development:mixed"
    ],
@@ -7418,6 +7448,21 @@
    "regions": []
   },
   {
+   "title": "현대건설, GTX-A 삼성역 부실시공 후폭풍…손해배상·영업정지 부담",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03MGx6Z29BSjZKQXFLejBoRHp3Q3VVY2Jsay1QZmVUalhnbUxDUTlMVXlBNmctaTB5TzltOExJdUhzRGN3aGQtSmZmNDNXeEVXeV85ZDBWOTZWOTFrb0R2MjVTbXQwSEVLWVVOYw?oc=5",
+   "source": "굿모닝경제",
+   "source_url": "https://www.goodkyung.com",
+   "published": "2026-12-22T08:37:37+00:00",
+   "id": "306b3492ab",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "\"재생에너지가 AIDC 해법 … 韓 투자 검토\"",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FNmUzblNNSWJyYVdvWDFVS3pxVURBb2pPRzMxNzRLclV6ZXktNUY4ejA3dkpGblJmMnlOZkxaQ3Ric00wX1h0T2lhWkx3VndMdnc?oc=5",
    "source": "매일경제 마켓",
@@ -9717,6 +9762,21 @@
     "development:hotel"
    ],
    "source_url": "https://www.busan.com"
+  },
+  {
+   "title": "20조+α '전략형 국부펀드' 내년 하반기 첫 투자…'국가자산기본법'도 제정[2027 경제정책]",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTVadTJOWEFyVVVUeHdSRms3NFRNRVVGSlpUSnk1dzZCRXpGYUhaS3F1c2JMTXBSM3B4QXRTanRyVUZwSHZLckNuT3BxcFlHcE1IamJmbnJvTFY5QURlRmI1WTlQeldVaGdaSHR5Mm9nUE5CaDRFVHVkcGhaVUxiVjJR?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-22T01:01:00+00:00",
+   "id": "1dcddb25be",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
   },
   {
    "title": "코오롱글로벌, 모아타운부터 대형 재개발까지⋯정비사업 누적 7.8만가구 확보",
@@ -13696,6 +13756,21 @@
    "source_url": "https://www.etnews.com",
    "published": "2026-12-21T00:52:02+00:00",
    "id": "7974463b06",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "케이엔알시스템, 세계 최대 로봇 운용기업 ‘아마존’ 뚫었다…핵심부품 검사장비 공급 본격화",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wMWw3WXRoSUFpamxST3BPZkZyZUxKeXprU2VFamdfcVU4VVBFRW56eWRfTVpsMFhNSGpTZU1FejE3R0xWZXJIQWFmM2pueURaRnNCVkZ6SFYybG1xOERmNUtudFI1Nkx6LWl0RVlmbmEwd191?oc=5",
+   "source": "파이낸셜포스트",
+   "source_url": "https://www.financialpost.co.kr",
+   "published": "2026-12-21T00:49:49+00:00",
+   "id": "66078f1343",
    "tags": [
     "development:logistics"
    ],
@@ -25338,6 +25413,21 @@
  ],
  "hidden": [
   {
+   "title": "현대백화점, 부산·호남 2.4조 베팅…‘더현대’ 흥행 공식 통할까",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YRHAtV2FhOTdmbzBPNERwZ0VfVWNCaDFYUGs0Mzc4WkRSY1RqOEZMZDVNUDJXVXhnb09mRGJjZ3M1ZG5NdDc4dnZVdEVpVThFQTBBZDROeC1kcEI3NDM0SA?oc=5",
+   "source": "시사1",
+   "source_url": "https://www.sisaone.kr",
+   "published": "2026-12-27T01:47:06+00:00",
+   "id": "c924283d6e",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
    "title": "김지원 ’63억’ 논현동 빌딩, 5년 만에 재평가…”입지·사옥 다 잡았다” [MHN:픽]",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TbHItZ045N2FvLXNCaHY3UGgzVERjQjdTc1V4Y1A5Qmc1dG5oSWd4V2FaMmFpTk1Za3RFT2JnMDNDUDNyN2lfdHd6UGo5Y29lZno1a09lSjdodWhudVZ5b1FJOA?oc=5",
    "source": "mhnse.com",
@@ -25438,6 +25528,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 27일(일) 대형마트 영업하나?",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1POHdXcmx3elNHZVhYY29QVTRQdnJBTEFlbUV3VHYyd09YblZ0S3FESkdlSDFpaENqbnUyR0w2R2pZSjNka1c0cVUybTh1clR2U0FrT1I0cUl3S0pNdUJGVmVmSXloLWw3cFdFc1o3eVc?oc=5",
+   "source": "한국강사신문",
+   "source_url": "https://www.lecturernews.com",
+   "published": "2026-12-26T21:00:00+00:00",
+   "id": "f58c9857a7",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -29277,6 +29380,19 @@
    ]
   },
   {
+   "title": "‘AI붐’이 견인한 글로벌 파운드리 2.0 매출…“모멘텀 내년까지 이어질 듯”",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzX3o1VTJEQ3J0WnNqQVNqZXRKVXloTWlsM2JjMkNpdHBnYmdmdzlNamxBc0ZYU2FjM1JxTkgzNVJDMXI1VDdkd3UtMmQ1ajJIY3gyMXJkOUdmYm1yVkg3OXRCeFdHa0FBOVpZMg?oc=5",
+   "source": "IT비즈뉴스",
+   "source_url": "https://www.itbiznews.com",
+   "published": "2026-12-24T00:00:00+00:00",
+   "id": "0c6bb7b46f",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "한투證 \"호텔신라, 아쉬운 면세 업황 지속…목표가 20% 하향\"",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FaDNHUHFRZ3FaRG9BNFJ3bGFvN0ktcGdEQ0J2MF9USHE1OHFVc2tPaDMzTTZPWUZnWERNYWhNVDVPUFhENmUtc0dPdVhXbEg1RllzQkh6WWRqeFhDaDNV?oc=5",
    "source": "뉴스1",
@@ -31651,6 +31767,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "장안동 동부화물터미널 49층·620세대 복합개발…고덕강일엔 410실 시니어 시설",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zcURmRE5OaURJbzRneXR2TVhFNnMxODdlTWphdDl6SXlBNTB0Y3Nzd0lhalc5aHc0SkdlR3JZdlh6VUx6OHYzb0JzckNsT1JEa0gzUkI4SS1yZnVlaWVB0gFuQVVfeXFMTTRhVUxMYUozTDFwOFRGaGE0cS1IbFZrT3VHdElqRTVzS1BhMFE0VGhQbjBIbzJIUi1GbVcyNUFUTDRQSkdmQWo5NWdEVFRjdGNBM2JaYy1CaVU1YUFvQVNYM3F4dmlNb1g0WmhRNlE?oc=5",
+   "source": "한국건설경제뉴스",
+   "source_url": "https://k-buildnews.com",
+   "published": "2026-12-23T04:02:08+00:00",
+   "id": "1d9f1c7c2e",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -38987,6 +39116,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "LH, 방화동 옛 공항고 부지에 공공주택 270채-체육관 추진",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EUUxKb0EtNjZUa0JCaTNjektXVFY5TEhzRU5hOFppWHAwaUVnQkRnU3UtWXV4QUg4bFozcm1xVkhyMnZQa3RKTUdtNUJaVThXYlZUMDh5TTFBT1JJVnB5SGwxOGVHd1pmYWhNeDI3TFp6cWpmbnfSAWZBVV95cUxQTS11RE11eHZjMjdoU2QycXBfelk5cXR4bWlyaWJWblFGLXA0Y2ZKNWg5RkttWHBRVlNwbHJkaDBYQTY3N01GODJDQXFXUnUwMFFOaE9ST0dzMDVoOGdYMnRuM08zUUE?oc=5",
+   "source": "동아일보",
+   "source_url": "https://www.donga.com",
+   "published": "2026-12-20T15:30:00+00:00",
+   "id": "1d95a312f0",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
