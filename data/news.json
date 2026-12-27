@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:06+09:00",
+ "updated": "2026-12-27T21:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,24 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1669,
+ "count": 1671,
  "items": [
+  {
+   "title": "강변강서아파트 공공재건축, IPARK현대산업개발 시공사 선정",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cWt4VDI5dG1OZ0YtWmVNV0tGa0t4d05RUlBOTkNwdlhDTjM3UVZRMU9LMXhia3FUeDQ0czJsVi0xMVlKRlpKQmVGLW0xWEN5blAySXI1WWI1cGgzT2hOTHhQQnNYVmtS?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2026-12-27T12:21:15+00:00",
+   "id": "2776e7e599",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
   {
    "title": "코람코 과천주암 데이터센터, 주민 반발에 인허가 난항…대토리츠 사업 지연",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmpOcERZb1AxLVI4TkxRS0tSMy1venFiS2d5VE90MkEyaDJYa3dmWk5uZlB5dG1HbXZodWJBZ040bUlPQXA2WjVYTDJCNElBS1dCNEhEdFFSU255UWJSMXpnZndHVjhTbGZKaTVlenRjZnd0cmg4UUtpZlAxdXowU21EZzZKZG5qMW5tWWhoa0lHcW5NbWduUGxuN0k4c0Q3aGV4TGNMVmV4VzFpM2R1clJ0eEw?oc=5",
@@ -240,10 +256,12 @@
    "published": "2026-12-27T04:36:02+00:00",
    "id": "273aa74a45",
    "tags": [
-    "capital:investor"
+    "capital:investor",
+    "development:datacenter"
    ],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -11051,6 +11069,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "캘러웨이, 3D 프린팅으로 골프클럽 개발 혁신",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFd2V3TXlORWxFYlJoYWdqenF5aUxua05fRTM4RnAyYjNxWV9CZnMtX0Nsa2EzbXVoOEJ0Q2ZjUlBqLTlKVmZpQ3dSU2x6QWh0STExNTd5azlHUk9SeUNQQWhXckpULTM2bkVQTW5DLVhKQS1ob1E?oc=5",
+   "source": "어패럴뉴스",
+   "source_url": "https://www.apparelnews.co.kr",
+   "published": "2026-12-21T15:00:00+00:00",
+   "id": "df9ad100e9",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -29247,6 +29280,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동나이성의 물류 역량을 지역 수준으로 끌어올리기 위해 내부 역량을 강화한다.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMkhLQU5PN3NhdWE3M3M4VkZNQzVUWFpxTUpVNnRiRUJEN09zS2hWamFIWjhkLVFmZ3JQWG9vdzl3Szc4SElGdnZqV1V0Z3FxUVY5bFo4X3VPSmNzUmVqSlVHdWZIckdkZHhsYzI4LWpSbU0wWnVBcFhjeW1oREI2emVvQW8yNW1NQmQ4?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-24T07:01:16+00:00",
+   "id": "c57ade5d0d",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
