@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:38+09:00",
+ "updated": "2026-12-28T05:15+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1692,
+ "count": 1693,
  "items": [
   {
    "title": "아이언디바이스, 오디오 IC 넘어 전력반도체로…AI 데이터센터 시장 공략",
@@ -5979,6 +5979,21 @@
    "source_url": "https://www.asiatoday.co.kr",
    "published": "2026-12-23T05:22:37+00:00",
    "id": "0d0944b046",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "LH, 수도권 민간택지 미분양 주택 사들인다…조기착공 유도",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4SjVvQVdRZHhfRXdVcnFJOVhjcF9UVkxJdFhJR0tpZ2g3S1hJUGZmQXB5Mi1wazN0YU9ZVzN0dDdyTzFoMjhCdkNjRjVLR2NocEx1UXFPeFBEWEJZbENlOFc2ZGppb1cxc2owXzJn?oc=5",
+   "source": "아시아투데이",
+   "source_url": "https://www.asiatoday.co.kr",
+   "published": "2026-12-23T05:22:37+00:00",
+   "id": "9907a6ac3e",
    "tags": [
     "development:office"
    ],
@@ -26309,6 +26324,20 @@
   }
  ],
  "hidden": [
+  {
+   "title": "주가 하락 막으려 도입한 공매도 규제 ... 기업에는 이득이라고?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MLTZLMHp2WWlCc3YwVXdPVzZNMnpoTTVnS3ctNzYxZWgyZTlMNHJpTE9LRE9xNXktdWFJX3VhOEhvWjlNaFA2dzVnS2YwaDMtUHc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T20:00:00+00:00",
+   "id": "6e387eb1ad",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor",
+    "capital:pension"
+   ],
+   "regions": []
+  },
   {
    "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GeVl1YjlEbWQ5QWZOSXVEZ3RERVpFZ0JDYnRYdEZVR1A4Q1dXRFg0T1Nab082TWJYYVAtQlRCMEVUeUI0Rk4wU29aempLamNKUWc?oc=5",
