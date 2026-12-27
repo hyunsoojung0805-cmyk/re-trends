@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:03+09:00",
+ "updated": "2026-12-27T15:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -25706,6 +25706,45 @@
  ],
  "hidden": [
   {
+   "title": "“국장 투자만 하라는 것 아냐”…개미 해외투자도 존중하는 日 정부",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tbjl3S21RR0lqbk1ETEh6SkVDZHVBSlJDM1RqSkxibVU3VWNxUHd1MEw3VjJMSEQ2OHZIUGVQelFhWkVPZ2V6N0VFRWpwYV8xaXdyVA?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T06:39:02+00:00",
+   "id": "cc55eade4b",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "美 이어 日서도 ‘데이터센터 갈등’… 도쿄 주민, 첫 건설 중단 소송",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbl9vaVRuSGhnRlN3NnBHdm85ZzFSMi1pNGtaT1haUzBnMk9iTHZiZU9NVXAzWVZYYWc4ano4M1JCeHZ6ZFM2cXExVXFxTERZOFEyMnExUV9FeFhhenBPcE44d3BOY1R4NVZLWGc4NVV2My1sUVRyTkJHN2xfSjFBR3B5OA?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-27T06:29:00+00:00",
+   "id": "10f7cff62d",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[정책탐구생활] 퇴직공제 넘어 고용복지까지... 건설근로자공제회, 새로운 30년 준비 ‘박차’",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41M2NKdEF5TC1CUkRYS1lyZVVBaHNEYUhDbUpMM0loSHk5NjlWTzhjUkU5NUtPd3JrcFpGRmhZcW5OQS1PNXhwZW5qTVE4OE45c2hweU1MU0ROZw?oc=5",
+   "source": "브릿지경제",
+   "source_url": "https://www.viva100.com",
+   "published": "2026-12-27T06:11:00+00:00",
+   "id": "81a6331f2e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "구미시, AI 데이터센터 특구·집적단지 유치 나선다",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wWHZUVTBSVnlUZURQYkRjaXRRUGJPTHJpeU9ES2x5SVNrMFpFclpNSk53T0kwdjNmbmlqQkIwQXZJM0RYNlZPMVp0TDdGNWlTcHBGc0dfWFdvZHBpMDFobEtn?oc=5",
    "source": "매일신문",
@@ -25777,6 +25816,19 @@
    "source_url": "https://www.dynews.co.kr",
    "published": "2026-12-27T04:53:57+00:00",
    "id": "a7ff55791d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "차한잔/ 코드를 짜던 내가 공문을 쓰기까지",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hVVhWSjV3VHpwMGo3Q0tseUZmMFJTNjV1MkdpMkFsY1FJcXlXUGlEWlVqaU0xUTN5Q05ZUDU5ZVZKM0xzTnhMNXpPUVJQQmtqUzdrX19PSnJBM2hZMnBjbXFfcU1NQS1oaWtZ?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-27T04:53:54+00:00",
+   "id": "01265b1a6f",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
@@ -27400,6 +27452,19 @@
    "regions": []
   },
   {
+   "title": "국민연금 국내주식 목표비중 유지…실제 운용 상한은 24.8%",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFMDc1RXNsYmtWQTlpb0wyYm04UHo0Rmc0M0pvTk1ydjFDYXBkNXJrMVhYWVQ5d252NFA1UVlfN0RZN3RIaTJlbjd2aw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-24T22:46:00+00:00",
+   "id": "5ce1c72c93",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "한은 \"금융시스템 대체로 안정\"…취약 자영업자 연체율 12.5%, 집값 기대는 경계",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0VXJ6bVJwUjY1WHRHNnJYM1ZiX3RDN2xDSXJqcUlMNWZvaTlwdTd1Tk14LVljODJfZ2VYd3FqajJaUU1IaXBwakhKeGc1UDV3ZUdjeXY4eTVNUmVGRldma01QdkFpb0FQeDVr?oc=5",
    "source": "ISSUE ON (이슈온)",
@@ -27513,6 +27578,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 국내주식 허용범위 내년부터 ±4%p로 조정",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nRU1mTnFIUFNXMGN3NVpWOExEdVpjVUU0ZG93TWk2Tm5QdzlMT3FuUjRCZFZIOW8xeE9LWF81ZUswUnk3R2Fpb3FHQQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-24T21:24:00+00:00",
+   "id": "c19e152d2e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -29676,6 +29754,19 @@
    "regions": []
   },
   {
+   "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qdVRnOS1qQnE2SGR4Q0Y4S0pic09ObTl0dkRVZUNMeEtUQk1XZE5iamg5bnRjYzZjS05IZ3JPaXZWLUNNWm1pRS1VU2JybXk4bWxvaWJsVmI1VzBlZzg40gFfQVVfeXFMTmp1VGc5LWpCcTZIZHhDRjhLSmJzT05tOXR2RFVlQ0x4S1RCTVdkTmJqaDludGNjNmNLTkhnck9pdlYtQ01abWlFLVVTYnJteThtbG9pYmxWYjVXMGVnODg?oc=5",
+   "source": "경향신문",
+   "source_url": "https://www.khan.co.kr",
+   "published": "2026-12-24T01:34:00+00:00",
+   "id": "e0a64b7677",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "공공기관 지방이전 350곳 검토 정부 2차 계획 공개",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11WGNhczN2STY0RUdldldWMnBKMHdWaVpxalZkZVBuVGlGLUVPWUVFVklkQkcwT2JOLUhPYjk0RUtuUGZNOTY1YnNPdlFfLUFpeDZfVmJKONIBXEFVX3lxTE93MWxQcVN3bDRsbUNFYjB6MTBoVFlqc1JBMkRGeVhJZUZGS0xZZWdUa21rdDRrUkRRLTBnbk51TmhZUkRERUhjUFlOckhSQnRnWGlmTWlSRXhvQzNE?oc=5",
    "source": "기독일보",
@@ -29755,6 +29846,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "고속터미널역 인근 20층 업무·상업시설 들어선다…공공기여 495억 확보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMzJNMkxVQlUwbUlMR0dleC1vb3pGTTJDbWQxX1J6MzU5MUFhRGFXZ2ZqMzJpa2VDNDdsdzlydWxFU05GOTYtM19vM21kc181V3hDQ19GWHkzNTFFMzNaQlVDUkZwM1ZRb0HSAW9BVV95cUxPZWFFWE9kSjFoLVUtZE5FR0M2WmhveFE4aGFZQXdtNjdwdVNIUGE4cVhVYm9ZemY5Y3NOSk4xLTBkUkI3bGpFZGlsS1JuZ1kzNFVuU3ExMGgtS1I1X1ZQUlBYR2lycFVtWGY5T1VEQTQ?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-24T01:18:31+00:00",
+   "id": "1b4632a6ec",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
