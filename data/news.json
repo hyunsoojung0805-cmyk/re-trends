@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:17+09:00",
+ "updated": "2026-12-28T02:48+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -26231,6 +26231,22 @@
   }
  ],
  "hidden": [
+  {
+   "title": "서울 광화문·을지로 오피스, 재계가 주목하는 ‘풍수 명당’",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5paUN0a3p2dVprd2pGNzFSQmdaX2E2M3Rpc2tpVUthbG9QX2pmQlFHZ3NMX09ZUDQ4SWVKTm5jUHpPTTJESFFWZFEtTFRmZ3F4Szk2U0NOWk84Zm5nenJlM09EdXc?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-27T16:42:00+00:00",
+   "id": "0e617a1afa",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "광화문",
+    "을지로"
+   ]
+  },
   {
    "title": "요코하마 K-아레나 2년 연속 세계 1위, 서울아레나 숙박 과제는?",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qRXMtMXVTOFJEZk1mWHlsZGk4aGJZXzZxR2xVSXI2Y2VMZlJiczRiS3FxeVBaenNWb1RxbmxPRVkwSkRiWjYxSC1icmdJQXpwTllXejJURHM4SkVtVWpBY3JpZXVOU0ox?oc=5",
