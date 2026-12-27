@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:51+09:00",
+ "updated": "2026-12-28T06:32+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,26 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1696,
+ "count": 1697,
  "items": [
+  {
+   "title": "공공기관 지방 이전과 현대하임의 콘코디언빌딩 인수가 ‘스테이트타워 남산’에 미치는 영향",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJMTFDaXJqTkRVeG16aDlHYzZlRExLTHJodVdVTGJyX2JWcDh5b1NJek1QeFJoRFJsTTV1OW5pQ1NHMlBIVjY0OEVwREJfNTlqRUJTX2xWQmFrSEk?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-27T21:09:17+00:00",
+   "id": "064f186195",
+   "tags": [
+    "capital:pension",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:pension",
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
   {
    "title": "[2026 분양시장 결산]①대출규제ㆍ금리인상 속 수도권ㆍ대형사가 시장 주도… 지방은 미분양 확산ㆍ침체 지속",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HbGlMQ0t0cmd4dUstZjhfS3NjRmhHMktna0k5SjFyOWt1aEpxb1ZQcHlja1JpN0tVdUNrbXJkZmVhLW1IVUZtclVXMVgteElrOTY5aDJJNWpJbEVyblUwS3d0XzNpZlBIa2VJWjhqSjhJLWV4?oc=5",
@@ -26376,6 +26394,34 @@
  ],
  "hidden": [
   {
+   "title": "도쿄는 자연을 살린 기업에 상을 준다…서울이라면 누가 받을까",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQmRRcGVSa1BBb3VKeDRVZ2JfYTJJeWNlcTVwTnRBdTRjWWl2MktOWDZ2aUczWE9BUXNrZl9MeXZmUi03TXhUS0MzdTg1cVRONXQ1cEg0SU94UmlfTVE?oc=5",
+   "source": "기후에너지데이터뱅크",
+   "source_url": "https://edata.ekn.kr",
+   "published": "2026-12-27T21:10:02+00:00",
+   "id": "7ca38483d0",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "사무실 꽉 찬 여의도… 음식점 매출은 108억원 줄었다",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamd2WF8wZmVlaExKbHpubTU3aUJ3RTJWZnF5YTAtWl9mTFZ4VWVDWWZRVGlqU0V6QTVRS084UUtOdFNzUW9WM3FtV3NoMmJVd19ReVpMZHhneFpPZHZEQlZGU2NKazhVMVZGUE5yN21tOXkxMDl5aG9ROGFyYVc5SV9mWmI5UkJTZFc4YTZhR1FrX3hieXdFa9IBrAFBVV95cUxOdGpjcm00S29MQWpBa1pfclJnQmxmXzJJUzN5V0ZYSy1TRkl4Wm4zWEk5Mm91WDlYUXc3WndrLWpKU2tZZkQxZ2M4TzQxMmVUQVJFX2wxbEVwOWhxaWZBMElWendrQWFKOC0xSFhwUTVyWVhkZm1JSEczZE04dElnTGcwTFZydzhvOEZXZ0ttWDZQWGZTUUpRSDBKLVNEeVp2OTNIR2xMTC04cjgy?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-27T21:00:00+00:00",
+   "id": "d7f1f6fa34",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "여의도"
+   ]
+  },
+  {
    "title": "주가 하락 막으려 도입한 공매도 규제 ... 기업에는 이득이라고?",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MLTZLMHp2WWlCc3YwVXdPVzZNMnpoTTVnS3ctNzYxZWgyZTlMNHJpTE9LRE9xNXktdWFJX3VhOEhvWjlNaFA2dzVnS2YwaDMtUHc?oc=5",
    "source": "매일경제",
@@ -26390,6 +26436,19 @@
    "regions": []
   },
   {
+   "title": "20년 만에 최다 물건·사상 첫 50%대 매각가율 … 경매시장 ‘초양극화’의 민낯",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xQUloTEVUMzZlRG1lVDdYTGZ2eDA4bzJ6R2VNblExRnNMYmRlNFpieFF1ZFFjQjJqRW9fZFc1Q0xDNmVnNG5NWm41eXJRdm9uRDZaZjhuVjc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T20:00:00+00:00",
+   "id": "3fa584269c",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GeVl1YjlEbWQ5QWZOSXVEZ3RERVpFZ0JDYnRYdEZVR1A4Q1dXRFg0T1Nab082TWJYYVAtQlRCMEVUeUI0Rk4wU29aempLamNKUWc?oc=5",
    "source": "매일경제",
@@ -26399,6 +26458,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "크래프톤, 3분기 신규 출자 3550억원…AI 인프라 5270억원 투입",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wVW5TUWJ3N3k5MjhRVnBscUc5Tkl0bk93S0g2MWQ5bG55dDk2dnAxcXNvZFF3U2lmUEd0ck9Fcm9MUmdaNDRtWkpESGdyUC04UGdEOFVwVmNkWTR0T29DU3IzbzR1UEYzWXpia2lDMW91TXA2?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-27T17:54:00+00:00",
+   "id": "125b73c0a5",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -31980,6 +32052,19 @@
    "regions": []
   },
   {
+   "title": "[증시 PICK] 삼성전자 배당금 11배 뛸 전망…같은 돈 투자해도 더 많이 받는 주식 있다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSVVYM0FCdmlBeEdPbTJhMjByRWFsd19kYWRfN2F3NVp0NXZUQk5pRmtlekNWZF9qT0w4Sk1JcTJIMk8zZEdBb1huNk1MN3NtS1dHWGIzenViYnJGcUZHdkpVVzg5YWs0X0ZXeXBn?oc=5",
+   "source": "데일리25",
+   "source_url": "https://www.daily25news.com",
+   "published": "2026-12-23T15:05:00+00:00",
+   "id": "528ad5ead2",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "장보기 넘어 가족이 머무는 쇼핑 공간으로 즐긴다",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RmlYYnpUb3dqeTRNcTBkUG9DSlhnaEgtd25kSkMyeEROYVFIeFZHeGhXeVpuc1VJcW9FTmFLRkVkQm9uUzZyTGhTZmI1NFEyUFN0d0VB?oc=5",
    "source": "중앙일보",
@@ -32162,6 +32247,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "장안동 화물터미널에 49층 아파트",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1N3gteHpkbThCLW1pUnNXOHphNEVuMlVlYWJNVzl5OEZmTm9Md3pQdXNmc3g4Smp4ZlY3QXJPcFBON0tuR092b1ExUFBtSHZHcDlFbUZmVk5Ob1RJV0JDQjJmVlc?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-23T11:41:41+00:00",
+   "id": "eb00f9df82",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -32652,6 +32750,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장 - 크고 따뜻하게 뻗은 서명… 현장과 교감하는 참여의 리더십",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ndW44TG9Dcm5NemRqZUJUM3NvVERXbHowWndSRGRmQTEyLTVnakxBZUEyZjNmRXJycEs3czMtM0lfd25fNkNoSWNPUzNWNXpfZzF2aDhuTUNWbDVnelZoSDNFUjRzVG94blRfbDZkLXVUUQ?oc=5",
+   "source": "포브스코리아",
+   "source_url": "https://www.forbeskorea.co.kr",
+   "published": "2026-12-23T08:00:00+00:00",
+   "id": "167e198067",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
