@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:54+09:00",
+ "updated": "2026-12-27T11:47+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,24 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1634,
+ "count": 1639,
  "items": [
+  {
+   "title": "개발 중심에서 코어 물류로 확장한 와이드크릭운용...엑시트가 관건",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEczdC1fY3NVcmRUNkltQzFQeU1HbkpUcUxNTHBIQ2R4NDR1dm1ZeXBPOWhwYm5GOWtBLUNaYzZ5aV9lWHlJVF9oQy1HQWFtNk84UWo1OElKSFNHV0NldmViMGpvRjFsRWt6VXdzWG40MEdKQk5Xb0lJQ1pYWV9iUTZ3UEE4akVnWV82bmRWeVNzS2J3SUE?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-27T02:12:18+00:00",
+   "id": "8117d1d423",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
   {
    "title": "[PF 인사이드] IPARK현산 파주 운정 분양 90%…후속단지 채비",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZk40WEQ3QlBaWERZT3JjbnFDbDRuYW9QaFNDaDI4eUNYckQ4MTUzX0U5Q2xDMXppT2ZUSkEzZDRvaV93VDRfYWlTTUxWLTZJZFFkTEVKS0ZqSDNxSzBLQ0N4YTluZ3V00gFsQVVfeXFMTS1xTWxfbzFmdG4yaTNFNFFjMVUxODQ1UTVqdmxZM0ZFQnpSSThKQW9FSEVjT1JvRDJyYXg1eGMyTFp3bEJmNDlTRDlka2RCWW9qQzhzSmtQalQ0YlppNFlNSTdkS29nOHhCZXU2?oc=5",
@@ -1353,6 +1369,21 @@
    ],
    "regions": [],
    "pro": "더벨"
+  },
+  {
+   "title": "[클릭! 자치뉴스] '120년 철길 단절' 서울 영등포, 경부선 지하화로 복합개발 시동",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43NjBqWjRzNTRGam01bTNlZzF3b3RwXzJQeVhheU5NQVo4NFlUQm5GUjI4M1VkRExCakROVXdTUi02SEpmMVNRdTJZMWVGMXhlWTRZUGlNeEM3VmJJb1hVM3djYnl3c3k2eExPb1FR0gFzQVVfeXFMTnAyNDcwSUZwUjM5QzBtdnlDbDBxWks0TW1qOWtEbXpLVFl5MUtubGU2WE5tOG42NmpuSWNXXzJmcDRUTHRKWDd6RDl1aXZuaS12WFdLTUhzYUVtd0Z0VFFEVmRVMi01N2FvU1hmbHExYVMtOA?oc=5",
+   "source": "한국일보",
+   "source_url": "https://www.hankookilbo.com",
+   "published": "2026-12-24T08:36:00+00:00",
+   "id": "efe7ac7c75",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "SK스퀘어, 티맵 경영권 골드만삭스에 매각…AI·반도체 '선택과 집중' 가속",
@@ -3213,6 +3244,21 @@
    "regions": []
   },
   {
+   "title": "AI에 265조 쏟아부은 美 빅테크 4사..아마존·구글·메타, 대규모 투자 배경은?",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rQjE2bDB5YWl0WFlISGRTNTJjeno2RW5PeTFIaVFIOHE5N2dYM3VpVzcyNWQxZHBYZEV3MGNMNjN0MlR6WjRnZ2g1NHZOeWZDbUFSclFZQmJiVzBhbkp4MTRWZlJBV3FmalVHRzFBOWt1U2FYVXc?oc=5",
+   "source": "데일리카",
+   "source_url": "https://www.dailycar.co.kr",
+   "published": "2026-12-24T00:54:50+00:00",
+   "id": "97f9de3652",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…산업 생태계 육성",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02YW9TeEoxaUY1cmRNanliQlVWdWtZOWEzWk1QXzRpSUNPbzE1c2p1UjFENGZMZXV6VXRDZFVaOEFyWXhIZVJSWDJoSXpRdGJjbndSM3EzTlZWbkpYVm53bU9LSDBRR0g2UVdpMA?oc=5",
    "source": "ER 이코노믹리뷰",
@@ -3831,6 +3877,21 @@
    "raw_tags": [
     "development:hotel",
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "광통신 27년 집념… 광센서-데이터센터로 제2 도약",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51NVRGMGM1Sk9qd01nS3Z1NUtsSXYwdDJyZjlsNXY0UExFUmE1NEwyNjFXbC1taUd1ZHZmVGRCSzNLZEdmaXR5VXBWVnNQbGZHYXc1SER0WDRld3pwQmdXNHQ3V0x0aTJrTEFvV2tLbWJjdGpnY0HSAWZBVV95cUxOU2ZOM1BYeldPR1oycVN6Q0cxVjUxbUI4VFNHSkdnUUF4cmZoTmRDLS1mZEFCVFJnM1hoVUhxdXNKZm9sYmtoWWFiSnhhUkZFaFU3QWxHSmEtdHlIajg2dTFEV2hlWmc?oc=5",
+   "source": "동아일보",
+   "source_url": "https://www.donga.com",
+   "published": "2026-12-23T19:30:00+00:00",
+   "id": "473c1384b3",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -10539,6 +10600,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[사설]규제-주민 반대 등에 데이터센터 39곳 철회… AI 속도전 될까",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGVHV1RlZTSVNYcGJIYzZTTmRSdHViNEhyYW5DUEtHakRaaUdFbm0zZFZPVHF6eWRBWHo3SmVwSkRzbHE1VFloN2g1ZW9EWmVRUUFpYUdrOWFUX19zZTVPd1dTNnZoZjRDMWJfLUtrekNUcmppVnfSAWZBVV95cUxNYU5IenA3dzZiMXZqY05hZktJaGFBTFVETlRhbW9RYWFJejJRUWZkUHRMT1dJald2RnkxWk15RTRYS2V4S0EyTFBla2laZE9jZEN0VFgzVXNMUkJuTm5uM1BPVENVY3c?oc=5",
+   "source": "동아일보",
+   "source_url": "https://www.donga.com",
+   "published": "2026-12-21T14:27:00+00:00",
+   "id": "1d2f2ab191",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -25413,6 +25489,33 @@
  ],
  "hidden": [
   {
+   "title": "“우리 동네에 데이터센터 8개?!”…뿔난 日 주민들 결국 소송",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45YVNPMWtIaHBjQUpidnQ2dnVtNjZNNHZBdGpMOENoNXNITVpCUDVSTktaRzktUjhJVjBUckdXcEdjWk5rZkFJaTNxRzVwdw?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T02:35:16+00:00",
+   "id": "a8b8b2f886",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter",
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "후에에 있는 고대 가옥들을 이전하는 것은 보존과 개발 사이의 균형을 맞추는 해결책입니다.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVXNMczJXNTg2QzVsR1NMb1hhYm1yM3R2Y1l3OXJRMmhaSkpjSmRqdHF3NlVNVzFvbUZUSHFYRktvRXZEcWJYU2VhNzQ2LUgyUENlbVVaQjZMV3U1NEhPQi1kTi1ST1Yta1EzZjNOV1E0bzdjZ2NOcnMtXzVqX2FmaWVmanBMMFF6UWxtTW9ydmNpQl9YSjg2WnV6QS1KZ0Fx?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-27T02:12:42+00:00",
+   "id": "1c8152d03d",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "현대백화점, 부산·호남 2.4조 베팅…‘더현대’ 흥행 공식 통할까",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YRHAtV2FhOTdmbzBPNERwZ0VfVWNCaDFYUGs0Mzc4WkRSY1RqOEZMZDVNUDJXVXhnb09mRGJjZ3M1ZG5NdDc4dnZVdEVpVThFQTBBZDROeC1kcEI3NDM0SA?oc=5",
    "source": "시사1",
@@ -25910,6 +26013,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "공제회 지방이전에 노조 '투쟁모드' 돌입…삭발식까지",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVjhYc28zRk13bENsWWV0NnZncDRVSkxFM29US2hmWHk3Y3ZQTkNCRllRRURjNF9qWGM1Y3J6NmdRWXI5dmwzTUdvT3RfQzZ5OXh6Wml1Vk1TbVRoWXZyaWRHU1M4TFhsektfYk9sd3J2Zw?oc=5",
+   "source": "KB Think",
+   "source_url": "https://kbthink.com",
+   "published": "2026-12-25T23:05:00+00:00",
+   "id": "90f2350f41",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -27944,6 +28060,19 @@
    "regions": []
   },
   {
+   "title": "[당진시개발위원회 포럼] 데이터센터 유치, 당진에 무엇이 남는가",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SSlhkX3I1TVBaTUJ4bVlWRWV1R2JzNXZNSjUzVEFmQjZRRjZZOE9kVXRPdWRMYy1ZN2NCQ2hzVVJQbVFVQTZraUFmanNWX2FPMWhTQkZxeWxMdDZiMWNFS3A4LXBHcjd1Xzg00gFvQVVfeXFMTTcxX08tdEVBVnNtd1lva0draVBQa3lQeEZQRTlYSVFvaFVTUkpwMXktWk9yblVqWUlLN3VDdWNxbElpUFJpUHFSUExsdnNoZnpqTDg2YW40bjhJQUMxMmIyNmozTmxpRHR2M1JmMDlV?oc=5",
+   "source": "당진시대",
+   "source_url": "http://www.djtimes.co.kr",
+   "published": "2026-12-24T07:57:01+00:00",
+   "id": "68312af604",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "김두일 \"아현동 145억 매각 절차 검증 필요\" 주장",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QYXRkT2l4VDFQZTlVRTlRLXR3bUVUazlDU3RlMWx6alFXejg3azJCbWI1dEZmMWpmS19DYmR5Y2FTR1NqOWdSdjlfSkZ5bXU1dG11cmZRbkdLbkdBRG5NLVRGSm5fVl9ueEE?oc=5",
    "source": "평화나무",
@@ -28786,6 +28915,19 @@
    "regions": []
   },
   {
+   "title": "건축 허가로 속도내는 현대차 AI 거점…10조 프로젝트 본궤도",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0cFBEYWxoOUppQVRWSnphTEs4YkJ3VWlLSWdZd0R5S2ZKSmxrcTNVQ2xuZ19KMTZxa0pfenZ0X0ZjQ25LNk1KeXNyMDJya01pd0xVV0llVGZ1T3dUNHcxRkVQdk85d0Jzb180ZW1n?oc=5",
+   "source": "아시아투데이",
+   "source_url": "https://www.asiatoday.co.kr",
+   "published": "2026-12-24T03:12:36+00:00",
+   "id": "666b3d062d",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "SK스퀘어, 반도체 투자 축 키운다..일본 소부장 품고 물류 지분 정리",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZFcxUl91YXpBSkwzakhFQ3loME5ZeWM2ek9IZTZZRnVETkxEYnR0eTZQVHpUQWdXRmxienVyYTNDOGF4SWxiMFJLUzJJM3JSNFE?oc=5",
    "source": "한국정경신문",
@@ -29575,6 +29717,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 서버만 커지는 게 아니다…미국 증시서 저장장치주에 57억달러 몰렸다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BQ3ZraUZWT2NUbGhvMlZiNmczTE9BV0tZYkFCMlVMcWhLMmphRWp5Sk5uN3JCN0JIVHZ0RWktdTJyZGdMX0hCdW45TUpxY3Z1ZjZiM3laeV9VTUpmckxRLXJmekc2VUZTaU5WMTNSUWtWVFXSAXdBVV95cUxNNlY4QmRDbEc1VTN0MUV4WUdSZHhFWU9hdk1nNnh5WTRNVVZnX2xINHlQd3pCcUIyR3VwUE5vQUJYNGNwQ0NlRk02V0JZbTdBQ3BaaW8td19pTFpjVHRuVzBDSFZ0dzRHeXlJVndvcXlETHpfeXkyaw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-23T22:19:01+00:00",
+   "id": "8251b7b21a",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -30408,6 +30563,19 @@
    "regions": [
     "용산"
    ]
+  },
+  {
+   "title": "㈜한화 건설부문, ‘서울형 친환경 공사장’ 3개 부문 서울시장 표창",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3VjVtVzJUcWRJRWRVOTNidHVrSUhDaGJUQ1phSEVYMnFNZ3Q1WnJEUEZIQjVSaFBIRzliUUhwbzVsUUdIaGVFTkg2ay0xbFJQZWlkM1pBMkFSeTVScEtKMg?oc=5",
+   "source": "헤럴드경제 미주판",
+   "source_url": "https://www.heraldk.com",
+   "published": "2026-12-23T08:28:00+00:00",
+   "id": "b14c1aac7f",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "[단독] 윤석열 정부 때 민간에 판 빌딩, 공공기관서 125억 더 주고 되샀다",
