@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:45+09:00",
+ "updated": "2026-12-27T23:21+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1673,
+ "count": 1674,
  "items": [
   {
    "title": "강변강서아파트 공공재건축, IPARK현대산업개발 시공사 선정",
@@ -5630,6 +5630,21 @@
    "regions": [
     "강남"
    ]
+  },
+  {
+   "title": "LH 수도권 민간택지로 미분양 매입확약 확대, PF 보증·대출 문턱 낮춘다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aYkRjcWF4cU0tNVl4X0w0NG80eFRsdjBGazF5bGNJNFpEMFBNbFI0QzFDSWYycUMyT0xmdnlFcmVVdjRRd1M3X2xIYkp1VXNQcDhZbmVLUXFjczUxM09IX2pqMm9Xd2RUMlZHOGVHUF9hcTQ?oc=5",
+   "source": "비즈니스포스트",
+   "source_url": "https://www.businesspost.co.kr",
+   "published": "2026-12-23T05:49:10+00:00",
+   "id": "e446cdfda7",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
   },
   {
    "title": "[아유경제_부동산] 성수동2가 301-102 일대, 지상 13층 전시ㆍIT업무복합시설로 재탄생",
@@ -26020,6 +26035,19 @@
  ],
  "hidden": [
   {
+   "title": "한국교직원공제회, 정금마을에 연탄 1000장 나눔…기부금으로 약 1만 9000장 지원",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hcWotV3MxNXh5bU4wMEF3S0VZc0F2Y3RhcGkxNEtBVUNZZjhHY1JkREVJNTJWZDhzRFJmVDhpTUhBb0ZFRl8tNDhNN21HWG1ScDRzSk1yWlRnZE0wc3hYanBuaFZ5MXFBUlZkZkZ3?oc=5",
+   "source": "국제뉴스",
+   "source_url": "https://www.gukjenews.com",
+   "published": "2026-12-27T13:44:13+00:00",
+   "id": "4c049b5b6a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "한국교직원공제회 노조, 지방이전 강제 추진에 반대…사측과 공동 대응",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sSEpuOXVkM1lwSUJPN2h6TjVuNmZEa3JfZGxZdHhhMWJacHF5YmxleENoT0hVV1NESlhUcUxlb0V4QkU2R01vZUZZT2h1UUxicVFpTHRGaTlyblR6UVBMNENQWHZDX2tHUFRZaHZ3?oc=5",
    "source": "국제뉴스",
@@ -26146,6 +26174,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“좋은 입지 선점” 김지원, ‘63억’에 산 논현동 빌딩..비싸다더니 평가 뒤집혔다 [Oh!쎈 이슈]",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3gzd2pYTFRJdDBJWFJJZDlHZGIwUlgxcUxHT3ZaeTZjeUN0dlNORFF6MzhYbG5fNXF5U2lpc2FaZlktQjBwNDd5NEViUWx0M1hXcXN6cGpldUN5U3RWUGhLMDNadjZQYzJERndBT2pkaEU1cE5nQ1JLVkxJVkN5WFY1Nk41T29sRmxDdWtOTQ?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-27T07:56:00+00:00",
+   "id": "4cb16bf0a5",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -26727,6 +26768,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "최용수 신사동 건물, 25억 매입 뒤 225억 가치로 껑충",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tMzB5ZjZkc3hPbFdMX3FETk1IWFI1M213QW5RU21yQkxIZm4tMjJfQzhLbkRibE1YUWZFRGs0SEx0cG1PV2JhMWNMaHFWZllkek5ETUhFUXlkaEc2Z0JRU2tqTVJDZ2FEcUE?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-26T14:22:00+00:00",
+   "id": "1ad7976e48",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -30269,6 +30323,19 @@
    "source_url": "https://www.kwnews.co.kr",
    "published": "2026-12-24T02:21:21+00:00",
    "id": "78f0b37a92",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[특징주] 혜인, 현대차그룹 새만금 AI 데이터센터 허가 속 관련주 동반 상승에 7600원대 돌파",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16b2IyMmF1OWdRVTZodVFWX3VWMEJhSmhqbTR3NWxHM0hjQTVOM3Zrc3R0R0ljNTRpc0ZOYVJfWW5Rem9tcnd5UFF6ZnJsUDhBMTRGQU56R1ZVWWlHZFNoT3paUHNMMmRWTi1EcA?oc=5",
+   "source": "와이드경제",
+   "source_url": "https://www.widedaily.com",
+   "published": "2026-12-24T02:18:47+00:00",
+   "id": "05852a423b",
    "tags": [],
    "raw_tags": [
     "development:datacenter"
