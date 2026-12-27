@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:41+09:00",
+ "updated": "2026-12-28T02:17+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1683,
+ "count": 1687,
  "items": [
+  {
+   "title": "아이언디바이스, 오디오 IC 넘어 전력반도체로…AI 데이터센터 시장 공략",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mRVpCczdzeXQ0MjYzZXFSWmdva2dHa0stU1YxUHQ3SEltZzY2UTRCX00ySEZYcTMtQmlEY1dXXzZ2MXNoUGJGSEE1eW4zejhxZDY3U1pVTUdmTEFUXzFjNUlwbEJjbU5qQ0FLVi1UY2N5OXfSAXdBVV95cUxOa0o1ME5uaGRQRkhjTkg1OTVzbzN4RGZMVXR0MGoycjB5Yno0QVFuMTdqT0Z0WlhnUFBvY1J0YmZMRlRMSlVkc195NXZ1V0d2bl91VGc4VERRTXQ1aTRFejRTTVhZbGVLMGNrU19JYThreXBncVlubw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-27T16:50:00+00:00",
+   "id": "c95ef04d2b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "숫자로 읽는 리테일 ⑤ - 소매업 물류 투자 : Strategy",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6ZWhxZHZFT0VnSTlpdnNIdTExdzFURUo2c21DZVdYcjJTaGdadXJ3ZEpOMHN3OHpnczhIeGNiZE9FcWxjMUI0Y3pDSHBwQ1BoWnEwQWVuRlFOa0NhWUxVS3JCSzR0Z2FNWnIw?oc=5",
+   "source": "리테일톡",
+   "source_url": "https://retailtalk.co.kr",
+   "published": "2026-12-27T16:48:09+00:00",
+   "id": "380c8acc96",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
   {
    "title": "AI데이터센터 공조大戰…빅딜의 삼성 vs 기술의 LG",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCV1NaZVU5RE8zX2xEUlUzQWppdENsRzJrd3NGNHVOYmZGT3VpdTM5Z2pWcWdpallBWmlfVUxjbjk5WktlLUFxR0hvSkJyMldjUWZXVFJqbUZzOWpWUlpQeDhUNWJwTmdFVzBhWm9sY2ZPRGVpRHdZdElhMjY?oc=5",
@@ -2425,6 +2455,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "춘천 수열에너지 클러스터에 3조 9376억 투자…'코람코 컨소시엄' 평가 통과",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uT3pLWWdIZGFxZ2tNenlDZm45YzFYemV6dHprczJkRlNUdUZhM1kzNUhxYXdwSWtlZmZvZC1PT2tUYmdrV0tucFdER0ZmV3ZZWTA5WTdpdGc4bm0xa3F1MGFudmRyZXBvVmIw?oc=5",
+   "source": "프레시안",
+   "source_url": "https://www.pressian.com",
+   "published": "2026-12-24T06:01:26+00:00",
+   "id": "70d3287353",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -6423,6 +6468,21 @@
    ],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "삼성물산, 스마트빌딩 ‘바인드’에 결제 기능 도입 [건설·분양오늘]",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yVU9jcEw1WEg2bU51S0V0Y2xKTVk4MnhaVUdxSGhLSDdGMUJTb0NMb3NxNENoOEx4WWJSUzVRelo1cXRyVndyMFgzVTJNeEdtT204WV9QbHhBb1A0ZWUzSS0tclozdGo4MDVv?oc=5",
+   "source": "시사오늘",
+   "source_url": "https://www.sisaon.co.kr",
+   "published": "2026-12-23T02:43:40+00:00",
+   "id": "4c2db1387f",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -26172,6 +26232,19 @@
  ],
  "hidden": [
   {
+   "title": "요코하마 K-아레나 2년 연속 세계 1위, 서울아레나 숙박 과제는?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qRXMtMXVTOFJEZk1mWHlsZGk4aGJZXzZxR2xVSXI2Y2VMZlJiczRiS3FxeVBaenNWb1RxbmxPRVkwSkRiWjYxSC1icmdJQXpwTllXejJURHM4SkVtVWpBY3JpZXVOU0ox?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-27T16:18:00+00:00",
+   "id": "f5f2277855",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "\"데이터센터 건설 중단\"… 日서 첫 주민 소송",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUl2T3FORnN5Y3N2REI1UEU1aGh6dmkyWGdacEU3Y0tFc2dVbnhzRy1nUjlZNGFZWVFiNkJPMkNKOF9NQ2o5bldrYXJCcWduVnR4RzBXZW95SERPTTkzbXpHaXpGV3lYMnNtdTNLWFltMS0ybFRSUnFORENsSm5McXg2MA?oc=5",
    "source": "조선일보",
@@ -26311,6 +26384,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2026년 재테크 결산…꿈꾸던 수익률 달성했나요? [한상춘의 국제경제 읽기]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQaE5BSVFQbUxMTFA1cWJ3R3kxc1kzeHhIWk1fU0ttd0xXNU9kY2JjT25wS3U4TjFXZ1ZXalhzcUd2TVFXY3dPbHlKeFdneFg0NER5V0d1VTVjZw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-27T08:23:16+00:00",
+   "id": "ba58724c94",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
