@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:52+09:00",
+ "updated": "2026-12-27T22:45+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1671,
+ "count": 1673,
  "items": [
   {
    "title": "강변강서아파트 공공재건축, IPARK현대산업개발 시공사 선정",
@@ -55,6 +55,23 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "르노코리아, 하남 스타필드 ‘팝업 스테이지’ 성료",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9waW1Ma0dSZDNpOHctYllKWnl4emltMnJ2ZmdWZUlQSmpSZDlEeDBmNWoxUm0za0pPc3BJRzVOdkh6d2ZXYmxod2NvX1pGMmtCRmF0VG42cVM3ZGx5?oc=5",
+   "source": "다나와 자동차",
+   "source_url": "https://auto.danawa.com",
+   "published": "2026-12-27T10:43:35+00:00",
+   "id": "139f567324",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "하남"
+   ]
   },
   {
    "title": "코람코 과천주암 데이터센터, 주민 반발에 인허가 난항…대토리츠 사업 지연",
@@ -165,6 +182,21 @@
    ],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[KHARN칸] LH·서울시교육청 학교용지 복합개발 활성화",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6QnM2T3VBdjVsX1Jfc0NoNGhmZHVtb2tJZVdFd2MtZWQtM19wUFJlV2toRElfU2luam1PVW1jeFVPQVc5VVUtVHFteUhIOTBUcEJtRXB4SW92MU0?oc=5",
+   "source": "냉난방공조 신재생 녹색건축 전문저널",
+   "source_url": "https://www.kharn.kr",
+   "published": "2026-12-27T06:12:33+00:00",
+   "id": "a146c7c9ac",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -25988,6 +26020,32 @@
  ],
  "hidden": [
   {
+   "title": "한국교직원공제회 노조, 지방이전 강제 추진에 반대…사측과 공동 대응",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sSEpuOXVkM1lwSUJPN2h6TjVuNmZEa3JfZGxZdHhhMWJacHF5YmxleENoT0hVV1NESlhUcUxlb0V4QkU2R01vZUZZT2h1UUxicVFpTHRGaTlyblR6UVBMNENQWHZDX2tHUFRZaHZ3?oc=5",
+   "source": "국제뉴스",
+   "source_url": "https://www.gukjenews.com",
+   "published": "2026-12-27T13:23:32+00:00",
+   "id": "47c9a2fd99",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[新회계제도 시대 개막] PF 부실, 영업손실로 올라온다…DL이앤씨·대우건설 직격탄 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmpPQ3JiZGZaY1ZJOUo0TXlZOGRzVVNoTTRNWXVxekMzaW91cWtRVzZGcE5SbXRiQ2Q0QVBUNmtTZ1hGNkMxdU5pd092TTdJN2FVZm1WREF5UVRvTU1FR2tjU0p6eEV6ZU1xVXFETXIxNEVvRVpva1QxSnY2SHhtZi1YT1RYNWhuVXBZTXVDWQ?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-27T13:20:02+00:00",
+   "id": "af98bea51c",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
    "title": "최용수가 25억 주고 산 허름한 건물의 23년 뒤 추정 가치가 225억원 이상이 된 이유",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qa3BkVFp4WURwTDZlNXlfa08xRjN3YkVSZzBEZTNPX3BmV0M3SXc1S3A1cU1PS1hPMGNRTXBNcE9oWFE4eHI4Um5iTkpWRG1aMHRabGRB?oc=5",
    "source": "위키트리",
@@ -25997,6 +26055,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[시즌5:마음의 성채-제1부04]행동 격차의 역사 데이",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTNjNGOWtIdFN1YUVsZTRGalVrM1dWclBhem9DQ3JwSzNjeDVkbm5SRWR3N2VDWVZDaklGY1BHOERDVGRzUVhySmZn?oc=5",
+   "source": "브런치",
+   "source_url": "https://brunch.co.kr",
+   "published": "2026-12-27T10:24:19+00:00",
+   "id": "900c415bd0",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -26101,6 +26172,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "中가전, 韓 데이터센터 냉각시장 침투",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KUmc3Vk5lcmlmQzZ1NjA5dE5EclI5NXVIeEl3TUNNeklRbkdFRXlabGdHYVpPX3BsYVJtTWtEdTZoODdidGJ6QW5ubnB3UQ?oc=5",
+   "source": "전자신문",
+   "source_url": "https://www.etnews.com",
+   "published": "2026-12-27T07:00:50+00:00",
+   "id": "23fe0b3f39",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
