@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:33+09:00",
+ "updated": "2026-12-27T21:06+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1667,
+ "count": 1669,
  "items": [
   {
    "title": "코람코 과천주암 데이터센터, 주민 반발에 인허가 난항…대토리츠 사업 지연",
@@ -1427,6 +1427,21 @@
    "source_url": "https://www.unionilbo.com",
    "published": "2026-12-24T09:54:00+00:00",
    "id": "70fdd3484a",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "울산시의회 홍성우 부의장, 역세권복합특화단지 개발사업 관련 주민 간담회 개최:경찰연합신문",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQWM3b0VrTFBiWnFsUlV0bGpwY056UXAzMG02VXBubjVodXJEdGtVSUxYdER4UXRtSmNtTTNrVkhOczhic0h5SmhJaXI5WlpXNzNnbXdmWE9JYVo10gFsQVVfeXFMTTEzajBPTjZVM0hxY3FFVFhoelBSNmVWQkw5UTdlb2c2dkR4RTZZeHNoRVNkdjhIMkhqazBIdW82WU5Pd3ZkejZRc2xLQXllV0dzTnVlbmtiQm5iRW9scGFDOHpXQ2NOUGdneUxm?oc=5",
+   "source": "경찰연합신문",
+   "source_url": "https://m.koreapolicenews.com",
+   "published": "2026-12-24T09:54:00+00:00",
+   "id": "52a28ec820",
    "tags": [
     "development:mixed"
    ],
@@ -9519,6 +9534,21 @@
     "capital:investor"
    ],
    "source_url": "https://platum.kr"
+  },
+  {
+   "title": "전국 12곳 철도 지하화·복합개발 추진…53조6천억원 규모 도시 재편",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JVUtSUERxNURZUjBvOVlVR3NlSHZRSm5kRUx1b08yZVNOVnVrRmRxemg2TlZRM1pqTkdJWjIwZUItMkNDRkQ5MzY5ZE1WMzBIQUladkNzTUlNNGExNTAyQVgyQTc0TXZ6YnZB?oc=5",
+   "source": "www.sisaworld.kr",
+   "source_url": "https://www.sisaworld.kr",
+   "published": "2026-12-22T03:49:12+00:00",
+   "id": "df2f99f9b5",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "AI 투자 위축 우려에도 기술주 강세장 유효…데이터센터 수요가 관건",
@@ -25925,6 +25955,19 @@
  ],
  "hidden": [
   {
+   "title": "최용수가 25억 주고 산 허름한 건물의 23년 뒤 추정 가치가 225억원 이상이 된 이유",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qa3BkVFp4WURwTDZlNXlfa08xRjN3YkVSZzBEZTNPX3BmV0M3SXc1S3A1cU1PS1hPMGNRTXBNcE9oWFE4eHI4Um5iTkpWRG1aMHRabGRB?oc=5",
+   "source": "위키트리",
+   "source_url": "https://www.wikitree.co.kr",
+   "published": "2026-12-27T11:37:00+00:00",
+   "id": "1d5d35ebf0",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "상업·업무·관광기능 합쳐 수익성 확보…국비·민투 재원조달",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTVXcWNPalljbEk4bDQxSzFMSjZmdHR3UU95aXktZ3RwSjBqb0ZqTWg4VmhNbDBOOUhJWmJUZlhoMEFDSk9aT2lBRlB0djlyLVFpbXRiOVEwMmQ0U3VvZ1dydzZuMzczcVBHbkNJcmZJWlFjZUlSM3Brbmk4OG5tQ3hoUG13N3JUOWNtbmp3?oc=5",
    "source": "국제신문",
@@ -25999,6 +26042,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "충북개발공사, 특정감사서 22건 지적…채용·계약·산단 추진 ‘부실’",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TcVBlT1c4Rk9oR1Njejdja2FyMV9YTEQ3akp3bW5LNklVaWZydm5yZEZteTd4eU5vRlVPWm0wbDUwUWRqczJhQy1fRWdmZXJHQ3pMNEFvaW9KdjRFel9yei1DVVQ5eHJjY3ZF?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-27T07:32:00+00:00",
+   "id": "8313a9af4c",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -26122,6 +26178,19 @@
    "regions": []
   },
   {
+   "title": "국내 대형 PEF 회수 주력…외국계는 조단위 경영권 딜 싹쓸이 [시그널]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yTW5IRW9qTEdBc0d3aGwtWXVkVUJBWmtWcGgza1BNaktraFdEQnpLenhzNzN5ZVdIY0RYM0puVjdReXpZbWdrczZPMEdZUW1JSFHSAVNBVV95cUxNaXQ0Q2FUSzZVeUF3V0VYVVpZclgxUXc0LTRYRjlXcFpHN3BqcV8xNmpFVFBLdkp1cEJQWXNTc1lyb1pCX1A4dnBIcGVBaDZNbmJjcw?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-27T05:41:45+00:00",
+   "id": "153af5b9a8",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "구미시, AI 데이터센터 특구·집적단지 유치 나선다",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wWHZUVTBSVnlUZURQYkRjaXRRUGJPTHJpeU9ES2x5SVNrMFpFclpNSk53T0kwdjNmbmlqQkIwQXZJM0RYNlZPMVp0TDdGNWlTcHBGc0dfWFdvZHBpMDFobEtn?oc=5",
    "source": "매일신문",
@@ -26144,6 +26213,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한국교직원공제회 전북 이전 추진…법 개정이 첫 관문",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1UmNtaElxdDZ3d1kwS0hYVkZUMlY1bU5FYkNqak1BcGlOMFhiLUQ5UnBMX0ZGYWVFbUxxTmVUQVVvV2hoOGJkenJzcw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-27T05:08:02+00:00",
+   "id": "2c0055a6c4",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -28144,6 +28226,19 @@
    "regions": [
     "제주"
    ]
+  },
+  {
+   "title": "국민연금, 늘렸던 국내 주식 비중 한도 다시 축소",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wUmhOSWFRQVpMSEZDdDc3aE5tRDBVVTl1LUk1YVlnbDlfX1RoUEdwUzRGRGlFWWJjeHZaV3NWd3BoTTU4LVkxdEpYVjhCSEFxSEV3U2lQMUVHdnRtQ2JBckZadThyMkFQbG54ZHo1dlp2aHFiMnfSAWZBVV95cUxPYVN5SGNsNHB6dHFMZ0lXcmNUYy1XUk9mVno0enRWVWpIbFg2WlNOYUhnRVF0NDhiWFFPYjJGdVkwMUdZVGVjU0VFWEZBQlBmZHlHNUMzLUNQX1BvY2pEenlpVGoyamc?oc=5",
+   "source": "동아일보",
+   "source_url": "https://www.donga.com",
+   "published": "2026-12-24T16:40:00+00:00",
+   "id": "21a4ff790b",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
   },
   {
    "title": "한국교직원공제회, 강제 지방이전 전면 반대…정갑윤 이사장 “노사 한마음으로 대응”",
@@ -32701,6 +32796,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "차세대 외국인직접투자 유치 경쟁: 데이터센터 개설은 어떤 기회를 제공하는가?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS3ZvTnZLbkRkdXVLT0RmZ3g1WDNvQWo5eVVwRlZ3b2pMX2FwZ1Rsb1BzdjBOd3ZTTGw5S1I4OXFhV3NNNTl4REVWTVJpNWVBUHowUWdmS1pBQ3NDWERka3dwU0FyeFNWcjc0Q29LSk5UWER0TFgtLTIwRm5wMUtUWm5mR3VPVVRySmc?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-23T05:13:59+00:00",
+   "id": "703e9b92de",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -40041,6 +40149,19 @@
    ],
    "regions": [],
    "pro": "대한경제"
+  },
+  {
+   "title": "숙대입구 잡은 IPARK현산…남산부터 한강까지 '아이파크 벨트'",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LQWtFTUtxbE9aOUYyOFJyQmpoUHZkam1aaUV6YVhuWm5Wb1BhQ0FPT1ZwUFozdlQwUFVCaWR1X05jM2ZqTkNXVDJGWjlCX0JtZjRn0gFYQVVfeXFMTzh3bjdta0N1ZXFjZEZlbkw0QzgzRktSMW1UcEJYLWY4Wmk3ZW1CSDlnTkdvUGdZQmE1YUVLbjFick9iWEZ0NHhNUko1ZndJU2VmdnV1NVdJRg?oc=5",
+   "source": "SBS Biz",
+   "source_url": "https://biz.sbs.co.kr",
+   "published": "2026-12-20T23:49:00+00:00",
+   "id": "384fa002c2",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "네이버페이, 경과원·코드박스와 경기도 AI 스타트업 투자 유치 지원",
