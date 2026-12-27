@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:22+09:00",
+ "updated": "2026-12-27T19:11+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,43 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1662,
+ "count": 1666,
  "items": [
+  {
+   "title": "코람코 과천주암 데이터센터, 주민 반발에 인허가 난항…대토리츠 사업 지연",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmpOcERZb1AxLVI4TkxRS0tSMy1venFiS2d5VE90MkEyaDJYa3dmWk5uZlB5dG1HbXZodWJBZ040bUlPQXA2WjVYTDJCNElBS1dCNEhEdFFSU255UWJSMXpnZndHVjhTbGZKaTVlenRjZnd0cmg4UUtpZlAxdXowU21EZzZKZG5qMW5tWWhoa0lHcW5NbWduUGxuN0k4c0Q3aGV4TGNMVmV4VzFpM2R1clJ0eEw?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-27T09:59:32+00:00",
+   "id": "efc4acf589",
+   "tags": [
+    "capital:investor",
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
+  {
+   "title": "인천도시공공성네트워크가 발표한 '인천 10대 도시뉴스'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zQ0xzcW1EMksxbldnaHQ4QUJLa3E5NXlsb0Y4UGlVemNKeHNzbXpQNDBIaUwxalJReld6ZkVlbGZtTUFtbkxrV25zZmtFQkdwd3VJVEt2cEN3SWpDOUtTcndld0xrS0hnMkxTVg?oc=5",
+   "source": "인천in 시민의 손으로 만드는 인터넷신문",
+   "source_url": "https://www.incheonin.com",
+   "published": "2026-12-27T09:25:01+00:00",
+   "id": "a055a58e05",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
   {
    "title": "AIDC 투자 붐 꺼지자 반토막… 동남아 개미 계좌도 '파란불'",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZSkNoTFFMUTBXMmlRbUk1NU5mdTNGTlNrTmhwOF84eTVwTjhQX0xLVVpTNVRkcVRGZHpaeHNnVUNKZ29sSkhQT29SclQzNFhmYTNZTmcxblBLdw?oc=5",
@@ -67,6 +102,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "KTX울산역세권 ‘첨단산업 혁신거점’ 조성 탄력",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Jc2xmaWlsV2hadkNzc0lPTDhJMXdIOXNGT3puWHNSZXhRM0M5amY5MkdtM29ZdERhODlRNEtVWEhaeVYzd3BTR3I0VEVuNXdtT1hRYzRUSWVDa1ZFWElHWTljSEhQSC05YlHSAW5BVV95cUxNeHIxVTF1cG5oTGNiOHlwV2tBZ3BJTk1LOWF1V3JBcGlWeW1FdFdGX0N0UWVuM05lTDRaUUc0RTNOdVNpTGV2M0pLMlZVdUg2em5QcE9fSDhPa0lQaTJZbTNLZFNMOUFuYTBnZHoxdw?oc=5",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
+   "source_url": "https://www.iusm.co.kr",
+   "published": "2026-12-27T07:44:18+00:00",
+   "id": "af735a07cb",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -2276,6 +2326,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울 주요 8곳 도시공간 재편…주거·산업·관광 기능 바꾼다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDRzFReU8tU3E5dFFtajlmWTNWOEUydG1LX1dyMlNURDBpYnVKeXV0QlcxTElGLU9BWHFHczVONzFKVkF5bjJMU1Nzc0kyQ0dYaDlXcVN3?oc=5",
+   "source": "어반톡",
+   "source_url": "https://urban-talk.com",
+   "published": "2026-12-24T05:45:28+00:00",
+   "id": "5cf2c0b07a",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -25843,6 +25908,19 @@
  ],
  "hidden": [
   {
+   "title": "상업·업무·관광기능 합쳐 수익성 확보…국비·민투 재원조달",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTVXcWNPalljbEk4bDQxSzFMSjZmdHR3UU95aXktZ3RwSjBqb0ZqTWg4VmhNbDBOOUhJWmJUZlhoMEFDSk9aT2lBRlB0djlyLVFpbXRiOVEwMmQ0U3VvZ1dydzZuMzczcVBHbkNJcmZJWlFjZUlSM3Brbmk4OG5tQ3hoUG13N3JUOWNtbmp3?oc=5",
+   "source": "국제신문",
+   "source_url": "https://www.kookje.co.kr",
+   "published": "2026-12-27T10:05:00+00:00",
+   "id": "6f45a736ec",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "25억 빌딩 사서 신축한 최용수…가로수길 성장에 차익만 '190억'",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvbF9hTGRiSGZQY080RWhjZ2hRajkxdUEwWUE5NmxhTDZWNzIzYU1nSkdyNmRsYlFGb05NUXFUNFl0WlF5TnJjX24tWHhrTFNRcEFzdUVRRWJrQk5JX0ZvZNIBeEFVX3lxTFB6NlFXRVVvSEtFTC1SWlhHZGJJZ3RLRUVTNGRFNWw4aVlMQm9RWFM3VmFYVjlDNC1sLWtWV2hYYzdPWTZYS0ZFbEF2aHJ1Tmh5dUpRdlk5VFhkLXZ5bEcxc2pkcjI2TVA0OHNYekg4dmtJZmg5MWlpVg?oc=5",
    "source": "뉴시스",
@@ -26010,6 +26088,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "창고형 할인점에 엇갈린 승부수…이마트 '확장'·롯데마트 '내실'",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZQVY3REZhOFlycEVMcXAtNi1hX2RwZTVuNlhHNlNBYng4RWtLdmRYcFZUQzNKNVhUakF1WmJVZmhFLVh1NkM1V1ZLQnZ5OTh5ZkxRMUk3ai1MUWZIVXVoSnFHQ1drV01sQ3dTUHNpa9IBc0FVX3lxTE8yMmc2YmVibzU0SzJjaVBSclk3ck50ZW5XNlRsUjRMc3gyYzBhZVQ1dEd1N3dkYk9BQTRTVkRFOGQxQk5tSW9kZFFUeUYwcFltQ3RjSndRSGFIV1Z0dUZGeHFybzJkRkVDcHRHcTdDRWdXQnc?oc=5",
+   "source": "데일리한국",
+   "source_url": "https://daily.hankooki.com",
+   "published": "2026-12-27T06:00:00+00:00",
+   "id": "e8298aa4db",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
