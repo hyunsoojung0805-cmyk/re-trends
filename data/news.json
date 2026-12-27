@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:11+09:00",
+ "updated": "2026-12-27T19:51+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1666,
+ "count": 1667,
  "items": [
   {
    "title": "코람코 과천주암 데이터센터, 주민 반발에 인허가 난항…대토리츠 사업 지연",
@@ -305,6 +305,23 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계 1.4조 원 워너브라더스 투자",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54YTdxWVVfV2J0R3hZS2VrWUhILXJPRGNlZ0toUWlqM2NpTGdWbGtFZWNaeEZxSm9mbHgtUEJTWG1vdER0M1Nkbw?oc=5",
+   "source": "브런치",
+   "source_url": "https://brunch.co.kr",
+   "published": "2026-12-26T23:15:24+00:00",
+   "id": "0aeb653fe7",
+   "tags": [
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "shinsegae:group",
+    "shinsegae:property"
    ],
    "regions": []
   },
@@ -30611,6 +30628,19 @@
    "raw_tags": [
     "capital:investor",
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "안양 경부선 지하화, 국가계획 반영",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sQ1hFbDVUNVEzX01acHUzdGFwR3pIeHYzNmZUbllyVTNUTE9JMmpnMFU3cVNBeFE1aklwbjhybHZMNU5FRmlJVzYyOUhSTzVseVHSAVNBVV95cUxPSVZVa3FsRW13S3E5M2JCY3doNDV3MjlYdks1LUprVGhjUDlVUEx2Q1h6WUQ0YVEyaEtHMXRrMlZGLXREUnZDd0gzSFRLbzA3QnZLTQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-23T23:26:41+00:00",
+   "id": "15a6de0f79",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
