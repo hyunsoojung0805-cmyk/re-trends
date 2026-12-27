@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:40+09:00",
+ "updated": "2026-12-28T08:17+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,70 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1702,
+ "count": 1709,
  "items": [
+  {
+   "title": "PF 부실 털어내던 BNK투자증권, 왜 ‘PF 1세대’를 택했나",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FZ01nODh0QTFtZHFGYlFRbWl0R0lPMmZxVlE4V004cUZCaTl4aWFzWXdGc1oyWjdVSXRGMVhGS1RkbTBkQktIR3pGd01Ea25zX1RReVY1R2VkYjQwZjFTLUJ3?oc=5",
+   "source": "이코노미스트",
+   "source_url": "https://economist.co.kr",
+   "published": "2026-12-27T23:03:46+00:00",
+   "id": "0fe3c97ace",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[대신증권, 명동 10년] ②잘 지은 사옥 하나, 계열사 먹거리 됐다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0NUFfNWFTTlZ4dlY4TVRIWnpSaFhtWEFMYUlwR28zNDNCZHlxY0NlUkE5XzFLOEhpTENJcUxBRHZQdVZjM25ncjFITkVCbkdZMGNzSWdINlJQRVBKTG5FVE1FZ3VjdmpS?oc=5",
+   "source": "FETV",
+   "source_url": "https://www.fetv.co.kr",
+   "published": "2026-12-27T23:00:00+00:00",
+   "id": "cbc3dbe31a",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[핀포인트] [DB하이텍] 부동산 직매입 철회…내부거래 공시도 사라졌다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwTVRnYXJmb0xPUkNvakYtaFNzM3BEbGR3OEVNSWI0ZHZGWFlqRUJUVGh2N1Z4REx2WGNKZGFVbW9QTV9SM05zbmt0c20xOXpkVXZyc3R3?oc=5",
+   "source": "DealSite경제TV",
+   "source_url": "https://news.dealsitetv.com",
+   "published": "2026-12-27T23:00:00+00:00",
+   "id": "c30c6317f8",
+   "tags": [
+    "capital:equity",
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "capital:equity",
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "롯데호텔앤리조트, ‘해온 100수 차렵이불’ 출시",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmQW5aTjBJaWpQbHF2YkNvR2Vyc0Fjcm83RE9RNnBZT3lDOGt1ZXhWaGloUHR0SWx1T0V6VkxLVkhyV2dYeVVsMmFUaVFnT1dMVUpQSTlqdU90QVJFN2dfR3BHMDlSSEIwaDdLQWE1cURzeEHSAXdBVV95cUxOcEhKNFVZTjVPSzBvYnJaY2hGNW15bUZ3VkFkNlp4WkNPdkJMU3h1QnNBQU9fRExrOXJUS0p6SDQ4OFNNTGdvZmdtMjBSWUk1d2UzTnJLZEZLZHZGTzZlcmUwQjhJMTJDVnNSY2RscWpYWTB4clBSUQ?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-27T22:52:37+00:00",
+   "id": "804c78e529",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "콘코디언빌딩이 남긴 이야기들",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zV2xzWTlIMVc4T011clJVS3hudkNzTTlFWU5aR3dISjBtaDh2c1pQUEl4M1BTejNmemRXd2xkN3FTZUw5N1FfVnIwYXRkODlnejY5YlVERHo2ZjA?oc=5",
@@ -260,6 +322,23 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "전남광주 서부권 AI 데이터센터 집적…솔라시도 2.5조 투입",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44amNHeHVGTmtBUkx0Q1hkc2txTnRpUldyVUtCV2ZZcXhkYmpmRzZIUzZxTndMeFRQd1lvdzJuN3ctSmR5RDNzYVVJWQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-27T11:18:42+00:00",
+   "id": "dc09c29ca5",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "광주"
+   ]
   },
   {
    "title": "울산 KTX역세권 복합특화단지 개발사업 주민 간담",
@@ -1743,6 +1822,21 @@
    "source_url": "http://www.ibnews.or.kr",
    "published": "2026-12-24T11:03:00+00:00",
    "id": "35e53adddc",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "현대차, 로봇·자율주행 양대축으로 미래 승부수…CES서 사업화 시험대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MNHZ5ak1aOUFZRkJoMm9hMlpUQmtNZEVIWmN6SWg0LVdTUkVrM20zeHlEOXhpd3MyeHFVcHBsaW52U1d0eS1MLU96Yk44aTNFS3FEUVFzTU9yQlF6dTkyRVBoYnphTkV5dndsYw?oc=5",
+   "source": "재외동포신문",
+   "source_url": "https://www.dongponews.net",
+   "published": "2026-12-24T10:43:45+00:00",
+   "id": "9efe229d0a",
    "tags": [
     "development:logistics"
    ],
@@ -9480,6 +9574,21 @@
    ],
    "regions": [],
    "source_url": "https://www.etnews.com"
+  },
+  {
+   "title": "신영수 CJ대한통운 대표 “3년 내 글로벌 물류 대도약”…매출·영업익 10~15% 성장 목표",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJSmNNZGpfbXkybmFwY3UtekJheFl4WkVxLVYyTUhXMVUzY082N0tUd1JDSV9GbDFYbXQwRGw5bjlkc1J4M2xFSFIzeFpyVS0yc2dyNnpqS3VoZmtILXg1QXJULUJtdVJKYjJhRjJldlNISkdTcG80Q1ExZlM?oc=5",
+   "source": "한국금융신문",
+   "source_url": "https://www.fntimes.com",
+   "published": "2026-12-22T05:34:14+00:00",
+   "id": "784656495a",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "위례 땅 매입 7년…호반산업 투자금 회수 향방은",
@@ -26471,6 +26580,19 @@
  ],
  "hidden": [
   {
+   "title": "만년 저평가 리츠도 행동주의 타깃…日서는 공개매수도",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aSlVyS3dlVzhoVnNBNzZzMTJEMTZUbWtzWGtTcUhtbE5sRWdNVXFDWjNLcHdlR1pFbUdRdWFDaFJDQlE5SnpnYUlJVVo3OTR0dnZoRVZzZFBTUnVPdG4ybw?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-27T23:10:00+00:00",
+   "id": "9927efe7a0",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "중국 컴퓨터 제조업 이익 280% 폭증…AI 데이터센터가 만든 실적 잔치",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44UFhfNnd6NmJRUlhVcjZNc3NNdVhvd2NyTGZocl9pT25MZkVuQ25BY3BLREU4NUoyTlY5ZW1KN1h2aENrT21qMFZWaWZ3dTVpeWUtN0lCMUktTE1oSlR0VnZnN3lOYmd6MTdSMWYwYXNFTFHSAXdBVV95cUxNX0xjVjU5TUl0V0hQdkViTWpkM21ibmJZeTJUYURDTHg4aGVVX3FlcmFEaEZncFdOUFJJZVdON0kwRnF0N2FfN3drWF93d3p2M0RqWXB6Rkx6ek9FZkl0YXQxclg1SGRMQWtjbHphaFhwQ1ZHX2NMaw?oc=5",
    "source": "핀포인트뉴스",
@@ -26761,6 +26883,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "무역사무소 시스템을 연계하여 지방 및 기업 차원에서 투자 및 무역 진흥의 역량과 효율성을 향상시킵니다.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbHFpVWEwXzNjakZXdFYzbm5aRmwxa3FqdlI2QU8xWnV0UklzZnhsbEw4SEc0dUpjSnJLTjZ3REgyekdQTjdZV1JuemNBTi1lRVBDcjY1WmZYYVpERldZRV9DVlZmM29oVmJPUzFyamROSk81TU5CUTU1OXlueF9qVzNWcFdXOW9GdmwxbWI4bmk5TEZFalFIRkc5Smg5Mk1tSjN0UFIzZkdlTndwQXVtQk53TDMwS0pUMk5VXzQyUV83NVFCN1RSYVlHTkt5RVU?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-27T10:40:50+00:00",
+   "id": "50d79d5c1e",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -40336,6 +40471,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "GTX 삼성역 지연 손실 1500억…국토부, 서울시에 '구상권' 청구",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yaklRU1lydGhqNUtxWUhYM3hPcHVybl9fT1FIZzRIcEJmazM5Z1FNQkJuS0NEM0EzaE03dGNzZ1ZSejVqa1B3YXByRzdEVlhzcTRJbVpxbmR0WkU?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-21T07:00:00+00:00",
+   "id": "a81d14efdf",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
