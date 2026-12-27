@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:01+09:00",
+ "updated": "2026-12-28T00:33+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1674,
+ "count": 1680,
  "items": [
+  {
+   "title": "AI데이터센터 공조大戰…빅딜의 삼성 vs 기술의 LG",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCV1NaZVU5RE8zX2xEUlUzQWppdENsRzJrd3NGNHVOYmZGT3VpdTM5Z2pWcWdpallBWmlfVUxjbjk5WktlLUFxR0hvSkJyMldjUWZXVFJqbUZzOWpWUlpQeDhUNWJwTmdFVzBhWm9sY2ZPRGVpRHdZdElhMjY?oc=5",
+   "source": "한국금융신문",
+   "source_url": "https://www.fntimes.com",
+   "published": "2026-12-27T15:00:00+00:00",
+   "id": "f2882d9f7f",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "주택금융공사, PF 리파이낸싱 보증 첫 지원…마포 사업장 930억원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZOHBkSzJ0eHdWWkxQeEtMUTBFcm9jYWstMEZ0clpQYUdHT0FISXJuN0xqR0dzZlUwVXVuM3BjUmpWOGJ1dGxNMjJ1eHBVUEtfbE4wZlQ4Y3FDQ3p6dGwwU3NRYnI0S2FmeDVpVA?oc=5",
+   "source": "나눔경제뉴스",
+   "source_url": "https://www.nanumy.co.kr",
+   "published": "2026-12-27T12:46:29+00:00",
+   "id": "eeff78ab9e",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
   {
    "title": "강변강서아파트 공공재건축, IPARK현대산업개발 시공사 선정",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cWt4VDI5dG1OZ0YtWmVNV0tGa0t4d05RUlBOTkNwdlhDTjM3UVZRMU9LMXhia3FUeDQ0czJsVi0xMVlKRlpKQmVGLW0xWEN5blAySXI1WWI1cGgzT2hOTHhQQnNYVmtS?oc=5",
@@ -124,12 +154,44 @@
    "regions": []
   },
   {
+   "title": "[기고] 광주역세권 2단계 사업, 주민 신뢰회복이 먼저다.",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZ2xPLWthWUNCUzhuY2xwWGdBSllET0NHTUxuUFZNcVcxWlBaUlR5SFFlSXpSUmthektUMWJQTk9GQ1J6UnU0UGI1eFhOdnZoY2w3NmRkdDZjRk9oU1V1bUJ3RllmS0U?oc=5",
+   "source": "교차로저널",
+   "source_url": "https://www.kocus.com",
+   "published": "2026-12-27T08:35:58+00:00",
+   "id": "77d4970177",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "광주"
+   ]
+  },
+  {
    "title": "월가 내년 AI 주도주 주목…초대형 기업 1877조원 투자 전망",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nOVZUYTFRODRkaW96Qmx2MXM5NU5WcTdwY0ZrTGo0eFY5RVRPZ2Q4RzMwQ2NFU1JZSTUzeUNUcGtpaGp0YV9pUzlCODdPb0FRbWNmYzdBc0Q4NzFId3ZOWUtDSFRST0NvOUtoZ19jNA?oc=5",
    "source": "전남일보|진일보",
    "source_url": "https://www.jnilbo.com",
    "published": "2026-12-27T08:32:41+00:00",
    "id": "10e894d693",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "김장호 구미시장 “삼성 19조 투자 품고 제조 AI 수도 도약”",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5XMlprbUwxNHNFMUQ1M0tlRFNlUmtEY01KblAtOHVaY0s3b0VhYzE1M3NfLVBma3BmLV9SN29WemJvb1Vk?oc=5",
+   "source": "다경뉴스",
+   "source_url": "http://www.dkitnews.com",
+   "published": "2026-12-27T07:47:00+00:00",
+   "id": "f7bd1ad7cf",
    "tags": [
     "development:datacenter"
    ],
@@ -2866,6 +2928,21 @@
    ],
    "regions": [],
    "pro": "더벨"
+  },
+  {
+   "title": "서울시, 왕십리역(행당동 295 일대) 역세권 활성화사업 심의 통과… 251세대 공급",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wYy1ic3h3RWFqdjlPbzE0M1BUd2RtMldSTHRrSS1pZjlLVVd1RlBEVGpfQjRvMFRZXzNtY3R2V3ZhN0ttSURKZ2JR?oc=5",
+   "source": "미디어투데이",
+   "source_url": "http://www.mediatoday.asia",
+   "published": "2026-12-24T03:06:00+00:00",
+   "id": "b3ea411e23",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "서울시, 서초구 반포동 59-3번지 일대 역세권 활성화사업 지구단위계획구역 지정 및 계획 결정(안) '수정가결'",
@@ -6172,6 +6249,21 @@
    ],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 복합단지 개발로 지역사회 활력 불어넣는다",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kLTY5bGVHR3pfUEljNjVHU3FoVEtpcl9FVmt5OVg2dUl1Mi1XczRUbmhZRklGMHp2Tmd3V3NJM1N2c1pZZU14cHE3cFlMVEoxVW9fN2pSWFRFSi04MmpfMVJDdk41LTM2UExqQVJkc9IBaEFVX3lxTE9xeFpmTGt4bVpsZjhDR2g4Q3hFN0c5aHg0WHNpZHgtZlBNRDJZSldxazdkcWtjR0l2bHJ5RHBZM0hwVWt4TkdjWWV6N0pzZ0prSVVaMHF6aFppQmozX2N2YXBuZVRFYktR?oc=5",
+   "source": "미디어시시비비",
+   "source_url": "https://mediaccbb.com",
+   "published": "2026-12-23T03:10:31+00:00",
+   "id": "54680484d7",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -26204,6 +26296,21 @@
    "regions": []
   },
   {
+   "title": "강남은 지금 ‘증여의 시간’ … 집값 20억 빠졌다면 세금 10억 줄어",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CNThCdlBGSXBFdUNxSzNjXzh2T0dQd2lwUzRXUlRCVGpTeno1Y2NxYmt2azBqcHRhSENKaXoxVVFtRDg5S1U1Rm5TMWF6TUd1MUNEWkZrbjI?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T07:30:00+00:00",
+   "id": "984cd43551",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [
+    "강남"
+   ]
+  },
+  {
    "title": "블랙핑크 제니, 동빙고동 옛 이라크 대사관 부지 200억 원 매입",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvT2RGZVU5dVZtRnVtbjRWNmllTzM0N1RzVmJrSUNyenI4VDFwa0tpal9jX0M2MVN1czJXNE1VLVBEUGk4djk3SVRieFNtZWNGNU5Kc0l4MmNWS25MRUZZaVJ3ZnNmSEs0bXVaNg?oc=5",
    "source": "메디컬투데이",
@@ -26742,6 +26849,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“너 때문에 짜증나 못 살겠다” … ‘사생결단’ 싼타페·쏘렌토, 알고보니 깐부?",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xTkQ1OWhQY1FlOWZQcUJyR3JXbXl1NURsREgtb0RBLThXbDBuMGk3MDRfcjAyeFJidW8teFRIX0hVelU0OXRaWWJPaENPei1UZ3h1bXB3?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-26T21:00:00+00:00",
+   "id": "e9155585b2",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -33112,6 +33232,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "경남도, 경남신보재단 김남필 신임 이사장 임명...소상공인 종합지원 기대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OX3BJclk5cXlBUDY0cEFkQ0dGMEJRX1pEMTRQWTgxTkF2RS05YnE3dkFpa0xWUjFtVUxWOU9UR3VXNXdxUlVQQV83cW5lMnZKMU9ZSl9kS1diQWowZThseWNWcFZ4dFRfWWUw?oc=5",
+   "source": "내외경제TV",
+   "source_url": "https://www.nbntv.co.kr",
+   "published": "2026-12-23T04:55:15+00:00",
+   "id": "498042e8a0",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -39830,6 +39963,19 @@
    ]
   },
   {
+   "title": "유진홈센터, 자체 브랜드 첫 해외 수출…11.7조 투그릭 몽골 건설시장 정조준",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LY21FWUx4cHNZdUlvV0ljVEk2YmljTVF6aktVRGNYX2lRUkw4SUh0eW5vQ2VmVURvUkFLM2ljOC1iSHpBOUlxSVhvMFRHaUpqanFWbTBSa3dFajZqTzM4dGNnSnYyYWhLeEJIUVVYNy1uMENWV3Mw?oc=5",
+   "source": "이코노미트리뷴",
+   "source_url": "https://www.economytribune.co.kr",
+   "published": "2026-12-21T02:28:20+00:00",
+   "id": "8f48942b76",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "미래에셋은 홍콩, 한화는 중동…토큰증권 ‘해외로’",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41MUhWNG9Jc0xWdFI2bU93TlNPUVBlU1ZxUVFRaWdsWHpTUDMtdThHbDdVay1FSkZualN5bndpQldHX1loQmJyLWRSY3R4VkFHMm5FZzlNWDV1blVHTGU0OVJ4cHNQYXFGa2Rmb9IBcEFVX3lxTE9YRFdKQTB1ek41Q2xBdDFXZkpiSWQ1SDZMamJYRXlGZUJ2aXBPeEVlR2FmeEFodW45RFM1QzlBU1B6MThSN0JpTUZpM2diQnpXdTVZWmN5M1BhNWh5TExjaHRwR0hpcHlWT1lWTXhZS2c?oc=5",
    "source": "DFT 대한금융신문",
@@ -40251,6 +40397,19 @@
     "development:office"
    ],
    "source_url": "https://www.newsis.com"
+  },
+  {
+   "title": "옛 공항고에 공공주택 270가구…LH, 사업계획 승인 추진",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFUGdyY1dTSmlUSjM1Y1JqT3VwZkVjVy1iT3ZVeEhJY1ZMUzdmd3A3SV9QSG5MZks3OWYwellyZ290TkdTOGE5cVJOTElKVlY3Ymw0cjhkVkw0NmhBUF9SZQ?oc=5",
+   "source": "메트로신문",
+   "source_url": "https://www.metroseoul.co.kr",
+   "published": "2026-12-21T00:10:21+00:00",
+   "id": "85f3bed0f6",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "주식시장 계속 휘청휘청 … ‘경제적 해자’ 갖춘 기업 고르는 법",
