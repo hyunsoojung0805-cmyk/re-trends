@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:52+09:00",
+ "updated": "2026-12-27T17:42+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1657,
+ "count": 1659,
  "items": [
+  {
+   "title": "월가 내년 AI 주도주 주목…초대형 기업 1877조원 투자 전망",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nOVZUYTFRODRkaW96Qmx2MXM5NU5WcTdwY0ZrTGo0eFY5RVRPZ2Q4RzMwQ2NFU1JZSTUzeUNUcGtpaGp0YV9pUzlCODdPb0FRbWNmYzdBc0Q4NzFId3ZOWUtDSFRST0NvOUtoZ19jNA?oc=5",
+   "source": "전남일보|진일보",
+   "source_url": "https://www.jnilbo.com",
+   "published": "2026-12-27T08:32:41+00:00",
+   "id": "10e894d693",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "20년 넘은 대구 택지 18곳 '한꺼번에' 정비한다",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CcVo4TndwZU55d1BlZkRlQTBfTW4zeVlkOWl3WnNzeUFteXpuOXJrQUFvcnA2T0FWV3VuLVZhZkF0VFZnUUlGbUpkd2FkeUkySEtYVHN0M0EwWGVDNWpvV01ZSmhVTS0ySmFiclpB0gFzQVVfeXFMT0JKTTl5azhvOEJJcXhtQ2c2c0E0Ukl6RnVxVmMxTElJbmpsTTRPSXZ3bTVEYjRpbTZtOUI0bGxZdFc3U0dRa09KN01IblphYWU3YU4wRnlDVmRpV2tTVjZLX1htUkUta21LRFV5MV94V2RfZw?oc=5",
@@ -9758,6 +9773,21 @@
     "capital:pf"
    ],
    "source_url": "https://www.nbnbiz.co.kr"
+  },
+  {
+   "title": "IPARK현대산업개발, 정비수주 7조 눈앞…인허가 고려한 수주 전략",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DSG9lbnBTTXFFQkhXaUgwSDc5VDJHSU1xZVF5enhlTnJib2NsRWpNalBvRm5ROWNzSThIRkE3d3F0TGpXbjJCUkRLOA?oc=5",
+   "source": "아이뉴스24",
+   "source_url": "http://www.inews24.com",
+   "published": "2026-12-22T01:56:17+00:00",
+   "id": "051b34e5e2",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "국민연금, 덱서스와 호주 실버타운 투자 확대…LDK헬스케어 지분 인수",
@@ -25768,6 +25798,32 @@
  ],
  "hidden": [
   {
+   "title": "[단독] HD 변압기·두산 터빈…텍사스서 일감 챙긴다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zWDJaLTdsM09DWWFYdzNIU1pYR2xfYTBia0UtbmhfUVRtMmVvQ1NJSTZJRU9nY05FSngyTVV0UmtBV3JJbm1jQ3lVSUVfQUZMRm1RT1ZR?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T08:17:58+00:00",
+   "id": "047824ffec",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“수익률 떨어지면 어쩌나”…교직원공제회 이전에 교사들 불안",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zVDVlbkNGWmRpR0tlZlgzeFhtZnJZZHo2VU9DbGFXWHdkOTYwcVpLeEFzUHVrZ0IwazR6azNLN2lmckc1MGVmLW1WcU5JMjlNaURwMkxKZEZFbXBHb3NVRXkxalRRb2tJ?oc=5",
+   "source": "에듀프레스",
+   "source_url": "https://www.edupress.kr",
+   "published": "2026-12-27T07:56:07+00:00",
+   "id": "5daa332f7a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "블랙핑크 제니, 동빙고동 옛 이라크 대사관 부지 200억 원 매입",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvT2RGZVU5dVZtRnVtbjRWNmllTzM0N1RzVmJrSUNyenI4VDFwa0tpal9jX0M2MVN1czJXNE1VLVBEUGk4djk3SVRieFNtZWNGNU5Kc0l4MmNWS25MRUZZaVJ3ZnNmSEs0bXVaNg?oc=5",
    "source": "메디컬투데이",
@@ -25802,6 +25858,32 @@
    "source_url": "https://www.dynews.co.kr",
    "published": "2026-12-27T06:47:22+00:00",
    "id": "9a33a37662",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "충북대 물리학과 박동희 씨, ‘2026 대한민국 인재상’ 교육부장관상 수상",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KeGZwZVZUTExuYlRYSFBQWnVUTEdTMEhzZ25Cd1lYYlVTdWVMdTdQMlZVazhRckFrVWYxbzNDZFFWMHJ1VzVkUFd3dk9oVW8tLThqQzhZM0t2OUZTLWFqc2UyNUtDeTEyTmVV?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-27T06:47:22+00:00",
+   "id": "c1d0822f33",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "전문건설협회 충북도회 “지역 개발사업에 지역업체 참여 늘려야”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jM3lfYWZRU01adEpVNGRZS2YtdHFvRXJFSHNyNVBzYnVIdzUydmxHY2oybGlzQnY0Tk1RcVBBMlBzYjRBNk5CVzRESFRGTkFXaXVfRVA2aVRPeTg4U1NMMUhaOFdmWGV5ODBV?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-27T06:47:21+00:00",
+   "id": "767d44dc44",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
@@ -31301,6 +31383,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "영등포구, “경부선 철도 지하화 종합계획 최종 반영 환영… 120년 단절 넘어 하나의 영등포로”",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLSDFsU2JmNW9QbEFIWGdpbUl1aThjOUM1V0pNTTQ1am9nVGxfVFByQk9NZWZsdm5neVdYOXU2cEV4TjhRY3FTQ2RwM0NyeVNpUFB5RUZ3MEM?oc=5",
+   "source": "TV서울",
+   "source_url": "https://tvseoul.kr",
+   "published": "2026-12-23T08:37:04+00:00",
+   "id": "7610772a0a",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
