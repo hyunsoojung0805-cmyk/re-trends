@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:02+09:00",
+ "updated": "2026-12-27T09:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1628,
+ "count": 1629,
  "items": [
+  {
+   "title": "[PF 인사이드] IPARK현산 파주 운정 분양 90%…후속단지 채비",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZk40WEQ3QlBaWERZT3JjbnFDbDRuYW9QaFNDaDI4eUNYckQ4MTUzX0U5Q2xDMXppT2ZUSkEzZDRvaV93VDRfYWlTTUxWLTZJZFFkTEVKS0ZqSDNxSzBLQ0N4YTluZ3V00gFsQVVfeXFMTS1xTWxfbzFmdG4yaTNFNFFjMVUxODQ1UTVqdmxZM0ZFQnpSSThKQW9FSEVjT1JvRDJyYXg1eGMyTFp3bEJmNDlTRDlka2RCWW9qQzhzSmtQalQ0YlppNFlNSTdkS29nOHhCZXU2?oc=5",
+   "source": "블로터",
+   "source_url": "https://www.bloter.net",
+   "published": "2026-12-27T00:00:00+00:00",
+   "id": "87d723915c",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
   {
    "title": "경기도 2027년 생활정책 개편, 30인 미만 사업장 노동감독과 기업지원 확대",
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82Mk9JQ29tTHpXNmFJd29UbEtOSFlBUDNVT2lTcG9vN0V4MjR5SllUSVN4N092Zl9CeHNKOW9XSm1kLUE?oc=5",
@@ -748,10 +763,12 @@
    "published": "2026-12-25T02:11:30+00:00",
    "id": "df0999cf57",
    "tags": [
-    "development:logistics"
+    "development:logistics",
+    "development:office"
    ],
    "raw_tags": [
-    "development:logistics"
+    "development:logistics",
+    "development:office"
    ],
    "regions": [],
    "pro": "서울프라퍼티인사이트(SPI)"
@@ -5324,9 +5341,11 @@
    "published": "2026-12-23T04:44:25+00:00",
    "id": "43d752a83b",
    "tags": [
+    "capital:pf",
     "development:datacenter"
    ],
    "raw_tags": [
+    "capital:pf",
     "development:datacenter"
    ],
    "regions": []
@@ -25319,6 +25338,45 @@
  ],
  "hidden": [
   {
+   "title": "김지원 ’63억’ 논현동 빌딩, 5년 만에 재평가…”입지·사옥 다 잡았다” [MHN:픽]",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TbHItZ045N2FvLXNCaHY3UGgzVERjQjdTc1V4Y1A5Qmc1dG5oSWd4V2FaMmFpTk1Za3RFT2JnMDNDUDNyN2lfdHd6UGo5Y29lZno1a09lSjdodWhudVZ5b1FJOA?oc=5",
+   "source": "mhnse.com",
+   "source_url": "https://mhnse.com",
+   "published": "2026-12-27T00:13:13+00:00",
+   "id": "4b19e78e1e",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "배준영 의원, 국감 ‘국리민복상’ 2년째 수상",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BS0huNlc2MEt1MGc5RS1KLXJJUllNdHFtUlBKcVgtckV6QXJkMHV1ZHh5eWZYTlFFemN6TU9zU1hZaGVxMVdJVXFEZjdCWWdrVF9nWFo1RmlRY0hmeElWUml2QQ?oc=5",
+   "source": "우리일보",
+   "source_url": "https://www.wooriilbo.com",
+   "published": "2026-12-27T00:03:22+00:00",
+   "id": "72b824de21",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "배준영 의원, 국정감사 NGO 모니터단 선정 ‘국리민복상’ 수상",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZUZaN1J0ZGJZenZUNkZfWmJSQWZQal9UOF9nTTFYT3VET0JqWkxlVmZtVEV6LXNSeXA1dGpBU3NBR0o1ZTB0Yzh3RURHUU0tT05UTUVKX1JRanBOUDFJWEN0bUxuS0kxOHVmeHlrdWZMNWtL?oc=5",
+   "source": "글로벌뉴스통신GNA",
+   "source_url": "https://www.globalnewsagency.kr",
+   "published": "2026-12-26T23:45:00+00:00",
+   "id": "732b62f8f7",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "미국에선 127달러, 한국에선 117만원…SK하이닉스 주가 괴리 언제 좁혀지나",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9McmRXaktRVmxtbGFFQ1RGcldtZ0ZhN0piSTBYMTJYOUhOY3hRWVg5ODJRNFFtWXVUSzVMR2JDNUlsa1c1QXBLeHJiYnMxYk00Sl9WaVV3a1pWZTRVOXJncTlLbnd1RWE0X3hvVlZJY3J4WWfSAXdBVV95cUxPMXpuZEcya0RuMjV0NzFWRmNoNnlEX0NUeHFmZWVmbFVtQ0l6RFZzQ0o0ZDFTcVllcWhRajNJSDk0Ny1QUUU5aVZjTVpMak5VSEFMaWhxdlR6MjNKS1FyYThUQ2JXQWNrVUdsd3NlLWlQZEFXeVdtaw?oc=5",
    "source": "핀포인트뉴스",
@@ -25471,6 +25529,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "안양문화고 학생들, 기업 현장 AI 업무도구 배운다",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Wb09rT1RyMm5MUU8zajdSa3ZScWc1cF9lS2stOWhBUXR5YlZnbjJiQzV0djdoUXpkTkM2ajlQQmhDVjRqelZVaXhlNmtLb3lBMnRQcjVmY0w5eUc4R3pWVdIBeEFVX3lxTE16U1I5UU9zOURHalVORDV5ZzFrVEJrSlB1eksteVRGUlNFdEtPdUVLOU5CNEJycWs5RHdDSzNzSTQ5b25zR01WNFBIUF9KQzFUVjFSaTZEWEhtSUs2Y3lIdWVteEMwS3kySS1EMW05ejN1Ylp1ZXhmQg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-26T07:39:33+00:00",
+   "id": "b134e588a8",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -26135,6 +26206,19 @@
    "regions": []
   },
   {
+   "title": "인공지능과 데이터센터의 물결을 수용하면서 에너지 부문은 새로운 압력에 직면하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkY0YjFlZ1FhQ0d0ZUtvaDBqZHNBZUZoNWppNFh3UUhJVGpYT3lEa0plOGpILXBoemhJWGxPUnNqUG5HZldKNzdQV2JoUFRIRUxRNnJ3cEo4STYxTWk0NmtjZjV0dXJIYktrTlg1ZzNGZ2hJdlp4Y0lQWHc2MWo5WXJUNUlqNlQzbmtvcTVmVmp1MjlrM0hUUm5WYU5uUQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-25T08:27:04+00:00",
+   "id": "d9b1b42df3",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "[심층] ‘박현주 미래사업’ 디지털엑스 305억원 유증 철회…코인 급락·지분 규제 겹쳤다",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFT3NscHhIYlRYSnlEektRQTJlVS1EOHl4dm5oYWVacmZ2U3FQMklmQUU1cWpRWE9MeEtZaFZqYlBteXNUczRnZnhSVkE4YjJiSzFTNkE2VGRKMVc5d1JtTW9KX3BwdnFmdk5sbUhR?oc=5",
    "source": "알파경제",
@@ -26458,6 +26542,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'어벤져스: 둠스데이' 350만 관객 돌파… 9일째 박스오피스 1위",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0cE0xR19FcFVEUWxiLTRzQ3JxaXAteWFaMHJNWlRMNl8zdkZPTW5TM1V1MFRzOGpLMmRRTlpaWnZxY3pVbjcyVGR5NkJ0ZTdkckNWUzg5dUxDTmlmaVpfYnkyUzQ3ZVpiNldlem1B0gFzQVVfeXFMUDRGcUpmLWNuWmRWeDYxa1pIZlR2RElmSzh2M2lIQlVqRndrZ1hyMEdzMnRPU0k1WHZkRUI0NFVOeUx2ZHQxQnZMN01rUDIxb085aHN1UUZjNlpiWHB0VS1qd2RHWGU4bmt4bWVMU01zTnJwTQ?oc=5",
+   "source": "한국일보",
+   "source_url": "https://www.hankookilbo.com",
+   "published": "2026-12-25T01:06:00+00:00",
+   "id": "b58cf53aea",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -29636,6 +29733,19 @@
     "이천",
     "광주"
    ]
+  },
+  {
+   "title": "공간을 소유하지 않는 시대",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13QW15d0RuWDVtWGhpVGU4bjZacnY4c0VOaWxmZVY2eDN5QnVDYTZrXzc0WXZES0RIUEgwcXg3a3dXNEVNUGk3dXNHRTZSaWJIYk5qazU3a21rRFo0aWdyXzFMV1N0YXVtMW4zSmtqSQ?oc=5",
+   "source": "우먼스토리뉴스",
+   "source_url": "http://www.woman-story.co.kr",
+   "published": "2026-12-23T15:46:54+00:00",
+   "id": "a6181cae84",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "장보기 넘어 가족이 머무는 쇼핑 공간으로 즐긴다",
@@ -36564,7 +36674,8 @@
    "id": "8333694aad",
    "tags": [],
    "raw_tags": [
-    "development:datacenter"
+    "development:datacenter",
+    "development:logistics"
    ],
    "regions": []
   },
