@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:32+09:00",
+ "updated": "2026-12-27T09:02+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,25 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1627,
+ "count": 1628,
  "items": [
+  {
+   "title": "경기도 2027년 생활정책 개편, 30인 미만 사업장 노동감독과 기업지원 확대",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82Mk9JQ29tTHpXNmFJd29UbEtOSFlBUDNVT2lTcG9vN0V4MjR5SllUSVN4N092Zl9CeHNKOW9XSm1kLUE?oc=5",
+   "source": "한국공공정책신문",
+   "source_url": "http://knpp.co.kr",
+   "published": "2026-12-26T22:55:53+00:00",
+   "id": "53639b0001",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [
+    "경기"
+   ]
+  },
   {
    "title": "[주末머니]세금 혜택에 매매 자유까지…리츠 배당투자 판 바뀐다",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSVQ3eHNIYl9aWlhZNm8td2VPWTdDMFFVNW5Nc2VjY3hhRi1vY1I5LWhXTzVibUh3TUQ2dHBQajJiUVhXUjU5NUVrWjItb1FmYjFtV2h3Rk1lVDNUc2RkTA?oc=5",
@@ -25302,6 +25319,19 @@
  ],
  "hidden": [
   {
+   "title": "미국에선 127달러, 한국에선 117만원…SK하이닉스 주가 괴리 언제 좁혀지나",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9McmRXaktRVmxtbGFFQ1RGcldtZ0ZhN0piSTBYMTJYOUhOY3hRWVg5ODJRNFFtWXVUSzVMR2JDNUlsa1c1QXBLeHJiYnMxYk00Sl9WaVV3a1pWZTRVOXJncTlLbnd1RWE0X3hvVlZJY3J4WWfSAXdBVV95cUxPMXpuZEcya0RuMjV0NzFWRmNoNnlEX0NUeHFmZWVmbFVtQ0l6RFZzQ0o0ZDFTcVllcWhRajNJSDk0Ny1QUUU5aVZjTVpMak5VSEFMaWhxdlR6MjNKS1FyYThUQ2JXQWNrVUdsd3NlLWlQZEFXeVdtaw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-26T23:22:26+00:00",
+   "id": "7784e4429c",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "[청년 머니센스] '쪼개 사는' 주식 투자...소수점 거래, 편리함 뒤의 '숨은 비용'",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBX1JwYXQ3ZEhmWE1Kd0dTREotRTRMQVVXM2ZfYXpxX3g5U2tOaW5KUGV6YlRnLWZyWnkzdE1neHZjS3pDTV9Cei12dzJmT3hrRWpDODk4NWhOTE5FRmVueWdsTGdKYTBkeGc?oc=5",
    "source": "청년일보",
@@ -38977,6 +39007,19 @@
     "capital:pension"
    ],
    "source_url": "https://news.jkn.co.kr"
+  },
+  {
+   "title": "하노이시는 지하 공간 개발을 위한 18개 핵심 분야를 제안했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ25IUWtqX2ZKZFhFVURyYUtURmVYczliUXVYSENSODNKRnNKTHpoWEZaOXBraUtpTUhMVUF6NGN4QWhKVV9nb0lSSFI0a0hJQm0yZkhPeG85VWFTalBfNHNBdkEwZllyWUFhb0lIUnRZd3FTd0RtLS0tbVRjcFU3R1UzWC04aF9GRXFieDF3elBrLTQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-20T11:46:58+00:00",
+   "id": "adc560cec1",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "예보, 캄코시티 자산 매각 통해 2천132억원 회수",
