@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:03+09:00",
+ "updated": "2026-12-28T04:38+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1690,
+ "count": 1692,
  "items": [
   {
    "title": "아이언디바이스, 오디오 IC 넘어 전력반도체로…AI 데이터센터 시장 공략",
@@ -4392,6 +4392,22 @@
     "development:hotel"
    ],
    "regions": []
+  },
+  {
+   "title": "[법률라운지] 정비사업의 체비지와 취득세 면제",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ydDBGeFBBbEFlWlIySEZ0N2plTm1jQXRTeWRhSTV3UFpMS3ZiTU9xV2k0TFZ2RTJMWmk4STlsMTFrdF9teXVkSjZYempILWV6WlVEY1hza2w2eHYyX2l6LTQ1bXdWTHgtalVDZlA1RlJHMVU?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-23T21:00:28+00:00",
+   "id": "ce1f87fe60",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제"
   },
   {
    "title": "최대 700% 용적률 내건 민간도심복합개발…세부 기준에 사업지 촉각",
@@ -10765,6 +10781,21 @@
     "development:mixed"
    ],
    "source_url": "https://biz.chosun.com"
+  },
+  {
+   "title": "동서발전-로젠, 물류거점 활용 ‘태양광 발전사업’ 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtYUtuNmdYbUxia0pDSVZadFVXS2l2aUs5clQ0NHNYaTZ4SWFCTkdoZ2NLdHljaWM5TWE2YnlubXp4bXZZZUV6Zm9sSU5IYlgxeWZFUmxpN1NZTFY3c011VVJqN3c1Zw?oc=5",
+   "source": "인사이트N파워",
+   "source_url": "https://www.inpnews.kr",
+   "published": "2026-12-22T00:08:54+00:00",
+   "id": "7fac12a12f",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "삼성물산, 3년간 도시정비 수주 증가율 '퀀텀점프'...1위 현대건설 맹추격",
@@ -26279,6 +26310,19 @@
  ],
  "hidden": [
   {
+   "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GeVl1YjlEbWQ5QWZOSXVEZ3RERVpFZ0JDYnRYdEZVR1A4Q1dXRFg0T1Nab082TWJYYVAtQlRCMEVUeUI0Rk4wU29aempLamNKUWc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T19:30:00+00:00",
+   "id": "3c621ecfa5",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "서울 광화문·을지로 오피스, 재계가 주목하는 ‘풍수 명당’",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5paUN0a3p2dVprd2pGNzFSQmdaX2E2M3Rpc2tpVUthbG9QX2pmQlFHZ3NMX09ZUDQ4SWVKTm5jUHpPTTJESFFWZFEtTFRmZ3F4Szk2U0NOWk84Zm5nenJlM09EdXc?oc=5",
    "source": "Dosya Haber",
@@ -26330,6 +26374,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "김정재 의원, NGO 모니터단 선정 '국정감사 우수의원' 11連覇… 민생·지역 현안 집중적으로 따져",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GYzVwZzg2ZHFzTXRIbV8yb1RuaXRDdjJsLU1JWVVNOE4tekdTX044ODN0TVRFQ21mR28zdkFrY2RORDBIZ2JvLTVWX3kyeTZkZ1NZY08yTW5Oc1U1ZUdFaXVSY1lTbHNZa2ZINHVR?oc=5",
+   "source": "폴리뉴스 Polinews",
+   "source_url": "https://www.polinews.co.kr",
+   "published": "2026-12-27T13:59:50+00:00",
+   "id": "81a869fc67",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -28411,6 +28468,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "워킷, 웹예능 '회사원 브라이언'과 협업…안전화·물류 현장 소개",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdHplLThGMWpaRy1rNHJMNkhwZmtGM1AxU1VIRURURDlvOVR3c1VrUnhlMmJyYWZFMmUxR2pwYU1YeU4tZV9zVUFQT2FBM2RRSDZIaXF1empJdw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-25T00:00:02+00:00",
+   "id": "7160d2e7b4",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -30841,6 +30911,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "HEM파마, 암웨이 공동개발 프로바이오틱스 美 첫 수출…글로벌 진출 본격화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUQTJTeDQ4aHJUcHFGODBMTVNEbmMyUC1sTWFjcXp2TnkzNlRhRUFHam5mZlBlc3U1LXdkdjNqNmV6Q3JNU20za2VSblVhcHZnbkIzdkp3N2pLaVZvaUI5RFRrejJuWDZYVEFHM9IBcEFVX3lxTFA0cjdtSWNzSGtTbHRaS29xX0NmdGFSMjZGcVRURlBPc1V3MlVoRkk0LWpZUGhiN05jWVdaMVNTYi15ZWlUaXU4ZU5hOUJKTTZkRlpnblNMYWQ1cEJYMGN6Mlc0UVNWQ1VjdVVnQlBYM1g?oc=5",
+   "source": "더바이오",
+   "source_url": "https://www.thebionews.net",
+   "published": "2026-12-24T02:00:38+00:00",
+   "id": "f232b2ce2b",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -35089,6 +35172,19 @@
    "regions": []
   },
   {
+   "title": "잃어버린 세대는 그렇게 중년이 되었다",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyR0l2a0dsS2pqamNwOWZHQlM1cVB0aEwxcDV6bTFyRjB3MWR2dWp5MVpoODE0S1EyY2hLZEVxeW1aMExyUmpDQ2tYMA?oc=5",
+   "source": "브런치",
+   "source_url": "https://brunch.co.kr",
+   "published": "2026-12-22T22:24:16+00:00",
+   "id": "686dfd4245",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
    "title": "FNC엔터, 외부서 돈 빌리면서…오너 회사엔 사옥 보증금 20억 더 줬다",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NdEIzYUJKd2RCNGRFbVdLczMwYkJVWFhVbVhjejQ4aWRUYTlHdDBHNE5ZNVJyamxVZzk0bmMwOHdZc250SDZQX2xRLUFJLWM?oc=5",
    "source": "딜사이트",
@@ -35365,6 +35461,7 @@
    "id": "1245b9c3e5",
    "tags": [],
    "raw_tags": [
+    "capital:investor",
     "capital:pension"
    ],
    "regions": []
