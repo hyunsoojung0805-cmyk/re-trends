@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:07+09:00",
+ "updated": "2026-12-28T22:25+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1891,
+ "count": 1896,
  "items": [
+  {
+   "title": "“급성장하는 아시아 데이터센터 시장, 공급망 역량이 경쟁력 좌우”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6eHZhd05yV25iZURXM2E4S0M5RVNZMG5FQThGZGVqT0UzMVV0T1NJZnJCWi15LWstY0pZa0RKM1c4bHlueE95VWtRSEZHMHVnekNKekVxYlhmS3VuS3Fsbjk0QnRiZEpya2xv?oc=5",
+   "source": "물류신문",
+   "source_url": "https://www.klnews.co.kr",
+   "published": "2026-12-28T12:06:48+00:00",
+   "id": "d0e2d3421a",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
   {
    "title": "정용진 신세계그룹 회장 \"성장 결실 주주와 나눠야\"…AI로 사업 재설계 주문",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zMUdSMW1hczBUWkVKU3laZ0JyNWxUdGpKY2E4SEQyc0NIdkU4STdXRmRTcnNabFB2NlpoVWkxaDNlV1plQThWWkgxb0xSY21jM1dWbkRTN0liNUNNOWFzOTlBQXo?oc=5",
@@ -82,6 +97,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "팔도에 러시아 사업 매각한 GB푸드, 기니서 품질 부적합 판정... 마요네즈 4만여 상자 폐기 처분",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81UUpJTVpUSlQzNmpHTXVaVXdmUFlTXzNjaTFiaHRFVVdBd2s3aVdibE1YWUJxMlNXNEVXZGRPOU9adURmUGluSzItY2NLaUZIZzJad19pd0JUN3NBWTViYUl4d1JYSnlVZktn?oc=5",
+   "source": "퍼블릭뉴스통신",
+   "source_url": "https://www.ttlnews.com",
+   "published": "2026-12-28T10:07:43+00:00",
+   "id": "5cfb495875",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -541,6 +571,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "양구 역세권, '투자선도지구' 지정.. 1,179억 원 투입 ::::: 기사",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pVldoMlBYYVJPT05MTklwaVdVTnJzak1laXBLaTdIQnVqM1hxNUU1T3BEUWhCRW5WV21ZYTI3cVFGZ1BCR1NRYlk4dEM?oc=5",
+   "source": "춘천MBC",
+   "source_url": "https://chmbc.co.kr",
+   "published": "2026-12-28T06:23:31+00:00",
+   "id": "130acb77fc",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -1715,6 +1760,21 @@
    ],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "금리 상승에 갈리는 AI 데이터센터 투자 여력…빅테크와 네오클라우드의 차이",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02LWJJSW0zN0xneldtSE9QNmI0Z0N4d0p2aXJHclVvNmk0SEQ5Zld0ZkdiUENZS0NLUVE4bkw2RTZ1dlJsVlpGekJ6b29KaXN5Z0Q5UDMtV2VmbzVnNktna0tUNzJ3ZlhkYy1V?oc=5",
+   "source": "데일리시사닷컴",
+   "source_url": "https://www.dailysisa.com",
+   "published": "2026-12-28T01:18:23+00:00",
+   "id": "053dac1582",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -7714,6 +7774,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 전국 최초 ‘서울형 게이트웨이 과정 매뉴얼’ 개발",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2TEtjQkZhTHJDbGgyeUs0NTB6eGpuLXY5RlJ0SHZ5Q3hleE84dWoyWmR1a3pxRERJZkRTa0dKV0ZNUG9qaTlTaXV3UFJMOHBK?oc=5",
+   "source": "뉴스미터",
+   "source_url": "https://newsmeter.co.kr",
+   "published": "2026-12-23T10:15:36+00:00",
+   "id": "6c7739b6f7",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -29393,6 +29468,21 @@
  ],
  "hidden": [
   {
+   "title": "교직원공제회 임직원 여의도서 집회…강제 이전 철회 촉구",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QblQxckJBQ3hFakI2TEk2Z0NRbFBKbnI0cEdCc2l6dHZWdk1LNGJROFI2MWowREFXOGJLczRWaG9semJMV21vN01qREFnMTJ6T3dqMWFydndSVklFT0o5T0diZXJKc2tIY2ViTnFB?oc=5",
+   "source": "국제뉴스",
+   "source_url": "https://www.gukjenews.com",
+   "published": "2026-12-28T13:02:17+00:00",
+   "id": "5b504031d3",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [
+    "여의도"
+   ]
+  },
+  {
    "title": "교직원공제회 노조, 여의도 본사서 3차 집회…강제 지방이전 반대",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uNWZ5dU1nM2RzSjZ1S1RfTC11UXRyT25xcmZBbWZzY3NYTC1LT3NvM1dDMlRfeENjOTh0WUM5blFQbm9mSUpaSjUwZURjbmVrczVoWTBVeU9TYkZJTm1WTTN6dVgzOEEwckdMRGxR?oc=5",
    "source": "국제뉴스",
@@ -29737,6 +29827,32 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "충북 민관정 ‘중부내륙특별법 조속 개정’ 촉구",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NQlJwOUxwLVpTUE9ldVA0S3FpUi1IbGRfRmxZMEtYWFVsaGFLUm1KTmV3MDFDRF9OMWJKSm0tRF9TNFBYLUFHTG0ybDZjemZrZVdzaUtxR091NC1kOTZwWF84aWRmVndaLU40?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-28T07:46:00+00:00",
+   "id": "befa692a24",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코오롱생명과학 경영진, 2.5억 규모 자사주 매입…CB 전환에 오너 일가 지분 희석",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81RGdrQk02WjNDREI2a0Y3SzJJQWxzQm1pYWNXaFFEaTFkTnBYc3RkazNQcGFtVU1ObjlnNFBDNWZEZldFZHBsX3VvNlBZWjNLaE1kYmhxVndZa05RTEhDRUR2OHg3ZGJZaVI3SXR30gFyQVVfeXFMTldIdW1NS0pKdWx4bERIdXJBZEk1Y25xZ1U0WlQxbURqRWo1X3Qxd0VqcFBwRW9pdkNHZFYxTzRPVHZOOGtxUGl0S3F5UmhIdnFySThLTHc1Z3llc21rWmh3VFIzWUhlQXJiM2cxOTNKN1pn?oc=5",
+   "source": "시사프라임",
+   "source_url": "https://www.sisaprime.co.kr",
+   "published": "2026-12-28T07:45:44+00:00",
+   "id": "6fa0361335",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -30103,6 +30219,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교직원공제회 노조·임직원, 지방이전 반대 야외 시위 돌입",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VWmpwWHpaODRqdVBpcm16U3RMUEtvUkxGckJpSlc3VHBSTXhDcTVZZDcya3drSGRfa0NjbU9oTnozR1dPR2lTTllUejctVGpYcWY0cWlhaDNWNFRRLVVzcjdTMjFMUlFSVHZz?oc=5",
+   "source": "BBS불교방송",
+   "source_url": "https://news.bbsi.co.kr",
+   "published": "2026-12-28T06:05:32+00:00",
+   "id": "d3af359130",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -31276,6 +31405,19 @@
    "regions": []
   },
   {
+   "title": "구광모는 왜 AI 시대를 '우리가 준비해 온 시간'이라 했나 [송호길의 재계 막전막후]",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GNlpyWDlhNU1kX0d5NzJ5WkdVSVM1Q3dZanU2UUNBbVZ4ZENlWjNwb1dpbl9Iazh1UWRqNnotdFNUUFlDaWw4SlpvdE1mZWd5Z29yVEZ5RUR6WkJqUGNr?oc=5",
+   "source": "스마트투데이",
+   "source_url": "https://www.smarttoday.co.kr",
+   "published": "2026-12-28T01:30:00+00:00",
+   "id": "e0f2f3c036",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "'승계자 아닌 창업자' 선언한 정용진…신세계의 다음 10년이 달라진다",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvelFxLU0xSEdIOG1Yd2oyeTJjX0JHQWZYV1BrWG9QaHV4SHVTNlRCckZKS1BkdjBPaFdrYTlsbkRLNXhobnRGUUtwcXpvb2VkeGluRnFoMXBLTENxSVN3TTNBWnQ0QdIBakFVX3lxTE5kRG5Nb1ljdkhOZWc5Ykd6Mmhvc2thd2FYLV9hZmw5OHB6bm0xV2pHRTBuZzl5SDBKX1ZxbmxQa0psUHhJNW8wS0x6V1QtM3NobnhyM01JenFnM1k2YmdNMzBrdFNpeWhld2c?oc=5",
    "source": "테크M",
@@ -32429,6 +32571,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "(공모가 잔혹사)①밴드 초과 사라져도…상단 확정 66% 공모가 하회",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fVGNTRmdzOVVfSTRBdnB0M0EwdUJYTG1QMWowTExhY0p0azg2eXZLTThQS3Vkd1RrelVvZVNJLTBLV1pBcEE3R3hOSm5IZ1JNdXNxdjJPVmVtZVl4SDNqV1JWSUhoV3JtZ2c?oc=5",
+   "source": "IB토마토",
+   "source_url": "https://www.ibtomato.com",
+   "published": "2026-12-28T00:00:00+00:00",
+   "id": "8a217feb74",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -38530,6 +38685,19 @@
    "regions": []
   },
   {
+   "title": "에어프레미아 신입 승무원, 나눔실천",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tWFpmaDluMWhTWmVmWGY3TWJUY2FfeDhaS0NvQVNUdWNDUkxQcHJIcWJNVE4yUjdiQjdpV200TWRBNU1XaVYtTjdHVzU5UVdnYWk0bThKS2htOENUZ0MtaEZEM09jLVczcFBwVUh3?oc=5",
+   "source": "카고뉴스",
+   "source_url": "https://www.cargonews.co.kr",
+   "published": "2026-12-23T23:55:07+00:00",
+   "id": "d6750ef959",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "내년부터 자사주 소각도 배당소득 분리과세 실적 반영...‘삼전닉스’ 재평가 기대",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmladV91V3NUcm1JQzY5Z29NNEhhSmRGY2R1MDlLWHNrWEZudkxsNmN2QlhGWVFKeXJIT3JveWxRXzMtbmR0T2JQZ29EVHduU0NTeFExM3dNTW5mRGwza2dISzdEakgxR2MxMERQcWJONkstSHp2V2JYWjZjazZIcg?oc=5",
    "source": "조선일보",
@@ -44146,6 +44314,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "CJ대한통운, 2029년까지 매출·영업익 연평균 10~15% 성장 목표",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UVlBaazNYTTR5UXZKenVuRkVsZHpSRUJ4WG93ekIwWTN6TkdNdzNXSlJ4RmdGc29yeU5pWWZIUTJSX2VjbXJIT2JkczdlQ25rZ0JuWTJaNnFlbUoyczJqcW1BQ19tVlJ6N1lBaFFrOWbSAXRBVV95cUxPUFdYZVVlUU9ITlhhZ1Uwa2lZQWZzTFlsZlZZVW1wamFGcDVJYTZzNFk0b0tWX3JZNFI2ZkhpQVVOcV9ZOE5xNjZwLThDbFIzWkVtVUp4cUwwTHVBUk9hRTF5ODR0aW1GTm1GekVkODRYZE9iYw?oc=5",
+   "source": "주간한국",
+   "source_url": "https://weekly.hankooki.com",
+   "published": "2026-12-22T07:02:32+00:00",
+   "id": "ee7faa095c",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
