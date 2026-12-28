@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:20+09:00",
+ "updated": "2026-12-29T01:10+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1902,
+ "count": 1905,
  "items": [
+  {
+   "title": "[데이터센터 REPORT ⑨] 지방 데이터센터 유치전쟁… 대한민국의 새로운 AI 산업지도",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QTVMxYjhiWlB3WWlIV0FDamRleFAtYkFEYjZJdFQ2Q1ZvUVZlSXJlVEMwRnEwN29EczY0RTZpZ21icVZGT2lxeF9ramhLYmVFUDc5MWV3a3NqNzFpRGtkSUU2bEFFX3JSVWE1NA?oc=5",
+   "source": "www.climatepol.com",
+   "source_url": "https://www.climatepol.com",
+   "published": "2026-12-28T15:31:09+00:00",
+   "id": "a6ee0942f0",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "하이닉스에 베팅해 439% 벌더니…25세 투자 천재의 추락",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWEowZERFbE9VUEhybjRGZERHQlNFTnF5SVZsVkVyLTNaYnY4bmVGRUQ0S1luSlJROVRfRGhiWkdVWnpWOUh2VUxhTGxNSzE1UUlXcDROcmwyUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-28T15:09:35+00:00",
+   "id": "80b3d00b25",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
   {
    "title": "사바 캐피털, 블루록 프라이빗 부동산 펀드에 투자자문 계약 해지 주주제안",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pblA0VVFnNWxaZFZ4LV9kYzBIM3RXbklWYnRxRGZQdURReTlvdUhLX3VwV19JNGItbWEyYzFQTGhEOFgwVzVxZHlZVUR6aWNpN2M0MHdUU1paVEJ2MEh2OURvZG1xbFYxUFlQZFp3TGlfbWc?oc=5",
@@ -278,10 +308,12 @@
    "published": "2026-12-28T08:34:36+00:00",
    "id": "5eb83e408c",
    "tags": [
-    "capital:pf"
+    "capital:pf",
+    "development:mixed"
    ],
    "raw_tags": [
-    "capital:pf"
+    "capital:pf",
+    "development:mixed"
    ],
    "regions": []
   },
@@ -416,6 +448,21 @@
    "regions": [
     "광주"
    ]
+  },
+  {
+   "title": "사모펀드의 더피플라이프 인수, 이대로 괜찮은가",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16QXh5TnZNbUFaZ2t5V0xPS0RxUFlucE9aWG5DSWZmRlJwbWx2VHJDZ05RVks2M3Vpa053M0ZKdzhjYmVJOTVtd1l3VlhyZWtNdVpVdkxCZlRmekNCV1p2QkN4SnNqNGYyanc?oc=5",
+   "source": "상조장례뉴스",
+   "source_url": "https://www.sjnews.co.kr",
+   "published": "2026-12-28T07:41:00+00:00",
+   "id": "6e674ff7ad",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
   },
   {
    "title": "[조달주(株) 탐구] 지역활성화 펀드 첫 후속 사업…장성 AI데이터센터 5,191억원 증설",
@@ -29560,6 +29607,45 @@
  ],
  "hidden": [
   {
+   "title": "삼성전자·SK하이닉스 아니었다…올해 580% 넘게 뛴 증시의 숨은 승자들",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55dUhtSzFpajNoVmhPX0xkZDczTk1zX0s1ZzBNNDlLUTNva2ViZHpidDRFbHNsSEZVTmdVSWVzdHNjUHlpeU9wV3IxaTUxWHBRRU9vWEtYNXB1T2FJcWRDTlVudFVPZU5JRUJlZ0NB?oc=5",
+   "source": "데일리25",
+   "source_url": "https://www.daily25news.com",
+   "published": "2026-12-28T15:45:00+00:00",
+   "id": "8dac1e71e3",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동나이시, 새로운 발전의 길로 들어서다: 혁신적인 행정, 법치주의 수호, 그리고 주민 중심 정책",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa3UxMVRDVnRkWU1HNlVhUm1rb0FEemRGMU1nZWRJTFV0SUZhamFRdl8yc1prbTBmbkpvTEJWZk1FdnNfdXlfY1otbWRYQmQ4bnJQNmREdjI1YTNHN1ZBMDZ6M3VDazdZYXJTZkx1M2JzbXF1aWdYYU5aT2F4U2JwcTNfQWJrOVctU1hVZzFHY2lQdkFJQldRUHBOY0RhQVJ0dWJIVmxKN1hPNGFvOHlvRnZXQjBjYVlIZFRwLVJRc2pOMHhET3JQQkdIN2g?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-28T15:32:08+00:00",
+   "id": "4737a78367",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[데이터센터 REPORT ⑥] 엔비디아가 바꾼 산업지도… AI 데이터센터의 새로운 생태계",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWlItTFVpQlpNTGlURGN6aG5QSU14WjF0OWdGWEVtMXVWMUtzTHpHbEJEeC1saWZhODc2dXN1QkQ2WENJN0VldW5TdzJpcGJyc2tlXzNYLWE3U21jZjk0U0tFVi1CZU9jWlpxbA?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2026-12-28T15:18:01+00:00",
+   "id": "eec5d417c0",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "\"HBM 버렸다\" 하이퍼액셀, 삼성 4나노 AI칩 내년 3분기 양산",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVFoya0RvR2JhRkNnV2V4YTE3VjAyNHRfWGRCT3ZKTUZoQkZobWZMcmJpTG1USXNQZk1GcXdGU0RzOGJiRG1xVnR4b3NBV205YjhJSnRndkhqNUl4WnNsYXV0Qmcwd1lBX1lv?oc=5",
    "source": "한국신용신문",
@@ -30263,6 +30349,19 @@
    "regions": []
   },
   {
+   "title": "CJ대한통운, 내년 10월 중구 CJ제일제당센터로 본사 이전",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45aVZlNzc0d24zaURSOTItcHB2emdxcVV2YmhFcFRvSXY2UkJTRGVyYVB3bWpGeGs4a1lSMU1scU5WMVZobC04YU5CbDhiNnY3Z0l2bE1QbXFOc1RZa2VHYnNicGF4V0xvQmxxRzZyZGPSAXRBVV95cUxPM0ZDRXBVcVd4MF85S0VtR2R0ejc0QTU5TDBTcEgxZ0o1LXFrbXJZLVB1bzVWUnluVlNqUU9jdzk5WW0xaEZzNkNkLU1mb3Y3VjhpVnhGV0lZaXhDbUNiQlZ2T1BKSHN4TjY4aXlCVmN1Q3ZrZA?oc=5",
+   "source": "주간한국",
+   "source_url": "https://weekly.hankooki.com",
+   "published": "2026-12-28T06:41:34+00:00",
+   "id": "e585535087",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "강준현 의원, 부당 연대보증 무효화 추진...최대 3배 손해배상",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82Wlg5QXdULVZUNU5OR3U1WXR1cVZEZ09mVVhDZTZCb2NNemFUNndMSFdIRnR3bTExMUZkYUE5VWVTdG1mbnNZaVJfYmg3OHdpLU5xMm1rVll0aHB5RUlGcEQyeG1vTUhJRVdoR0ptUWc3SDVwLWc?oc=5",
    "source": "파이낸셜리뷰",
@@ -30386,6 +30485,19 @@
    "source_url": "https://www.ngetnews.com",
    "published": "2026-12-28T06:15:08+00:00",
    "id": "a7320898cb",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장 “2027년 주주 친화 기업으로 거듭나야”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44aDNYd0d6M29welRzS19Nd09LQkxYSnp5VzNVS3lMVXMxOV9ibXVtZ1R1a0dkMjlrTjl1UkZoMDFPNGJxUkhtQndwMk9reTBGQV9mWWx6eG52bkdFQWY2TVVyWWFmN3QzS1pZdWlmT2rSAXRBVV95cUxNcnlGTTdDZkNSVWFDbGtfN253N2UwSjB3SWlfZnY4RVRld1hxWE5oS1dIMlg5UGhXT3BxOXhjRmRiOXZMdkNWRGZnWkp4OHFWUkZSZzdBdnY2VE1hT1c0dURTZWNCcm9nTjNWUExNZEZTYzhTWg?oc=5",
+   "source": "주간한국",
+   "source_url": "https://weekly.hankooki.com",
+   "published": "2026-12-28T06:06:15+00:00",
+   "id": "c55b213804",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
