@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:18+09:00",
+ "updated": "2026-12-29T08:57+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,53 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1925,
+ "count": 1931,
  "items": [
+  {
+   "title": "\"명절 선물에 호텔 감성 담았다\" 롯데호텔, 설 선물세트 155종 선봬",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MMkdielR0Tm1QVUdNN0pscTY5OWF6OWZQaXcyOUx2SlFwTk1KOHMwbTR5a2FqQ0tlY1F4dHhxLXBqZFVBaXhNWll5RFc0dHBvNzZSYzBzSWl4U1VNaG02UdIBeEFVX3lxTE9tQ2pUUjUxZWtLQ2U1ZzZGdHlpQ0hNb2tQRjVfYndTdmlYOUpQRENNMWNPYW9NcHdvaUpMMXlHTElhN3Z5cENWSkxRV1ZyNFVjNUhQQXF1NnZkS1N4aGRla2RRNGRnQ01pZUVkWGtHenZEV2pOQkRwaQ?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-28T23:34:59+00:00",
+   "id": "a0931985dc",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "영등포구, 경부선 지하화 국가계획 반영…3.4km 철도부지 복합개발 추진",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0xS3BBcldySm9nektDTUxqNGdSZVpiczJjU05WdFlPaDFJN1ZRcklNR0NGUHNoemVoaDN5OWNNZnlTWGRL?oc=5",
+   "source": "오늘뉴스",
+   "source_url": "http://www.onulnews.com",
+   "published": "2026-12-28T23:31:00+00:00",
+   "id": "225f3563ad",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "李대통령 \"서울 사무실·주택 비라고 공공기관 이전하는 것…머뭇거림 없이 시행\"",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wcGVSemRSbnNCUWY1RnU4VFd5TU1jcHFxTlZhSVdCTHpRSmFKVHBJM1Y5QnJURmdiWGdHc3VnTmV3TGJsM1F3SC00bnlyVjRvdTJ0SHFTZlZSVkVXRVJRZ3p5OC03MHVNLWNpaTFUbmtNUQ?oc=5",
+   "source": "KB Think",
+   "source_url": "https://kbthink.com",
+   "published": "2026-12-28T23:26:32+00:00",
+   "id": "e58207f267",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "李대통령 “서울 사무실·주택 비라고 공공기관 이전…머뭇거림 없이 시행”",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FQ1RzVTMtbzI2R19rell0U0cta0YxcnM0bi1LVFpPZW5NODJjTW1hZFJ0R1FhNmNBWVdZSU9SVnNxR0trQzJ1U19XcWVyeTN6QWfSAVNBVV95cUxNWkVDQ2lHS0toQTRPZTRQSlJQUGJFbElHUjZCcWdzNlFKand2LTNVZnRGUVVIZnVvVHRneGxQczE5RmlzYUlOc0MtUi1iM2dfd1hYSQ?oc=5",
@@ -178,6 +223,37 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "내년 재건축·재개발 100조 넘본다…‘압여목성’서 ‘목송분광’으로[집슐랭]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hTFZ5dEo5WlNYMXJIQXFsajBaNl9lUm41OWFETGUyZTk3VnhORlRQRTZEUGFmTDJ5MmlEd1FLaWNfM3FGamVDNUk4aDVBNDdjV0HSAVNBVV95cUxOSTZRdzN5STNnaGlFV1RKSFZVbU9yWG1xaThUMkthcjMxTVhVQzJudW9TY19laExLNVRmODBqV0lZNkx3RG04NXdQejYyZ3dfVlVSQQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-28T21:18:10+00:00",
+   "id": "77890cf299",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "민선9기 반년, 서울 자치구 화두는 ‘정비사업’",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BZUttT2tkNEk5UlVSb3hKWGdpcmhJMVB6Y2tjanpZVXFhN05ZMFJCVk83UDVyRmRiLXhDODFROXpWUXJzWnFjcW9XVG9hYUdLYjRwNzR5ZjNSbkZfR1lNdktFZExYNFFFdzBhVFFwMmY5VjQ?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-28T21:01:07+00:00",
+   "id": "292aee0cdd",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제"
   },
   {
    "title": "[2026 하반기 베스트상품] 엔비트코리아 - AI로 부동산 매각·정비사업 분석 혁신",
@@ -1507,6 +1583,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동해선 광역전철 31일 북울산역 개통…울산 북부권 ‘새 성장 거점’ 개발 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EYnhld3hNakY0N1daRTMxekc5czlLR0VmTjl2ZDFRek9fbjBITjMzZ29VeU1uLTAyMmdVbV9Rb19uMjdkazE4QkU0dVBEdHMxRmZB?oc=5",
+   "source": "서울신문",
+   "source_url": "https://amp.seoul.co.kr",
+   "published": "2026-12-28T04:14:22+00:00",
+   "id": "48686acfe4",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -29926,6 +30017,88 @@
  ],
  "hidden": [
   {
+   "title": "플랜티넷 SSL 가시화 솔루션, 보안 기능서 획득",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XeG0wY2JVU3A3Y0NZcGJLNkhBbWdZa1ozLUk2X1k3TUZ0MGptdXN3ZmVQb2VkTXFhMmM4YWYwOGdlaW1WaXN5bEJBdlZLaGdSeWZzSTBpbU1uSHBSZHl5OWpPc25qelhnXzU3Wg?oc=5",
+   "source": "데이터넷",
+   "source_url": "https://www.datanet.co.kr",
+   "published": "2026-12-28T23:44:43+00:00",
+   "id": "d4972026df",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "DB손보·이마트 몰리스 ‘올라! 펫보험’ 온라인 가입 개시",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xdjdvV2trdXpCNGpLU2VLeXdEUE15QXRZNzROSGNWZ1llck80aGczdDUtVjRkTjNHVDM5XzBaM0h1aG8yamxIODJoRVNTNy0tbE9qLXR3RTN6eHE1dVJuRDdTOGFDSXFZMGM1VERZSUM3a1k?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-28T23:38:43+00:00",
+   "id": "e90bfbf636",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "제놀루션, 마곡 사옥 237.5억원에 매각…송도 중심 경영체제 전환",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13TGtuc3lfVUt4eTVFTlpQQkxsdHJGRjlWV0J4Y3FxdFl2MzJzYWxXZnRUdXZOcWJDaE5KWHV4TlZQNTl2WjRHRVhQMzJPbFNoT0pDU2wzRW1SQlh3SjZhUFZqSV9USkRBWUlLeA?oc=5",
+   "source": "메디컬투데이",
+   "source_url": "https://www.mdtoday.co.kr",
+   "published": "2026-12-28T23:27:55+00:00",
+   "id": "08f3e504e6",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "마곡",
+    "송도"
+   ]
+  },
+  {
+   "title": "엔비디아만 봤다간 놓친다…AI 시대 돈 몰리는 전력 인프라",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQOVNPODNPYzgyM1RRdE5yV050NTRvYTFxOEJkaHk1YzFnUlZwV1NRcE1zT3drRTczNDFYVnZSYnBjS1BBRzNxeXhNQ1gxQmhyRGE5LVhma3REbjI1M2liRFdwSEJpZk1vNm5fTlFkUlhQYVU?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-28T23:18:16+00:00",
+   "id": "a88a1ff7b8",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "또 불거진 오픈AI 매출 논란 ... 코어위브 주가는 선방했다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Mm15NHgxbUxCNVZGV0RuZ0JqblNGMFRnanVKYVI3RndWWTRiNFBGamhHckM0RzBjRXdPdVVGSUNxOXlzNHdxdkZWM1VxLTMxamlWcFRR?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-28T23:16:02+00:00",
+   "id": "b4291b4727",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 시대 미국 옥외광고 리츠의 변하지 않는 가치는 '입지'",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94amZTV0xITmlrcnVERDFUako4aVBTVUJqTmlMMXNDY2NPbXp2RVktTHgzajVJMVRyVHFpaTBDMHBfNHdFbXVMclJRYlZpR0dQV3BQT2laQ0FvS00?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-28T23:07:18+00:00",
+   "id": "8c2edb0ebb",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
    "title": "이마트 황제방어회 1만9990원에 사려면… 1월 3일까지 행사카드 조건",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bWMzLVlhUHg5cDVaTm93VWVOSnMtZWljQnRyTFQzT2l4d21BdDBTN0djMl9kNVkzczBlYXluSU05elh5X3JGaFk0SjZQVXpFSFZJMmFnMC1zc0JEVGNnLThfd25CR01ZMktj?oc=5",
    "source": "www.diarypoint.com",
@@ -30033,6 +30206,19 @@
    "regions": []
   },
   {
+   "title": "[2026 유통결산③] 점포 수보다 경쟁력… 선택과 집중 나선 오프라인 채널",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NLXdBYkF3TktNcmdGQU9obU83Q21qZ1J4N0U2cHVQcHdDeENwdXUwUmxqZVZSRHpRU3J6eW5ad0JBV0lxLUMzOFdIVE1IbS1VWlNRRG9zcVhNQQ?oc=5",
+   "source": "브릿지경제",
+   "source_url": "https://www.viva100.com",
+   "published": "2026-12-28T21:01:00+00:00",
+   "id": "2dd8a12f6f",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "공공기관 지방 가면… 서울 도심 사무실 4만7000평 빌 수도",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDRmcHUxRnl6ZnBWRkxrWG5nMkxUVUJ2Y0JROVhtc0g4cEJmcUExSVFmc3UyaUwtSE0zeUdGNF9SajBtN0doUGduaVlWZElfX095YkRsQzIwcU1LeTRsemV6NVVidnBlUklhTzBocE5NeEpSMXBMb0N0eUdCd25CZEIxMmIxNHE2ZGhSMktPQnBldl95dnpSb9IBrAFBVV95cUxQMFFyMnlFUmxzQTRSLVBxZm1wQTRZUUlkQzdEWm9uODVXT2Nud3ZVSjdEZnpJSHdxcWZOWlpFX3o2aEEtWmNPeXI2TkoxNnR5NkFTTVRxN1dSVXRacG5idk5SREs0M2pzbEg2MlBDcldEWWVDekphaVFwSW5zTk5ZNFVFcGpubVZJa3VQZE1Nb2IwV25NdVhQMDdDMno3ckh2Z1gyYUhwUTRIZjh5?oc=5",
    "source": "Chosunbiz",
@@ -30095,6 +30281,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국건위 '저층주거지 대안개발 토론회' 개최…아파트·빌라 대안 찾는다",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RzlVdEs1bTFGWHRmY2JXYXhMZVZHbGFtOE5ERmNNYVk5VThJamRPdV9Qc243SDFvTVZRcVVzTVNtYmJVY01ubjQySDZKRzJ1ckdiOGczWllFcDN5?oc=5",
+   "source": "뉴스핌",
+   "source_url": "https://www.newspim.com",
+   "published": "2026-12-28T21:00:00+00:00",
+   "id": "6f6fc40e43",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -30731,6 +30930,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한파에 거리 나선 교직원공제회 직원들···\"행정 폭거 즉각 중단하라\"",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZSml4QmFFSDhOdVpjN0JWN1VDeVB3RHNnOEtNTGZURWl3XzNDX3U5Ul9RcHUzMHlrUzl5VFoyODVYN054bEZ3NnZyUTZ3WXZncGwtUEhpT2diRi1XUnE2elJxVkNjV2NVZVZqbw?oc=5",
+   "source": "한경매거진",
+   "source_url": "https://magazine.hankyung.com",
+   "published": "2026-12-28T07:52:00+00:00",
+   "id": "c444a7e425",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -34189,6 +34401,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "미국 IT 서비스주 거래 급증…삼성SDS·폴라리스오피스 수혜 가능성",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UM1V0UzFqMFdWV204ZkZ2M19lWnQ3Z2RTQS02SDZ2VTRsSm91TGV0NTFxM3N4Tnd4NWNtWHJybVo2akdzYjVVYU9iVVB0WUdqUmI1bWdiZjFKN2dfTG1QUWl6anlwLWduX2hwVUJLSjctWkU?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-27T15:00:00+00:00",
+   "id": "1ba0d6e8d2",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -41961,6 +42186,21 @@
     "shinsegae:property"
    ],
    "regions": []
+  },
+  {
+   "title": "평택·부천·안양·파주 철도 17.5㎞…지하화 최종 고시",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pd0txTGZtRGhoWVFBd0RqeWNiUDBwV2tPeFZmZS1rSUhVZG95QkU5elBVREh2bmVhYWVnMjN1dlU2bklCY3NzWkdYeUlfQWxYejNaWTVtQVJhRmpkeFA0ZjRzNUZWOTlZcFE?oc=5",
+   "source": "OBC 뉴스",
+   "source_url": "https://www.theonetv.kr",
+   "published": "2026-12-23T05:55:43+00:00",
+   "id": "0fe62b03db",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "평택"
+   ]
   },
   {
    "title": "코람코, 2027년 정기 임원인사…8명 승진",
