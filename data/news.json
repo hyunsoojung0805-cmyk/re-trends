@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:34+09:00",
+ "updated": "2026-12-29T05:15+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1906,
+ "count": 1908,
  "items": [
+  {
+   "title": "AI 데이터센터가 무역적자 키웠다…HBM·반도체 장비주 주목",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUW9iWXdjc2NlNzI4MGt4Y1lWbUFoMlpwZ0NfM1A1dWpqSU96VGpuXzlvNFN5dmJZNV9VUXZBWmp6STBTenlTcXVUVUhCUUFzQ3hJeXcxSEJhTlBpRWNuQzg3d2NKa0lMTFg0MDN2RXlLRDA?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-28T19:30:05+00:00",
+   "id": "2501ccf234",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "[데이터센터 REPORT ⑨] 지방 데이터센터 유치전쟁… 대한민국의 새로운 AI 산업지도",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QTVMxYjhiWlB3WWlIV0FDamRleFAtYkFEYjZJdFQ2Q1ZvUVZlSXJlVEMwRnEwN29EczY0RTZpZ21icVZGT2lxeF9ramhLYmVFUDc5MWV3a3NqNzFpRGtkSUU2bEFFX3JSVWE1NA?oc=5",
@@ -2857,6 +2872,24 @@
    "source_url": "https://www.edaily.co.kr",
    "published": "2026-12-27T20:30:02+00:00",
    "id": "a3a6424acf",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "강남",
+    "여의도"
+   ]
+  },
+  {
+   "title": "강남·여의도 사옥 7곳 지방으로…서울에 집 지을 땅 생긴다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SN2hhdlBubUhiS3ZVN3dEYjFQbHdCZTcxbmc0WHB1NmxHZTA4dklEbDVSdkFyaURHVDUxYUtmcFZfWWZObUhUaWJRWXBPbEY5bHZmRzhMN1pERURBWUpJZXJCTTFpMXlzVzZvTE1wdkdBREE?oc=5",
+   "source": "마켓인",
+   "source_url": "https://marketin.edaily.co.kr",
+   "published": "2026-12-27T20:30:02+00:00",
+   "id": "3411874cb5",
    "tags": [
     "development:office"
    ],
@@ -29626,6 +29659,46 @@
  ],
  "hidden": [
   {
+   "title": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOUtNSS0tVk1QVUI1bnFndVk4SjJoVS1FdmhqU3lmdjBBMUExUkpsX09mekVpNDdSbkMxVUhkZ0lpVGtGanQxbGRNTFpZQ3NTbkE?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-28T20:00:00+00:00",
+   "id": "e2e3165865",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor",
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "40대 김차장의 30년 뒤 모습? … 퇴직연금·연금저축·ISA ‘세 바구니’에 달려",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sWURQdkpoTXpqQUU1Ykc1RHAxQVdNbTVWamdMT2xvZ3BIN3pacHhweDRFdHJUQXZHc1JRUjU1UWRGUXJrU3pIZFktZ09nTGZIaEE?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-28T20:00:00+00:00",
+   "id": "a2e35c0b4d",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "추월은 못 해도 처지진 않는다 … HBM 없이 AI칩 만든 화웨이의 2026년",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54ZzVCRjgtQTNWWXdVTDFQd2lrYUJYVlBqSmdSQ3pXTFlSek9MX2kzdXl2RHVucWZKTV9UWUx4bG9DSEhrYm1fa3NKY0xJdUtUS0E?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-28T20:00:00+00:00",
+   "id": "01eb33ced3",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "정용진 \"창업자 자세로 일하고 주주와 성과 공유\"",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVXMwTEZ5bFFVT1Rra0lPcFBJbk5FYnJoeWtSajMxWF9fdklVOUhGOFdzT2pPTzFhS2NYbmx1cTA0eU1Qb1VaSndDLTZzemJxNFBlY0xKNy1QdVFwcmlEal9mTl9wUnVKN0xUVtIBckFVX3lxTE1MUWltU3owRzZSTE0yTGFiUTdYaGp5UHE5Z1dzVWV3b2daZHZ3NThkN050UlhUSUp1UWlEQWtVYmFSQ1lyNHJzRXI0ODdZRlRvc0YxQVJFZl9Lc2h2VDZNQUxnYk80N0ZBOE1SdldEY2lpdw?oc=5",
    "source": "머니투데이",
@@ -33345,6 +33418,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "검색어 넘어 ‘대화’로 진화 … 메타가 AI로 광고 단가를 끌어올린 비법",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrbUpzVDdvQUgtY3h2Mkw1NnR3bnBhcm1GeUtfWWpESzIxc19qQTFGR0hsWVhnc1NDRzN2cDl4UklONEUwVDg1bEpZTUY0Zw?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T20:10:00+00:00",
+   "id": "94e7fbb9f3",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
