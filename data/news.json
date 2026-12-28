@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:04+09:00",
+ "updated": "2026-12-29T03:47+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -93,9 +93,11 @@
    "published": "2026-12-28T12:06:48+00:00",
    "id": "d0e2d3421a",
    "tags": [
+    "development:datacenter",
     "development:logistics"
    ],
    "raw_tags": [
+    "development:datacenter",
     "development:logistics"
    ],
    "regions": []
@@ -29620,12 +29622,38 @@
    "regions": []
   },
   {
+   "title": "국민연금 650억달러 ‘외환 스와프’ 1년 연장",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcGdyakplcmVtT3pEQTdWT0IzSVU2TUJZZUc2aldrNjJWZnE2andMdmR6S3lqdFQ3emFEcVc5SkE0OEMyU3dsOVptc0h1dldPNE5tRjRUU2ZaOVdBWmJUWUhVcFk2S1duLXlwQ2xTcE9rM043eWhqVy1RMnVEOV9WckJJN3J3Ulhoa0F5aWZR?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-28T15:36:00+00:00",
+   "id": "c907986349",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "동나이시, 새로운 발전의 길로 들어서다: 혁신적인 행정, 법치주의 수호, 그리고 주민 중심 정책",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa3UxMVRDVnRkWU1HNlVhUm1rb0FEemRGMU1nZWRJTFV0SUZhamFRdl8yc1prbTBmbkpvTEJWZk1FdnNfdXlfY1otbWRYQmQ4bnJQNmREdjI1YTNHN1ZBMDZ6M3VDazdZYXJTZkx1M2JzbXF1aWdYYU5aT2F4U2JwcTNfQWJrOVctU1hVZzFHY2lQdkFJQldRUHBOY0RhQVJ0dWJIVmxKN1hPNGFvOHlvRnZXQjBjYVlIZFRwLVJRc2pOMHhET3JQQkdIN2g?oc=5",
    "source": "Vietnam.vn",
    "source_url": "https://www.vietnam.vn",
    "published": "2026-12-28T15:32:08+00:00",
    "id": "4737a78367",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "통매각 접은 카카오엔터, 웹툰·웹소설 스토리 사업 분리 매각",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTaHNPa2JKbmxEYXhGdDJBNVJTVnpIWUlCQkM3UWQ4ZFpHVUpFUjBHTFZQRXY3ZzJlSmdZYnp2c3VBdG9DNWh5Wm5wZXBSd3FFYWtQeFpCakVNMkM5NWRnVjl1WWw?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-28T15:24:00+00:00",
+   "id": "b8a90fd121",
    "tags": [],
    "raw_tags": [
     "development:logistics"
@@ -30823,6 +30851,19 @@
    "regions": []
   },
   {
+   "title": "'교직원공제회 지방 이전 반대한다'",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VczRyMHRzSzRSZ2dGVXhXSjJJODJhTVBxc2FMUVExaU9nTFQ5ZG5OUlZra0NPZzFZbE80MlN4SVhIRm1TMHhSc1Zycw?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-28T05:06:13+00:00",
+   "id": "d75a696c79",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "지방 이전 반대하는 교직원공제회 노조",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoTW51alhERFc2U3g5Slc2WXg2bk5YZUZ6WjZyaHJNS0c5TEpzUzlLaDc0SDFxSVY2X0Nsa215YzRIUy1vQjhTZWVRcw?oc=5",
    "source": "뉴스1",
@@ -31986,6 +32027,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[디깅노트] 이마트·신세계, 비상금 '삼성생명'은 여전히 필요한가",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YQ0s0YWRnWHVZbGhDRGFMVndlSnFZRVd5VXlIMFZhSUw0eDVzYjltanMxUGN0bmMtTXdReUpJeFpSVjBrY3c?oc=5",
+   "source": "Daum",
+   "source_url": "https://v.daum.net",
+   "published": "2026-12-28T01:13:57+00:00",
+   "id": "0540ea0541",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -34197,6 +34251,7 @@
    "id": "699c4cf6ff",
    "tags": [],
    "raw_tags": [
+    "development:datacenter",
     "development:logistics"
    ],
    "regions": []
@@ -37776,6 +37831,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "창동역 일대 지구단위계획구역 결정안 수정가결",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aZXI4ZWtSSWxiVUttWHV5clVGT09sSmFEVWVOWXUwTVV5QURzUm1EVmo1LUg2c0xUdWdsMU1NVUEyazc4UmVpamEzc2djWGVmRFZWb2o4VmRNQUEtUlp1UzhzRjMtUG9t?oc=5",
+   "source": "한국주택경제신문",
+   "source_url": "https://www.arunews.com",
+   "published": "2026-12-24T05:39:50+00:00",
+   "id": "1520417a5f",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
