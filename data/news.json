@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:25+09:00",
+ "updated": "2026-12-28T23:30+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1896,
+ "count": 1901,
  "items": [
+  {
+   "title": "사바 캐피털, 블루록 프라이빗 부동산 펀드에 투자자문 계약 해지 주주제안",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pblA0VVFnNWxaZFZ4LV9kYzBIM3RXbklWYnRxRGZQdURReTlvdUhLX3VwV19JNGItbWEyYzFQTGhEOFgwVzVxZHlZVUR6aWNpN2M0MHdUU1paVEJ2MEh2OURvZG1xbFYxUFlQZFp3TGlfbWc?oc=5",
+   "source": "데이터투자",
+   "source_url": "https://www.datatooza.com",
+   "published": "2026-12-28T13:39:36+00:00",
+   "id": "60a53aea87",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
   {
    "title": "“급성장하는 아시아 데이터센터 시장, 공급망 역량이 경쟁력 좌우”",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6eHZhd05yV25iZURXM2E4S0M5RVNZMG5FQThGZGVqT0UzMVV0T1NJZnJCWi15LWstY0pZa0RKM1c4bHlueE95VWtRSEZHMHVnekNKekVxYlhmS3VuS3Fsbjk0QnRiZEpya2xv?oc=5",
@@ -388,6 +403,21 @@
    ]
   },
   {
+   "title": "[조달주(株) 탐구] 지역활성화 펀드 첫 후속 사업…장성 AI데이터센터 5,191억원 증설",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuUmhOUlZQdmVvQTgxVDlMaDR6VVhlcVVuNklINmowSkUwcjlmTG5FbTlpNlg1bGwwYlhqUXFvRXhxV0hXWGV6bVN6RzQ3SVp2dURSUlc2RVpOcFBOUlpIT0l2aGVoUnN2Q1ZBWlhR?oc=5",
+   "source": "조달경제신문",
+   "source_url": "https://www.jodaleconomy.com",
+   "published": "2026-12-28T07:40:00+00:00",
+   "id": "7daddd2a79",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "증권앱 투자 유도 막는다···MTS 수술대",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6c1RYTmJPN2tvVGJTYVBZYldQcHRKSS1ONFlDdTlSV0xJVTJJUmthcmxoMERIdlM4MFFmdF8wLUZyeXc4N3l4azMzd3AtM0RaME56QV9VdUVINUlNU1ByX1JRZ3Q1eUdzWFJ0N3dXVE_SAXRBVV95cUxNemdqWEp6WEEtdUpRNHZrOGw5NjNvVUJhTURXekw1OERLVVJVZWxiQUJjbUdMWFVVakl0WGRqTW1UaGVJdFgxaWdpcnNTQlJKM3BMVXpkM1hnb2J4U2VyVjh3S2N0UVVCc2IwTmxFSWVFeWRuRw?oc=5",
    "source": "이뉴스투데이",
@@ -460,6 +490,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[단독 인터뷰] MS에서 투자받은 반도체 CEO “얀 르쿤, 우주 데이터센터 냉각 비용 과대평가”",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPdmRpOUxkZWlzZG5VLXpOMWd5dzJFNWw5aF8zbWNfUUk3c0hGRFRqT1NxM3VYZzFWaHBCYngyQ2VUdVB5N3ZQUVhqX0pFc280TjJlbjFucm1OS2QzNlUzQ3doTlBxNVFQRGVKOEtCaWNwZ2M5b2NnMHJGdDNaeDRtODFxVEI4cGJoQnZ1Yk54ek44TUhMTGZNd0lJYWt4YV9MaVkxNXp0Y0lQUmJNa2haLXRlRExpSEFJNGM2Nlk4dVdZMU03MnFvMk9OaE96b3JmelAyLUlnckdSQTUwaDZRdktiRXByWmtkRE1ySVZEVzBtODZsdFlXeHNEMTFYOGFOejFqUC13ekRMSTlTNkRGalFDZHhuWUhJbEhOdjNMZEthSGtIc0NDSkZ6V2FUc0QwOXg2OC1VWVRqZUQ4RFcxMy11Rk1JMUF2R1RmX3JUYVc?oc=5",
+   "source": "Benzinga",
+   "source_url": "https://kr.benzinga.com",
+   "published": "2026-12-28T06:55:16+00:00",
+   "id": "bccf7754a9",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -1084,6 +1129,21 @@
    ],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "RFHIC 강세에 위성통신株도 들썩…5G·방산 투자 확대 부각",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRT1RyRVZYM0E1QnR4bE5ZZ0JWR1RjUWdPZEw4bG9adzJMWVFpdjdDLUs0VFQ4TUNNYnl4MGVYc0s2X2pYMGxxXy1leVRZMy1JV09kdVpBYUw4dVgtZWdTZ0dCWTJUNE5sX0pQT1JsZzlQaHc?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-28T04:26:04+00:00",
+   "id": "e72be73008",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -1800,6 +1860,21 @@
    "source_url": "https://www.sedaily.com",
    "published": "2026-12-28T01:17:24+00:00",
    "id": "77350be55a",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "노원구, 서울시 정비사업 종합평가 우수…재건축·재개발 속도전",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mUHNmMmdpc3JfLXNsY0ktcGhRZ1YzM2tadkJsNGxQZlItalZTZVNnZWJ1Yjk4Z1JkQ2VyeTBibmhHdVNOMWlYa3V2b2hmbW12dFZRUHZyME9ka2NlS0prWWZBRkZSZnp4QmZ3a0x3?oc=5",
+   "source": "국제뉴스",
+   "source_url": "https://www.gukjenews.com",
+   "published": "2026-12-28T01:16:49+00:00",
+   "id": "151516fcfd",
    "tags": [
     "development:mixed"
    ],
@@ -12256,9 +12331,11 @@
    "published": "2026-12-22T06:08:36+00:00",
    "id": "d09b30f459",
    "tags": [
+    "capital:pf",
     "development:office"
    ],
    "raw_tags": [
+    "capital:pf",
     "development:office"
    ],
    "regions": [],
@@ -29483,6 +29560,32 @@
    ]
   },
   {
+   "title": "응에안성은 서부 지역 개발에 관한 결의안을 발표했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPenNKM19iTUJtRmVqc0EyYmtlemdsZG1QV0ppSDJhR0RPS0FGMjE2aG44ZmFZXzlnVmE0TXNQem9BYWdPRVozSV9paGtmU2gtQTZYcjFqX2tQNTRDV19DWUJCUTlpZC02RWhqSHYxd1Bic2NRbUxLRzhodEpWYXpueGpR?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-28T12:45:26+00:00",
+   "id": "eed6594c2a",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "H2X Summit 2026은 '인간과 장수'라는 주제로 주목을 받았습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEtDZjlzVmlrUjdxQWxTaUQwV1J5TnQyT1lLcU91UWRnemgzQmxzdF9sMTE1Z3piQTNGWnhPclFQS1BZM1REMEdFaE51VUxJWkdlQzlqVERMZGt3bTF6d0F6ZVR2MllUN1lrOTBUeUZ6aU9pVDc3ZzF4cWhfY1FOSVc3T0JxVmNO?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-28T12:03:10+00:00",
+   "id": "79504944c9",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "교직원공제회 노조, 여의도 본사서 3차 집회…강제 지방이전 반대",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uNWZ5dU1nM2RzSjZ1S1RfTC11UXRyT25xcmZBbWZzY3NYTC1LT3NvM1dDMlRfeENjOTh0WUM5blFQbm9mSUpaSjUwZURjbmVrczVoWTBVeU9TYkZJTm1WTTN6dVgzOEEwckdMRGxR?oc=5",
    "source": "국제뉴스",
@@ -31217,6 +31320,19 @@
    "regions": []
   },
   {
+   "title": "삼성전자 목표가 낮춘 iM증권, \"그래도 58% 상승 여력\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNcGpVU2kxbGx6dHpFM1J0cnozX3A3MENfczlMdGp0dGpqNEE1MVcyVWdJSXBxOFJTTVdzRVlmRFFCVmprZG9SWHk3cW9uX3FpM05TU1pZeEdFa0xoeUtQLW1JVExMWl9zUUE?oc=5",
+   "source": "비즈워치",
+   "source_url": "https://news.bizwatch.co.kr",
+   "published": "2026-12-28T02:00:02+00:00",
+   "id": "c4a8cff0d6",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "건설업계는 국가의 사회경제적 발전에 있어 '선구자'로서의 역할을 지속적으로 확고히 하고 있습니다.",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHQ1czU4ZHdNVHpNN1ZDMXV4bkFBcHQ3OUt4ZmYtSkhfSjNBRktjOUxCRXBvRlFsazZLSUtOa2M0N1c3MjdzMUhyUHZnaGl0NmZ2dE1Ua1Z4RnJRYUdxSFB1WlhhZ1Z2V09sT3lRaGNkZll0eGRJdUEySTY2c2JKem8yRE1GOW12ZFJfVGRheGpsUlNBdEhmdG4ybnMzN2d5UGpGMnVBcVlNeVhiUjZwNThYS1FPWjZDWGs5VmdtclVlZk0?oc=5",
    "source": "Vietnam.vn",
@@ -32702,6 +32818,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "뉴욕｜짐 크레이머, 마이크론·AMD는 사고 GE버노바는 줄여라",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fLUhReWNuQ1lBTk13VElaMk5yMlNqZWhzVklCbHI5ZGVZYjhwRFFtUW83dFJJYnp3eHUwN0tKbVVBVFZMYmZka2lCUlF5aTBQV3NYNmNZV0F3Zk10ZkNhZi1YUnRIT05iNEE?oc=5",
+   "source": "OBC 뉴스",
+   "source_url": "https://www.theonetv.kr",
+   "published": "2026-12-27T23:10:01+00:00",
+   "id": "e19b3e47eb",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -34579,6 +34708,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신용등급 상향 착시…12년 만에 터진 중앙일보 연쇄 부도",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KUE5DMUtxM1ZDSjdZVkZqeXFESk1aZTByUFJTT19tQjA3ZEtfSXdvVk94WUNlQkZWcGVzV2FsMHRiNUlMekRmbHhMYlpqQW43NDkxazEyVElQNTQzdVpFYTE1MHlGOU1kRXE4?oc=5",
+   "source": "한국신용신문",
+   "source_url": "https://www.creditnews.kr",
+   "published": "2026-12-25T23:42:00+00:00",
+   "id": "50e5519b77",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
