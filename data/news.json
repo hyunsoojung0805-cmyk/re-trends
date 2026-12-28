@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:30+09:00",
+ "updated": "2026-12-29T00:20+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1901,
+ "count": 1902,
  "items": [
   {
    "title": "사바 캐피털, 블루록 프라이빗 부동산 펀드에 투자자문 계약 해지 주주제안",
@@ -62,6 +62,21 @@
    "source_url": "https://www.klnews.co.kr",
    "published": "2026-12-28T12:06:48+00:00",
    "id": "d0e2d3421a",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "울산항역 부지 개발, 투자 위축에 난항",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ENGd2ZjJLaUdvV3lSblhEV2pqVk5jVGMzLTZlancxajZxRlRBb0sxQ0xMMGExbkdiS2JZeHRZN1BEOXduMkxoQzNES05ndUdrck4zMlZWZjJfdTlkVEd0WG5mSXNTVVNIWEN6ZA?oc=5",
+   "source": "경상일보",
+   "source_url": "https://www.ksilbo.co.kr",
+   "published": "2026-12-28T12:04:24+00:00",
+   "id": "8aced71179",
    "tags": [
     "development:logistics"
    ],
@@ -29545,6 +29560,45 @@
  ],
  "hidden": [
   {
+   "title": "\"HBM 버렸다\" 하이퍼액셀, 삼성 4나노 AI칩 내년 3분기 양산",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVFoya0RvR2JhRkNnV2V4YTE3VjAyNHRfWGRCT3ZKTUZoQkZobWZMcmJpTG1USXNQZk1GcXdGU0RzOGJiRG1xVnR4b3NBV205YjhJSnRndkhqNUl4WnNsYXV0Qmcwd1lBX1lv?oc=5",
+   "source": "한국신용신문",
+   "source_url": "https://www.creditnews.kr",
+   "published": "2026-12-28T15:06:00+00:00",
+   "id": "5efee47aaf",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "철도시대 맞는 양구…역세권 개발에 지역경제 활성화 기대",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NTzRWb0E2TEw0bGZZYU84eHdBdmJ3X2M0cnZtOHZPOExvNmJCMS1uaTFwdUpzdWtYcmNpYk5EQlVtREJBbUIzM3Qxd19YOHFKbjFuVHhiM29lMDQ?oc=5",
+   "source": "강원일보",
+   "source_url": "https://www.kwnews.co.kr",
+   "published": "2026-12-28T15:05:00+00:00",
+   "id": "bf00898e22",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'91억 매입 후 철거·신축'…송혜교가 사는 삼성동 200평대 단독주택",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03NGRQWHFzM0hWeTlEVGlYUXh0ZXYtMlVSQl9VbHduNTdyblNNTTJodWgzV2xocHFKVkw3V0VPNzdvSFROYnNkUS1TWlNwb0JtazZkLVZxSkhaT2Fkcm1NS9IBeEFVX3lxTE5nZl94azJmVW9JSFpXeW02OFRfeWJYdFJRUHFwX2ExeXRpYkMwWHVuVzlBbjZ6XzduZzBvWEZ4X00tdzlwOXpfeEhvb1prRXJNc2RlQU42LTJwQkNmSG9VS3JtQ2VZUFhJX2RLaTdWcUoxNEpQZk96Sw?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-28T15:00:00+00:00",
+   "id": "d8c2027783",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "교직원공제회 임직원 여의도서 집회…강제 이전 철회 촉구",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QblQxckJBQ3hFakI2TEk2Z0NRbFBKbnI0cEdCc2l6dHZWdk1LNGJROFI2MWowREFXOGJLczRWaG9semJMV21vN01qREFnMTJ6T3dqMWFydndSVklFT0o5T0diZXJKc2tIY2ViTnFB?oc=5",
    "source": "국제뉴스",
@@ -29888,6 +29942,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교직원공제회 노조·임직원, 국회 앞 행진하며 강제 지방이전 반대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvUlFzVTBTVnFsbTREZWY0SXVMS2FBVTRQaGtrbkY1amhFR2JLVVNIdU1UOGRYTGtFdzJhTmxlYjNrSFN0UnZ4MmI1cW1SM3ZrWDJmb0xkTTJaVHNIUW1IcnRoWnVCS19jcGlF?oc=5",
+   "source": "BBS불교방송",
+   "source_url": "https://news.bbsi.co.kr",
+   "published": "2026-12-28T07:50:28+00:00",
+   "id": "e57ef0a418",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -30640,6 +30707,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "지방 이전 반대하는 교직원공제회 노조",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoTW51alhERFc2U3g5Slc2WXg2bk5YZUZ6WjZyaHJNS0c5TEpzUzlLaDc0SDFxSVY2X0Nsa215YzRIUy1vQjhTZWVRcw?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-28T05:06:12+00:00",
+   "id": "e0b75d9ea9",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -32622,6 +32702,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2026 행동주의 분석] 롯데는 2600억 덜 받고…일반주주도 경영권 프리미엄 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXk5ekZheHBvZC02ZGo5WDczbldFc3d0WDBEak05cERvTVZHUDdnMXBJTk5BcUpnd01SREtFenhQNjFSVWdxSHI5OTYzQnpsczJGVEdYR01qRVlRWGRlN0FPdHBzRVhrbGdVeFd0SjVRLUJvY0ZiaTBQZkZVblZZajIzN0xEQW5GblhYTDhzQQ?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-28T00:07:00+00:00",
+   "id": "0039b0b086",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
