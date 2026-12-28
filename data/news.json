@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:15+09:00",
+ "updated": "2026-12-29T05:57+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,24 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1908,
+ "count": 1909,
  "items": [
+  {
+   "title": "“한 달 내 이주, 3000만원”…정비사업, 이제 속도를 돈 주고 산다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fbGN6MWhQd2RiVWU0V0hvR21HQ0R3YlY4UFd4SHAwV2FoZGNhaGJXOWJpbE1Yend1aFl4eGcydm94OFBOMVBuOXdTYlJPVDRhSm5VUTBqRnUwVnlpUURGNFc3cFdGSmswSURYLUcxSnJ3MXM?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-28T20:00:10+00:00",
+   "id": "0fa9ce220f",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
   {
    "title": "AI 데이터센터가 무역적자 키웠다…HBM·반도체 장비주 주목",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUW9iWXdjc2NlNzI4MGt4Y1lWbUFoMlpwZ0NfM1A1dWpqSU96VGpuXzlvNFN5dmJZNV9VUXZBWmp6STBTenlTcXVUVUhCUUFzQ3hJeXcxSEJhTlBpRWNuQzg3d2NKa0lMTFg0MDN2RXlLRDA?oc=5",
@@ -29992,6 +30008,19 @@
    "regions": []
   },
   {
+   "title": "한국교직원공제회, 정오 2차 집회·국회 행진…“강제 지방이전 계획 전면 철회하라”",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04VFRkTDdza3QzSlZhTmE5VV9yclBnR2xGdXFxcHhYcDRwS2RWV2NMbUNzVjB0bmc5WXBXRHgzUUw5ZXE5S0lwbTlPUVNFa0VvN0NCdFZ6QWdvWGpIZEI1c2VKcEpLcVlG?oc=5",
+   "source": "공감신문",
+   "source_url": "https://www.gokorea.kr",
+   "published": "2026-12-28T08:41:20+00:00",
+   "id": "d0ec82e733",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "가격 경쟁 밀리는 전북 중소마트...'공동물류센터' 기반 확충 절실",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wb2pERDMzX3JTajZwb3k2V2NsQTBJUGdRaVlQb1FrbWVlbWdfdmFFQ3EwNTVrZUhWMDhMM0UyemRacHUwb3BBbHhXa0tNclNaUXltcDl4Yy1sejhYWXZXZk1EU2Y2TmhJNmRkeVhVci3SAXBBVV95cUxNcG9qREQzM19yU2o2cG95NldjbEEwSVBnUWlZUG9Ra21lZW1nX3ZhRUNxMDU1a2VIVjA4TDNFMnpkWnB1MG9wQWx4V2tLTXJTWlF5bXA5eGMtbHo4WFl2V2ZNRFNmNk5oSTZkZHlYVXIt?oc=5",
    "source": "전라일보",
@@ -33422,6 +33451,19 @@
    "regions": []
   },
   {
+   "title": "“자습 시간 늘리고, 부모는 잔소리 줄여라” … ‘겨울방학 골든타임’ 불문율",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yYjVraGwtaTBvUTlocF9ISURabC1uQ0lONno3VEZwdDM3clUxam5MVEtqZ2hBRkIxQldMQzFsbk9oU3VLTnBoWEk4Z3NqbFZ0cmZGZA?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T20:50:00+00:00",
+   "id": "03e714ba74",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "검색어 넘어 ‘대화’로 진화 … 메타가 AI로 광고 단가를 끌어올린 비법",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrbUpzVDdvQUgtY3h2Mkw1NnR3bnBhcm1GeUtfWWpESzIxc19qQTFGR0hsWVhnc1NDRzN2cDl4UklONEUwVDg1bEpZTUY0Zw?oc=5",
    "source": "매일경제",
@@ -33582,6 +33624,19 @@
    "regions": []
   },
   {
+   "title": "VR필드, 골프·파크골프 결합한 하이브리드 시스템 개발",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iazhUcTZvekJzMzdOMlZ1RUF5NG9tcy1kaUx1TUppTV95bzRLN3U2TGVkZGVEMFVTSWhfaFRkLUtXcjdHYXpmclotVmliMEJTdmwycUF6OGhFRzZfRExaN3hfaWhvdkJ3UXBrUlhhOWQ4SkxMZlE?oc=5",
+   "source": "어패럴뉴스",
+   "source_url": "https://www.apparelnews.co.kr",
+   "published": "2026-12-27T15:00:00+00:00",
+   "id": "4451f4e98e",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "마루탕 국경 경제특구 개발을 위한 연결성 강화 및 투자 촉진.",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTlpNjIyeHNHSUY2Sm1qeC1iNXg1OF9CNURwMWtoc3EzSDdCMGJaczAyRWZDQU9jU2xCeUpTb014Z0VEbzJiYVY3Q2pmLXkwaFFPWXd2czJac3YxSnRhWFZkTlQ4RFM4aGdCQUNfX0FhZUdjT25FTU8zNlNZSWU2S25NdTBOQmRjSHhJQ1ZXcnU2VnNGc2VZUjRQRnMzM2hOYTBTbVluNA?oc=5",
    "source": "Vietnam.vn",
@@ -33643,6 +33698,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "부하 직원의 논리적 허점을 스스로 깨닫게 하는 데스킹",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EY0dJX2pnUGFmSTJZQlU5elYtclA1RWJNdUd6MmxwcDRpN2lGY19KTUtZZDJudTNpZHp2Ym1EM3FOWjZMaXJn?oc=5",
+   "source": "브런치",
+   "source_url": "https://brunch.co.kr",
+   "published": "2026-12-27T13:00:14+00:00",
+   "id": "c487eaa055",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -35743,6 +35811,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "둠스데이 9일째 박스오피스 1위…350만 동원",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WdXdKdGFLbm90SFp2MkRTOWN6MThfRzFNM0tqMkNSaTJRbnotUlNVVkl6aEVSMnYyaXE4TnczazU1SlBuSzhXYThjNC1TQ1Z3S2xWS08wMEJWQzFsSkRaVGg3TUgxTnQtVGppbmxocktwYkE?oc=5",
+   "source": "서울신문",
+   "source_url": "https://www.seoul.co.kr",
+   "published": "2026-12-25T05:12:01+00:00",
+   "id": "e4284df440",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
