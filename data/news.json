@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:47+09:00",
+ "updated": "2026-12-29T04:34+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1905,
+ "count": 1906,
  "items": [
   {
    "title": "[데이터센터 REPORT ⑨] 지방 데이터센터 유치전쟁… 대한민국의 새로운 AI 산업지도",
@@ -84,6 +84,23 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "[강남구 국제교류복합지구] 대치동 120m 업무복합 개발안, 서울시 심의 보류",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yQUFZejR1dUdZZTB3dzB4U04zUm1JLVdlQmlQVE9GTGdJVDFsN2RjUWVrZmJjVmxwUkdkMVZZZlFMTThRUmVacHNPay1hX0FVMzJwUHNaV3NROS1NZDY3Z1pFc0M1U1N2Y1dJ?oc=5",
+   "source": "재개발재건축매거진",
+   "source_url": "https://www.jjmagazin.com",
+   "published": "2026-12-28T13:21:02+00:00",
+   "id": "69ce2699d4",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "“급성장하는 아시아 데이터센터 시장, 공급망 역량이 경쟁력 좌우”",
@@ -29609,6 +29626,19 @@
  ],
  "hidden": [
   {
+   "title": "정용진 \"창업자 자세로 일하고 주주와 성과 공유\"",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVXMwTEZ5bFFVT1Rra0lPcFBJbk5FYnJoeWtSajMxWF9fdklVOUhGOFdzT2pPTzFhS2NYbmx1cTA0eU1Qb1VaSndDLTZzemJxNFBlY0xKNy1QdVFwcmlEal9mTl9wUnVKN0xUVtIBckFVX3lxTE1MUWltU3owRzZSTE0yTGFiUTdYaGp5UHE5Z1dzVWV3b2daZHZ3NThkN050UlhUSUp1UWlEQWtVYmFSQ1lyNHJzRXI0ODdZRlRvc0YxQVJFZl9Lc2h2VDZNQUxnYk80N0ZBOE1SdldEY2lpdw?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-28T19:00:00+00:00",
+   "id": "f65ece2ab2",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "삼성전자·SK하이닉스 아니었다…올해 580% 넘게 뛴 증시의 숨은 승자들",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55dUhtSzFpajNoVmhPX0xkZDczTk1zX0s1ZzBNNDlLUTNva2ViZHpidDRFbHNsSEZVTmdVSWVzdHNjUHlpeU9wV3IxaTUxWHBRRU9vWEtYNXB1T2FJcWRDTlVudFVPZU5JRUJlZ0NB?oc=5",
    "source": "데일리25",
@@ -36316,6 +36346,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금 국내주식 투자 허용범위 축소… 증시 등락에 자산배분 원칙 ‘오락가락’",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51ZjFZOHF1a2phWFhCajJ1d2xrTWVoUlJacmFEa0J5NDRGQkpFNTVaYTNKdUU0OWZnRTlzV3c1bjQtOWhZQlVCNnNtNWRjYkFDWDIxMFo2UWPSAVdBVV95cUxNN2JzUWhoRC1lb25fZTdMUjZVMWdnMUZMZ0Y2SElqU3o2VW5KMzM4M1VOX0p3eGRhaGR1dmhsUmlBUExuNXBMQ09PS1NhalV1QV9SM283TzQ?oc=5",
+   "source": "세계일보",
+   "source_url": "https://www.segye.com",
+   "published": "2026-12-24T21:00:00+00:00",
+   "id": "4e3d5a4c5a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
