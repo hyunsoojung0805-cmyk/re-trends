@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:48+09:00",
+ "updated": "2026-12-28T09:22+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,68 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1714,
+ "count": 1722,
  "items": [
+  {
+   "title": "4조 춘천 AI데이터센터 우협에 코람코컨소시엄…NH·하나證 등 참여",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wODhsWDgyTldRQUU0dXQwdlRzekFaRjVnMEw5bi0yNUFYd1NoM1RVQlE3T1JRUjQ3UnAzZHZYN1hXekJxVEg5ZXI0NF91XzB0R2RucU0xY1FnVlFpVnRRMdIBeEFVX3lxTE4wdVZWVmNMWmRLeVc0ZzdMNjhRNnktUG13RUhfTjFxTkJ5SUw5aExiU1BDSkdHYUQyRkE5OE5BbGZJTVBCeVNyR2lZdVllVjRaZWozbFYyRm5HVU9Jd1dLSW9LUG9VN2xMRlYtcXNyalZzcnNENlF3Sg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-28T00:05:31+00:00",
+   "id": "c6e7780343",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "LG전자 냉각·LS일렉트릭 전력 인프라 맡는다…AI 데이터센터 수혜 볼까",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMklxclBYdzRIcV82N2ZnN0dKVFotREpqZ1dTWVdELWVpRDN4TGdYeHJPNGpYaE0zeUJqQ1RvN3FFN2s3b0JJb3VCa3lRenlrQUxaaHlBTnk2YjNLU0xRM3ppWWNtb3BBY01icTlwb0JMbjDSAXdBVV95cUxOOWo2SWJKN3VSNkhwa0xTVFdMNFVSWUx4SlFfZXRvS29nMXBBS21zY0VjT1pZMUpFU2NXSzFkYVFFaXNmY3BCd2dqdmNiUXF4ajlLTHpYY3RPVU9yUGItdzBYSHJ6X2prQjItc1JtQU1mMU1VeWVuaw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-27T23:51:01+00:00",
+   "id": "ea1939a46b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코람코 컨소, 4조 규모 춘천 AI데이터센터 우선협상대상자 선정",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcWlqbnNHZXBSU2lFbDJ6UmpmZk9GbWdWNnQtZklTenJ4dGNDc0xkQnp3VU5iYng4b0lOX1ZSN1FNNGo1ak1acnV6OWFzemtDUDRENU5hNXdRYjTSAWBBVV95cUxNLWhfbmxTcmcxclB6NDJVTW0xNGdXeWpRcGNzSmR5eHZleVJiM3ZIZVc1d3NLbWdvNkVKUzZXbUMyTHZkWlVBWl96eC1lLWJucWhTR2R2WmFJZVo2bTJuLTg?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-27T23:46:28+00:00",
+   "id": "85f6a24d39",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "오피스 빌딩에서 실버타운으로…고령화가 바꾼 보험사 투자 지도",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03UWZmTW5HYkdOdUtoQjA0YklES0ZxM3dPLXZ4ZDB3Wm9Na0NvZ2tHNGRPSzVDeExHdzNVNF9mT01DeUVFRXdXbDM5MVdlN0FwMWFLd1RLcy04UGI1a3MwamQxWE5ZN04zSGVr?oc=5",
+   "source": "대한데일리",
+   "source_url": "https://www.dhdaily.co.kr",
+   "published": "2026-12-27T23:45:26+00:00",
+   "id": "ec63ee0883",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "AI 투자 열풍에 숨겨진 빚 폭탄…데이터센터 부채 위험에 반도체주 긴장",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DT3NFZElLV2xZLUJVejJiMGNiS3dOUlozVFNPSW8zZm1BMUdvclhYVGp6Mnp3Q3dGZ2dlXzR3ZVFzc2ZhVkVvc2xxcUxnWmhlYWdDRXNhRTd5cFNjNmRadGxEUkZjWTJhYk5yTWZjRi1ZZ2_SAXdBVV95cUxQUndPdHJWOGxGRzE3MXItVHAtT2lteXhPNjZQUkdnaWp1MWlTQUdtWjZBZHZFTjVVc3NfYTNYeFFCOUI3SnFsckZpNG1iRXJuQVZsU0xjem5TVFgyUkZuajBMbGhyUW9taE5fbW1Qa2JvTFdDV3MzSQ?oc=5",
@@ -289,6 +349,21 @@
    ],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 데이터센터 키우는 SK텔레콤…반도체·전력기기 업계도 수혜 기대",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TNFMyaWNJOFVWWGxZMDI1bE9USWdBVHRmOUdzNTZWcHhXeXNjZjEtdWxQVU1HOS1CY001RGJSU1g4T2lfdTJsQ0xqVmZBeTEydDd3eDd2YjFCUlVqTExWalRSOWk4UzhNYmJIbHVmVXRON2_SAXdBVV95cUxNWko5Z0hCVThwTmZobEtRdFo0NVBNaFVuZHRQelN2WDUwMXo1WHZBWGFrQVhZZHRrOFduaTYxa3RIXzJuQkVoOGVXWnRXYWRzWjhKVDlPWEh0Ri04dkxBZHkyTGE4d204ZVlQY2k5R0lWUnJQNTNiaw?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-27T15:05:00+00:00",
+   "id": "f22a8b7150",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -640,6 +715,23 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "박순옥 송파구의원, 방이동 복합청사 조속한 건립을 위한 주민간담회 개최",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLYzQyd0RSbDZpU2JRemVrY1U4Y0NJeTRBRU5NRXVQZGpfTS1FdUtDd200dDFkM3hFSm9sUHJnaDBwOEpLZU90eWRGRlUxRzk1UzBuVXNzeGpmVWJGUkE3SDNHM0xqU2JoSEZn0gFvQVVfeXFMUDZObnZLbzJDbkdXRW9aNFVjR2tQME45am9fMzJocXpIcU9YRDYwMS1IcEhaTXRPeHE1SzBmdVhqSVY1NWZmT1FmcnR4RWlIU2RMX3pPeHJlTDRNSjlGYVR6MXU3cFZCejA1OFU2WDNN?oc=5",
+   "source": "서울일보",
+   "source_url": "http://www.seoulilbo.com",
+   "published": "2026-12-27T05:26:46+00:00",
+   "id": "8d7cffd430",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "송파"
+   ]
   },
   {
    "title": "구미시, 반도체 도시 넘어 ‘AI 제조 수도’로...삼성 19조 투자에 산업지도 바뀐다",
@@ -3806,6 +3898,21 @@
    ],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "물류 AI 에이전트, 현장이 만들고 예외만 사람이 본다",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ddld1aG9qcmVsZWpSYkN0cXpTSUJnQ2JSbkF5OVpCUHNFbFNJT0J6ZTAzdVg5UW0yNnByTnZsQVVFOFJoYnZLeVBlQmRydjJkY0VQQ3hmUlVBYnhUd2RlVklOZ1ZCVjhXdnU3Z01ZeEc?oc=5",
+   "source": "www.atlasreview.co.kr",
+   "source_url": "https://www.atlasreview.co.kr",
+   "published": "2026-12-24T01:28:33+00:00",
+   "id": "a5997fa606",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -14339,6 +14446,21 @@
     "development:logistics"
    ],
    "source_url": "https://www.dailian.co.kr"
+  },
+  {
+   "title": "무교다동구역 4지구 통합심의 통과…25층 녹지생태형 업무복합시설 건립",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HTmJuOUpvdnlKckxINTYtYWVjeFR5XzFZRHloYlRhNGZaTXphRS00RmVRVzBjR2U3WGR0UjJBMTFKRUswRmw4TXM0YWJHVFZUazMwdmU0XzlpMGRDYm1fS1J3T3piOFpCTUJhRdIBcEFVX3lxTE01R1NNRF9Sd3RGNFJDa2ExYTFacjMwdkxfS3FLcVgzX3VyVUgzMVFpSnVNbXpVVDRaWmtRT3o2V3VtT2RpNEEweEhrQ1lLYndFQVZoMnA2ZTNGaGt1aUJrMENkV1A1SjVGanlpSnRXVWE?oc=5",
+   "source": "한국도시환경헤럴드",
+   "source_url": "http://www.kueherald.co.kr",
+   "published": "2026-12-21T02:54:30+00:00",
+   "id": "5405560a89",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "CJ대한통운, 물류센터 시뮬레이터 개발",
@@ -26657,6 +26779,58 @@
  ],
  "hidden": [
   {
+   "title": "이자 아끼려 단기차입 늘린 여전사, 유동성비율 256%로 하락",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnTHhRbjh6T2lDdHlRX0RLeHZZbnVRS2M0dWZ3X1p1Tk5mb3FwbzhXVWViS2xZYk5JS1I1NG1fV1RMYmVHcUJpalRPVXA2YThzQXhiMG9zc2FMZnlzNWR1VmVSc0ZQbmZhd1ZN?oc=5",
+   "source": "한국신용신문",
+   "source_url": "https://www.creditnews.kr",
+   "published": "2026-12-28T00:11:00+00:00",
+   "id": "ba2fa93580",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "농수산물 온라인도매시장 1조6,000억 원 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90dE5keDR4a3hXQ3FrOC1DbUxhNVV0S3Y1NnQtWXY1UzAzTzhfWG83cnE2bC1lZFFuM0VaY2RqQ1BoTXZ2VGh2SlIzeVJNR3dpUGU0dnRsOFhjLWVjU2wxOFFsM1lVSF96?oc=5",
+   "source": "한국임업신문",
+   "source_url": "https://www.kfnews.co.kr",
+   "published": "2026-12-28T00:04:31+00:00",
+   "id": "65a74b8508",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“무게는 절반, 보안은 철통”…은행 금고 지키는 ‘초고강도 방패’ 등장",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfeWhOeXZWRVJpTktoNkU3Zzk2cmhzczAzQVl1VlJhUUhNU0Q0NGoyRWpQbzNyWWFCdjdXdmk4Y2h3aThxRVkxa2dPa2VKLThYMEN0cGdB?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-28T00:03:03+00:00",
+   "id": "bdb2a9c049",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코람코컨소시엄, 춘천 AI데이터센터 우협 선정",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOZENQc21CUFhkWXNUUTdUNUR0REVUeU1mSERqTS1YaEpPSEVNZWsyVVJtelRNWTR6WVdkVTZnby1MV0QxTnF4elZHVkloNTBwX2FxbGpFRFIyZWxhalRFeA?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-27T23:52:53+00:00",
+   "id": "a3a0b1cdf7",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "김태진 삼표자원개발 대표, ‘제1회 광업인의 날’ 국무총리 표창 수상…무재해 2200일 달성",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XT2U0bGhwRWJqSW5QRWttVXljMDF5WllMOGRSQlBWd1lZNENEQXZBMXd3d2dkd0pDNlVqWmo2MzlwajdkMFByMUJhLVZfVHpXZl9hQlhvWjhCODJXbmNaaUVHRmxGd0U?oc=5",
    "source": "팍스경제TV",
@@ -26679,6 +26853,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'2026' 롯데, 렌탈 팔아 1.3조 확보…케미칼 순차입금은 6.6조",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HRHdjRzNVUnFxaTBkTExwZnhxWmdKa1J0V3JNTmJkZEd1WC1PZUhZczdDS19NNmUtUDkzQnM2OWMxamFLM0lRcTQ4RklmeGJTRjJxSHVhTVR1bzgyNThxeG9LcGRtRGd0UFE?oc=5",
+   "source": "OBC 뉴스",
+   "source_url": "https://www.theonetv.kr",
+   "published": "2026-12-27T23:40:53+00:00",
+   "id": "307323f08c",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -26732,6 +26919,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "통합 인프라 투자: 지속 가능한 새로운 개발 공간 조성.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1RZZ01QWGtTaF9UbE9vTWI1NHQ3aTJmNGl2RDdMQUNieUdxYzgtTzctN05HREJTQml6cTc1S0NSZURweG5NOGdrekFub3F1R0hwR1ZYTlQtNDdyTGdaRndGdzRhbEp4QVhMT0xsbThqeW5OYUc4TFdaeGxIMVpMVGZQcVFnclpLMndF?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-27T22:36:13+00:00",
+   "id": "5d34f4c0bc",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -27348,6 +27548,19 @@
    "regions": []
   },
   {
+   "title": "2027년 M&A로 몸집 키운다…농심·동원 등 식품업계, 외형 확대 승부수",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01QUpvazB3WkhzUV9oYzNQanlkZnhEZm9tU1NkOWVLNlo2S0QyQTIwVkVBeUJxNjdtT3VUdDhKVEJCR1NVMVpMU0E4dlo5Tkx5N3lZWFNUNXFSdw?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-27T05:47:30+00:00",
+   "id": "263a899b2f",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "국내 대형 PEF 회수 주력…외국계는 조단위 경영권 딜 싹쓸이 [시그널]",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yTW5IRW9qTEdBc0d3aGwtWXVkVUJBWmtWcGgza1BNaktraFdEQnpLenhzNzN5ZVdIY0RYM0puVjdReXpZbWdrczZPMEdZUW1JSFHSAVNBVV95cUxNaXQ0Q2FUSzZVeUF3V0VYVVpZclgxUXc0LTRYRjlXcFpHN3BqcV8xNmpFVFBLdkp1cEJQWXNTc1lyb1pCX1A4dnBIcGVBaDZNbmJjcw?oc=5",
    "source": "서울경제",
@@ -27907,6 +28120,19 @@
    "source_url": "https://www.vietnam.vn",
    "published": "2026-12-26T08:33:53+00:00",
    "id": "110f88ec73",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "건설부는 국가가 상업용 주택 사업을 인수하는 메커니즘에 관한 국회 시범 결의안 초안을 작성할 예정입니다.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa3NVMUtUeVJSSnd4bkMwTnVNbjBXajhUOW9nOVBpVFFHYWJheERVUGNZdkdLdU04V01VVG93ZEVHVzN1WE12RFZTUzJTODNFaXdESkx0NmttN2VwMjhkS2xTX1RvS2NuQWlTVVAyWl9LdW1oWGhiLWdRZzRRU3Fqb1kxUVJwVUlZVGVrcDRpeUZ6TFRSSjE4eWNTUUdxSXc5SUpRcXgyTm40Z1J1OU5TWENzQnNXdXV4YTNIMk5hTHFBWmxMbG92WnlxQm4?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T08:23:05+00:00",
+   "id": "ff212fe7c3",
    "tags": [],
    "raw_tags": [
     "development:logistics"
@@ -28611,6 +28837,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "친환경 데이터센터 단지 프로젝트 투자 제안을 검토해 보십시오.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWnBCZV9WbzFSajN2RGpqYkZYYzNVcFB4UHNaWlJNX1N1YmEzZlh4VWJ0Qjh2UjNVNlV5dGdpb0RsQ1p0TW5LR0NTemRJdFN1d0hXcjdkck9fTW1GYlc0bHl4clZIcjdiOUIwSHloSC1zck0xTzVzOFptZlQ5d3NhUUR6ZWlBdW9xdDU3aw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-25T09:02:09+00:00",
+   "id": "72cbcb4dbe",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -30408,6 +30647,21 @@
    "regions": []
   },
   {
+   "title": "[Company Watch] 동화기업 최대주주, 미국 세액공제 겨냥해 지분 11.4% 매각",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR3FlR2hCRjZERXJmZjZEbGFkYXU0RjRUY1F2eXlBSXVOUWFxLTZqY1VZUnlIYmlWdHZ2aWFVZkVTcHpTMlJITzZYQzZ5dmdtY284TTVZY0x6MkYyTUVoWm1wSW82RVJHZmtMdElaX3BxenB3c1FLZmttR0Vjdl9meUFFR18wUXVEakRv?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-24T08:00:00+00:00",
+   "id": "d2133404c3",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity",
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "[당진시개발위원회 포럼] 데이터센터 유치, 당진에 무엇이 남는가",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SSlhkX3I1TVBaTUJ4bVlWRWV1R2JzNXZNSjUzVEFmQjZRRjZZOE9kVXRPdWRMYy1ZN2NCQ2hzVVJQbVFVQTZraUFmanNWX2FPMWhTQkZxeWxMdDZiMWNFS3A4LXBHcjd1Xzg00gFvQVVfeXFMTTcxX08tdEVBVnNtd1lva0draVBQa3lQeEZQRTlYSVFvaFVTUkpwMXktWk9yblVqWUlLN3VDdWNxbElpUFJpUHFSUExsdnNoZnpqTDg2YW40bjhJQUMxMmIyNmozTmxpRHR2M1JmMDlV?oc=5",
    "source": "당진시대",
@@ -32083,6 +32337,19 @@
    ]
   },
   {
+   "title": "HEM파마, 암웨이 공동개발 프로바이오틱스 미국 첫 수출…누적 수주 145억원 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcGFwcHk4MDd3UjdaTzJ5YUpjYmNZb1lrenBGWkFXbV80UDhfNTV2RWZpdWFIb2JlMUE1NGxsSW1xMmdVdGgwMWZ2VmZKUDUtRjRrQkhRUWIzUnhVcmpFOVM0cUl6SUN5ZFE?oc=5",
+   "source": "파이낸스스코프",
+   "source_url": "https://www.finance-scope.com",
+   "published": "2026-12-23T23:35:00+00:00",
+   "id": "46639f8296",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rbkUxcVJsRjJVNXQ3T2U5M2V0NWlISXFfLVJBbFFRZXllNFNMQlYwR1FKN0c4c3BuOXYxUnFSdmlvcWdZcmhuYVNUVnBPYjFJemlrbWZ3?oc=5",
    "source": "매일경제",
@@ -33092,6 +33359,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "CJ대한통운 \"매출·영업익 최대 15% 성장\"...효율 높여 수익 극대화",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5a1IzTjU2VVdaYkFhdS05b2MxYUFLanQtc2R0VkpIVFVyUkd4R2g0NXpCenNBZmhucHJZVElaRFFNb2hIczBIcUlkRnNiTWN3b0sxU0NneWZsclZEeW0yQ3hNang?oc=5",
+   "source": "서울경제TV",
+   "source_url": "https://www.sentv.co.kr",
+   "published": "2026-12-23T08:49:00+00:00",
+   "id": "b4f42b39cb",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -41567,6 +41847,19 @@
    ],
    "regions": [],
    "pro": "대한경제"
+  },
+  {
+   "title": "유진홈센터, 몽골에 건자재·공구 463종 첫 수출…해외시장 진출",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZVUpDY0Z3ZV82a1BHMnc5WjUyZXM0Z1dDUE4ySGVfbU1KUnJBZWlqaC1jcDhRY0JjWl9TWVRCbFl6UnZpUzRSNVl2b1k3eTE3R05hVGpsakYwUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-21T01:24:41+00:00",
+   "id": "e79c3aaa76",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "코람코 ‘PF 마중물 개발앵커리츠’ 첫 투자 확정…서울 상수동 장기전세 300억원 투자",
