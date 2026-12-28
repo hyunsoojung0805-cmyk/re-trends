@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:57+09:00",
+ "updated": "2026-12-29T06:38+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,55 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1909,
+ "count": 1913,
  "items": [
+  {
+   "title": "KT그룹 부동산 개발 가속도…선릉타워 통합개발 나선다",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GNk9fNzhmbFFyVFJTNVBVOXhiVkRzdDloMndTU0ZKMGZrbTdIUkJNVTRpSklaampYT0lPYXdENUFSbG5mNmtpUkNnTGJMeF91SEJj0gFYQVVfeXFMT3dscm9RVTJXS0hfR3pjOUVQdDhsbUxMR1NZSlg2NjZRN1hBaWJQLXA4dHFuNHhnZzlWc3k2U3pib3I4NzBNcXdPOXV1MmxMN3VEX0tyRmFybg?oc=5",
+   "source": "SBS Biz",
+   "source_url": "https://biz.sbs.co.kr",
+   "published": "2026-12-28T21:00:00+00:00",
+   "id": "b7064a4568",
+   "tags": [
+    "development:hotel",
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:hotel",
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "객실정비원에서 호텔 관리자로…중장년 ‘제2의 직업’ 길잡이 나왔다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MWklOU2N1ZExvRVJVTzY5Y0JUMGNEc0xXaURRajREUVlRQmh0My1QLTBSandPWkFiWWg5ZkJvelp2dG9tcGRLUFEyZklHZjhUQVpoU2lR?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-28T21:00:00+00:00",
+   "id": "becaf17756",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "롯데호텔, 내년 봄 소치 뚫고 러시아 남부 5성급 '더 짓는다'",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlWFFKMlE1Q012dVA5Z1NUZVFaVFFxRlRzU0M2Q1g3RGpZR2dBRGw0aC1MUVpWUWdKbExBOUZXd1ZwWnowc2Rxd1VDLU9ldFlqMzRmODluZTRLLVFkSkM2LWFEWmg1YlpfemFR?oc=5",
+   "source": "한국신용신문",
+   "source_url": "https://www.creditnews.kr",
+   "published": "2026-12-28T20:47:00+00:00",
+   "id": "7ffedf5e82",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "“한 달 내 이주, 3000만원”…정비사업, 이제 속도를 돈 주고 산다",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fbGN6MWhQd2RiVWU0V0hvR21HQ0R3YlY4UFd4SHAwV2FoZGNhaGJXOWJpbE1Yend1aFl4eGcydm94OFBOMVBuOXdTYlJPVDRhSm5VUTBqRnUwVnlpUURGNFc3cFdGSmswSURYLUcxSnJ3MXM?oc=5",
@@ -10164,6 +10211,21 @@
    ],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한은 \"AI 투자 불확실성·취약차주 부실 위험…금융안정 유의\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzODRxcE1sLXJMYVQ5cXBaQ2ZUWS1ja21XYmZ6NEFNNmxPWThscjFFTDRYUGFNc2pob1RYcjlIN2llQXFSdWZrdE01MkFYQXpzU0VaN29QZXRYaGfSAWBBVV95cUxQVVE3RWRfLThSa1ozMHpseVBLVUtnMThOd0pVaU5VSkc3YUJQaVBWcFkyWXIxVWJPYjNhZWRtOW5oejBocVhIcnZGM2lZeXVyUG1BQ1ZUaDlmc0ZHM0VQZXY?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-23T02:00:06+00:00",
+   "id": "d9fcd176ee",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -29675,6 +29737,125 @@
  ],
  "hidden": [
   {
+   "title": "[AI 시프트] LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakhDanFtTDdxOWlxOGV1RmNaNWhmTF83cndJenRadnFKWlNmc3ltOG5RVHF2bGVEekFIQmEySG1aVnMwVnU0MnhBWnhRa2d4a3lSWnBmVFNPTl9oeG5yaEpxdDdrb2h6SElWbU5JcmM0aDdfV2VOZTZqLTduTWJRZmxscTg5QXdvQUVNZzFRWQ?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-28T21:28:03+00:00",
+   "id": "a5ca61c5ac",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "브레이마 호텔스, 캐피털 힐튼 대출 1억 달러 리파이낸싱 완료",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ibHR4b2VPUmJvNEVsYjdCMDJVeWJzYXk2UFRCczlYdlhsektScEx1LUZ1ZjVIT1lYd2N6c0lka0JncXhBRHpobnVBM2hnbzV4dnpLazJ1VEd5U09JY0FHNF9oal9GUzRVc2h0QWk1UEdHVkE?oc=5",
+   "source": "데이터투자",
+   "source_url": "https://www.datatooza.com",
+   "published": "2026-12-28T21:05:29+00:00",
+   "id": "92bfe4deba",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "공공기관 지방 가면… 서울 도심 사무실 4만7000평 빌 수도",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDRmcHUxRnl6ZnBWRkxrWG5nMkxUVUJ2Y0JROVhtc0g4cEJmcUExSVFmc3UyaUwtSE0zeUdGNF9SajBtN0doUGduaVlWZElfX095YkRsQzIwcU1LeTRsemV6NVVidnBlUklhTzBocE5NeEpSMXBMb0N0eUdCd25CZEIxMmIxNHE2ZGhSMktPQnBldl95dnpSb9IBrAFBVV95cUxQMFFyMnlFUmxzQTRSLVBxZm1wQTRZUUlkQzdEWm9uODVXT2Nud3ZVSjdEZnpJSHdxcWZOWlpFX3o2aEEtWmNPeXI2TkoxNnR5NkFTTVRxN1dSVXRacG5idk5SREs0M2pzbEg2MlBDcldEWWVDekphaVFwSW5zTk5ZNFVFcGpubVZJa3VQZE1Nb2IwV25NdVhQMDdDMno3ckh2Z1gyYUhwUTRIZjh5?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-28T21:00:00+00:00",
+   "id": "9d59c7d9d4",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "아파트와 빌라 사이 ‘중간주택’ 나온다…도심 블록형 기본주택 논의 본격화 [부동산360]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90X2dvNDFhSkF1Y1NSMjZZYmlsbF9kUFNVNUh3UHpFZ1JjT0VySHlOdjJzWkk0amNWbHRhXzdvaklVUWgwQzBDZDU1X09pbmVyeHkybzhB?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-28T21:00:00+00:00",
+   "id": "18f82de8b1",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민성장펀드, AI 인프라 투자 확대…망고부스트·천안 데이터센터 지원",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RZ1NpcWNxYk1XLS16OXJ6WklmRnNiWk9hOEhubjAySUVKVkZXUkl4clJ6THd0d1MzeXdhZFRBYWlFQWRRVVVxbXVoRElUUW5YZTJzdi1OU0k5ODRtSzZMclFCOEVCcXZZQWltOEZZN3VmQVk?oc=5",
+   "source": "디지털투데이",
+   "source_url": "https://www.digitaltoday.co.kr",
+   "published": "2026-12-28T21:00:00+00:00",
+   "id": "fec54e1872",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 삼성생명 지분 담보 영구채…장부 밖 부채 부담[더시그널]",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BdXdPQm9ZM3BiWmJSZkdpUm1zX25kQ0c4bG9hOEltQ2hmdTRnc3hpM2U3VXZZbkNhRFZsSi13YjdJNkNOU1kxRVRrUEdhU19ESlY1LXNtZ2JoX0VrT1hFbktQbEFIY0NaYTA00gFvQVVfeXFMUHhLWGo1Z2h5ZTFpdzhJS1prN3N3T2FxTVpKVjhEbU5jZzlzSG00SDVfUlF4cHNqR0FmbUVwMlR5dzMwaEI1ZHR2VFBEd0tpcFpaZWZEcE93ckU4dDVBNVY1RnFqWmpDNVN0bDAwWERV?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-28T21:00:00+00:00",
+   "id": "4b114b2a43",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 역대 최대 규모 방어 행사...\"9~10kg급 대방어 4000마리\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6QmRuRHd6bWc0c2ZmUlpfbDI5aGhSUmU5UlZKTFB3SDlPVnZkOEh6R3ZEaXowWWJsMUtaSVo5ZEZnbzRPUEl4WGc4SzM1NW5Xbk9HcmRueG96dzBFaC05X0VUdHQ2N3pWMWc?oc=5",
+   "source": "한국면세뉴스",
+   "source_url": "https://www.kdfnews.com",
+   "published": "2026-12-28T21:00:00+00:00",
+   "id": "3ec221d1ca",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "세제 개편·재초환·월세 뉴노멀 … 이런 부동산 시장 세계에 또 있나",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1T1JqbTVDcHdwTmh5bm13Yl8xTEtBVzBTVm9OMkJvQWdqOUlFai15WjhvZjhrM0VJdEtZbXFiYmcwNGI1RDctSW56aW05WUcyVkJGYVpfb0o?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-28T20:59:00+00:00",
+   "id": "8eb20bc3e9",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "회장 4년차 앞둔 정용진, 신년사 화두 ‘1등 고객’서 ‘주주 친화’로",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00ZVVqb1FIYThZaXNYMGt1RHB6T3BRSWU3MUF0V1ZsaEZwYlNfLXBpZzFDTE5sVGpsZjlGX21JcnoyNlg1Qk0tZmdYbHJ4b0dQREFvanczSFlpTUV4ZkhSWjVMcTFfYnVYN28tMDUwTktQVmc?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-28T20:40:15+00:00",
+   "id": "8384a9ceb6",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
    "title": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOUtNSS0tVk1QVUI1bnFndVk4SjJoVS1FdmhqU3lmdjBBMUExUkpsX09mekVpNDdSbkMxVUhkZ0lpVGtGanQxbGRNTFpZQ3NTbkE?oc=5",
    "source": "매일경제",
@@ -29708,6 +29889,19 @@
    "source_url": "https://www.mk.co.kr",
    "published": "2026-12-28T20:00:00+00:00",
    "id": "01eb33ced3",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“틱톡샵 드디어 한국에 상륙” … 당장 써먹을 ‘돈 되는 숏폼’ 공식은",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FMjRxcGJZcXVMM2J0TTg4dlN3VHRIWU4td1JTbkJZYUlFTVZMdWZRMU9RMXBkRkEzM09yaU1YUThqQnNNVktpYjBJc1lLQQ?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-28T19:30:00+00:00",
+   "id": "c6cb44ab6c",
    "tags": [],
    "raw_tags": [
     "capital:investor"
@@ -29763,6 +29957,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"우린 공공기관 아닌데\"… 교원공제회도 지방 이전 반발",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDAxbUh0R19DLTJNNmdjTXRWVkRmVTVENGhJVmliV2FnSzRfSlRtRUp1U2VkckF5Q0ZkMTNrQndHbUFOVHVsRDBCbnctQTBJdndMeUtsWllhaVhJUkxMV2lLRkxfU2lCTm5mY0VmYnZFME9EX2EybWJucFlwRVR5MmJqczNKZVBlYUhWbS1B?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-28T15:32:00+00:00",
+   "id": "048ce9425b",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -29856,6 +30063,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“진가 몰라줘 억울하다면”…정용진, 성장판 다시 짜고 주주와 나눈다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzM1o5azRLbFZKbkxCVWFUN0ZpSk1VQkRvb1BMazBTeFRZU1NmU0dvU0R3c0ZsQUNoSXl4bW9nNm1lR2UtZkVRUkh5eDZIWU1DZmpyOXotQ2w2Y0JvQk1SeEc2ZEh0ZUJG0gFsQVVfeXFMTUw4U183VjR2UFZZeDlrY19oOHREVC1OQnotMXUzdG1lMkd0MUFvRnRyc1hLSm1Sa1kxWmwzVXBZOVVDNm5wQ2hWbmJ6dGZfQ3Vnb19aNkF0SWdtWmJxeTNzQ2k5ejI4VmpqUlh6?oc=5",
+   "source": "AP신문",
+   "source_url": "https://www.apnews.kr",
+   "published": "2026-12-28T12:34:01+00:00",
+   "id": "5791660331",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -30017,6 +30237,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "호세 증권거래소(HoSE)가 하노이에서 상장된 299개 종목 중 첫날인 12월 28일에 가장 많은 투자를 유치한 종목은 무엇이었을까요?",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNWk4WThfYnY4WWdJM2IwNnBvOHdGaEh1aTNVOFJQMFhtZFZVXzJJc3pLQ3ZlM0Q5amkyU2xnd0xNRXpUX0EzVEdxREJrYTlHWVpDajAxVXR0T1FkVEh4SThaWWFXeWR1QUNxZzRBbkdwbEIzeC1WTUxPQk9GT1Y0LVNmX2N1NlRIdnNRNnRYazNYZkZkNTAtMnRR?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-28T08:34:37+00:00",
+   "id": "9b10b732b4",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -44172,6 +44405,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 사원·대리급 장기근속자 대상 권고사직…노조 \"임원 보상만 과감\"",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1haDN5Y2Rjekhjck9fc3V4SHk0SE82N1RFSk5wWlRDTnMyUEdxQk5XNG9Tb19SS0M3MV80QkQtVnZoVXcxUXVoNXZicURMUnJtWEk3TFNJMmzSAVdBVV95cUxNLUZPOW16RnNjNUwxeDhISlYzZGZOQmkwMF81S3Q3ckk0SWlnS2xISDlkc0lKalZ2WllkckpHWnpkYVFjMlBydEJONzVJUVEtZmsxLTc5VU0?oc=5",
+   "source": "세계일보",
+   "source_url": "https://www.segye.com",
+   "published": "2026-12-22T09:04:19+00:00",
+   "id": "9231c1dd1f",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
