@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:38+09:00",
+ "updated": "2026-12-29T07:26+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,53 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1913,
+ "count": 1917,
  "items": [
+  {
+   "title": "구글의 데이터센터 추가 투자..속내는 AI 음성 서비스(?)",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwNU9sTktPSlhCSU5CN1l0bkpMbU1rbWFycWhfN21XM2V3WDlqT2d6UldIcF9xdWxON3d5bVZTZFhyWFBOWFhNRktBQURMek9TaWs1UmxOV013SUNNU0p6a3QweHpYa0hlWWxNS2FyYVVvR09NSXc?oc=5",
+   "source": "데일리카",
+   "source_url": "https://www.dailycar.co.kr",
+   "published": "2026-12-28T22:18:39+00:00",
+   "id": "e86830a56a",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2026 건설실록⑩] 창립 50주년 IPARK현산, 자체개발에 건 미래",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlVlZOOEVYWXEtMGtpbXppdU5mc25hb09qOHBQNEp5aVNZUVRCZHNVdDM1X1ZqU1J5OHRYWUNtcFF1VXYtdFNTcUpmaw?oc=5",
+   "source": "아이뉴스24",
+   "source_url": "http://www.inews24.com",
+   "published": "2026-12-28T22:00:00+00:00",
+   "id": "a1975bff49",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "물류센터·친환경 거쳐 AIDC로…이우성, 공격적인 신사업 행보",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZVRvdlAtN2t3N0Y4R0Y0VjdQTkhYSlhJV2NoMm1XaWNad3V2dTBYbkc1UEpfMTlQTkJnWWtHN3dVZHFnRW5kajlSZ0laQVU3aFJmX01nS0hwTzdOeW9pZkdnUExpM0JHc1NYWElZajR1WFRMc09OUHFWVmhYbFZNTA?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "source_url": "https://contents.premium.naver.com",
+   "published": "2026-12-28T21:50:00+00:00",
+   "id": "02bd31d89a",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
   {
    "title": "KT그룹 부동산 개발 가속도…선릉타워 통합개발 나선다",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GNk9fNzhmbFFyVFJTNVBVOXhiVkRzdDloMndTU0ZKMGZrbTdIUkJNVTRpSklaampYT0lPYXdENUFSbG5mNmtpUkNnTGJMeF91SEJj0gFYQVVfeXFMT3dscm9RVTJXS0hfR3pjOUVQdDhsbUxMR1NZSlg2NjZRN1hBaWJQLXA4dHFuNHhnZzlWc3k2U3pib3I4NzBNcXdPOXV1MmxMN3VEX0tyRmFybg?oc=5",
@@ -117,6 +162,23 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "세미나허브, ‘2027 AI 데이터센터 핵심 인프라 대전망’ 개최… 전력망 접속부터 사업성까지 총정리",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxONTZfVmFnSlpBeFBhRFBwV290T25KbFREajRhRXBuNUZtSURGeXNtOXB6SndCOWFwOUkzeENhOVZJakVhelY1YWh0UERPUUZPTE13VkhCNDNoVWpWUUxMelhkSGwzTUdiWDJtVGUwVThCcDlhUEZGaHZTWXh2Qk9zRUZnUTZ5My1zN1ZqVHNNMWZDaUF3ZXlvbXRESDdWSVFYcU1pRTFIbDM4SXBGX2NNQTl2U3FoMkxoaHAyWml3ZEZ2S3l0WGN5RllfSzN4YnNaQl9tdVZTWnFaWWZXX19SNmtvY0VFUVVhaGtGc01jQkhrMkhLc0lZd3VXY09jOGFTcFZYOVZ6S0ptX2p5OXQxdnFiZ2F4c2RjLTJmUERR?oc=5",
+   "source": "아이씨엔매거진",
+   "source_url": "https://icnweb.kr",
+   "published": "2026-12-28T15:40:35+00:00",
+   "id": "b2d6839ef1",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "[데이터센터 REPORT ⑨] 지방 데이터센터 유치전쟁… 대한민국의 새로운 AI 산업지도",
@@ -29737,6 +29799,59 @@
  ],
  "hidden": [
   {
+   "title": "이마트 황제방어회 1만9990원에 사려면… 1월 3일까지 행사카드 조건",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bWMzLVlhUHg5cDVaTm93VWVOSnMtZWljQnRyTFQzT2l4d21BdDBTN0djMl9kNVkzczBlYXluSU05elh5X3JGaFk0SjZQVXpFSFZJMmFnMC1zc0JEVGNnLThfd25CR01ZMktj?oc=5",
+   "source": "www.diarypoint.com",
+   "source_url": "https://www.diarypoint.com",
+   "published": "2026-12-28T22:09:00+00:00",
+   "id": "c05cd6074b",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "PF 부실 부담 덜었지만…증시·금리에 흔들린 저축은행",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WVVVESEQ3VmhVSm9XVHdTWThRd3BtWF9kQjdZWGU0eVg0ZEdlWmE3Mk5UQURqM1p3MmlOV3NPQ3RCZ2t0b2JDZHBJZnZUMUpITlNTYzRBSU1NM2Z2WHJwZ2I3VmpobzlqSzZBU09zZjVCT28?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-28T22:00:16+00:00",
+   "id": "6c3aec9f75",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
+   "title": "박주형, 백화점 역사 새로 쓰다…단일 점포 매출 4조 시대 개막[2026 올해의 CEO]",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9teGRvMmNPQmZmbVZzd2F4VDJPQmJTc21vRFJ2WEI2aDFDY3RwcEk3QnVYV2xHR0N0M2RBbk5ZaEplM1FyVDRobFd2QW1TLXQ1MVpMYlFmemZWdi1BN09yS3d0RWc4NGc0NUdyZA?oc=5",
+   "source": "한경매거진",
+   "source_url": "https://magazine.hankyung.com",
+   "published": "2026-12-28T22:00:00+00:00",
+   "id": "f28a1cf20c",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "내수 포화에 해외로…K편의점 1878개, '2000호점 시대' 눈앞",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHcU1BenFpLUd5ams3TlduVFhPSjNoWVlLZDlMSFVVSVNiZmY0dDlNaXNvd05qcFJRcHJIdjluc2JDNFQwckgyOFdVaDlnblJxOTNyS1QzaVhmS2s5T2tF?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-28T21:30:00+00:00",
+   "id": "6ff1417eff",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "[AI 시프트] LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다 : 네이버 블로그",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakhDanFtTDdxOWlxOGV1RmNaNWhmTF83cndJenRadnFKWlNmc3ltOG5RVHF2bGVEekFIQmEySG1aVnMwVnU0MnhBWnhRa2d4a3lSWnBmVFNPTl9oeG5yaEpxdDdrb2h6SElWbU5JcmM0aDdfV2VOZTZqLTduTWJRZmxscTg5QXdvQUVNZzFRWQ?oc=5",
    "source": "Naver Blog",
@@ -30035,6 +30150,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[기자수첩] 거제 고현항, 매립은 끝났지만 시민과의 약속은 남았다",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRZmZ3TDZHaUFJbzdiQ2lzMFhUMjF4RTFpT3lfZTBBd3VFbHJMelNkQXMweFNoS1RtdVVNVWNjMC1uWlp4X2Y5cUlpaGkwb1R6eDZCbGZ4S1lXMzkweUxNQ1llTFp5U2c?oc=5",
+   "source": "GIB 거제인터넷방송",
+   "source_url": "https://www.gibnews.kr",
+   "published": "2026-12-28T13:58:07+00:00",
+   "id": "3e09dd5d66",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -31595,6 +31723,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "6개 기관 노동조합 \"31일 세종대로 결집\"…지방 이전 반대",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQRlpLc2tUQkNxWVdHb2VNdkYwZ3BVaGFGdGxkUXNzN3FzQlUxN09oZHlKZVhKVXpYRkhjUWpOMnJrdWRsT3RHZXhCSmpIQzZQN1Rncks3TnJ5Wm9mZHpyXzZiMF9iUmM?oc=5",
+   "source": "청년일보",
+   "source_url": "https://www.youthdaily.co.kr",
+   "published": "2026-12-28T02:50:17+00:00",
+   "id": "3b22cbc19e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -37851,6 +37992,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "LILAMA의 일부 투자는 원금 전액 손실 위험에 처해 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSHVuS3RWb1ZVMzh1VHVpbG9vWWl2aURLTlRFYmxQYTRnNHBfaEtVVUswQUJKdmxHQ1NwWTBEYUNnOXpldkRQczhFLVI2Zm8wREZWTFZJTkt0OXh4NzBtUDZ3WTQwZjZfZW5XQ29Vc0RKSTB5RVN1UkYxeFNVYlBBTzRMZ1NVZGZ0Qk1n?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-24T07:48:50+00:00",
+   "id": "eab6d29ec0",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
