@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:21+09:00",
+ "updated": "2026-12-28T21:07+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1887,
+ "count": 1891,
  "items": [
   {
    "title": "정용진 신세계그룹 회장 \"성장 결실 주주와 나눠야\"…AI로 사업 재설계 주문",
@@ -116,6 +116,23 @@
    "regions": [
     "이천"
    ]
+  },
+  {
+   "title": "코람코 컨소시엄, 4조원 규모 춘천 AI데이터센터 우협 선정",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KRmZFVWVwVGd3b0k3TlBUT1FTaDE5aWVEamhhS3RZUlc3Ql9LckpKeDlIMFhDazkwRFZWalJ4ZjlTSExHWkpoM1VEWW1VMU5idU0wV0RGRTU2QV93Y0xuRGUycWpDQWFzcDkxcWJQeUkzdlHSAXZBVV95cUxPZ0FobjdhTzZuRDFUY2drT3pNTUJ4QzBqZHJzZ3pnZGNRRVlmMU9nUDg0VjVCdHo2UF9DQUwzNWZsWkRXQXFnMjFNLVNReVRydVN0N1YxWEhYNFRXM280ZHRDZWlYT3F5TGVhd1RhNFpMdXg2VDV3?oc=5",
+   "source": "증권경제신문",
+   "source_url": "https://www.koreastocknews.com",
+   "published": "2026-12-28T09:10:56+00:00",
+   "id": "e9e9347f65",
+   "tags": [
+    "development:datacenter",
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:datacenter",
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "1.7조 PF 모집 낙월해상풍력, 은행 대출 대신 프로젝트채권 발행 검토",
@@ -543,6 +560,24 @@
    "regions": []
   },
   {
+   "title": "코람코, 프로젝트리츠로 4조원 춘천 AI데이터센터 개발",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XTXlFbUFyd3JGTDZkZFBEZzVidVJFSlJqeDhLM0RRX2ZMbV9tUUtuTWp3VHc0ZHUxOC1tdE5NZWE0M0dCNDVxUGh4NjE5OVFvSW5vbjAtdG00SVRXOURZaWtlVzdMX1ZjMUh4OThBZlRpVUZN?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-28T06:17:10+00:00",
+   "id": "28c7fc3aed",
+   "tags": [
+    "capital:investor",
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
    "title": "대우건설, 수주·원가 개선에 '실적 턴어라운드'… 노량진본동 자체사업도 본격화",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qR190NU1aSENVWWotYm9MVFM4WXY4YlBBTDdCRmg1Nlc1aEI3TTNVZXpKZ0ptb3I4b1B2djZ1OWdmZ0lKOVpyT0xLTW9ZZzRZc1loY0tDT0JhQmg2dEMwRTItb2lGMkk1ZnVzMlhtN23SAXBBVV95cUxPakdfdDVNWkhDVVlqLWJvTFRTOFl2OGJQQUw3QkZoNTZXNWhCN00zVWV6SmdKbW9yOG9QdnY2dTlnZmdJSjlack9MS01vWWc0WXNZaGNLQ09CYUJoNnRDMEUyLW9pRjJJNWZ1czJYbTdt?oc=5",
    "source": "뉴스케이프",
@@ -614,6 +649,21 @@
    ],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "건설업계, 강변강서아파트 공공재건축사업 수주·‘SH TNFD 자연자본 공시보고서’ 발간",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45dTB4VUhTUnNXNnJGQ25rWFhhSWdGWXdEMG42X0c3cHlucklKSTVNcDBubURIYzVULWJzWkJET0wzUGg3dUpWNlQ1ZDdMeHMzOWI3UUZrNlpGX2p3VmdTNFNxYXhCN3c?oc=5",
+   "source": "여성소비자신문",
+   "source_url": "https://www.wsobi.com",
+   "published": "2026-12-28T05:48:07+00:00",
+   "id": "d9aa1e0b66",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -2585,6 +2635,24 @@
    "pro": "서울프라퍼티인사이트(SPI)"
   },
   {
+   "title": "강남·여의도 알짜 사옥도 지방행…수도권 주택공급 얼마나 가능할까",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkNnWWU1Z0Q0bHkyUG80QUhsYmRDQm9BbFN6dU5ZV0M4a1E5RUxPS0dKZ2t5aS10S2JSX0oyNXhTMVBEQlc0THNDMGFhM3VnS0pqN2Z0TkVRVDVDdW1KQXd2eldwd0FmRk5vdGNXeWJWMUl1VWlHZXgtNHpqeDNhSA?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-27T20:30:02+00:00",
+   "id": "a3a6424acf",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "강남",
+    "여의도"
+   ]
+  },
+  {
    "title": "[2026 분양시장 결산]①대출규제ㆍ금리인상 속 수도권ㆍ대형사가 시장 주도… 지방은 미분양 확산ㆍ침체 지속",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HbGlMQ0t0cmd4dUstZjhfS3NjRmhHMktna0k5SjFyOWt1aEpxb1ZQcHlja1JpN0tVdUNrbXJkZmVhLW1IVUZtclVXMVgteElrOTY5aDJJNWpJbEVyblUwS3d0XzNpZlBIa2VJWjhqSjhJLWV4?oc=5",
    "source": "대한경제",
@@ -3320,11 +3388,13 @@
    "id": "cb8fa602ab",
    "tags": [
     "development:mixed",
+    "development:office",
     "shinsegae:group",
     "shinsegae:property"
    ],
    "raw_tags": [
     "development:mixed",
+    "development:office",
     "shinsegae:group",
     "shinsegae:property"
    ],
@@ -31131,7 +31201,8 @@
    "id": "bd422ef779",
    "tags": [],
    "raw_tags": [
-    "development:datacenter"
+    "development:datacenter",
+    "development:mixed"
    ],
    "regions": []
   },
@@ -32519,6 +32590,19 @@
    "regions": []
   },
   {
+   "title": "코스피가 다시 9000 돼도 대통령은 웃을 수 없다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aMm8xd2VIdTV3c0RjT1Jsa3BqQnR0c2tRYjhRMDZ2Y0NuMkR2NWtQWnd2NThCRGROQk9IYUdtNU1kMVJlZ1luZVFNX3d0WF9iTnlNaW11UF9iZDhVc2lUd3h5aGVuSUQ3OVZxZA?oc=5",
+   "source": "신동아",
+   "source_url": "https://shindonga.donga.com",
+   "published": "2026-12-27T22:00:02+00:00",
+   "id": "610db964c4",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "[Who Is ?] 김덕주 신세계인터내셔날 패션부문 대표이사",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmR0lXSFpVVEFYeElPZkp3N000TzlTNlUtNm9yY04zOXZCbFZhdnVpLWFNbUhoQWhaRHZDek9KbTZzdkIwYkR4NmxLNDdWVGFiV1hXanhJSlFVWDc0QjZoN1doZEhaV1lhQ0xzZWtqcnlSeGc?oc=5",
    "source": "비즈니스포스트",
@@ -32651,6 +32735,19 @@
    "regions": [
     "여의도"
    ]
+  },
+  {
+   "title": "광진구 160억 아파트 거실창에 은을 두 겹씩 칠한 이유는",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrVExBS1RtM0RMQy1lTERNWUwyaHV0UTNicDJEUGNMcnNkbm5kZXJELXFUbGJ3em8tSzFiYllLRHV3bWRQcEROcklUekFBc2lEb3ZBT0hqZGFPTzRKRlNjWWZYbnZfV1dfYU0tTEhrTGpkQ25idmE1a2pobnYwSU3SAXNBVV95cUxNVkRqLXl4ZXF4eHliMjBvczNXaVY2NEt1amgtOUtuQzZJUXZWOUl6Z2xGMUtxVWxVMkpPMFRHMkNEVjVsczl3MnpjdjRWYllFaWtLdVZhOEVuaUlsZWVqZjY3Zk1hSExnNWlnelA4RjVZUWxB?oc=5",
+   "source": "땅집고",
+   "source_url": "https://realty.chosun.com",
+   "published": "2026-12-27T21:00:00+00:00",
+   "id": "9c8537b661",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
   },
   {
    "title": "주가 하락 막으려 도입한 공매도 규제 ... 기업에는 이득이라고?",
@@ -38176,6 +38273,19 @@
    ]
   },
   {
+   "title": "카카오페이, 동승과 동대문종합시장 점포 결제 환경 개선",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFo4WnlzMWtNUzZicUZIb3Y3MEFoRWJWRGlkSjhaWlc3Z2RMa1IxUVFvWVYyQ2pEbTlHdl81YlN5YklxODU0WTg2aXRoQUE5LUkyVFRWYnlTeExQdTZKbzVGTkdraVRNem91eWM1ZU9WdXVaazQ3UW1yTHk4cmkwWQ?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-24T01:00:36+00:00",
+   "id": "ec6890da17",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "연말에도 소비심리 석 달째 하락…\"집값 오른다\" 기대 급랭",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02YTJrOEM3S0swMzlzdFhZcmh3Yjk5Nnpqd000cXc1alQwZUNFaFB4SDU4Q0lmXy02MVUtQW51ZFFRSFRZMnBrT0NPQS1qTWlDRTNfV0t1M25hLTB4bHRQVjgybUM4ZHdqOGZjc1VQSdIBc0FVX3lxTE1rVXdZcGVRWDFlY1l4ZmRJNGFmLThneEVCNGJqUW45NEVzNG1RSTU0NXBSQWdYMjJCcU5tNkl0ZlBiekFvVnV4WFEtNUFqNUVOZDlfSl93dWlQYVFzcmc2Q2x5a0RUcW95ckFnQ19IQnR4M0E?oc=5",
    "source": "뉴스웍스",
@@ -40581,6 +40691,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[CES 2027 프리뷰] ③ 삼성 LG 현대차 ‘로봇 경쟁’…세탁기 자동차 반도체까지 만든다",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yT0pycFhBb3BPMVZncFR1bGJIV1dqeVlwNjQ3Nl8yYnFXb1FmOGxQYVBqWWl0WnlkN0lFOEFTclA1OE1fbDJOcXMxM0RWUVZWY21KWEFmeDBjZmsxRGV0TWRKX2RQZmtiNFM4ZGF6SlJlSjhVSWNj?oc=5",
+   "source": "비즈한국",
+   "source_url": "https://bizhankook.com",
+   "published": "2026-12-23T05:35:40+00:00",
+   "id": "59fe1de445",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
