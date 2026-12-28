@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:26+09:00",
+ "updated": "2026-12-29T08:18+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,86 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 1917,
+ "count": 1925,
  "items": [
+  {
+   "title": "李대통령 “서울 사무실·주택 비라고 공공기관 이전…머뭇거림 없이 시행”",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FQ1RzVTMtbzI2R19rell0U0cta0YxcnM0bi1LVFpPZW5NODJjTW1hZFJ0R1FhNmNBWVdZSU9SVnNxR0trQzJ1U19XcWVyeTN6QWfSAVNBVV95cUxNWkVDQ2lHS0toQTRPZTRQSlJQUGJFbElHUjZCcWdzNlFKand2LTNVZnRGUVVIZnVvVHRneGxQczE5RmlzYUlOc0MtUi1iM2dfd1hYSQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-28T23:04:11+00:00",
+   "id": "e93d90ec0c",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'글로벌 빅3 디벨로퍼' 하인즈, 韓 물류센터 5곳 품었다…4052억 베팅",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QV0ZkcXJEdVhQQTZ5bEYyTnVodDA4UGxYVHBIZFQyU1RsVlZYdlE5RldrTnR1VTFtR2M5VWd4Uzd1eVFWWHYtdTBzWmtCblRzVV9oeTdwWkE?oc=5",
+   "source": "더트래커",
+   "source_url": "https://thetracker.co.kr",
+   "published": "2026-12-28T22:57:14+00:00",
+   "id": "cb7fc41cad",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "양재 더케이호텔 재개발 프로젝트에 럭셔리 라이프스타일 호텔 ‘에디션’ 들어선다",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0za3NPX3psQ2NVUmdNYjZHZlJwSlhtSzlHaHZUeWtoZlpKQ2tINDdzR1E1UkJleXdEMVZueDljWXNoSHFJUkx2UFBUUm5LNmZGa1RJODJ0M1NRS3c?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-28T22:55:21+00:00",
+   "id": "2e11520f28",
+   "tags": [
+    "development:hotel",
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:hotel",
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
+   "title": "[데이터센터 REPORT ⑦] 데이터센터 금융의 혁명… 세계의 거대 자본은 왜 데이터센터에 몰리는가",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZk5MN3MzRGFxVFY4eThrbmZlUFdacnU0VENKU0draW9KOGVnQ3lnWTVQSmZnekx1TXVKd1ctbk43Vk1TbzVuajdUa295dVBWa0h6c2JxMUxudzI0b3h0VXJPTVlHUGdMa1hzZA?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2026-12-28T22:50:03+00:00",
+   "id": "e611359bb2",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 투자 '빚의 역습'…빅테크 부도보험료 사상 최고",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSMFhpZzdvNy1NVU4zVGxRTklPUEItd000eVlMTjUtQWpJbFNzeG5IMmZwNkZ2Ti1CcmVjajNMX1A5Sk5WcXJKSDR4dFFlUjJmZ3NNaTJkN1loTknSAWBBVV95cUxPbVJtZm5OU0lIVjUtdUx1bG9LVWI4TnNpc1daSHZkSFBUS2pseVdFSjdGeEMyTmlWdHBFaVlBOGl4Wm1fQ1djVTY1eVNLdWNEWFlyOFVjN0FvbUJqeXNvRDA?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-28T22:44:05+00:00",
+   "id": "02c949ca53",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "구글의 데이터센터 추가 투자..속내는 AI 음성 서비스(?)",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwNU9sTktPSlhCSU5CN1l0bkpMbU1rbWFycWhfN21XM2V3WDlqT2d6UldIcF9xdWxON3d5bVZTZFhyWFBOWFhNRktBQURMek9TaWs1UmxOV013SUNNU0p6a3QweHpYa0hlWWxNS2FyYVVvR09NSXc?oc=5",
@@ -84,6 +162,40 @@
     "development:logistics"
    ],
    "regions": []
+  },
+  {
+   "title": "[교보운용 홀로서기] 두 아들 상무 올린 신창재…물려줄 지분은 99.99% 담보",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubVZmWGdtVzd4Q1k5NEpOX1Vyb0hIdElNT3F5TnR3Y2Yzd1N6X2plWml4YVV1RWJkVWVvVzA3dTRsQm15cml1dTh3eXQ5ZzA?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-28T21:40:00+00:00",
+   "id": "7597cdffc6",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
+  {
+   "title": "[2026 하반기 베스트상품] 엔비트코리아 - AI로 부동산 매각·정비사업 분석 혁신",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LMm9kazdfMVRadTFwd0VKRXNjM2NmTFdxcjkxNkRrMzBjbXViS3Boa2ttbHJVTURYZ2VqUG9pTUwtTlM5U0JhNzRveFFhblJ5Y25kQjNCWVdaUGt2ME95T2kzaDZrVDlLeDVNclNIbnBWQU04?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-28T21:00:30+00:00",
+   "id": "02b5ac647f",
+   "tags": [
+    "capital:investor",
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제"
   },
   {
    "title": "KT그룹 부동산 개발 가속도…선릉타워 통합개발 나선다",
@@ -3340,6 +3452,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2026 북구 결산] 북울산역 중심 개발 가시화…새 성장 거점 주목",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmTVVjVEhJOUZ0alN4UmhMTEh3Rk45Qkh0TVQ1S3U5bjZiQTBOdFNUMVBWaXA2OEZ1Y3RxR0E1UzhkdlVrNXUtQjk3bEE4RktCM1V5eGxlVi1MZU9tbXlDZmlWUm8wSUJlMGfSAW5BVV95cUxOR0htbjNkQll3VzhTaVNLTjkzQjQ5VFk5dE5iVkhSdWJ2dmZUMjdGSWxTaUZZaUJhblFZNEtQbDIzYzRhV1p1b0NrMWxSWkE0U0VDcEdPbW9HMzc4Wld2aWpxX3ZGNERBZURiMTQ5QQ?oc=5",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
+   "source_url": "https://www.iusm.co.kr",
+   "published": "2026-12-27T08:22:22+00:00",
+   "id": "8af3f5c084",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -29812,6 +29939,20 @@
    "regions": []
   },
   {
+   "title": "[2026 행동주의 분석] 옛 LG패션 LF, 오너 지분 60% 육박…자사주 소각은 제로",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzeWI4eTBxQ3dXa21MenZYdHlBdFBLVWRWVUZySUJydVNjUU5WY25fSEFSNmNOclNzUkhOTHh1ZkVHbUlVZ1cweFlnVWZDWm8?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-28T22:05:00+00:00",
+   "id": "18fece2e1d",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
+  {
    "title": "PF 부실 부담 덜었지만…증시·금리에 흔들린 저축은행",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WVVVESEQ3VmhVSm9XVHdTWThRd3BtWF9kQjdZWGU0eVg0ZEdlWmE3Mk5UQURqM1p3MmlOV3NPQ3RCZ2t0b2JDZHBJZnZUMUpITlNTYzRBSU1NM2Z2WHJwZ2I3VmpobzlqSzZBU09zZjVCT28?oc=5",
    "source": "대한경제",
@@ -29837,6 +29978,20 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "장남 지분 사라지고 차남 뜨는 대창그룹…계열사 돈으로 얽히고설킨 지배구조",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ENy1GZjE0c0lvMFRBNnhsRzZSLWFvWVpuTnk1T0IycXpEcmhmSDZqUDhRN2xUdjdldV9xTHRuaVdfVVljd21kcExtUUhldGs?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-28T22:00:00+00:00",
+   "id": "02dc40112c",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "내수 포화에 해외로…K편의점 1878개, '2000호점 시대' 눈앞",
@@ -29953,6 +30108,20 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "호찌민시는 TOD(대중교통 중심 개발) 도시 지역에서 아울렛 모델 개발을 우선시합니다.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNC1NaWhrVzBlTlQ1ckxjWkZGYlBiZVZBMGFRVE4zOGpBZzlmVzlSRGlxanhTTjlLRGVIUExHSFJvaUQ2Q3p6RVNBR3RpMVFtTmdFTXp4ME1kNVhZZTlITGVsb2ZJY3gwc0lDQ21ORTkzX0k5NDZyZGZnOFMtZG1DQWdQdjNqc2EtZ2EtbjJsenBVSTJ5aU90bHNWMk51dVU?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-28T20:54:02+00:00",
+   "id": "5b95cf1581",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics",
+    "development:retail"
    ],
    "regions": []
   },
@@ -30150,6 +30319,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장 “진정한 주주 친화 기업으로 거듭날 2027년”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZLWtzdHJqbUltOFZ5TmlydVlRUTVVVEtMSWRld3BRVDh3NVVyakVOSWp3ODZnTEZmR0JBZTBUYllGWThaUnQ1RXdfX0d1bXlpcmI5RncxeVA5aW5pQUg4WmkzQXptRVQwdVQw?oc=5",
+   "source": "마일드경제",
+   "source_url": "https://www.todaymild.com",
+   "published": "2026-12-28T14:11:49+00:00",
+   "id": "8689ccc3b0",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -38335,6 +38517,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[IB토마토]다원넥스뷰, 수주 훈풍에 169억 투자…고정비 부담 커지나",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PMHdfdFNvMWVyeFJxalFSTE40bS12eVNES2FFM21GQUZscE9rWE9BR1p0Q0lGeG8tVjhpLVFSX1lXeHU3MVIwbC1JVERXSU01UTZMcnZqeWNsVmIxUGZBWg?oc=5",
+   "source": "뉴스토마토",
+   "source_url": "https://www.newstomato.com",
+   "published": "2026-12-24T06:12:00+00:00",
+   "id": "0d482c24a8",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
