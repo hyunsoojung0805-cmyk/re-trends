@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:40+09:00",
+ "updated": "2026-12-29T23:32+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2103,
+ "count": 2106,
  "items": [
   {
    "title": "금융당국 부동산 PF 규제 완화 내년 6월까지 연장, 금융권 위험노출액 168조5천억 원",
@@ -609,6 +609,21 @@
    "raw_tags": [
     "development:hotel",
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "부동산 PF 연체율 소폭 증가···규제완화 6개월 연장",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCZ0hiTklrbkZNVEJFUHBVN09SdTdCSy1zRmptNHVzQ1I5NjZqbGdlX2hRZTk5a1JmYWYwUUxZdVlONVY0SFVUWlF3NFlYUUFZTkYxOHBfcWJnQlpPMTJiTUF5NnZQS2FWMEtsR2RDVTbSAXNBVV95cUxNTnpkT3VneHhxWnZ5NGJPX0t0d3JsYUlxQUNpeFhrQldBWHFJZjVPb0JiSUducmJUSWJLOHJTYjhTS29XOHJITi1GRV9QcE1wcllBa096R1dBWFB2c3ZncVhsQUZBNFhaZHo5d0xLY0ZaUzlz?oc=5",
+   "source": "화이트페이퍼",
+   "source_url": "https://www.whitepaper.co.kr",
+   "published": "2026-12-29T07:11:00+00:00",
+   "id": "4011b6fadf",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -6172,6 +6187,23 @@
    ]
   },
   {
+   "title": "대구 수성알파시티 롯데쇼핑몰 12월 착공 우여곡절 끝에 결정… 자의반 타의반 논란",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YSFRTQVRUTXdmTVRYRV9haV9BWjB3cmRBOUhiREVrd0lhYjhHTHJ2bGhaUUhiQWNiYnRmeHp0TVZYRS1DbzBIaUNkQ0ZyeG1IYlpqVldUYlM3c2VNNXpKbzBGN3ozakU?oc=5",
+   "source": "영남경제",
+   "source_url": "https://www.ynenews.kr",
+   "published": "2026-12-27T08:00:00+00:00",
+   "id": "45c628b30c",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "대구"
+   ]
+  },
+  {
    "title": "김장호 구미시장 “삼성 19조 투자 품고 제조 AI 수도 도약”",
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5XMlprbUwxNHNFMUQ1M0tlRFNlUmtEY01KblAtOHVaY0s3b0VhYzE1M3NfLVBma3BmLV9SN29WemJvb1Vk?oc=5",
    "source": "다경뉴스",
@@ -6856,6 +6888,23 @@
    "source_url": "https://www.edaily.co.kr",
    "published": "2026-12-25T22:00:03+00:00",
    "id": "93d019f31c",
+   "tags": [
+    "development:hotel",
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:hotel",
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "호텔로 바꾸고 오피스로 고치는 건물들의 생존법",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CeUxrbDBicy1hVmo2V2ZlRWFhNmM2Y0RKN3B1Vmxmb2VQUm1TR2ZxNnFGX1hmbGpqODY4MGExMjdzbVYtZk5qcGstZzcwQ1FsVDFnN0hxVzN5SmRrWTFPMGFlaWVfQktZVTlHdkdRZlJrS00?oc=5",
+   "source": "마켓인",
+   "source_url": "https://marketin.edaily.co.kr",
+   "published": "2026-12-25T22:00:03+00:00",
+   "id": "998ae2ec07",
    "tags": [
     "development:hotel",
     "development:office"
@@ -32721,6 +32770,19 @@
  ],
  "hidden": [
   {
+   "title": "[단독] 한화그룹 최대주주 한화에너지, 美 데이터센터 연간 10곳 개발 추진…현지 사업조직 확대",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94dlJ5a3BuSGhfX01rX08ydnlrZ19YMUN0aWRobEt4WHNIV19FMDdfSTl1cFBRN3lCOVV3X1NNUlVRTlg2cFNId293a2JUVG9MZGlTQndTOGpMZFZ1SzROaG94NXQ5ZEE5ekNTVkM5dkxiaFRJb1Fv?oc=5",
+   "source": "이코노미트리뷴",
+   "source_url": "https://www.economytribune.co.kr",
+   "published": "2026-12-29T14:08:00+00:00",
+   "id": "dd19d36c4c",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "사우디 킹덤홀딩, 메타·우버 등 해외 주식 처분…투자 포트폴리오 재편",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zTzN6M0Frbm9Jbmd4dGJoaUkwVTFaYnpTNnI5OWdUR244d3FNdU4ybDJ5cUp3Wlg4eC1jNzl3Y09GYi01T2FiXzNFQ0x1X2ptMGZ2QU5ULVRXanJhMmJma3FpbzUwdjQ?oc=5",
    "source": "제민일보",
@@ -32784,7 +32846,8 @@
    "id": "fde4de545b",
    "tags": [],
    "raw_tags": [
-    "development:retail"
+    "development:retail",
+    "shinsegae:group"
    ],
    "regions": [
     "광주"
@@ -32924,6 +32987,19 @@
    ]
   },
   {
+   "title": "DL이앤씨, 자회사 더파인더씨앤디 2425억원 규모 토지·건물 취득",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xSllCNGhCVEV3aTJ0ajhjQy01a1NRMlltb0dKdUplWmItWUxTczI2SzNLQk1Pb0JvQU1VMjlBaDN0SUVwQ05IRlVFYlE0VmREVmtwMTg1dGZLMkRwWUFMS1pMRW12WlMwVXZiNmNmRjQ5Yjg?oc=5",
+   "source": "데이터투자",
+   "source_url": "https://www.datatooza.com",
+   "published": "2026-12-29T09:25:19+00:00",
+   "id": "e84676f499",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "[오늘의 유통가] 무신사 스탠다드, 내년 국내외 매장 40곳 신규 출점 外 : 네이버 블로그",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFp2b0dZdmhReUlreENqRzdPbHV0VGpucGxiUnJBNGNhQlVBeDVfSE9UQlpOcngtblVFUnNzMWdQMzZHcTVYUUdQOFJzV2EzQWRCYmg4MUFSZ2lEUTg5ZVVGLVRoZ2c4RE5mZXZ0TGxVOGlRYmVzUkpCVmJWeEZ0RWVCWV9oQm54Q2JENWpIZw?oc=5",
    "source": "Naver Blog",
@@ -33053,6 +33129,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[포토] 靑 달려간 공제회·농협중앙회·KIC \"지방이전 반대\"",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KREZJYkpxQ1RneG1OUEJuWXBXbXRwLUZsWjlYX0JuRkxuMlBJdXFFQUVHaFdZeDhSU21sZTNnY2NvcWZTM1hhcDlVZzZvVUJZMHNNVkZrTkQ4ZTlPUkhJbFB2WkVrb0ZZ?oc=5",
+   "source": "매일경제TV",
+   "source_url": "https://mbnmoney.mbn.co.kr",
+   "published": "2026-12-29T08:35:00+00:00",
+   "id": "ef837c55be",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -34432,6 +34521,19 @@
    "source_url": "https://www.nbntv.co.kr",
    "published": "2026-12-29T02:01:28+00:00",
    "id": "fb85082ba8",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 내년 비상할까",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PeGdDcnpOQ25oVjFKMllFWXJFc0dmeVRVQXB2V2J3ZXNpYnpFSjVCUk9fblhXTjBkNkVoY0FlZnpzMllrYU5vbDRCMldfRlI3X1NiN0ZUSktVMnhTOVJkVFJTeFJpQms?oc=5",
+   "source": "빅터뉴스",
+   "source_url": "https://www.bigtanews.co.kr",
+   "published": "2026-12-29T02:00:43+00:00",
+   "id": "ab7c38e744",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
@@ -46992,6 +47094,19 @@
    "regions": [
     "화성"
    ]
+  },
+  {
+   "title": "“한국판 복합리조트를 넘어 세계적 관광도시로!”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Rc0lhNHo3czdlWWRDQjB0RlVJMWltRWRkMjczSGFnZFlnTnlJa1RhUFpZUGJvMHRHMVVFZC01MXFJN2JYdzQyaTBvaG5wZlRMTm14bVFMQXJZLTlDNzYzVmF2WGJKZk51T1I5V1FPVmQ?oc=5",
+   "source": "데일리경기신문",
+   "source_url": "https://www.hankukdaily.co.kr",
+   "published": "2026-12-23T08:00:00+00:00",
+   "id": "1c50bda0ae",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
   },
   {
    "title": "[단독] 관광공사, 194억 쏟은 베니키아 호텔 손 떼",
