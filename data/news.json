@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:24+09:00",
+ "updated": "2026-12-30T01:24+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2109,
+ "count": 2110,
  "items": [
+  {
+   "title": "골드만삭스 \"내년 美 AI 투자 1.4조달러에 이를 듯\"",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2RYYzRmeTlWdVliNHdoVnFOUUQ0LVlRQXdmRDJ1Z2lBYVlCajdSTzVpNzRwS0JzOFAyUm4tdksxUGdxMmRqZkRQOGxYcW9CQWU2elBmemdXQXJxZkxmMHdhWi1UbDVuakVrcm5Ed3AtUlRRQl9ITFUzSlBJRHdpb2tOZw?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-29T15:34:00+00:00",
+   "id": "7a0d65c120",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "이혜원 경기도의원, 양평 국수역세권·동부권 발전방안 모색",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1eHduaDVZeE1SdHBRdU9VbXhEbm96NjRKX1UyZElkVkVsUDFXM0tOdUp1UUZzdExObnNMbU8zRTlWT2ZuSUFfZkZFX0ZpZmcxMUZJcFpxRGNTUVRKS0hxbEdzWnRaaWdJbzNXV3dR?oc=5",
@@ -32817,6 +32832,21 @@
  ],
  "hidden": [
   {
+   "title": "2026 전남광주 경제 10대 뉴스〉 반도체·해상풍력 뜨고 주택·석유화학·유통은 흔들",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5USFZNYjAwMS1OQW1faGlVeTY4anQwUHdzVnlPVjFGdmxCSExweGpoRTZVUzdtRmp4bDMtbHlGTDRBbUcyd3pibEcwU0xGR3dRMWVuRzZBQUhpc3JmY3BlcnR4bDg4eGV6UmV4TTZHVQ?oc=5",
+   "source": "전남일보|진일보",
+   "source_url": "https://www.jnilbo.com",
+   "published": "2026-12-29T16:00:00+00:00",
+   "id": "9de19d0526",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "광주"
+   ]
+  },
+  {
    "title": "“광주 터미널 옮기면 광천상무선 필요한가?”",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtWGs5U2tjb3ZUOTk1WjFqV1l0ZjVhd1R5MUJpVFpnRGxYTkNrdElxaFI4WG9zNGpSd0F5ODFWMHI1bDBNV3RDR1dnOE1uTEdVb1EyRjRkS2VMblpQbkFZQTg5MjlNSnhRX1E?oc=5",
    "source": "www.gjdream.com",
@@ -33110,6 +33140,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "강원도, 2026년 주요성과 발표…AI 데이터센터 착공·SOC 확충",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82NWo1MEhzUWkySW1CcFAxeDM2QVZiVzdkVnhCSFo5dERPajZ5YkdNUGNvai1fTVg5VTNxeGVuOElPT3BjdWh2Z0wwbWdtSDdfOGNxWWNvUThNbTJpOFFoUTh2SEt5TUtMRkM0ZEdR?oc=5",
+   "source": "국제뉴스",
+   "source_url": "https://www.gukjenews.com",
+   "published": "2026-12-29T09:06:45+00:00",
+   "id": "50ad5ea401",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -35369,6 +35412,21 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "제놀루션, 238억 규모 마곡 사옥 매각 계약",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hVzAxeGQ4d1FGTURUdW1POVVpWTB4R05Pc2dxQ3JfTjgzVmpQajFOTTRLUmhUaVpibi16NlYyeEp0NmduWUh3cmZzb05RaTJTZVJFZ29MN2Vrd1BoaWtGddIBeEFVX3lxTE9zR3g3aUN3Z1JfajdWMmRKZlYwRUoyTFIyMzRzNWVBc2FWOEpWdW1CV29pa2lCSVpMZDlQbnFILXZ5Q0hBSGxYdWlYNUdjbmlsaXdIa3BOMUpaUHpvVWVXdnNLc2t6MmZkeDhMWHdqS0F4Nk50QkJRNA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-28T23:17:10+00:00",
+   "id": "530fa69c10",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "마곡"
+   ]
   },
   {
    "title": "또 불거진 오픈AI 매출 논란 ... 코어위브 주가는 선방했다",
@@ -39899,6 +39957,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[컬처&레저] 재주는 K-팝이 부리고 돈은 사무라이가 번다?",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TYXZzZWplRzhkT1owaW9XWjg0SXJrYVpIUlNKSC1KaEJmRldYckZEdXI2Z3lLV2trdEtnc3E3MHFmczZKSzJwRkVFZWp3a281ZXlEUVl0VWdFSk3SAWBBVV95cUxNbGJuNU9DVFBFem14NWtkc3E5UGhHRXRCalBoak00N1FCQ21RME5IQktrRmFYd2swRkNmT25MX1JwcEJHSkhqZVBZa0dGVldKbFQtNWViUEY2NGY0N2p2SjU?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-27T15:52:43+00:00",
+   "id": "4ef12f5196",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
