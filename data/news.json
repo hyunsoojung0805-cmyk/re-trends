@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:14+09:00",
+ "updated": "2026-12-30T04:13+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2113,
+ "count": 2116,
  "items": [
   {
    "title": "골드만삭스 \"내년 美 AI 투자 1.4조달러에 이를 듯\"",
@@ -1279,6 +1279,21 @@
    "regions": []
   },
   {
+   "title": "스타필드 빌리지 청주점 개장…율량 상권 활기 마중물 될까?",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CWTA4YVBVc1BPWExjNG9vcVZ3T3ExM2VLSWUxaldobHNPU1lTTTVTWS03Z0hYT0hOR2FZQ1ZXcnpCUncwbzhoZ1ZPc0ViTkptTXg0VVlybi1kRGRvS3ljZ1NjVENyWmlZbVJr?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-29T04:46:10+00:00",
+   "id": "2be3509a28",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "[특징주] 데스틴파워, AI 데이터센터 전력 인프라 투자 기대 확산에 장중 21% 넘게 올라",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95bElIYjNvUTlIbnRZVkZSeUI0ejhld3pNSS1jRndjU05kNndDaS0yakdNSlg2c0wwVkhHRnA0ZnRHNlpQajBFaXYzbVdlVzVRVjhRQndoNUwtNmFtNEItc0xXR1R6UHdFSGQzbg?oc=5",
    "source": "와이드경제",
@@ -1607,6 +1622,21 @@
    "regions": []
   },
   {
+   "title": "제이미슨 건물값 61% 급락…입주 업체 임대료 미납 소송까지",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80Sm1zRHlianJLdUZ3NWVxbTcteW9maHlQbzFMeDRtT0haTXU4bjFSYjQtdG83Q3hMTF8zSFpHV2c4bGI3RDBFS3ZYWGJ1V3N1ZGlxWC15cVlRR1ctZ1V2alRn?oc=5",
+   "source": "미주중앙일보",
+   "source_url": "https://www.koreadaily.com",
+   "published": "2026-12-29T03:07:00+00:00",
+   "id": "a996075e80",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "PF 대출 연체율 4.58%로 소폭 상승… 토지담보대출은 35.92%",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUEdKcXlrRnpmN1hGUVhLSE9NX0dLTUdtVS1UM293am94VU5NNEU4SHZwcWwxdXUyQ2M3SEhNaEZld1QwTDBwaVkxNXlMYjMyczFwaVJDTHZuTGlJR1FnNU1TVTZ1ZzRtZkNqaDZZX3BlQVp3WHVFOUhkWFdjQkQ0M9IBlAFBVV95cUxNeXE3YnJjMzhkQnVkMGhDcm5JNGdOU05LdWlFSUJCODZaT19ha01JQXlKcUZmd01LUENTN3RwZHE5TlZaYnFHNUhJVktTMGY5VVJSNWdmTlVPMmY4NVVlTW5JSWhjcmdzMDFneVpOaFlBSkdmQXFXWWQ1NlBzcWk3OUtLaVZ6UFZsX09FSmtuckZVVlVY?oc=5",
    "source": "Chosunbiz",
@@ -1908,6 +1938,23 @@
     "capital:pf"
    ],
    "regions": []
+  },
+  {
+   "title": "이혜원 경기도의원, 양평 국수역세권 2만 인구 거점·강하대교 건설 논의",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FSXRVdW1hLVc0SVg5Rm9PUk12VEpYbTBYUHpuMVlLQ2lnejhxS21tSnRGdFF5QmR4YXBGbG5GNjBjN1VPRll5RGRYdUllQUNFaFQ2ZGlVLXF4OHhvT0pBaTZRcWFsVDdFUEtRZHZNRV8?oc=5",
+   "source": "더 데일리가드",
+   "source_url": "https://www.dailyguard.co.kr",
+   "published": "2026-12-29T02:26:36+00:00",
+   "id": "3ecb0bfe85",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "경기"
+   ]
   },
   {
    "title": "수원특례시, 신탁방식 정비사업 10개 구역 관계자에 지정 기간 단축 방안 안내",
@@ -33010,6 +33057,7 @@
    "id": "11c77ce207",
    "tags": [],
    "raw_tags": [
+    "development:logistics",
     "development:retail"
    ],
    "regions": []
