@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:24+09:00",
+ "updated": "2026-12-30T02:22+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2110,
+ "count": 2113,
  "items": [
   {
    "title": "골드만삭스 \"내년 美 AI 투자 1.4조달러에 이를 듯\"",
@@ -73,12 +73,42 @@
    ]
   },
   {
+   "title": "서울 미아16구역 도심복합사업…동의율 미달로 지정 해제",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kVHdjSlVKaEJXZkVvdk9hdWZUdmJxeURyRmd2VG9KRzd1V0VWZGp0bnVMdW9rUldWYjVibnpkclowXzRjNVJWeUNCRQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-29T11:09:24+00:00",
+   "id": "dd3f74cef2",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "금융당국 부동산 PF 규제 완화 내년 6월까지 연장, 금융권 위험노출액 168조5천억 원",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMa1ZXRWhYd2xIV3FCQTdFT2RXV2owNFlzak4wVUlSbm5qUHdfal9FbUJPOFNjQmd4OVRDTm1oVEVJN2tBVnFPU0lWRnVDS2pqMDJFYnhfZUpEQXFyZlNkRWxNZjF2VGU5b3pjNkVzUjlPSEU?oc=5",
    "source": "비즈니스포스트",
    "source_url": "https://www.businesspost.co.kr",
    "published": "2026-12-29T10:59:37+00:00",
    "id": "c211e05c4e",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "금융당국 부동산 PF 규제 완화 내년 6월까지 연장, 금융권 위험노출액 168조5천억",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMa1ZXRWhYd2xIV3FCQTdFT2RXV2owNFlzak4wVUlSbm5qUHdfal9FbUJPOFNjQmd4OVRDTm1oVEVJN2tBVnFPU0lWRnVDS2pqMDJFYnhfZUpEQXFyZlNkRWxNZjF2VGU5b3pjNkVzUjlPSEU?oc=5",
+   "source": "비즈니스포스트",
+   "source_url": "https://www.businesspost.co.kr",
+   "published": "2026-12-29T10:59:37+00:00",
+   "id": "305f0cf662",
    "tags": [
     "capital:pf"
    ],
@@ -234,6 +264,21 @@
    "regions": [
     "청라"
    ]
+  },
+  {
+   "title": "HL D&I, 시흥시청역세권복합개발과 4407억원 공사 수주",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5ZEp5WXVCV2M1Vmp0R3NIcEstV2ZtWEpRc0x5c1kyTGdpUVIzSTNkSl9kRkY0RmxYQ1dBWHdGdnAzS0FKY0s3UEZNZTJmQ0xEakN0bUZzRkZ3RWZ2NkpYc1lsZXhLTThxX2JR?oc=5",
+   "source": "www.numbers.co.kr",
+   "source_url": "https://www.numbers.co.kr",
+   "published": "2026-12-29T08:30:57+00:00",
+   "id": "447cfab140",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "“토지담보대출 3곳 중 1곳 연체”…부동산 PF 부실 우려 여전",
@@ -32832,6 +32877,19 @@
  ],
  "hidden": [
   {
+   "title": "동대문에서 '패션'이 사라진다",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMX2JGWGVJd3lwcVBnWVB4eEJ6RlBvdXJ5WmJOUEpNYXZ2NTc5NjhJUmdQeTBXWFNrSEt1UFhzMC1OV09ibG95Y0FOemJnRjZJcGJoT0RnRHlsVmowekJCQ25peVRtVzJfUmZnZTIwUjhwVUhiMEE?oc=5",
+   "source": "어패럴뉴스",
+   "source_url": "https://www.apparelnews.co.kr",
+   "published": "2026-12-29T16:04:25+00:00",
+   "id": "52916f71bc",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "2026 전남광주 경제 10대 뉴스〉 반도체·해상풍력 뜨고 주택·석유화학·유통은 흔들",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5USFZNYjAwMS1OQW1faGlVeTY4anQwUHdzVnlPVjFGdmxCSExweGpoRTZVUzdtRmp4bDMtbHlGTDRBbUcyd3pibEcwU0xGR3dRMWVuRzZBQUhpc3JmY3BlcnR4bDg4eGV6UmV4TTZHVQ?oc=5",
    "source": "전남일보|진일보",
@@ -33757,6 +33815,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2026 유통결산③] 국내선 출점 한계···해외로 옮겨간 편의점 영토전쟁",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94aHJnSENaczV2aGpLOUtqcHlzdDl4ai1PRG90VlQxdWhPMDVvS3p3aXZ3dXVsV2tfcXIwTlJjLUczYV9uaERTNzJ6QzZIZHJjbkEtNkhaZUNFUGFxZ1gwenBPY19aSXEtNHI4YThXLTZTZ9IBdkFVX3lxTE5ralRUR0oyQlhJUXRZSjFPUEc1Q21LYVdkQnRSc2djaEU4Y0hUdnVld05va290Q3lGLXFjTE00a04wQXVLMDRKSzVmcW9tREdaa0hWZTJEYlRHWHNNcEpVbmoyelRUMlVRTmpSVzRqN21yS3hhQ2c?oc=5",
+   "source": "시사저널e",
+   "source_url": "https://www.sisajournal-e.com",
+   "published": "2026-12-29T06:33:17+00:00",
+   "id": "bd13cea587",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -37247,6 +37318,19 @@
    "source_url": "https://www.asiae.co.kr",
    "published": "2026-12-28T05:15:07+00:00",
    "id": "d85e68042c",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "외환당국·국민연금, 650억달러 외환스왑 내년 말까지 연장",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObU1CMFo5Wkh5dTRLS0lwUEh4cHFzN1pfQmpWSWg5bmxrdUJidldYX2tvSVliNk1WMEtrb0VwclZ3R2c1VV91dmVud1RIbHRGaGZLREpBRWhfekFia0JXQndiSW5sZHBMU3ZndGQ4N2N6QjZKSGVQN3pSZFpJSUt5Zw?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-28T05:14:48+00:00",
+   "id": "dd03181318",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -45987,6 +46071,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "아워홈 '테이크', 7개월 만에 4호점…동대문 상권 공략",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QM09ZVHRvY2J0VW9aZ0h0WENZUFNYZFdYamRKdXE0d3JVcGZXWEpPLWdoc0tPYUFvMTJVZDFrOVJfSl9XYVNYWnhMUk53ZVlacHF2Y2p5Q3B2YWU0?oc=5",
+   "source": "뉴스핌",
+   "source_url": "https://www.newspim.com",
+   "published": "2026-12-23T23:17:00+00:00",
+   "id": "0df83d844f",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
