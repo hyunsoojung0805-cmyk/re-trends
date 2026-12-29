@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:32+09:00",
+ "updated": "2026-12-30T00:24+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,25 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2106,
+ "count": 2109,
  "items": [
+  {
+   "title": "이혜원 경기도의원, 양평 국수역세권·동부권 발전방안 모색",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1eHduaDVZeE1SdHBRdU9VbXhEbm96NjRKX1UyZElkVkVsUDFXM0tOdUp1UUZzdExObnNMbU8zRTlWT2ZuSUFfZkZFX0ZpZmcxMUZJcFpxRGNTUVRKS0hxbEdzWnRaaWdJbzNXV3dR?oc=5",
+   "source": "뉴스타운",
+   "source_url": "https://www.newstown.co.kr",
+   "published": "2026-12-29T13:46:21+00:00",
+   "id": "3bbc6bc8f6",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "경기"
+   ]
+  },
   {
    "title": "금융당국 부동산 PF 규제 완화 내년 6월까지 연장, 금융권 위험노출액 168조5천억 원",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMa1ZXRWhYd2xIV3FCQTdFT2RXV2owNFlzak4wVUlSbm5qUHdfal9FbUJPOFNjQmd4OVRDTm1oVEVJN2tBVnFPU0lWRnVDS2pqMDJFYnhfZUpEQXFyZlNkRWxNZjF2VGU5b3pjNkVzUjlPSEU?oc=5",
@@ -52,6 +69,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsQ0t3U3NpOTZnN3oyQUNiVHhoM180b3lHUFNDand0VzF6SnFONEtfWTBPUjNDWHU4TUlmN0M2UnZDYzNBMU1qeHpsRENxWm53V2xCMHRBUXVROHfSAWBBVV95cUxPVldJTjFkNjNFalJoVzNOUTZYbzJsNE1GR2tLLWJhbUZ2a1g4UW91NU1QSTBlcTMyb1FnOENRbndNZkR0UkU3Yl92UWFHMXVSVTVRTWdjY2dGbnNxWU1uTEk?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-29T10:51:26+00:00",
+   "id": "2795f448c6",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -7151,6 +7183,21 @@
    "source_url": "https://www.news-home.co.kr",
    "published": "2026-12-25T08:00:00+00:00",
    "id": "713c81290e",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "노후 주택가 신대방역, 복합 역세권으로…관악구 지구단위계획안 열람",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nMjZtRW5BNXc5UEY4Z2F2NDRxWmM5djFCMXhRSTc1RlRhemczaHNOTHBzemd2ZVVHcUJCQmY0SDNRemdYQ3hmMVk4UXZrVXM2ZXpBeGZjTGUzcDQ4MTY5MW1leDlvSm03TWZxcmx3?oc=5",
+   "source": "뉴스홈(newshome)",
+   "source_url": "https://www.news-home.co.kr",
+   "published": "2026-12-25T08:00:00+00:00",
+   "id": "793eb84883",
    "tags": [
     "development:mixed"
    ],
@@ -32770,6 +32817,21 @@
  ],
  "hidden": [
   {
+   "title": "“광주 터미널 옮기면 광천상무선 필요한가?”",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtWGs5U2tjb3ZUOTk1WjFqV1l0ZjVhd1R5MUJpVFpnRGxYTkNrdElxaFI4WG9zNGpSd0F5ODFWMHI1bDBNV3RDR1dnOE1uTEdVb1EyRjRkS2VMblpQbkFZQTg5MjlNSnhRX1E?oc=5",
+   "source": "www.gjdream.com",
+   "source_url": "https://www.gjdream.com",
+   "published": "2026-12-29T15:15:00+00:00",
+   "id": "e459d60c88",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "광주"
+   ]
+  },
+  {
    "title": "[단독] 한화그룹 최대주주 한화에너지, 美 데이터센터 연간 10곳 개발 추진…현지 사업조직 확대",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94dlJ5a3BuSGhfX01rX08ydnlrZ19YMUN0aWRobEt4WHNIV19FMDdfSTl1cFBRN3lCOVV3X1NNUlVRTlg2cFNId293a2JUVG9MZGlTQndTOGpMZFZ1SzROaG94NXQ5ZEE5ekNTVkM5dkxiaFRJb1Fv?oc=5",
    "source": "이코노미트리뷴",
@@ -32805,6 +32867,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "시몬스, '인스케이프 양양' 객실 393개 매트리스 공급…특급호텔 점유율 90%",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TLXVNbjZDN25YOWROTUVocENwTThna1Q5akdyOFpGOEtvRC1wak9HUEZZUlFJRFhoemw2cjlSUGhkSnRoUDZVOFRxZnRKejZlTWcxanIyOFNzSHFSR3FDMkxyN2N2a01XZG5uSkhpd9IBc0FVX3lxTE9YUnhUV25TcDZ3Nk9RYjJUcTJGS1Rxd2hLVXZHb2lmSmRrbk54X0NTeHEwNVBiU0pqaEluMUhwZGNRX0s2TzdId0lrY211cm5FM1ZveWhyU21iQmNaWmhZM0g4VE9MdVRxcXI5d0hRbUk3Umc?oc=5",
+   "source": "뉴스웍스",
+   "source_url": "https://www.newsworks.co.kr",
+   "published": "2026-12-29T12:27:31+00:00",
+   "id": "6b9f086553",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -33277,6 +33352,19 @@
    "pro": "더벨"
   },
   {
+   "title": "젠틀몬스터, 더현대 서울 ‘인텔리전트 아이웨어’ 팝업 오픈",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GS1hkYmhTQWVNVUhKNlFXZDBVTVdxUHpqUFE5YmRLV29QbTMtN2F3aExSSGZIVHpBcXNkM3RRY1lyRmt5OURrQ1RqbWEtcF9YWkhVbVBQZ0hwS1JjNFRubERpazBmYUtra0QzQzItaVFrMW84anBSWQ?oc=5",
+   "source": "어패럴뉴스",
+   "source_url": "https://m.apparelnews.co.kr",
+   "published": "2026-12-29T08:02:24+00:00",
+   "id": "6acbbaf020",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "아파트와 빌라 장점 모은 '도심블록형 기본주택' 나온다",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwOURkZVNMeVQ4TVpXRFRXZUs2YkgweGRhUWI5MDIzT3Voa1picXN6NXpLUEJSa21KSzFlYUZYUEIwNEZPYUl3MFB2dFZ0V3dpUHpSRnQ2RmlIZw?oc=5",
    "source": "한국경제",
@@ -33652,6 +33740,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "공제회·KIC·농협 노조, 청와대 앞 공동집회…\"쌈짓돈 취급 안 돼\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oV29jMmpWbjVKWFFVRmpGeVB5QXctM3hlZmFIMXZxczkxbnpoLUN4aWxIbTNLQklzNkY3UDdOUW1STUtDM2tNTlBEU1NURWk5RHlBMDBFYTZWQQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-29T06:24:45+00:00",
+   "id": "fe28cc53ee",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -41366,6 +41467,8 @@
    "id": "9b7593bc2c",
    "tags": [],
    "raw_tags": [
+    "capital:investor",
+    "development:datacenter",
     "development:hotel",
     "development:office"
    ],
