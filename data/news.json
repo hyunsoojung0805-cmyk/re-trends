@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:13+09:00",
+ "updated": "2026-12-30T05:04+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2116,
+ "count": 2120,
  "items": [
+  {
+   "title": "“반도체 다음 유망주는 이것” … 투자 대가들이 꼽은 ‘로봇·보안·증권’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9haWNvYUhCWmY2cXE5Smt5SFlobGUwRmtkaDhhR24wRFhoYmdHMkFNWjF3d1VycTZFUkpGSEVaamoxSTA3Zml2TWh5YlZGYWcybVE?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-29T20:00:00+00:00",
+   "id": "a2ea14c181",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이탈리아, 수요 우려에 EU AI 데이터센터 유치 포기-블룸버그",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWG9fXzZSVGxlYVZnRmJjeFRYMUVxVjJMampPaWJsVl9fcEJyT1kyMVU4N3A3WUo2QkRDV0c1eVQxcHJqY3dyRGhLXzl0eVllM1VTdHJaemo?oc=5",
+   "source": "블록미디어",
+   "source_url": "https://www.blockmedia.co.kr",
+   "published": "2026-12-29T19:10:01+00:00",
+   "id": "9a83eb590b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "골드만삭스 \"내년 美 AI 투자 1.4조달러에 이를 듯\"",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2RYYzRmeTlWdVliNHdoVnFOUUQ0LVlRQXdmRDJ1Z2lBYVlCajdSTzVpNzRwS0JzOFAyUm4tdksxUGdxMmRqZkRQOGxYcW9CQWU2elBmemdXQXJxZkxmMHdhWi1UbDVuakVrcm5Ed3AtUlRRQl9ITFUzSlBJRHdpb2tOZw?oc=5",
@@ -217,6 +247,21 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "부동산 PF 대출잔액 118.4조…규제 완화 6개월 연장",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BTEoxb2pGZ2pHai1OXzBWRjFsYUxWZXpubFAxcnZPUGFUQ21uTXRMR05aNzVFZWVBVW14clctU0NRb0R1a1NnRnNMX2pkU0xJWXpTSzlwbExrb1BPNTZWaTlSVmlGcF9TYTd4TEE4SlhLR2s?oc=5",
+   "source": "한국경제TV",
+   "source_url": "https://m.wowtv.co.kr",
+   "published": "2026-12-29T08:54:00+00:00",
+   "id": "cbfae67962",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
   },
   {
    "title": "당진시, 1조 원대 투자 유치·12년 만의 경제자유구역 재지정",
@@ -3237,6 +3282,21 @@
    ],
    "regions": [],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "iM뱅크, 주금공 'PF보증 리파이낸싱형' 1호 사업장 금융 지원...11월 '부동산' 관심도 급등",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UVUF2eGtoU0RjMW1TemFrQkpzV3NlUjFvVkE2ZUJzOHN6NWp5cGx3dEpHbkh1ZGhFZFc5WWVvQ3BSQjlXdWFPc3FDYUhKcDVmX0Rsa2h1NFk2Ujg2bndvMVRNVC0tTXFaa3lXMXY5TXJqMGQ5Und5c3Z2cw?oc=5",
+   "source": "빅데이터뉴스",
+   "source_url": "https://www.thebigdata.co.kr",
+   "published": "2026-12-28T09:00:25+00:00",
+   "id": "fa6b21416a",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
   },
   {
    "title": "[단독] TJ미디어, 옛 사옥 부지 매각 '청신호'…내년 2월 계약 추진",
@@ -32924,6 +32984,19 @@
  ],
  "hidden": [
   {
+   "title": "예심 청구 28% 늘고 대어 대기…공모시장 반등 기대 [2027 IPO 새판]①",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rSmp4N0NzaVhjcHkxNFM2d0RfU2VCeHk1WjEyYVZPbTB4UFNpY0p2bjV3Z2RoQmlPVGlHNDNueTBjd1VQdmowNUFVbmdjWS1qek5JME5oUWxKZ1pvTl9rOVMxNHZDT2JFN2pyQ1FuZlB5QQ?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-29T20:00:00+00:00",
+   "id": "bfb78e533c",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "하워드 암스터, MFA 파이낸셜 지분 6.2% 확보…대량보유 보고",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MeDdIYmNGSXA0XzR3dG9sMW5KQmNtRjJMVXpsMlNYTWNmQmx6a0M2bUFKaGRZN2RXbjFSR3d5X1VaYUN6VjNvdm02ZEhPRG1nR0Jydm5wSC15ejBFNllHeGZOSmJQeGM2cHFmbmp5d2I4Z1U?oc=5",
    "source": "데이터투자",
@@ -36566,6 +36639,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "원자력 안전 및 진흥의 날 기념식",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKNHpDWWoxQWxqYkN6ejhfN2dxQmh4T08tcjVvWmxmYW4zMHFZN1lyMk83c0JUSUhsTmhFMWx4SjdEOWRTeUNtNUl3ZV9qVUZkSUxtdzZhTDNuMVkzXzZhag?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-28T08:03:44+00:00",
+   "id": "8f4348022e",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
