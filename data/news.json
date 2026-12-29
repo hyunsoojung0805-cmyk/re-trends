@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:48+09:00",
+ "updated": "2026-12-29T21:34+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -32705,6 +32705,76 @@
   }
  ],
  "hidden": [
+  {
+   "title": "구미 AI데이터센터 5700억 PF대출 약정…4개 증권사 총액인수",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOC1zRUlubTFNUEhucFJLUkxPRU5KX1EwRVEyVnpPRF9OT1J1VXRKZENhWFlEeFFJTVloeVRBSVhfZ1hiaUhLUW9tOERuMTZXS0RjcUJXLWpfdlhhYnBYZGlnOGt4NHc2dWE0b1BBWkdhQmFjSDNqVG1GQTZWUXVhUzVyMzFwWW43Z1hMeWlZaFZUclYtRkczZnV3Z1lQdUcxbUM0S29R?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-29T12:02:01+00:00",
+   "id": "7ef9028674",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor",
+    "capital:pf",
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
+  {
+   "title": "국토부, 청주공항 민간 전용 활주로 신설…7차 공항개발 종합계획 확정",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WaFVuNVlTTWV5b3p2M0pmNGg4cjNBdTZHRDBwS2MtNFhtcXNXR1AxVmlXbnlJbFJ1emZqcUdfOURSS3AzbGtvVS1tWkVZdElhRXdBOFFheTl2YjItRmpwamhjZXlUdVEwYUJR?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-29T11:51:19+00:00",
+   "id": "3958836594",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "반도체 800조에 들썩인 전남광주 경제…지역경제 훈풍 불까",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FZENaT1ZQd1NRRmN3Nlh3Y1V5TlhfZHNoQUptenV4YUZTQ3k3b08tMS1LVko5T0lrVWtIMm9QUUdnSHpSSTV1c0tzTU1nLWxVUGc?oc=5",
+   "source": "노컷뉴스",
+   "source_url": "https://www.nocutnews.co.kr",
+   "published": "2026-12-29T11:36:09+00:00",
+   "id": "fde4de545b",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "광주"
+   ]
+  },
+  {
+   "title": "Dur Hospitality·Liwan, 리야드 복합용도 개발사업 추진 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3FSVm5nOXR3V0ZDNFZpQjBVQzhSYlI2VjQwWWpjcEJJZFRmNTYzalRKTTFQVnA4VGZNbGlHalVQV1ZUTXh4dDMxbWpKLTRXcW5HTmxlUlZEWFFGREpsNllxOEpqQlI3dHhoZUxjZm55NG1aZmQyWXlWZlgtd2FWaVhnc1Qya2oza0tnZHhtX1Qxdw?oc=5",
+   "source": "IndexBox",
+   "source_url": "https://www.indexbox.io",
+   "published": "2026-12-29T11:22:11+00:00",
+   "id": "2dfecfd8c2",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "청주시 심재덕 팀장, 정부혁신 유공 행안부 장관 표창",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VeEt6bTVJXzc3VjA1ZUZCUzhaV25qQ05vdnU0QnNmdzY2SnJDT25NVzEzejJYZ1RJM0swOUN1ajZRcnZOcmQ3RmV2VUY0TXl2a0RHRUpZUUtvYUc3Nm1MNVU2NlE1dlViMDMw?oc=5",
+   "source": "동양일보",
+   "source_url": "https://www.dynews.co.kr",
+   "published": "2026-12-29T11:13:23+00:00",
+   "id": "9449e4ada1",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
   {
    "title": "웨스트 레이크 부동산 시장에 새로운 활력이 불어넣어집니다. 선샤인 그룹이 5년 동안 연 5%라는 저금리로 5,000세대가 넘는 4개의 대규모 프로젝트를 선보입니다.",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdUhuMXVjaERXZDk3Z1B2amtGSktKQm5jMFFJQThuNkIyaUVBanZiaWtoaldWYkFDYm9vdWNzN2syRUVfeldHT3hVZ09VbEtGMXNaczUtY0ZOY200RWFJdDR5dm16bEh5dElvMFUtYlRrbGluSlAwZDdCc19tTEpDa3J6ZTAxblYzRjg4bkZuN21XQUtUTFRsN21YVGFxYjIzc3Z5ckdjc2g3Ym50a2VyQUtDck9MSWdSQU5GQWdWdl9rd3k1VC02T0UxelpSM0ZMNGt4ZE9aenphOVc0eHFjTnl2U3AzaFk?oc=5",
