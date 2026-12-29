@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:05+09:00",
+ "updated": "2026-12-29T20:48+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2099,
+ "count": 2102,
  "items": [
+  {
+   "title": "금융당국 부동산 PF 규제 완화 내년 6월까지 연장, 금융권 위험노출액 168조5천억 원",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMa1ZXRWhYd2xIV3FCQTdFT2RXV2owNFlzak4wVUlSbm5qUHdfal9FbUJPOFNjQmd4OVRDTm1oVEVJN2tBVnFPU0lWRnVDS2pqMDJFYnhfZUpEQXFyZlNkRWxNZjF2VGU5b3pjNkVzUjlPSEU?oc=5",
+   "source": "비즈니스포스트",
+   "source_url": "https://www.businesspost.co.kr",
+   "published": "2026-12-29T10:59:37+00:00",
+   "id": "c211e05c4e",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
   {
    "title": "내년 PF금융 대형 금융사 중심 재편…비주거·고위험 사업장 돈줄 좁아진다",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy16YzZ6TnItQlRnbnNRMmR2MFFyb3dlbEVsTEU1SUlIbGdubUFMcFdNZEFJWWVMYVFGczlQbTNTTFhKVk9aZ3RNRlNWQWVHeENvdlQ1ZVg3dTNiNnFIZFFpbUVXTllpbnZQNzNTMC1BblBUSE1NdnBXV3I2bzRKN0dCd21wWGJFci1yejFHY2d0Q1ZRc01pYi0wQ2JXdHVtUGRGblNkMUZDQ2ZJSjFXbkpJUWJqdVR2V0RfR3Q1X2c3YnBUNmtPag?oc=5",
@@ -138,6 +153,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "5년간 공항에 16조4000억 투자···신공항 개발에 12조8000",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FSFZyVGE5UWRHRUVUWjVSRFFpSkR3eTZwZnRFdHRWTjAyU2lUOTkwM1VqMUlKNjdrZ3FHQmFJWG9GSWZGX2pLYWZiTVhkMXAyQzNhTUVtTHRTdjN4ZVlIUDQ2MzRXSnpj0gFsQVVfeXFMTU5qam5ncU1ObjBGaXEyWTNKRlRvLU5mSXZRM05UU205d3h0a1BpSHU1QzlFVWQ4U1c2aDduaTAwc19Gd2NuYWlrNWo1NG51aXFod3FaS01DUmlRUWtBdDFnbGxQRzctUjZXbUpx?oc=5",
+   "source": "대한전문건설신문",
+   "source_url": "https://www.koscaj.com",
+   "published": "2026-12-29T08:36:35+00:00",
+   "id": "4563809494",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -325,6 +355,21 @@
    ],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "KIEP \"AI 데이터센터 경쟁, 전력·용수 인프라로 이동\"… 韓 기반시설 해법은?",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FYkN1a1Bqa21aVHRxQ3BCbXROY2RYdTBqUHpZVGVTTTd6RVlBRmRIdm01NUxFQ1Y5bUw1RmVORE15Z09WdXdNTHlXTDRvc0RQRjM1YUpjNlhPNVE1MDZhUkhqTHRyTWRsSENnN2FVamw5cm1FdzFpaNIBckFVX3lxTE1jcVNtbmRWdXhKRldjZ256UXU4d2VmOVdrR0VZckZMaTViZEJfTkNvbnlyMXVaR0tINEFoQi14NHl0WjQ4TGhSWktzUHFlbGt1d3FBNkllQUdkdnNJRWpuVzZLZUZmMkFTaGdQMmRxTGVwQQ?oc=5",
+   "source": "일요주간",
+   "source_url": "https://www.ilyoweekly.co.kr",
+   "published": "2026-12-29T07:56:33+00:00",
+   "id": "98a9e4bd00",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -32713,6 +32758,34 @@
    "regions": []
   },
   {
+   "title": "[마켓H/증시 결산③] 국장 떠난 개미들…결국 미장만 배불렸다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VeGFTdm9VOEstVzRyZVhsb0FzVllkVF9KRXNxUjVBeW5UZFhGXzBYeHp5Q2p6VkM2OXpzMzJYTWJjX09RQ3UxVHpMOXM3LWFOaU83aTByNmtaa05vV2JKNDNWQXRIX181eThn0gFvQVVfeXFMTmZ4a3F4T1JkRmtRcTVLbS1ybTdiTm9paVFpR3M1N2JxWTc4RFA3VDVhLTl6LS0tWlJYaDVLWHhOWGJyX2tXalNxa0h3NnA2YXpDbE9CZ0JqMExzRkxKb2ZWb0J5VWlxeHhBclJLeUFZ?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-29T09:54:46+00:00",
+   "id": "95cc1413be",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "부산진해경제자유구역청, \"투자할 만하네\" 외국인 투자 7억8000만 달러",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeThoeDkzZjhCVjBWc1h0ZGM3MXBKWFpldXdGd2l0TEN2a2ItZFVlVzFqUnI3ODBUdUJlZ3BBNWZwV2I0NDFkMXVhdHU1TFU4N0lJMEhORU5WeUZEZnRZRFotaDBrYmd0ejc4?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-29T09:39:57+00:00",
+   "id": "cd185ea11a",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
    "title": "[오늘의 유통가] 무신사 스탠다드, 내년 국내외 매장 40곳 신규 출점 外 : 네이버 블로그",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFp2b0dZdmhReUlreENqRzdPbHV0VGpucGxiUnJBNGNhQlVBeDVfSE9UQlpOcngtblVFUnNzMWdQMzZHcTVYUUdQOFJzV2EzQWRCYmg4MUFSZ2lEUTg5ZVVGLVRoZ2c4RE5mZXZ0TGxVOGlRYmVzUkpCVmJWeEZ0RWVCWV9oQm54Q2JENWpIZw?oc=5",
    "source": "Naver Blog",
@@ -32998,6 +33071,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "믿었던 중국 아파트 담보, 알고 보니 빈 껍데기였다",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DQlVkM0FMTWlXYTBORTg3QnFFUXI0WUI2SzhSMkc0WU4tMVI2RGMzS1pYMEhKMy1FbDBCaDZfTnc2UlJQWUFubUtzQnB0WFlGUXgtbTNaMA?oc=5",
+   "source": "로톡",
+   "source_url": "https://www.lawtalk.co.kr",
+   "published": "2026-12-29T07:45:01+00:00",
+   "id": "c50ec076b7",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -33470,6 +33556,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "매드포갈릭, 크리스마스 특수에 '방긋'",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85enhNVVFIWlluRG5xY0F0NDcwaVlqMDBPZ1F5VWxWMGMwTjNuOTBoTTlqaU5PNjY2YVNKdXhsOFd4LWlwTXVhdkhkb2FpaUVaRmtsMnJPSkFKQ1RQd05zZ2ZuYlhlYW91d1Njd1l6ODM?oc=5",
+   "source": "신아일보",
+   "source_url": "https://www.shinailbo.co.kr",
+   "published": "2026-12-29T05:25:07+00:00",
+   "id": "62d2d59e6d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -34001,6 +34100,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "함양한들자율상권조합·서울시상점가전통시장연합회, 상생 간담회 개최",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnbnFaV0xCY3RacnBGUEFMUmEtNkF3bElyS2tBNW5taGxISkZWU0lzX0x5NnFRWlZlMHl0aDNpODF2dzdOR2gyU2hZM1JyZkhRZlRFRWQ2R2dMaWRhNGRhRXRyWDPSAWhBVV95cUxNT2xzbWJlZks1YVdRV3Rzay1rRkpLekVzQmpFS1RpYkpucHRYOGV5TF82bEpBd3NWQi1vRkNzaHBjQ3BBbmcwclhYYUhfNVQ2UVNGcHZnelY1NHJ0OVZUWUdCZ3FveXVRNQ?oc=5",
+   "source": "경남뉴스통신",
+   "source_url": "http://www.knana.kr",
+   "published": "2026-12-29T02:21:31+00:00",
+   "id": "374efff6e9",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -35048,6 +35160,7 @@
    "id": "d94464f857",
    "tags": [],
    "raw_tags": [
+    "development:logistics",
     "development:office"
    ],
    "regions": []
@@ -35829,6 +35942,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교직원공제회 지방이전 반발… “97만 교직원 노후 자산 지켜야”",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGYySEMzN2x4SXZHTzNRQV9KaU5vUlVEYjhRUlZ2U0REQnRCcmhXamU0ZGduRTk2T3JzelU0dHY5cFB0QV83UW9aeXJ3THhpMTFmVS1ITWpwWmc5dnhNbmxhanBYY1VCRU5aMVhhdUEtT2RDd1cyVWkwXzhZajQtWUd1aEpoZ3h6TEHSAZ4BQVVfeXFMUEZfMVdjNFVMNU1kdFotQjZid3hRM0JVVWk1Vmlkb09rRXc5U0I4Y3VwS0tqTEdSWF9MRkhMel9yZDB0dWo4aGV0NkZLbUtVSTZlZlg2cGNQcEt2LWVWYWdybTVGVnBVeEd2OHJpbV84N2s4clVoYWs2N19RUjZ4Z0xBbkdvb2hRa3E4cV9VMW1mdWFWelNqUWowZkRLTXc?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-28T08:09:00+00:00",
+   "id": "6b72e8b008",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -36747,6 +36873,19 @@
    "source_url": "https://www.news1.kr",
    "published": "2026-12-28T05:06:04+00:00",
    "id": "47636b3699",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'교직원공제회 지방 이전 반대합니다'",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02aDJwTjMyRVJ6VmJiYkhHdFJoWWZFNjc2X2dVVndjSXZVTW1wMWlvMUY1Mk9EMml3VVVLaXgwT0I4MmdOUnd0WElOOA?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-28T05:06:03+00:00",
+   "id": "d12ab72758",
    "tags": [],
    "raw_tags": [
     "capital:pension"
