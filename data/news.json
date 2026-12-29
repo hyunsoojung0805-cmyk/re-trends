@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:22+09:00",
+ "updated": "2026-12-30T03:14+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -32877,6 +32877,19 @@
  ],
  "hidden": [
   {
+   "title": "하워드 암스터, MFA 파이낸셜 지분 6.2% 확보…대량보유 보고",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MeDdIYmNGSXA0XzR3dG9sMW5KQmNtRjJMVXpsMlNYTWNmQmx6a0M2bUFKaGRZN2RXbjFSR3d5X1VaYUN6VjNvdm02ZEhPRG1nR0Jydm5wSC15ejBFNllHeGZOSmJQeGM2cHFmbmp5d2I4Z1U?oc=5",
+   "source": "데이터투자",
+   "source_url": "https://www.datatooza.com",
+   "published": "2026-12-29T17:50:45+00:00",
+   "id": "1973a0e787",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "동대문에서 '패션'이 사라진다",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMX2JGWGVJd3lwcVBnWVB4eEJ6RlBvdXJ5WmJOUEpNYXZ2NTc5NjhJUmdQeTBXWFNrSEt1UFhzMC1OV09ibG95Y0FOemJnRjZJcGJoT0RnRHlsVmowekJCQ25peVRtVzJfUmZnZTIwUjhwVUhiMEE?oc=5",
    "source": "어패럴뉴스",
@@ -32885,7 +32898,8 @@
    "id": "52916f71bc",
    "tags": [],
    "raw_tags": [
-    "development:office"
+    "development:office",
+    "development:retail"
    ],
    "regions": []
   },
@@ -32986,6 +33000,19 @@
    ],
    "regions": [],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "NGL 에너지, 원유 물류 부문 5억 달러에 매각",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVlJRVlMaGhtcTZPd0ZERERJX2d6Y2kyWEhPUzJhc28xNlBCWHpNRFBnc1MxaVEzRjRtb0hMWVpqdzZaSkVxZWZFNWFWYy1qMGVWTEVQckE1Q0dDU3BFZkQ2X1BySk1jRzBJcXBOaWlISzJoLXloTW02WnhJTG9RaURLV0ZtQQ?oc=5",
+   "source": "데일리바이트",
+   "source_url": "https://www.mydailybyte.com",
+   "published": "2026-12-29T11:54:00+00:00",
+   "id": "11c77ce207",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
   },
   {
    "title": "국토부, 청주공항 민간 전용 활주로 신설…7차 공항개발 종합계획 확정",
@@ -35397,6 +35424,19 @@
    "source_url": "https://news.kbs.co.kr",
    "published": "2026-12-28T23:51:00+00:00",
    "id": "552ca11dd1",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이 대통령 \"국민과의 약속 지키는데 방해와 장애물 너무 많아\"",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5keWc1SDRWRXZJZnhYVWd5Z3hyV3E3MzFvZExKMEtLTXI0YXZ2a3RVNjhYSFpEeE5IVFRFMGdzdFlyektCTkVZQk5URXhHQV9pMTBoRGdMUlE3Q2RpQmVWeFJiaDAzTVRDcDlidExjbHUtcl8zMmhEUzBadFU?oc=5",
+   "source": "부산일보",
+   "source_url": "https://mobile.busan.com",
+   "published": "2026-12-28T23:47:56+00:00",
+   "id": "3827233090",
    "tags": [],
    "raw_tags": [
     "development:office"
@@ -38866,6 +38906,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계 정용진 \"주주친화 기업 거듭날 것…AI로 비즈니스 재설계\"",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBZUQ0ZjE4ek1rUkVlMFpuQm1WZ0RyOF8wb2VZNl8zZC1NS0RrT19oQmk1LVlENmMxRVI2VHdrVGM2Ym9CR2RueDNRMDdub1dj?oc=5",
+   "source": "톱데일리",
+   "source_url": "https://www.topdaily.kr",
+   "published": "2026-12-28T00:54:00+00:00",
+   "id": "c242126939",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -42715,6 +42768,7 @@
    "id": "97dc990fef",
    "tags": [],
    "raw_tags": [
+    "shinsegae:group",
     "shinsegae:property"
    ],
    "regions": []
@@ -49096,6 +49150,20 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "[SK 3세들은 지금] 최종건가의 꾸준한 디스커버리 지분 확대…재원 마련 셈법은",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmduUTRNY2RrXzdlREZxSG4wNEg3T29lSDNlVEMwdnVFX0lIMU5oc2lGeDZrWklUZEhJeWg3bUFQdzZxTkFJeGFVNUxnY0FDRks1TG1iSVZJUmkyWUFwdk1SX2x0Mmd5UHJOUTA0MmxUT2pzazA4X0VuT3ZOekRqODdSNVRMUVJG?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-23T02:21:33+00:00",
+   "id": "9702ff12e2",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "동부화물터미널에 아파트 620가구…고덕강일엔 시니어 시설 410실",
