@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:34+09:00",
+ "updated": "2026-12-29T22:40+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2102,
+ "count": 2103,
  "items": [
   {
    "title": "금융당국 부동산 PF 규제 완화 내년 6월까지 연장, 금융권 위험노출액 168조5천억 원",
@@ -370,6 +370,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코오롱글로벌, 연내 512억원 손상 반영 물류센터 현금화 추진",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xYWlMSXBTb1Z0SWpWMi1iS25RdVdjd1BhUGcxOHZzM1FZWGEzVkxzVEMzNVFJOFlWU3hPT3FKZ0I1VW9RRFZyNURadlBVQ283aFNtbE9WY3RqbXdtVVJLMzZFdlhXZERPQzBkMkl3?oc=5",
+   "source": "S저널",
+   "source_url": "https://www.s-journal.co.kr",
+   "published": "2026-12-29T07:53:06+00:00",
+   "id": "5e9ce2b6e2",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -32706,6 +32721,32 @@
  ],
  "hidden": [
   {
+   "title": "사우디 킹덤홀딩, 메타·우버 등 해외 주식 처분…투자 포트폴리오 재편",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zTzN6M0Frbm9Jbmd4dGJoaUkwVTFaYnpTNnI5OWdUR244d3FNdU4ybDJ5cUp3Wlg4eC1jNzl3Y09GYi01T2FiXzNFQ0x1X2ptMGZ2QU5ULVRXanJhMmJma3FpbzUwdjQ?oc=5",
+   "source": "제민일보",
+   "source_url": "https://www.jemin.com",
+   "published": "2026-12-29T13:15:33+00:00",
+   "id": "6f47135dcd",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "베데스다, 센티넬에 새 크리에이션 엔진 3 처음 적용…폴아웃 5에도 쓰일 예정",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2M0kxeE11T1VtWk9WRkEtUkJOS1E3OExpVFpySjNBMGpkWnUwMzBqVmkyTjJ6RHFVblpfdVNvQVA2NldZQ2VnaV9palFveHo3aWQtZlBn?oc=5",
+   "source": "위키트리",
+   "source_url": "https://www.wikitree.co.kr",
+   "published": "2026-12-29T13:02:00+00:00",
+   "id": "e09e468fc9",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "구미 AI데이터센터 5700억 PF대출 약정…4개 증권사 총액인수",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOC1zRUlubTFNUEhucFJLUkxPRU5KX1EwRVEyVnpPRF9OT1J1VXRKZENhWFlEeFFJTVloeVRBSVhfZ1hiaUhLUW9tOERuMTZXS0RjcUJXLWpfdlhhYnBYZGlnOGt4NHc2dWE0b1BBWkdhQmFjSDNqVG1GQTZWUXVhUzVyMzFwWW43Z1hMeWlZaFZUclYtRkczZnV3Z1lQdUcxbUM0S29R?oc=5",
    "source": "딜북뉴스",
@@ -32776,6 +32817,19 @@
    "regions": []
   },
   {
+   "title": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15QXNCMFhUNmFLaW9XYmN2c1JadU1Nc2FoZnROalpTODdLMXBreDdoQlQxS0NkeEYxWHRIT1AtaEVWN0dSSkliWm9mS3A4ZHhWTmNVdjJqajBQdUlLM1BSNkZQSk9qdmN3bndn?oc=5",
+   "source": "영남일보",
+   "source_url": "https://www.yeongnam.com",
+   "published": "2026-12-29T10:59:26+00:00",
+   "id": "4d81164359",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "웨스트 레이크 부동산 시장에 새로운 활력이 불어넣어집니다. 선샤인 그룹이 5년 동안 연 5%라는 저금리로 5,000세대가 넘는 4개의 대규모 프로젝트를 선보입니다.",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdUhuMXVjaERXZDk3Z1B2amtGSktKQm5jMFFJQThuNkIyaUVBanZiaWtoaldWYkFDYm9vdWNzN2syRUVfeldHT3hVZ09VbEtGMXNaczUtY0ZOY200RWFJdDR5dm16bEh5dElvMFUtYlRrbGluSlAwZDdCc19tTEpDa3J6ZTAxblYzRjg4bkZuN21XQUtUTFRsN21YVGFxYjIzc3Z5ckdjc2g3Ym50a2VyQUtDck9MSWdSQU5GQWdWdl9rd3k1VC02T0UxelpSM0ZMNGt4ZE9aenphOVc0eHFjTnl2U3AzaFk?oc=5",
    "source": "Vietnam.vn",
@@ -32813,6 +32867,20 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "[News Briefing] 신한·우리·NH, 원화코인 공동전선…네이버와 지분출자도 논의",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmw4OXlrcV9LX0JFU0NXaVQ1SENUc0s2Nm0tUTZzRm4zNkVTSDBlZ1FjXzRFT1MxVDh3VlpCc3ZIUW1JU2tST0JaemN4UTdmdGJad1BONHQ1UWtyQkxDTk9tTmFVdEtqV0VDaXkyYktXY0d4SnFrYklnWFZQdWRUa3JTZktJMlE5?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-29T09:58:42+00:00",
+   "id": "fb5df397ee",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "[마켓H/증시 결산③] 국장 떠난 개미들…결국 미국만 배불렸다",
@@ -32880,6 +32948,33 @@
     "development:logistics"
    ],
    "regions": []
+  },
+  {
+   "title": "[미리보는 CES 2027] 휴머노이드, 공장으로 향하다 ③",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RbU53Qk5zT052V2tvckVkajBiTnl5VjlydjgxemFVa3pHbXJ3WFlCRFhHNV9GX0hDdG1QQ0Z5VVpqa04wTF9kSWc0NUdDUEZDQzRibXk2c2FrTVlKdTFIUWZmckRtdW9zOVRSMNIBcEFVX3lxTE1PYk05Z0tLVUxTaFRrLW1rUzMtaG94MnNTcWNMaGl5dUpuRTZ0aWRtTDRXMnFvWVU5YmtfMGQtczcyS2d5TDlTN0FWRmJXcTVCM2tJRWRFSkpBaVJDTXdDV3diY2xEX1RNSkpyUUJkZkE?oc=5",
+   "source": "엠에스투데이",
+   "source_url": "https://www.mstoday.co.kr",
+   "published": "2026-12-29T09:07:32+00:00",
+   "id": "fc2803f148",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[지배구조 분석 | 육일씨엔에쓰] 경영권 넘긴 오너 일가, 잔여지분 처분 '고심'",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdFFWYTJUaWpFX21mZW85OVpZdTFWczNLajZxQTl4OVREMDBQSkpvMDhJck1BMHBvNU0xX0h3aWliUEtHWmpxeTNHbWRnY1QySnVZQzBCUkVoTWx3RUlTeXFQQXZuWVBxa3VWbDFjcFpqVmNoR2s1R2ZhUk4xQ3M5S2NhV3BkdTVu?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-29T09:04:14+00:00",
+   "id": "2df0221ca4",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "[포토] 국민연금공단 'NPS 햇빛발전소' 준공식 개최",
@@ -34019,6 +34114,19 @@
    "source_url": "https://www.edaily.co.kr",
    "published": "2026-12-29T03:00:03+00:00",
    "id": "d9debc133b",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "74억 털릴 때까지 피해자도 몰랐다...투자사기, 어떻게 잡았나",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcXJpVm1LaW9Gbk9HM0lVZ3JDdTlDdm1DU2lmUDdkMkd2VTFjUnh3VDlLMHNPUVhfdDZfNi10NV9DZmVXV1ZIR0o4OTdjVkRhclJBVlBuM2dZR1hPdjZ4YjFCQzctZzZTRnFaQ05nNXBVbnZHbGN4MG9NbEpERF9oYw?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-29T03:00:03+00:00",
+   "id": "67f18b8efa",
    "tags": [],
    "raw_tags": [
     "capital:investor"
@@ -41156,6 +41264,7 @@
    "id": "9b7593bc2c",
    "tags": [],
    "raw_tags": [
+    "development:hotel",
     "development:office"
    ],
    "regions": [],
