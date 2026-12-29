@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:46+09:00",
+ "updated": "2026-12-30T06:27+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,158 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2123,
+ "count": 2134,
  "items": [
+  {
+   "title": "DL이앤씨, 데이터센터 80%가 외부 일감…독자 경쟁력으로 '2조 파이프라인' 확보",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KTGh5dVZuVmRJWE92Y0FfZFJVNHhGWGY5WVpTNU9PbGxCaUFFV0R5QVdITVlIczBBUVJhc2dGQzNEdV96bWVwY2RiUlNNNDFXeHl6TktZVEdEMW1IVXJYUkVSd2Vna2UtZmUyRVNBdjlMdWc?oc=5",
+   "source": "소비자가 만드는 신문",
+   "source_url": "https://www.consumernews.co.kr",
+   "published": "2026-12-29T21:10:00+00:00",
+   "id": "430685116b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시 민간도심복합개발 운영기준 마련…용적률 500% 적용",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42c09xZ0hQNUY3M0RjQUFDR1dZeWRjZXdaNEpaMkhqbmdVNjFyYV9FSjBwQnoxZ1RWdHp0Y3FIWGhqOXZLc0FHMU4xQQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-29T21:10:00+00:00",
+   "id": "3eb7644425",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55dU1rNU9tVUxCZWxrUGI3Q3dzMU9GcERFWDBMU2prUmZUdWpXejF4ZUktYzBaUHcwTThNdEZ2MmVMTWU0Z0RaR0NtbmpYckFfX3RNSUEzSE8yMTTSAWBBVV95cUxQLUNla1oxc3pPWjMtOTBmMm9rWHNrV3RxOE51eVV3dUVWc3NjQ0gxZWRpTXUyTXl5Smw4ak1JNzJKR1p0V3VXelpHalRPNXV4SHcyVUM3VklQajJOaVVNQjE?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-29T21:00:05+00:00",
+   "id": "451b13c678",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 민간 도심복합개발사업 운영기준 마련···“내실있는 개발 지원”",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yOEFVV08zLUJnU2JFNURpUW9FVTBfamQzV0ZpYzkyQnRNclZZR2NXNnczT2lOVERkOVhTOGdOQnNVeE1NcC16Nkd0TjRBb01JZFpMYTJhR1FKQdIBX0FVX3lxTFBGT0lnWlR0b2h2WndOYmo0SVllYWNVSDBtd01LOVZaenJoYmotdEtXQk1JczFRWjFfOWZNeTZXYXY3ckRlN3Y0aWk3UkE2SllRdDM2MHc1U3l5X0dWWDlz?oc=5",
+   "source": "경향신문",
+   "source_url": "https://www.khan.co.kr",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "93f93a6380",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 민간 도심복합개발사업 기준 마련…주택 공급 촉진",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9waGlFUnl5WGt5VVM0WlE3T1RZRFBvNGlkeTZaRDg3bW8xRkxCSGZMcHhPeGRMQ1VueVViYnRxVkhEZGZleDR4QWpJWHNaOExlNnVBSFBGUHUyT2YtcS1MS9IBeEFVX3lxTFBaUW56REYzdVFacm53eGVqa3hubGRHWWNCT0RISWVnVXFuZ2dDcmR0NlNVZTBVMEdPRlBYUlN2YURMNUNzTmVaOTZfODhWcHNfUnd0bUI2OW0zS29IVWFFeTV6LWpUWGJ6NEdDeDI2ZUEtT1hiY0NXWg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "01e169881b",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 역세권 '민간 도심복합개발' 본격…용적률 최대 500%",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnQ2Q5YU9JNFhkY2JjNThkNkYwME1TVGIwSWZTNDBKUWlfZ1dCWGctX0hIRmRKZnBQZzRqMXJaejg4eWhJbkxSM1BEMlY4WUI3VjhZaHpiOGxTQTd6c1ZxNg?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "55e43896c6",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 주거중심형 도심복합개발 기준 마련…용적률 500% 내 원칙",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUeExPZDRWVm9ZekpYcGNQNTNoSkZSdVJ5VVV6d3h0UkdWYVNIUVJCZnZ1MXlZcGdRZUNwNG5rN1VROGJDMWhkZlppekh2aW5UaTI1S0k0WUlTcE0?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "27bd95e9f5",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 역세권 민간 도심복합개발 본격화…용적률 500% 적용",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPbzI0Rks4UmVZME1GOW8zVWJwRDZ0RGNzVjBmUzhlT1ZOc1VleVNnYmdCSWlFbXI3QmVqYjJZc1Azd2wtNFhDcEcxREYxT3FyVF9vejZ5MFktVGpCU0ZkdTItUk5ISWhNN1pRbFg4b0ZaR1RmcU5SbVpTQWVzbDhTUXhJV0M5cERrdnJtS01JODdyOVZTOXF3ZjVzRk50Wlhmc0Vnc212d3NiakFQUkt5MTZaWWtPWGlIX0xVbHdSZ19yMHhUT1JYdUJjWEx3Yi1QQkZHaFRRdk50VmNXTDFRSjRFclZVcWd4T0RuWjJ6emNzWDVMU2diTV83Y3JMYXk4Y19KMWh1OTFXMWVoVE55RUFmUU50Zk93NkYweUluSW4wOFE?oc=5",
+   "source": "데일리안",
+   "source_url": "https://www.dailian.co.kr",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "c58d9b5de2",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울 역세권 노후주거지 고밀개발… 용적률 500% 초과 개발도 허용",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16T0NnU1ZYTkpHcWd0SWhzYmtwUEdhcmRFbURYM3ZpV2F4ZUVLTEJYd2M0cU02dXl2dGNoZzYzUzFXLXVLeFF0UkswMV9XUmhrb3N4VExfb3dSRm1kTzQ0UVZiLTdUbHpLS0HSAW9BVV95cUxORTFNVE1JQktXRzBuTFdzRm5tTy1Hb25reEhWXzJmSzNJaE9UNmlmS3pqMFp2R0FiamZMRHJOVFRWOXU1elZFOW5yc1piTGZKWUhDQjNwRWloZWlEQXpnWmJyRm4zTnc1QlV2dnhvS0E?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "06094c9240",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "역세권 노후지역에 용적률 500%⋯서울시, 민간 복합개발 시동",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pN2dNU1RxUlY1dnh6dGpCeTBKY3JyVTRMamxBQ1FqMFpPemF3QktSZkFlaklrOVlfMWlQcWU0NVdMVW1IWDJtUmlKTUhsQWIzTFhMMA?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "784a3694ff",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "[스마트리빙] 명동은 롯데, 팝업은 현대…AI가 먼저 꺼낸 한국 백화점 어디?",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43WENOQU9weWF0aElqb1dTY3p4Z2w2NW9hS09hSkRiZUtoVmZnS3FnM1FjazJ1eHBvRktQZDRlaXZxQ1pYZ19Qck5SYVBNS0VGaWdBcVhiN0JDRTg2cWVUYzl6QnR5R0FPQ1g4alU4dXRDTkk?oc=5",
@@ -1600,6 +1750,21 @@
    "regions": [
     "광주"
    ]
+  },
+  {
+   "title": "서울시, 역세권 민간 도심복합개발 기준 마련…용적률·용도지역 등 [부동산360]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kTXBYSHhUODNTajh4RDBLTnAtQzZjQ3pnVy0zU3BHdk1laTI4a1hIeEZpQllGNTEtZk1BZFRDdE02VlFSUXBUWnFkOGNtUUowZThLSWFPZ05TUklySXFMYw?oc=5",
+   "source": "헤럴드경제 미주판",
+   "source_url": "https://www.heraldk.com",
+   "published": "2026-12-29T04:00:00+00:00",
+   "id": "b102a62584",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "국민성장펀드 첫해 34.7조 지원 결정…목표 30조 초과 달성",
@@ -33030,6 +33195,61 @@
  ],
  "hidden": [
   {
+   "title": "富의 세대교체 본격화…글로벌 자산가들, 홍콩으로 몰린다",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmN4R2RoTUhPUE1DQ1Y1Q0lJTlVJUW4xN1lYLTNqTTBnZjN0X00wMVpYS1ZrdEZGdy1GR01DNXA0ejV4bHJhdUs5Mlk5TEFKaXY0WTRwUWNSZGkyTkhFbzNVSzVvNHRkSkZ4TUFhUjFMdG4yZ3JWZ0ZORFJVQjlFV0hlNTBSWExLVFdYNkh2UFBBWmtVYUtfZEF0MEFyQdIBsgFBVV95cUxPTmJheThLYmZvYTZSSV9hYUh1WG9ha09OUDFWUjNIallERlBiclZ0UHVUVW41VTJLRXpzMEV3RmRaSVZqbzRaemVvcXhnaTFLakczcDhaQXoxTjhyS0M4RmZzQk5yR1NITUFCZUxkQ2RldllQU2Z0UGtYQktsOGRQcTJqeWE4LVFuSDU0eURORTMwS0NvQWt2YzlZSVlTa2xDV2d6dF9LbnZweFAxQ0U3VTB3?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-29T21:03:55+00:00",
+   "id": "ddee8a12dd",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "주택 경기 침체에 도심 접점 늘리는 이케아…체질 전환 한샘·리바트",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hMXFraDlqNWM0TnprOFF2VTQzSThDTTVDT0VBcEVSaDJNM3BpbUNmNGN0bmhjQ0V4Z1BkUDFfVjRsVlJ6UlFReVZid1hqWlRfU3oxam5ZZlBCMUVhbGdr?oc=5",
+   "source": "MTN 머니투데이방송",
+   "source_url": "https://news.mtn.co.kr",
+   "published": "2026-12-29T21:00:30+00:00",
+   "id": "e9c0242bb0",
+   "tags": [],
+   "raw_tags": [
+    "development:office",
+    "shinsegae:group"
+   ],
+   "regions": [
+    "경기"
+   ]
+  },
+  {
+   "title": "서울 민도복 운영 기준 나왔다…용적률 최대 500%",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2h3X25UdExiX0xocVVPUkhUSnhQRnJ2U29XMVVSM05fTjVmbkJIUS1wT0FyOWlnbXB6RFZmbXRIb1VnSExzUU1FOGZDeTcwb3RpMl9SMGNPN1d2OXEwQzlONTF1WWxEaUt4aERGMUpHVVlCaW1PZ2FjbnJ5NkZYMQ?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-29T21:00:06+00:00",
+   "id": "7dcf65a99d",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "새해 첫 '고래잇'은 한우부터… 이마트, 31일부터 나흘간 최대 50% 할인",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pRVJQdGtPQUtRa1p3NU56Mko5NHJhYThzdVYyUnFnY0VoWEpZcHlmYUZsWjhlWlhoc2xWdUtULUZwbTJNQ2Rsb1JqSGpLNTRHX3FpTGhmN1FObXN6M0ZQZHRoMlk3b0xUbEE?oc=5",
+   "source": "한국면세뉴스",
+   "source_url": "https://www.kdfnews.com",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "8548684451",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "“더 오래 일하는데 수입은 되레 줄어” … ‘탈출형 창업자’ 되지 않으려면",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qem9LOFdFZzQ1TFNoSGYyWF84VzNtSVFLdW1TTy1JdGxPRDl4WGVLazh6bVFqOW5uVTVkYjE3T016R3NWcm5OZ2Y2VTd6SXJhSFV3VVJB?oc=5",
    "source": "매일경제",
@@ -33062,6 +33282,19 @@
    "source_url": "https://www.etoday.co.kr",
    "published": "2026-12-29T20:00:00+00:00",
    "id": "bfb78e533c",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "될성부른 스타트업, 인재 73% 더 키웠다",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1OE15aXBRR2lxaHpTVUliamJUbW03VUstNG9CblV2RVdYUV9MWlVaMm12dDR0OXlKWmpiSUN2V05McDh3bi00RFQ3V1FmeWY4NTZSczJsNENqR3pXc2IwVmZEc1Mzd9IBZkFVX3lxTFA1OE15aXBRR2lxaHpTVUliamJUbW03VUstNG9CblV2RVdYUV9MWlVaMm12dDR0OXlKWmpiSUN2V05McDh3bi00RFQ3V1FmeWY4NTZSczJsNENqR3pXc2IwVmZEc1Mzdw?oc=5",
+   "source": "동아일보",
+   "source_url": "https://www.donga.com",
+   "published": "2026-12-29T19:30:00+00:00",
+   "id": "249cecc933",
    "tags": [],
    "raw_tags": [
     "capital:investor"
@@ -34867,6 +35100,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "NH벤처투자, 이수석號 출범...30년 금융 노하우로 모험자본 시장 승부수",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XQ05jbzlwdWFNQ1dYU0FvaWFpb2R4OU1XTUpfUUhldG5LLXZidlIycVI5S1VZU0F3QlIwaXNWajhtZFRZbG5tNkM2QktJYUU1TzVyUjdqRTdXUlBZQ0lGdV9LMC1xcGM3WV9meVUzRnB5SEU?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-29T02:10:44+00:00",
+   "id": "ee8a4d836b",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
