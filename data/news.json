@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:27+09:00",
+ "updated": "2026-12-30T07:12+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,55 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2134,
+ "count": 2138,
  "items": [
+  {
+   "title": "건설업계, 목동·송파부터 1기 신도시까지...2027년 정비사업 이어간다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTVnRqNTZuc0Y5b0dITU1mYmpzMlJwc2dlMFUwei1hU2NYckoyTlYwUkFUNDFrSlRzbWYzdE0xX0p0MW4wbEZfRlI5azdEVEhDT0dITVQ5eTN3cWx6Q3pYTElBZXFObXRI?oc=5",
+   "source": "CEO스코어데일리",
+   "source_url": "https://m.ceoscoredaily.com",
+   "published": "2026-12-29T22:00:00+00:00",
+   "id": "c41c1b9c56",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "송파"
+   ]
+  },
+  {
+   "title": "내년 국고채 219조8000억원 발행…개인투자 문턱 낮춘다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90cVhkNUNHaFRpRE9CXzRLOFlzNVNjcklYcmRNNzVhcHd3U1drSjBPSEtTQ2ZVTWFxRG5NWnJnZG5XaGttZlp6RTM3VFdiVDFBWER6akoyUDd1NDR3ZUI2OHhRUFd0OF93ZHJxdA?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "source_url": "https://www.econovill.com",
+   "published": "2026-12-29T21:33:06+00:00",
+   "id": "ceac179006",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 역세권 주거중심형 복합개발 기준 마련",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xWG9XenRwOUJKeUZiX0hEQUh5QlFTLTdxTm5XNGdmZkdNSjM4Qjl6em54al9GYTlYMG1KV2xNZnZQRXp1LTRzaUNVOA?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-29T21:18:00+00:00",
+   "id": "d4f35e6949",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "DL이앤씨, 데이터센터 80%가 외부 일감…독자 경쟁력으로 '2조 파이프라인' 확보",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KTGh5dVZuVmRJWE92Y0FfZFJVNHhGWGY5WVpTNU9PbGxCaUFFV0R5QVdITVlIczBBUVJhc2dGQzNEdV96bWVwY2RiUlNNNDFXeHl6TktZVEdEMW1IVXJYUkVSd2Vna2UtZmUyRVNBdjlMdWc?oc=5",
@@ -4447,6 +4494,21 @@
     "광주"
    ],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "군인공제회 노조, 지방이전 저지 출정식…“조합원 자산 손실 막자” [시그널]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RMjNUdTVSZ3RZQUVoc3BWbzRsNmpLMEEzZ3FtRlcyR0J0WDZVQ2RicVlOWl80d0EzdC1FY3JjQXNoYU8xeFB3a0hEbk9OWDRmanfSAVNBVV95cUxQeDZKU25ycXZkVjNMZkpNa2tQbmZfQk1OQ2NoQUFZdEI4WmhGWTJJVUwweFhYX0xFRjNKazRSYjlKOW80ZnFDTGo3OFYzNGFqUFBaVQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-28T04:34:13+00:00",
+   "id": "6405776da0",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
   },
   {
    "title": "대우건설, 수주 호조로 턴어라운드…내년 노량진본동 첫삽",
@@ -33195,6 +33257,19 @@
  ],
  "hidden": [
   {
+   "title": "뱅크오브아메리카, 외국계 금융 브랜드평판 1위…ABL생명 2위·JP모간증권 3위",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IcU1rZzlsOGNDTnpweTBZNmNGekRpVXJ3bmlZTkN4NmVST0ZZYmZvMmM3LVVQT2NiREQyQllxRWFHVWVYRmp1a0t1cnE2R0pOYzVfRldoQkx3Mlo3U3NVZFhvSlJNU3BjVkM2YWRBejR6UVk?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-29T21:54:59+00:00",
+   "id": "51ac0eb180",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "富의 세대교체 본격화…글로벌 자산가들, 홍콩으로 몰린다",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmN4R2RoTUhPUE1DQ1Y1Q0lJTlVJUW4xN1lYLTNqTTBnZjN0X00wMVpYS1ZrdEZGdy1GR01DNXA0ejV4bHJhdUs5Mlk5TEFKaXY0WTRwUWNSZGkyTkhFbzNVSzVvNHRkSkZ4TUFhUjFMdG4yZ3JWZ0ZORFJVQjlFV0hlNTBSWExLVFdYNkh2UFBBWmtVYUtfZEF0MEFyQdIBsgFBVV95cUxPTmJheThLYmZvYTZSSV9hYUh1WG9ha09OUDFWUjNIallERlBiclZ0UHVUVW41VTJLRXpzMEV3RmRaSVZqbzRaemVvcXhnaTFLakczcDhaQXoxTjhyS0M4RmZzQk5yR1NITUFCZUxkQ2RldllQU2Z0UGtYQktsOGRQcTJqeWE4LVFuSDU0eURORTMwS0NvQWt2YzlZSVlTa2xDV2d6dF9LbnZweFAxQ0U3VTB3?oc=5",
    "source": "Chosunbiz",
@@ -33248,6 +33323,20 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "'적자 수렁' 람다256 자본 떠받친 비상장주식…지분가치 1700배↑ 추산",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oVnV4eThwNFZSbVJSZnpFVS1rNUpocmF6UE1BUE1KS3FReDh4RFN3bXVZdW84V0huMzJqVC1vQUJOcEdGV0hnQS1QcVJlbHM?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-29T21:00:00+00:00",
+   "id": "3d5da78796",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "“더 오래 일하는데 수입은 되레 줄어” … ‘탈출형 창업자’ 되지 않으려면",
@@ -33344,6 +33433,20 @@
    ]
   },
   {
+   "title": "공인 투자자를 위한 최고의 부동산 투자 플랫폼 5곳 (2026)",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEY4bGFvTEFsY3N6aC1SZVdGWklVbjVYUlVLUVZHbnUtSlFmdmZqSG02d0RNZk11Qm85R25Zc0pzLUY0dFc4YjlhOE1ibzdoanE3SGtoamN0MjlHUndfS2RmWW9Xdk5Hc29ZUnlIS3FtYVdhaUR1TEc1djR4endncldrZHpYeEEzQm1MTnJSTFY3UQ?oc=5",
+   "source": "Securities.io",
+   "source_url": "https://www.securities.io",
+   "published": "2026-12-29T16:00:00+00:00",
+   "id": "2cfb8b5062",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity",
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "“광주 터미널 옮기면 광천상무선 필요한가?”",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtWGs5U2tjb3ZUOTk1WjFqV1l0ZjVhd1R5MUJpVFpnRGxYTkNrdElxaFI4WG9zNGpSd0F5ODFWMHI1bDBNV3RDR1dnOE1uTEdVb1EyRjRkS2VMblpQbkFZQTg5MjlNSnhRX1E?oc=5",
    "source": "www.gjdream.com",
@@ -33357,6 +33460,19 @@
    "regions": [
     "광주"
    ]
+  },
+  {
+   "title": "【뉴스신 투자분석】nVent(NVT), AI 데이터센터 전력 인프라의 숨은 강자…매출 44% 성장, 주가 반등의 기회 열리나",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lU2JXMC1QUTdrZ1NMb2x0ampfYmU1eGN4bU9VX0pCeEotUnFyTGxKeUJzNTM2R3JlZy1LSE45T3d6NDJaaktUeU1BbU1Cc2RQanZ2QmltdlpTREg3S2NrcHB2X3FOMEVEaV83VmlR0gFyQVVfeXFMTUxEVElPcXhNNXVWczZOaUdaNl9nU2hqVU1VcFVISlNwZlVqR0RuYVk5M1NSUk9xcDNWMTZwamE2XzFXaUVsdzJ2bTZuQU5CVlhLc0NpOXZGX3NFZE9ncnlIeV9yVFNBRUhuSU5sV09uamhR?oc=5",
+   "source": "뉴스신",
+   "source_url": "https://www.newsshin.co.kr",
+   "published": "2026-12-29T14:10:45+00:00",
+   "id": "fdcf436094",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "[단독] 한화그룹 최대주주 한화에너지, 美 데이터센터 연간 10곳 개발 추진…현지 사업조직 확대",
@@ -33518,6 +33634,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "암호화폐 자산이 공식적인 '경쟁 무대'에 진입했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnZmU3dGNDblo2SHZkRVMza3BYNklsUVg2N3psd21NU3JuMGtTYWNyTFdpQ1R4MW1PUzlKeURKZnVZbElRS2xXZm5xLTV5WnZaX3RDRmZ5Ul9KSUtDZ1dPNFVUaHZOT2dlend5bmJIcEF2UEp5TGJTYw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-29T10:12:59+00:00",
+   "id": "ab4e455633",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -36215,6 +36344,7 @@
    "id": "2dd8a12f6f",
    "tags": [],
    "raw_tags": [
+    "development:retail",
     "shinsegae:group"
    ],
    "regions": []
@@ -38381,6 +38511,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "공제회 지방이전 반발 확산…교직원·군인공제회, 장외집회·삭발",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45SXFIa1FicTZsai14RDJZMHlqV1ZUTWpyeVd5cExEMFppZ3JVbXlzeFB4WXZXaXpjYS13Wjdiczd5UVp1dXMtRXVGTFlrV0syQ2NwRTcxbVZBOGs2TW9YRTFn?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://nwww.newsis.com",
+   "published": "2026-12-28T02:27:08+00:00",
+   "id": "4a6b564c44",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
