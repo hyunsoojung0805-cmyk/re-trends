@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:04+09:00",
+ "updated": "2026-12-30T05:46+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,24 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2120,
+ "count": 2123,
  "items": [
+  {
+   "title": "[스마트리빙] 명동은 롯데, 팝업은 현대…AI가 먼저 꺼낸 한국 백화점 어디?",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43WENOQU9weWF0aElqb1dTY3p4Z2w2NW9hS09hSkRiZUtoVmZnS3FnM1FjazJ1eHBvRktQZDRlaXZxQ1pYZ19Qck5SYVBNS0VGaWdBcVhiN0JDRTg2cWVUYzl6QnR5R0FPQ1g4alU4dXRDTkk?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-29T20:00:24+00:00",
+   "id": "2c88e53109",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
   {
    "title": "“반도체 다음 유망주는 이것” … 투자 대가들이 꼽은 ‘로봇·보안·증권’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9haWNvYUhCWmY2cXE5Smt5SFlobGUwRmtkaDhhR24wRFhoYmdHMkFNWjF3d1VycTZFUkpGSEVaamoxSTA3Zml2TWh5YlZGYWcybVE?oc=5",
@@ -47,6 +63,21 @@
    "source_url": "https://www.mk.co.kr",
    "published": "2026-12-29T20:00:00+00:00",
    "id": "a2ea14c181",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“5년 전에 판 사람은 아직도 후회” … 부동산, 이제 팔까 좀 더 버틸까",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YbmRUUWtZQl8yaWJtcmpIQ1oxNzZsRG1nb0RNSEZJa3luWUlWdk91anVTR2xGeHQwSTlSZVhDRjg1UGtOZGpXMlRJbGh2UVB0emdHU09MWUk?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-29T20:00:00+00:00",
+   "id": "e043abd95b",
    "tags": [
     "capital:investor"
    ],
@@ -1285,6 +1316,21 @@
    "source_url": "https://www.ajunews.com",
    "published": "2026-12-29T05:09:30+00:00",
    "id": "f4c41d2078",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "부동산 PF 위험 노출 감소세 둔화…토지담보대출 연체율 35.9%",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Tcl9SVDg2S3RMbnZucWVsMi1XR2ppMUR1YnYyd1cwT1lQMFRXalk5dV93RDZYQlUtU0lvT3ZBVUN0UnFuRkhZY1U2ZWNIeFpiV3pzSEN5Q09DUWljTVViN1h2akpPVl9VVkM40gFvQVVfeXFMUERrZFI0dW9KVDlRaVhoX2YtNzRqaVU0eUFURU1DelZZZDR4RVI1LVM4R3V3c3daOVZmOHFLRVBvWHhRaGVEQU9GTUtSYTNYdFItVW5zbDRLMzNYTmg4RVY3RFIwREo0NWNMeFhGZmI4?oc=5",
+   "source": "뉴스로드",
+   "source_url": "http://www.newsroad.co.kr",
+   "published": "2026-12-29T05:00:00+00:00",
+   "id": "02aabcbb20",
    "tags": [
     "capital:pf"
    ],
@@ -32983,6 +33029,32 @@
   }
  ],
  "hidden": [
+  {
+   "title": "“더 오래 일하는데 수입은 되레 줄어” … ‘탈출형 창업자’ 되지 않으려면",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qem9LOFdFZzQ1TFNoSGYyWF84VzNtSVFLdW1TTy1JdGxPRDl4WGVLazh6bVFqOW5uVTVkYjE3T016R3NWcm5OZ2Y2VTd6SXJhSFV3VVJB?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-29T20:30:00+00:00",
+   "id": "8e4b70b0d9",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "‘파는 곳’서 ‘머무는 곳’으로 변신 … 물건 대신 경험 사는 시대②[맥킨지·매경 산업분석]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZFFOX0ZCS3NVSjR0dTRQNDlGMGlOYnhSREtJblFvQThaQ2syUk9SQzZ2S1ZjSXhDQjByQ0tjdzNDamJIdkxYcFRBQVY4MWRwZFh4UTV3?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-29T20:30:00+00:00",
+   "id": "783fb9ec91",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
   {
    "title": "예심 청구 28% 늘고 대어 대기…공모시장 반등 기대 [2027 IPO 새판]①",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rSmp4N0NzaVhjcHkxNFM2d0RfU2VCeHk1WjEyYVZPbTB4UFNpY0p2bjV3Z2RoQmlPVGlHNDNueTBjd1VQdmowNUFVbmdjWS1qek5JME5oUWxKZ1pvTl9rOVMxNHZDT2JFN2pyQ1FuZlB5QQ?oc=5",
