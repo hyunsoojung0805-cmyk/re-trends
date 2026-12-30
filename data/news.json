@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:16+09:00",
+ "updated": "2026-12-30T20:55+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,26 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2332,
+ "count": 2336,
  "items": [
+  {
+   "title": "KCH그룹, 명동2지구 오피스 개발 2100억 브릿지론 조달…NH證 주관",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeF9PZ3lkNXpfWEpvQmdYbTBGUHFXa2xuLVk0bXVXeFhNelpkMjJHUklzSUtmYll0bWs3eTlHX2VYclRSUnNYdC1EUUhETnMxOXpFSl9KY0czdmdkVVVfYXlsaGUybVVPZkRKWnlaeHUxY1pxWDZ3R255TzRyem1IWDN2Q2dMMmVHS1I1WVc2LXBMdEV2aTNxZmtoaFlWWnZOVmtsWE04T2xTMnpx?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-30T11:32:57+00:00",
+   "id": "e428658f75",
+   "tags": [
+    "capital:pf",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:pf",
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
   {
    "title": "민관 9조원 투입 ‘프론티어 AI’ 내년 출범…정부 4조6천450억 출자",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQVJlbkdiYURJaE5WUVo1MjZfck9aVGppU0F5bkNCZ3NyUTNJM25LU1pwLUlPUEl1ZGN6NFBBWWZKQVBJSEhuampJbUhCNmtUR25uVDRPbDJ3X0VWZFhMM1hLeFpwN1ow?oc=5",
@@ -1060,6 +1078,21 @@
    "regions": []
   },
   {
+   "title": "IPARK현대산업개발, 도시정비 수주 6조8216억…역대 최대 실적",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YTTNfZ3J0WXlHVjY2dFBPSkUyTGcwU0ZIRVpJOFRZSW1NVllhZXpNeTJiZXpuZ1MyMS1iYllHYzU4d1FxSlVaUGJtUVlpS1NqWElFRjZUWks?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-30T05:02:30+00:00",
+   "id": "55e4dda5fa",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "하나대체운용, 경기 광주 도척물류센터 인수 마무리",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMUVXTEhKTGxIT3pTbWY3ZE1NMVY5cDVhVEM5LXJNTmFCUHZjN0plcWRiT2JoSm9NNDJobzlqLXZxc1VmbW5xSXJVVzBDNVFocWFIaUtseWZkeG5BMkJnMm1fQ09lV2lUX0JUUnV0VFRzcUZDRFprVEpYcmVfbnNjZHBWRFJWaGNa?oc=5",
    "source": "더벨",
@@ -1441,6 +1474,21 @@
    ],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "62조 쓸어 담은 건설사 6곳, 정비사업 수주 ‘새 역사’ [2026 결산/도시정비]",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Zc01lTFNrd2EwN21oWHJrN05XcTd0a0g5Z0l3b1JtanlYZzZrY0JhYi1rdUxGTTVRZ2dSa1lkNGpfTDAtSGI0WlF0M0pKY01NZnJKa0pyUkRCS2IwMmMxd0pIaS1KRGJkZlpJ?oc=5",
+   "source": "시사오늘",
+   "source_url": "https://www.sisaon.co.kr",
+   "published": "2026-12-30T02:32:05+00:00",
+   "id": "44016a6414",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -2299,6 +2347,21 @@
    "source_url": "https://www.metroseoul.co.kr",
    "published": "2026-12-30T00:20:35+00:00",
    "id": "d5368c33f3",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "역세권 민간복합개발 용적률 최대 500%…공공임대 공급 의무화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56UTBsTVp3MVdIVDZwSDREa3V3Sng0dTVqdkR1U1NZM3BJek43RnJrVjQ4Q3plcURoM3JXSkc0TVJBUjliWEVGQzMyQ1V0WW9qR3NuV3FROThPRDVpWEctb0lSR2pQTExjQ2tySdIBcEFVX3lxTFB2d0FBdmwyaDV3SmhHRkJBSGhJSW40Nkhlak9zb2xBdkF2WGg2LVIwS0NDVkVCa1lfVXNBLTR0dWRnclhkTlA5dUtFLVZkVC1sMEg1Zm9YMVlmLTgtQzRuSXBMMkljdGVMUWhpakRkenA?oc=5",
+   "source": "뉴스케이프",
+   "source_url": "http://www.newscape.co.kr",
+   "published": "2026-12-30T00:18:23+00:00",
+   "id": "bb5fa6d5c3",
    "tags": [
     "development:mixed"
    ],
@@ -36309,6 +36372,58 @@
  ],
  "hidden": [
   {
+   "title": "2026년, 지아라이는 관광으로 36조 VND 이상의 수익을 올릴 것이며, 꾸이년은 더 많은 관광객을 유치할 것이다.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnVNVVZqcVRWb0REYk1wLTY0U2ZWYU1ObWJsdmEwb0dpTnRIQWtheEFLOFFSS3NXLS00SXBHZDhjQ3IzZHdPdzR3Slp2cUVfekJtN2YyNE93VU40YVBxeTdZSkk1LVBicmR1eUtSaVVxWU1fdkNsWU1hZEZKcU9vSmlwdFJLZDJZanB2WV9xLUlPRHM4ZEtlZTVmTQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-30T11:52:24+00:00",
+   "id": "e4c7dd331c",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "SK하이닉스, ASML서 '9.3조' DUV 노광장비 도입",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwakRndVhYMFdKR00zSWtHQlJJclAxd18xcjVGN2otYlVmanEteHkybmd2OEw5NXBVdDhMZlg0ekdzc2N5X05RelNiNkVha1VIU3ZUVzhB?oc=5",
+   "source": "지디넷코리아",
+   "source_url": "https://zdnet.co.kr",
+   "published": "2026-12-30T11:51:21+00:00",
+   "id": "feb74163e6",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[코스텔] 125억원 들여 성남 공장 매입…제2공장·물류센터 통합 이전",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2QWpPQWhvMmNSN0gxakdGX1dUZkJlZll0WXFXOHlqbTI3NlNOaC0xQmdqeFNHa0hDOF90OXd4UldRTXBfZC1OZ2JPM0RRMV9ZZG5vLVBFWmdiNWpGOW1MOHY4VEdRNTBBWkVyZnMxbw?oc=5",
+   "source": "프리스탁뉴스",
+   "source_url": "https://www.prestocknews.com",
+   "published": "2026-12-30T11:40:48+00:00",
+   "id": "005f80ac37",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "경남도·진주시, 신진주역세권 청년특화주택 124호 공급 사업 공모 선정",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2YmV4Nk0ydTliX1lBQmI0WDBock51b2RoVTZNekNmOTlDY2F6ekd3NFJFdXBoUFVjd2FNdFdWbHhvcks0QmI1Sk13LWdxQ2pO?oc=5",
+   "source": "뉴스미터",
+   "source_url": "https://newsmeter.co.kr",
+   "published": "2026-12-30T09:34:36+00:00",
+   "id": "eea0279f54",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "글로벌M&A, AI 열풍에 역대 두번째 호황",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zaVRuV2NlSnJDMjAxVGZKMTlUVWtQSGoxTmF0NHVmVzhzX2Y2TnplZlFDQW85YUxLRVcybmZKSmtaX00ya3lqd1o1WnJVYUlZRFI0M0doNnkydw?oc=5",
    "source": "파이낸셜뉴스",
@@ -39068,6 +39183,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금, 전주 사옥에 상생형 ‘햇빛발전소’ 준공…공단이 전력 전량 매입",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xa3BULWh4SGh4Y2lDQzlFOUl4NXdJZVRVUXBmWW1KZlEyVE40X3hVRkdvT0taU2ZiMUxpRlgyYVRWOWNrampCVS1QNnd3NU1LNmVSX3FYZG9kcGZnWXJBUDd6ZU04dzVTWTdxTWlsb3NDT0lQa2NYM0dqM1M?oc=5",
+   "source": "글로벌에픽",
+   "source_url": "https://www.globalepic.co.kr",
+   "published": "2026-12-29T08:02:13+00:00",
+   "id": "74a293ae65",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
