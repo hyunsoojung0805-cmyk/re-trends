@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:48+09:00",
+ "updated": "2026-12-31T01:32+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2346,
+ "count": 2348,
  "items": [
   {
    "title": "'6000억 신화' 스타일난다 김소희…명동 건물 4채에 성수동까지 '1500억대 부동산'",
@@ -830,6 +830,23 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "전남광주시의회 통합도시교통위원회, 도시·교통 분야 제도 정비 '구슬땀'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HOWVyXzh1b0pRbUE0dWpzXzNOR2p4NFN0SVFEa0R5UlVqWFhGNXp2QU5DLTdXemlpT0RXdkhvSnNscXZGMjlybkN0OXR3Y2hHUDZDcjM0U1RWUHQ4RjNqRzJsUTVjb3YzR1l2NtIBcEFVX3lxTE11SjB6WFJKN2pkc2hQWkd4MUthWkRiNTdjX1l6b3RnMmRhSnNHanM2OWkwQkVVT1ZzR1A2THlRTlBvRFZHMHVxYmdyNnZORWVDYlFXQ3ZWckgzNU0xVTNseTdyTFJFSEd6RkhLbTQ3bGw?oc=5",
+   "source": "우리뉴스(민영뉴스통신사)",
+   "source_url": "http://www.woorinews.co.kr",
+   "published": "2026-12-30T06:34:00+00:00",
+   "id": "f357065d63",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "광주"
+   ]
   },
   {
    "title": "[건설 레이더] IPARK몰·삼성물산·IPARK현대산업개발, 고객 공략… 맥스데이·광주 수주·목련마을",
@@ -1890,6 +1907,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정부, 내년 국고채 219조8000억 발행…개인 투자 확대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44UU8zTmw2Q0ZIdnRlWGdqNnVmLU5XeFBmRlBLLW56WW5Ic1ZOckRHRU5XQVZZaEx2SXZEeEpmT3lDMExPaml6RWkwSDEwS0pENWl5cXVoYy10VVd4MEJ0NGQ0bi1kREJ3em5lOA?oc=5",
+   "source": "스페셜경제",
+   "source_url": "https://www.speconomy.com",
+   "published": "2026-12-30T01:50:16+00:00",
+   "id": "e5ccdf0009",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -36540,6 +36572,19 @@
  ],
  "hidden": [
   {
+   "title": "[단독] 수백억원 쏟아부은 노무라, 가상자산 자회사 매각｜Global Money Club",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oQ2V0S0MxcWo1OHJlZDY2RDd5MkNmSGlTQXJnN2l0MUV2aGJWZ0k5bTZFbjhCVENDZXVtYzA1QUlQX2U3dllSWFd2Z25DNWs4bjBSc3BwZHczRlU?oc=5",
+   "source": "중앙일보",
+   "source_url": "https://www.joongang.co.kr",
+   "published": "2026-12-30T15:55:58+00:00",
+   "id": "0888cef4da",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "작년 꼴찌 원유 올해 수익률 1위로…금·은·비트코인 투자자 울었다",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVRXVTdJR3lKNlNNejlsc3Y2SEtxUEtJSF9qSjhIR2RhajJPaU9vUkNtdUdoZnpYZkNHTXN1M2s5b24zc3paME5rMkkxX2hURXNjaDh1UXdLZw?oc=5",
    "source": "경북매일",
@@ -36614,6 +36659,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "호치민시의 도시 경관과 부동산 시장을 형성하는 다섯 가지 핵심 영역이 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2xjOU5uVlE5VHM1SkxGc0FyZW9UdFowa0MzcnU5Ty1PaUtmcUl5TUF3cE5XbWp0NmZiV2xkTE9INnpaeElOeVNPNGZzNDBLc2U2dkFoLS1weWJ6cE9OTDRhRW82WTRBU0JBd2I0WWtoczB6SnlVb3E5Vi1CcnFkMzh4a19vNU5Hb0kwYnZjeTh3RElCXzVMLWg5MnNNMXhWQURTb0MtZWg?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-30T12:13:56+00:00",
+   "id": "c3a4120e8a",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
