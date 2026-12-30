@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:23+09:00",
+ "updated": "2026-12-30T20:16+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2326,
+ "count": 2332,
  "items": [
+  {
+   "title": "민관 9조원 투입 ‘프론티어 AI’ 내년 출범…정부 4조6천450억 출자",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQVJlbkdiYURJaE5WUVo1MjZfck9aVGppU0F5bkNCZ3NyUTNJM25LU1pwLUlPUEl1ZGN6NFBBWWZKQVBJSEhuampJbUhCNmtUR25uVDRPbDJ3X0VWZFhMM1hLeFpwN1ow?oc=5",
+   "source": "공감신문",
+   "source_url": "https://www.gokorea.kr",
+   "published": "2026-12-30T10:36:15+00:00",
+   "id": "3551a8eb2d",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
   {
    "title": "[건설소식] 삼성물산 건설부문·호반그룹·부영그룹·IPARK현대산업개발·한화 건설부문·중흥그룹·대우건설",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OenBVejFLb3FldzZkSVZ6Nmxtb2UxUUxzbDdnaVZ2OWFOUWxPTHQ2STcyNV94Y3lpVjI4Y2VqbTVoUkc4TURfaVlKblYxcU9ZNEhWNktxSXpTUFNXM3R1LWt6WEQtdU1ab3BZcW9Qdm7SAXRBVV95cUxPT2NTNms2cFlLaUJYMG1HVWpPNXZoSGwxcjRIQmdaanhWeUliY0ttUy1vNWhjMFo0RWlMTWU0SkNrblBBVDg5MGRlRGh2LXJrU3R4NndRbHJwX2czUjJzd0NsTzB0aHdpNUw1OUdtQUUxRFd5Sw?oc=5",
@@ -159,6 +174,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "해양진흥공사 \"내년 해양산업에 3조6천억…선박조각투자 본격화\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyOWx0ZXR0dzk2UlZUdURBQXJvaDZCeUkzRkwxQUVhTjBqTlEzVVBXckVJaWNFTF9rVnN5U3BzRVRUc2p3VzdnN0V6eGY5aDVWMVVpS2hXakZZWV9rZy16RNIBYEFVX3lxTFAyOWx0ZXR0dzk2UlZUdURBQXJvaDZCeUkzRkwxQUVhTjBqTlEzVVBXckVJaWNFTF9rVnN5U3BzRVRUc2p3VzdnN0V6eGY5aDVWMVVpS2hXakZZWV9rZy16RA?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-30T08:32:43+00:00",
+   "id": "ecad50d78b",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -354,6 +384,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "스마트큐브-테크노그린, 피지컬 AI·데이터센터 사업 협력 MOU 체결",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JTlkyQWdlWkZmV3BnTUh2Qnlzdm9pM01fU2NuVkppRzhNWjkzTllCOV9CQkdDQmRmamI5cDhPVTQteE5fYldxM25qOWc3QQ?oc=5",
+   "source": "전자신문",
+   "source_url": "https://www.etnews.com",
+   "published": "2026-12-30T07:27:08+00:00",
+   "id": "ea0c80dbda",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -1103,6 +1148,23 @@
    "regions": []
   },
   {
+   "title": "삼성물산, 광주 신가동 재개발 시공사 선정…2조 원대 ‘래미안 광주’ 조성",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SVU9Qb3pzT18zOEEzaTFIWEx2dHRDVms5TDQ2aFZpQ3Nya3FCSlBDdlRVc2Rva1RQTzNSVmRxVV9zc0g0NkE?oc=5",
+   "source": "국토매일",
+   "source_url": "https://www.pmnews.co.kr",
+   "published": "2026-12-30T04:44:00+00:00",
+   "id": "0e3139eadb",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "광주"
+   ]
+  },
+  {
    "title": "한국투자부동산신탁, 안양역 서측 복합개발 추진…걷기 좋고 생활 편리한 역세권 조성",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfQXVQOHpPQUZlbEREM3pURkZfTTFSX1hVTk1DTDJUeUIwMUdHc2piMW9BdnM5NU1xSWVUd3h6eWJqM00wamg2TDJDSzEwMTU5eXZ0OENscDBvaUFuOFprNjdMdVZVSzZubk9IWXlDTQ?oc=5",
    "source": "이코노미사이언스",
@@ -1129,6 +1191,21 @@
    ],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 민간 도심복합개발 운영기준 마련…녹지 확보 연계",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0bFNtSDh5dFF4TlFESFpOX21EMGt6UDdyU1lGWlUtbHhHaVYzYWUwbnVwcjM1R0djc204X0lXVUZOLVNVSlpPNnJ1ajE5RWJOWnQ3UkFDMUZOd3FGWEE?oc=5",
+   "source": "환경과조경",
+   "source_url": "https://www.lak.co.kr",
+   "published": "2026-12-30T04:36:00+00:00",
+   "id": "b3c63e2929",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -2046,6 +2123,22 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "SG,우크라이나 현지법인 출자기한 연장…도로 재건사업 준비 지속",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EdFA0UGYwbTRXVXhtWnlSaURtOUFLbmRVclpSeE1TOFhUbE9hempNZHFHWE4yQjdyMXdYaGh4MzdrVlZMdXRuZ29wQVJicUE?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-30T00:43:26+00:00",
+   "id": "9fe0104c78",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "삼성물산, 신가동 재개발 수주… 호남 첫 래미안",
@@ -36297,6 +36390,21 @@
    "regions": []
   },
   {
+   "title": "신한은행, 잠실 스포츠·마이스 복합개발 4조9806억 금융주선",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Pd2Jvb2JKV2kyc2NMMXRWazh3U1N2czh4VFBtUzQ2NGZNYk04UkJXVmdKYlEyOFRZa2d3ems5V2tUSXNWQnNvUWVYTFlLY0tmVG1GZTlpbFc1MXFYbTdYQ2FVcWtjdnV60gFsQVVfeXFMTXYwV2duYndtb3ZyTjAwbW94dnVXc2RmV25FZkhyaXpCelowX1ZucVM3ek53SGJWY3ZZTHBXVlduNU1XSEtCSDBlYWJndHB3TDRZdUcwRUxTX1h4ekJiR2QzSzhMdlB6cWNTelBy?oc=5",
+   "source": "직썰",
+   "source_url": "https://www.ziksir.com",
+   "published": "2026-12-30T08:36:05+00:00",
+   "id": "b39897c4f5",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "잠실"
+   ]
+  },
+  {
    "title": "[헬로스톡] 12/30 주목할 종목 : LG생활건강·크래프톤·금호타이어·이마트",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mQkZ5RUhOTXhVMU9qVlp4Z2ZSb3BmcG1lVV9JVDB5cjFrU29WaFlCVTRwRWE2Z3NleHNiSmFNdktLQ1FTdE42ZkZmSXdzOE9ZMjJXLVJoTnFEczBObWU4?oc=5",
    "source": "헬로티",
@@ -36344,6 +36452,21 @@
    "source_url": "http://www.queen.co.kr",
    "published": "2026-12-30T08:16:03+00:00",
    "id": "94970089ca",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "잠실"
+   ]
+  },
+  {
+   "title": "신한은행, 잠실 스포츠·MICE 복합개발 4조9806억 원 금융주선",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NSWVlZnFsTHowQy05Wk55ejFjN1NZZ0tmOFB5SzJ2X3Jna1FydV9kcnBLM1V6cjcwVDdYdGVhQm5qZDl6Y1c0cENPcVF4dm02WjVpQk9kM1JFRUthdHh1NlZTWkNxbkpD0gFrQVVfeXFMT2pwZ3N4V0RHbm95T0NpcllSSEhnQjVCSEQwRkpIYk5XQTlJVkZjTjhYWng3RHZwdC0wVjFpWFNOcTRpdjMwSWQ3dTY2azFidjFPdXFjQ1Jod2FYSjF6SmNKams3czNFZEpVb3c?oc=5",
+   "source": "민주신문",
+   "source_url": "https://www.iminju.net",
+   "published": "2026-12-30T08:13:40+00:00",
+   "id": "7cedabff9d",
    "tags": [],
    "raw_tags": [
     "development:mixed"
@@ -36716,6 +36839,19 @@
    "regions": []
   },
   {
+   "title": "국민연금, 기금운용 전문가 20명 채용…AI 활용 부정행위 차단",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdkRPb2lzRy1CMGkySXdNbS05bHN4d2l0MExGd04zQzlET1VLeHJPaldYNGd2Q1o0MHkzNjRVQ3pVRzNDcWRmMG5IcTBndHgwblhvdS1GYnlIRnhNQVdHaGhFd1hlVFE1dUlmS2FMVFRwRVBMY0poY3IzWTh6NzdvQXVJbHpvQ3dDcEk4TVM5Vnlwd2JVTG44WmZpWWhuUURXdjFtd0hWZC02M3pVVERoc21Od1VRT0FxSERZTzlvNkxPYWl0MjR0VEZvMS1VTlRwWUpKcTZELXdNZS0teVdGT3pIZl8ydkNyUXp4dW1kYmRSMkpCRm1UVDFYa3Q0eU8walVMVC1helVvNlpPUEE?oc=5",
+   "source": "데일리안",
+   "source_url": "https://www.dailian.co.kr",
+   "published": "2026-12-30T06:18:00+00:00",
+   "id": "361329d4b9",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "삼성·SK·현대차·LG, AI 총력전…2027년 성과로 답한다",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1teW40bWxCTDhRQm9NVWNNSkM4OWgzejJiNEVsa3dMdGJ2ZFVnX0k2dmJNcUhjUVZPZXFKVTh3N1Zpc25taFplQ3lSa0hFY2YxX0h3N1pXU3FvOFpwOTNNX2tBNFFCSHo0a216SA?oc=5",
    "source": "아시아투데이",
@@ -36751,6 +36887,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계프라퍼티, 별마당도서관 캠페인 43일간 440만명 방문",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKV01xZGszUG5nOUxNX0R5dnZnYm84LW5wa2VjTUYwUVltMTRueFpadHozbV92WFlMSnEtMDI4NE1wLUJQemZvNHFfRE1qUXlPaFlNZnFHUHlVODNPX3VxRUtCa3JiY1JPcVRQRjBZSdIBc0FVX3lxTE53SWh3Rml2cGI5eHhEdERlanZxY2ROMklKQ1RrVzF4MlNBVUxoQTJfajNzbFMyQVphU3BxeXUxSm9RdUVBaVdWR0p3VFdkcG42ZF9zTk9lbGpFM1gwN0xkX0s0RVRUY3p0aUVOeUpMZUV1QVE?oc=5",
+   "source": "데일리한국",
+   "source_url": "https://daily.hankooki.com",
+   "published": "2026-12-30T05:47:50+00:00",
+   "id": "d0e6ee8b99",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:property"
    ],
    "regions": []
   },
@@ -36868,6 +37017,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "증평군 먹거리통합지원센터, 지역 먹거리 선순환 거점 안착",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZd1ctT2tzdDZ4azRvVWJJekxLaU92N2pXaVVHVDllZzByTUNBdURkMmlFTHZsSDNnRjJSSkpETklEckdLY3ZkcmdMby01c1AtdDMzdGFsZ2ZtY29KMDAwWUlCMzhsNDN4RFE?oc=5",
+   "source": "충청매일",
+   "source_url": "https://www.ccdn.co.kr",
+   "published": "2026-12-30T04:55:00+00:00",
+   "id": "7637cf1331",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
