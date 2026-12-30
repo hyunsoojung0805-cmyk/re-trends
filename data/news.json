@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:47+09:00",
+ "updated": "2026-12-31T04:38+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2353,
+ "count": 2354,
  "items": [
   {
    "title": "'6000억 신화' 스타일난다 김소희…명동 건물 4채에 성수동까지 '1500억대 부동산'",
@@ -988,6 +988,21 @@
    ],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "IPARK현대산업개발, 2026년 역대 최대 6조8216억원 도시정비 수주",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUGF3bDhEaEx4b3U1bEROMlZDOUE3SUpKMlNyMzRuZGtYdC03SjE5TU13cDlTZVhvLUZuUlZubWJrTjZJak40VmV5SFMyNUZhYVY1N1dGbHhEdk16S09uQUMyRDgzX2ZRWC1HWmt1cnnSAXRBVV95cUxOTHRzMjQ3bnk5d0UxYThDQ25iNHpLX2pOaWxqYndLNnhUWU5HbUtFU2E2WVFZZ2NJb05oS21weEx2SXYtUkEtWUczWHdOSGhXR01ydzBFV3BqWjhvQ2haMDNMTDJlb2h1R2paRmtBckZoakcwOA?oc=5",
+   "source": "우먼타임스",
+   "source_url": "https://www.womentimes.co.kr",
+   "published": "2026-12-30T05:51:43+00:00",
+   "id": "51a1218dbf",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
