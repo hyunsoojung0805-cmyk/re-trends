@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:30+09:00",
+ "updated": "2026-12-31T06:16+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,144 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2358,
+ "count": 2368,
  "items": [
+  {
+   "title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51LUs4RXRQM0hiMmNPWFRTM2FLWk80bmJ2ZGh2SXFSb0FlT2hLZEVETUlJOHhVNnZ2Y1F5V0RXbEFiSmJzSnN0UzRfa192OW1jUVpxbUpTQVZHVmk5eHpXOGRn?oc=5",
+   "source": "서울Pn",
+   "source_url": "https://go.seoul.co.kr",
+   "published": "2026-12-30T21:07:51+00:00",
+   "id": "85832ea950",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "과기정통부 ‘2026 한국 데이터센터 투자 가이드북’ 발간",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUjYyY3BPZDN3aFNDSWQ4cXpTckpBYWtJRTNTcTVuSGxsMUQtaXZJSUl6UWNtWW5ZUkI0VTRZZmRudU1zd19zcGxxaDdzcGNrRk5aQW42OVp6UUlOWERCaDljRW5ucVVaVEpHZUpPWTQzOVlucFhmOURpbXZlLU9ZQWd5ajl5TnZ3Rk9WREJBVC1TalBjV3gxZVh2QTZVaUtHWmRzZk1WRDF6R0ZUbzN3ZTVuMWFTMGVFcWZET3RRRnI3OWtpeExjNmdTS3k5dkl4eUliLXlsaC15SlI3aUs4MmhXRl9CUXJRYnBsVXN3T25udzRGTXhydGQ1TTRhamFTc1Zr?oc=5",
+   "source": "데일리안",
+   "source_url": "https://www.dailian.co.kr",
+   "published": "2026-12-30T21:02:00+00:00",
+   "id": "5425d97970",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정부, 외국투자가를 위한 '데이터센터 투자 가이드북' 발간",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNG54ZDVobnhVV01uci1jTGlvek5KSElfZk12MVZrcm5Hc1lCWU9KU1hLMktJRHVfalBDOUFLZzBQNjFkd0hkTUJuVGVsOWdaeE0yaW0xSl9NUHM?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-30T21:00:05+00:00",
+   "id": "2822db9ee9",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정부, 외국인 투자자 위한 '한국 데이터센터 투자 가이드북' 발간",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HaHRiYU5XeXcyelRzMExDNjFReWJvSjRzUS04MkxfaHhiQWNLR1czdWEzemR1TmU2WWN6MXczTjV0NXdNVFhGU0VtNWJzdWdsMnNnX3dMTExPSnNfcW9RVVVWeDhhZw?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "3bed26b4ec",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정부, 데이터센터 외국인 투자 유치 나선다…투자 가이드북 발간",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JUFJQQXA3eWtOeXNLZjA5UkRFcENVbHN3YktzeWNKMEdvbE5PZmpVR3NFWmxxV1ViY3R3a2M3V0hlUjhBYjN0dDl5R3RueG9RT1hWUUdUY3c5UGNRSjRUYmVtcWx5bzTSAWxBVV95cUxNdDFlODhLTWhuMTRnQjA1N21BU1F2QUNDTlEtNW85bDFvM1d1OTZuR2dfRE43clpNQU0zeFowWl9ocnkxUFY2cFhmSmVvNVUyZ2tMWTNjcUpxWjhtajdMNTd0NFVfRXR5b1ZYTXc?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "dc2e61e21c",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 데이터센터 해외 자본 유치 속도…투자 가이드북 발간",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fcHgwdnFuWk4zNTQ5VlM1cUt5VGY1cnctUzRSc1RoNXVma3licGprelBGNEk5R2M4emgySEVPdUc1bUpIQXlhOFlRS2FORUNodkhqQnhPdTBaUGkwcWtzQkFtWFhhR0RSOENaV1F1NHh1N2M?oc=5",
+   "source": "디지털투데이",
+   "source_url": "https://www.digitaltoday.co.kr",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "da24bb798c",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "글로벌 AI 데이터센터 투자 유치 나선 정부…인허가·전력 규제 종합 안내",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtUmpETHVlR1owOGYySlJhblFXUm4wWk50VkNCSGZsUVM3SGJkUU1kd0hONWJveXBNS2tyVzUyajBxYW1haWxiTlE0VHZZUExYejhuTEcwZVZaQQ?oc=5",
+   "source": "아주경제",
+   "source_url": "https://www.ajunews.com",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "658a1836e0",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한국에 데이터센터 지으려면…인허가·전력 규정 한번에 살펴보세요",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BZVlGQTRDZVVib3E4VGtHYk1rNjA5c0l5SHBoWm5jREZFSDBybUt5dUp5UTMzVXRSMkdqLXMzWG1KMnFmNlduWHhyRUxadjlCSDlhUzdRTE52VndFbFcyd9IBeEFVX3lxTE1FS0pFVWFnaU9qTUFHcGRxVTQxWVYxRzVadjFYYmtza2dOeXpIcmhCS3dGaUp3ZnVSRm5Reks2ZVV0cjFhMC1SemR3eHBheGlxMFM5LXR3aVZKcm9WdVN5WmhnakZPdWw4LWc2R3lJMlFyMnIwSU5ZcQ?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "0600c304de",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "본업 쪼그라든 웰킵스하이텍, 사업 목적만 82개…'백화점식' 확장 추진",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LUER2NmRwWkhGckJWSW5TSFdXVC1lTDhXdjdjMElCRGZsMm9YVUNpOXFVb0FwU0FiWHVFbGw1U3VQUjBsbkV1ZkV0OVdFYXc?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "579a45824a",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
   {
    "title": "오라클도 코어위브도 하락…AI 데이터센터 투자 부담 커졌나",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BX1BGMXVkRGhISmhWa0lnNmR1ZGtoQk5fbnVFcF9FVlQ2MzM1OUNocUZvLXJ0dmU3bTdBbTNQZ3pSdXhaWEtXcjYyOVNjXzlsdDcyMTJveldTd0x0Y1hEWDliZF91QUVNZUQtMm1PQVZmaVE?oc=5",
@@ -6120,6 +6256,21 @@
    "regions": [
     "경기"
    ]
+  },
+  {
+   "title": "[핀포인트] [기도산업] 사옥 왜 팔았나…임차료·시세차익, 모두 오너몫",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqVndxcEZBR0cxS01sQ1lhbGY1ZzlsUmR1ai1ZZ2pfTWJMOWFzX0JTUzFHdFUzNHhoTmJFQk1iUU5NZHV5M0xXcXZjQ09Wckp1eGEtX1pR?oc=5",
+   "source": "DealSite경제TV",
+   "source_url": "https://news.dealsitetv.com",
+   "published": "2026-12-28T23:00:00+00:00",
+   "id": "ee0561c4a7",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "하나자산신탁, 케이카 오산센터 매각 '본격화'",
@@ -36728,6 +36879,58 @@
  ],
  "hidden": [
   {
+   "title": "[2026 건설 돌아보기] 대형사는 일감 쓸어 담고, 중소사는 문 닫았다",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1COEt2YVFPSkFGY1MxSGVYVzZDYzhIV2lQVDFkU0ROYnNqZ3JMMF9ScXVmZVZsWF9nUjBFSi10M2RIWl9wdHJqUENINkhhbTNHMzVqeXdWSlo1LVJ3?oc=5",
+   "source": "뉴스핌",
+   "source_url": "https://www.newspim.com",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "ed11c5ca8e",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 웰니스 소비 트렌드 반영한 자연주의 설 선물세트 확대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rNVBGREFveE1Kd29SUnFWaHYxWURJcmFfTG1wSEV5c2M4V0otM3F1WXBLRkFGcFBxYVgxY0R3NjB1REwxY3N6Skxlcjl5YUNQS2w2ZEhaenZYdzhLZVlYZW9TUGFiU2Y3MUE?oc=5",
+   "source": "한국면세뉴스",
+   "source_url": "https://www.kdfnews.com",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "186b1f7e3a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "명절 선물도 ‘웰니스’가 대세…이마트 자연주의, 프리미엄 오일·저탄소 과일 라인업 확대",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNNVhUTzlxUWkwbndnQXp6cVZJa1BQMTRYVkxHWTJJMms0RWlyV0E3RWhHWVNibTY5WXhLeTU4MFZ0eWtmdWduT2JIdVJmOFNmNjNXcGNCSEYwdGNCdFVaRmZGNTRPYnBuT29hN2wwd0bSAXRBVV95cUxORXJ1S2dTRXBKNWN1UmFFWHpPZmZJTkV5cnVNRmdOVXJvTG9aeG5aVzN2czV4aEdXSURmRk84WHA0UkxlbjJzN0dVdUJvWnl3d1hqQzhFU09UR1ptNURHMHlFZ1lyUHNyNjFSUUZsSWJyeFQ5UQ?oc=5",
+   "source": "더페어",
+   "source_url": "https://www.thefairnews.co.kr",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "2e5c9a749a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "조현일 경산시장, 2027년 신년화두 ‘금석위개’…시민 체감 성과 창출 총력",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kR194ckRMVmRFOFpYREF5di1nTTRONjVld3lGUjZ4YmtXS3R6U3J3NlhNbmhGNEdTNlpRd1phUWZJVXBnTFdkSzA3TzAyeENtOXota0ZYOVVRbVU?oc=5",
+   "source": "에너지경제신문",
+   "source_url": "https://m.ekn.kr",
+   "published": "2026-12-30T20:46:48+00:00",
+   "id": "553cde54fc",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "디플러스 기아, 자체 매각 불발로 LCK 리그 퇴출 수순",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11N3JDNjRybmxGaFlrTU1GNVZPSnd5YVNZZGlGYkFySU1TVlhVdjE5T2VzQldYUkJXNnUtbnhpQWxrR3pyMkRuSDVfZnJMSUN6dEJnMnlTSUprd256QVJxYS1GVVY?oc=5",
    "source": "Dosya Haber",
@@ -37647,6 +37850,19 @@
    "source_url": "http://www.asiatoday.co.kr",
    "published": "2026-12-30T06:14:09+00:00",
    "id": "fee7dc9934",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "대우건설, 6500억 북천안 AI 데이터센터 수주…80MW 규모",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lclZpUkVzTmRTZzRkeG1GTHNaUFY5OTR5QlBMZTh0UVFmNXpjM3pEQ05qZlduYUpVQ19WVVIzSjJjQThIMDlGa25ad0tGMkV2V2hjTU9JS3A5NzRTZ3gtNW1PY3QtcHR4N2pCaE1tQdIBc0FVX3lxTE03UG5VMmhpSEcxcThQZWc4OHp2ckhTN0tLYWVMMHl1X2tCNFNXbGJZS3lZcE9YOWVUTzlmaUxVWUE5VTFHZGdoMTNwYlZxLXFxSGpFTms4SXdZREhDMU1jc1RQY3V6LW5zM2d5NFNLRWRNYVU?oc=5",
+   "source": "뉴스웍스",
+   "source_url": "https://www.newsworks.co.kr",
+   "published": "2026-12-30T06:07:10+00:00",
+   "id": "36cb8e1d3f",
    "tags": [],
    "raw_tags": [
     "development:datacenter"
@@ -46927,6 +47143,19 @@
    "regions": []
   },
   {
+   "title": "[올해의 금융권 주요 뉴스 ④] 생산적 금융 실행 원년, 5대 지주 ‘AI 전환’ 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TLXl3dWEtZnQxcmJEMlBSb19HYWpIVnFLbTgtZlF5ZktFMlJCYUJvbmdnZGRwelBwMjVnd1hBdEotcTRmY2dZajRGeUQ5WTJFdXdvNWhGSC14cXNuaEg3R2dMbTB4SE8wOUIw0gFvQVVfeXFMTlA0WnF3UmxDdC13YXVXNnR1Ujc4VXhYMHV0c1Jxcm5VQ05fS2Z5ZGNuZGhoMGFTWXZMSnNlakxDcUp2TkxhbV9UQlJGUG9qbkRUMktwYXNnSFlhVVI0QmFZdF9PaVFNaWtrUFlvNzJv?oc=5",
+   "source": "한국보험신문",
+   "source_url": "https://www.insnews.co.kr",
+   "published": "2026-12-27T15:00:00+00:00",
+   "id": "f2984904e5",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "마루탕 국경 경제특구 개발을 위한 연결성 강화 및 투자 촉진.",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTlpNjIyeHNHSUY2Sm1qeC1iNXg1OF9CNURwMWtoc3EzSDdCMGJaczAyRWZDQU9jU2xCeUpTb014Z0VEbzJiYVY3Q2pmLXkwaFFPWXd2czJac3YxSnRhWFZkTlQ4RFM4aGdCQUNfX0FhZUdjT25FTU8zNlNZSWU2S25NdTBOQmRjSHhJQ1ZXcnU2VnNGc2VZUjRQRnMzM2hOYTBTbVluNA?oc=5",
    "source": "Vietnam.vn",
@@ -50450,6 +50679,20 @@
     "capital:pension"
    ],
    "regions": []
+  },
+  {
+   "title": "[인사] KB자산운용",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBydEhxekEyaEpUZDFDWl9NY3FpS1lOMDhjRkdxanNZN3RhTTZIbnF1TXlxZVpEcEVjd3pERktmWDlsd0w4Zmp4WVptN182Wms?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-24T11:12:56+00:00",
+   "id": "bf0b6c671c",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "국민연금, 국내주식 투자 허용 폭 다시 줄인다…내년 ±4%p",
