@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:39+09:00",
+ "updated": "2026-12-31T08:21+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,53 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2377,
+ "count": 2381,
  "items": [
+  {
+   "title": "데이터센터가 바꾸는 하드웨어 시장…대덕전자·서버 부품주 주시하라",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aV2luUnhEZkJxZUxUcEV3dExkZl9Zcjl2eTVXYVZZdmpwcFFmWWx5dldFT214SWZkRnc0a1htMkJIb2lFQnFkcHFoaktFcWNyMTBHaWtfd2FENkswQzVjdGZZUlMzOVdrMjdMNm15UTktUlE?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-30T23:11:47+00:00",
+   "id": "eeade2f322",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "과학기술정보통신부, 외국 투자가를 위한 '한국 데이터센터 투자 가이드북' 발간",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrQlJ5d0hmUGsxRnlrR3EwaEoyTTZRQnlzMGl1RXVBSzQtbERJX2UzWVE1WXE0ckhfZENId1Jfc1ZBWE5OV25uSW12YUhsdEgzaGJHbTI1cGQ5WHFzaExvNUFZZ2pyWFpzLWc?oc=5",
+   "source": "인사이드피플",
+   "source_url": "https://www.insidepeople.co.kr",
+   "published": "2026-12-30T23:10:17+00:00",
+   "id": "b8a83e6ee2",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "60조 공사 멈춘 AI데이터센터 위기설…진실 따져보니",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rSXRjUHA2R18wUlZucnc2ZDF0WDBzYlN6Z3djMGlNN3JYVXVHRlhtc1JnczRDOW5LRU54VVozb2dndzMtNWZsQTN1cTRCZXpiQkxGNXRGT0FmZlJsVkQ4OWtB?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://core.asiae.co.kr",
+   "published": "2026-12-30T23:03:00+00:00",
+   "id": "702f300132",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "[2027 부동산 전망]⑤전문가·업계가 꼽은 유망 분야…주택 이어 데이터센터·호텔",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LdVQwd3Qxc0RQNlk2NUFfUXY2emJHbzd0aHM3VjFqSmh4aEhGUXVaQ1dBZWJseTJWVjdBeURtMkJyVERDaHlkYkZETzZlc09sWXd1VC0yM2g0eWJiSVE5Vg?oc=5",
@@ -585,6 +630,23 @@
     "capital:pf"
    ],
    "regions": []
+  },
+  {
+   "title": "신한은행, 잠실 복합개발 금융주선 마무리…민간재원 5.4조원 규모",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zMHNTM2xVbC0tWWdfWUdublNTSVphbEVVbXdLLXB1RmtFUW1mY1Y2YXdlMXhSZEpCd1RrdmNacVpGbEVLN2RObC1qdUdZYThBaC13U1B4dVRRZVNFQ291ZkZzbkRuZHQwUG5EZDVHUQ?oc=5",
+   "source": "비즈니스플러스",
+   "source_url": "https://www.businessplus.kr",
+   "published": "2026-12-30T08:25:40+00:00",
+   "id": "53cb4e6966",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "잠실"
+   ]
   },
   {
    "title": "이태원 청화, ‘조합 체제’로 재건축 추진 본격화…“내년 상반기 시공사 선정”",
@@ -37020,6 +37082,46 @@
  ],
  "hidden": [
   {
+   "title": "이마트 자연주의, 설 선물세트 웰니스 상품 강화",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Da0lmX2ozTmZTNnFWeFNUNTZSUU5sUm5tOFlvNVlGdnJTUngxQUNnd2dTb2pOQ3JvbEdjRmZaMkdUZWlFX1dORm5uOGhqMkFadXpUV3NDdFZNMnhxWkJDdjZBWU1ueEFEZXU0U1RnUHJRZ2s?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-30T23:11:54+00:00",
+   "id": "ef45940709",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[제약바이오 CEO 연임 기상도] 이제영 부광약품 대표, 첫 연임 변수는 OCI '지분 30%'",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03aUdTMm1IMlo1TmVxTS1jMUF1bU5sVEpnb21BLW1EZFJsbmJzVklheUFZVm55YnFBZ1prS0lmVk14N0lFdm8xdmR3ejdCRms?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-30T23:00:00+00:00",
+   "id": "0b33864e51",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
+  {
+   "title": "한화갤러리아, 김동선 주도 외식사업 재편…백화점·부동산 ‘투트랙’",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kQzRGaURoUnNWdW9MRXhzSnJ4WUFPMFp2amhadXBvQmc2N2VicDhSVHRjajlyMTZ1WXBPLWcyb3pOOEFndjBhY1RsYzYtS3ZOQU5MUEJtdjc2R1FRQW9zMGRfTFlQQUt5LVVFbVA5OHUzR3c?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-30T22:53:04+00:00",
+   "id": "9a92dec7df",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
    "title": "美 공습에 주가 75% 폭등…‘쿠바 개방’에 베팅하는 투자자들",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1MWg5YldTU3FzV2VFOVVwSU9OSW51NzBHTDFaWmpPaHVXazN2OTR4ejlVcTRhVFdpcndEWU9rT0Rza296ek9UeWU4RzI0NDZhRElaVmlveVZjQQ?oc=5",
    "source": "한국경제",
@@ -37192,6 +37294,7 @@
    "id": "9d3e1ba215",
    "tags": [],
    "raw_tags": [
+    "development:hotel",
     "shinsegae:group"
    ],
    "regions": []
@@ -37483,6 +37586,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "아우디, 2026년 초대형 SUV Q9 출시",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tbFZvNVF1NjRHYUJVOGVReGtrX1JWU19adnRQUUpEdl9IZWpXSVRTdW9XR2pCcXlBOXpIU0luVVMzYXR4Wk9rUFlpdm9zYzgwNmNkUVBHc2tfQ2FvRmJN?oc=5",
+   "source": "다나와 자동차",
+   "source_url": "https://auto.danawa.com",
+   "published": "2026-12-30T09:30:06+00:00",
+   "id": "986455d7ab",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -38951,6 +39067,19 @@
    "regions": []
   },
   {
+   "title": "동원그룹, AI직원 200여 명 도입해 35만 시간 절감…업무 혁신 가속",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aOENKbzczMDEyb1g2UTBVaXE4VExpTnFzR3FheGJFTHFEdVlGR0Y1eWRsd2pCUXJvdUQ0cVlyWV8zRGFmd0x6blFrTF80a0dsSDU4cllVaEJocWlXSENualBmUUxkcUtINmhYV3V6Z0I?oc=5",
+   "source": "스마트경제",
+   "source_url": "https://www.dailysmart.co.kr",
+   "published": "2026-12-30T01:17:59+00:00",
+   "id": "db0769431f",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "NH아문디자산운용 신임 대표에 신용인 마케팅총괄부사장",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPY3J0NTJYLTQwRTRqSENYMGFuRkZoby1vWWNROXZfLThkdWNEYVdzODFzeFdHajFZQjc3MkZFV0p0b1BzU3dhMmVXZm5YU3Ntei1vXzJ5LXRhUmFBcXhNcHZVeEhSQ0tYd21EWm9GTXpIZDA?oc=5",
    "source": "대한경제",
@@ -39373,6 +39502,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동원그룹, 200여 AI직원 에이전트 채용…올해 35만시간 절감",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xZkYwV1hpU1N6ejc4Wk5zRHZXUUJLMkpZb0xXYzlyNFVSbzgxMGx6R0hDV3NfREcyMk5BV3JFVnVidklSRkpyZXBuUUZjVTdtRmlaYVVaajJ4VWlBcjlvRlZJa2ZzaWVDam9VdUhIbFVHOE0?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-29T23:17:07+00:00",
+   "id": "44ebd4c5a2",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -40702,6 +40844,19 @@
    "source_url": "https://www.kukinews.com",
    "published": "2026-12-29T06:44:17+00:00",
    "id": "2c97ed5853",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금 외환스와프 2027년 말까지 연장한다",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1Qk5OU0liX1BpVUdzNGtWYTRaSGhVZGNGSGpZQkpZZmRiU045SlROZG5KdXZONzhLeV9iS2dmYWdlT0VyU2J0UjAzbw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-29T06:44:07+00:00",
+   "id": "678521a491",
    "tags": [],
    "raw_tags": [
     "capital:pension"
