@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:24+09:00",
+ "updated": "2026-12-30T13:30+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,53 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2224,
+ "count": 2231,
  "items": [
+  {
+   "title": "서울시, 역세권 민간 도심복합개발 기준 마련…용적률 500% 원칙",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xLTVfVjhIN24zT3lWSmNNM1lSU3Y2dHcwOHc4dm9CV1BRZ3FrUnRSZE5pZG1TbkY0MGRaMEpleVlhbEhQaGkwZUJwWDJuUkp3azZoV0h6WDNDLTdNZXBhLUVtLXJxOHNPQ1RrR3BB?oc=5",
+   "source": "포커스경제",
+   "source_url": "https://www.gungsireong.com",
+   "published": "2026-12-30T03:40:31+00:00",
+   "id": "a8d9fc3113",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "엘리스그룹, 전국 첫 산업단지 엣지 AI 데이터센터 구축…내년 2월 서비스",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CNFN1U1lTOEFlUlpCQ2ZRSzFlSlo5Ul8xWFNhdGxfM3JlOTN5T1plM0RrRVBzbTdYcGlDTXduRTFPd3czM014VGtCSlhQOG8?oc=5",
+   "source": "와우테일",
+   "source_url": "https://wowtale.net",
+   "published": "2026-12-30T03:34:22+00:00",
+   "id": "902511dd17",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, '역세권 민도복' 운영기준 마련…원칙은 용적률 500% 內",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FUEtUOHl0blFBWDRJVnBnQVpiT0xRNWYwOEd4aG1uWE1obVZBMkdZdV85ei0zLU5zYk9YWXU0UFVWdkRxSGZpVGxLakJMcnVBQ0l0WmdIMVdZTEVQMGpqWm9uNVZVWFRT?oc=5",
+   "source": "하우징워치",
+   "source_url": "https://www.housingwatch.co.kr",
+   "published": "2026-12-30T03:29:51+00:00",
+   "id": "8acd55b269",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "'용적률 500%' 도심복합개발 운영기준 발표... 서울시, 내년 상반기 후보지 공모",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VV3cwdnphaE9rLUtjT1NkbkZrazZTb1BkODVzTXpiSUh5eTNnbjJDRHM1ZnlqV2dibnIzNXdjbnE2WFZTVVcyM1F2bnlFWXV1UXBTbVROSEtKOGJpVy11UklnQTNXSXNPZmxn?oc=5",
@@ -139,6 +184,21 @@
    "source_url": "https://www.areyou.co.kr",
    "published": "2026-12-30T02:25:47+00:00",
    "id": "81eb76282e",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[아유경제_부동산] 57년 된 가산동 노후공장 ‘마리오 게임뮤지엄’으로 재탄생",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12OWpXRFdFY19CbXYtb1d4cDczWTdjazdBRGtCZDI3Q1dwN2kyMmJIOUV3X0FGTzNrZUhuLTRMcUEtRURLNkxpMU9TQzdXaTdzOF82U1ZqMnppNzRkUFlIZWFsTjZKTjJJbU5j?oc=5",
+   "source": "아유경제",
+   "source_url": "https://www.areyou.co.kr",
+   "published": "2026-12-30T02:23:11+00:00",
+   "id": "d6249403c1",
    "tags": [
     "development:mixed"
    ],
@@ -723,6 +783,21 @@
    "regions": []
   },
   {
+   "title": "서울시 역세권 500m 이내 노후지역 복합개발…용적률 500% 넘긴다",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xc3RKbTJwNEpHek1BTVVJQ0dzdVhScHRHbmhoanVDVmt0SlFNYXRQa3drV1NrdDRpejQ5ZXVjc0NoMkFnekRPOS1uTldVZHVuOGJNNTRZYlEycmtaVVdHM1hVbnHSAWhBVV95cUxObmFRb0wzWDlNamNkTmNoRlF0SlpTQXM0RU5VTkluZW9LbkN0UVlueDg1dTlaeUY4b3BiUGpYSVk0NWJ4MDVPU0Y0d1Z2MW5Vd1ByMGx0azctYnlyZkJUaTdBdlhlLW9Zeg?oc=5",
+   "source": "경인방송 뉴스",
+   "source_url": "https://news.ifm.kr",
+   "published": "2026-12-30T00:27:29+00:00",
+   "id": "c066c6b710",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "서울시, 주거중심형 민간도심복합개발 기준 마련…용적률 500% 적용",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wTG1VNDFpLUxWSzZ2Zk00SDJfclJ0SkJsS0VBZUlOMUg5b29ZM3ZNaE9qVnRuQnMxUHUwV252bWF3cGhxQ1o3SHI2WmVfb3Nqdl9wZDRSck8yZw?oc=5",
    "source": "파이낸셜뉴스",
@@ -845,6 +920,29 @@
     "capital:equity"
    ],
    "regions": []
+  },
+  {
+   "title": "테헤란로 사옥 통합 개발 닻 올린 KT에스테이트, 마곡 or 잠실 이전 두고 저울질",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QOEhIT1RGVjdTOEdENU5CTUcyZllMdWExVkd5SDN3NzRxZ2QzX1ItQ0h2YklCd1p1NUlUWmIybDJMRzFfT2hPbzNEMWRXWHczbVE3SVZyZ29CakU?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-29T23:59:44+00:00",
+   "id": "bd2dce986c",
+   "tags": [
+    "development:hotel",
+    "development:logistics",
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:hotel",
+    "development:logistics",
+    "development:office"
+   ],
+   "regions": [
+    "마곡",
+    "잠실"
+   ],
+   "pro": "서울프라퍼티인사이트(SPI)"
   },
   {
    "title": "스타필드 별마당도서관, 한국 설화 담은 크리스마스 캠페인에 440만명 방문",
@@ -1206,6 +1304,22 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "리딩자산운용, 동탄에서 총 수전용량 20MW 규모 AI데이터센터 2개동 프로젝트 리츠로 개발 추진",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80b2JiTFV3UE1wMEJ4RDVqeHpwTUhVUldFcUowZmVuTUxRWUlrVHdGVzhxbVZJZlMxc3p6Y080T1R2eGozdXY0WHdYaVdOZmNWNWxFLW51dFdsQnM?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-29T21:56:03+00:00",
+   "id": "c7b28db700",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
   },
   {
    "title": "[법률라운지] 재개발구역 내 일부 건축물에 대한 권리산정기준일 변경의 적법 여부",
@@ -34599,6 +34713,98 @@
  ],
  "hidden": [
   {
+   "title": "동원그룹, AI 에이전트 200여개 도입…올해 업무 35만 시간 절감",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UZG1NaWczZ0R1SUUyeHBpci1KYTVEeEJVYloyTEpKcVFZY3FUMWNlSDh5LTdRWGVFVjNsVTJ4LWpJN1JfT1FzLUcxc1REU2ZsQnd4ODlINkNFNVBGS0pFSGNjeGRuMG80VEQyOA?oc=5",
+   "source": "뉴스락",
+   "source_url": "http://www.newslock.co.kr",
+   "published": "2026-12-30T03:52:36+00:00",
+   "id": "09a405e280",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "굿맨그룹 호주 증시서 하락 마감 29달러 선 유지",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FbWZ5NU5udnpOcHNJMm1yc1czeG91a3lNX1IxRTRydHEzMmlDRTMwZU10N0JEemtQNE5lc1VTUVNjTVYzTXJubjZ0UQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-30T03:44:06+00:00",
+   "id": "5054fbf574",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[LP Radar] 모태펀드, 공동투자 수수료 차감률 50%→100%…내년 시행",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGlIVmc1ZTRySkFzQkM3NnRRcVVkVUZnem1TQ1gtZjdqVGhpMzl5VHVpLU5LRzM0b2F2Vlhsbk0zZzJsUHdIMnQ2akRiVGVwWFU0OW5ObGRGS2tLUU80VDNRd1BUblN0WnIwNEVMVjhNaEtSX2VCR0JOUXNET010REVUenRwT0F3?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-30T03:43:43+00:00",
+   "id": "8bc844bcfe",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
+   "title": "[丙午年 건설사 결산②] 불황 속 내실 다진 건설사, 새로운 성장 기반 확보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpZFNYeWswSkZaY3M1MktDQmJqOWlrZUZtMUl5X2NkTDE0RDk4aTVZYnMxZi1LcXFhWE4xcC05ZFB5R2lLaVFPTkZBQTVQelNRcF9wZGlpSm1fSDRjdTQwbEpQbEcwdw?oc=5",
+   "source": "프라임경제",
+   "source_url": "https://www.newsprime.co.kr",
+   "published": "2026-12-30T03:20:54+00:00",
+   "id": "eaa27a2218",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년 인터뷰] 구재용 서해구청장 “정산은 일단락됐지만 근본적인 재정 문제가 해소된 것은 아니다”",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qUld5akJmZmdhRzdKQlpQREF2NzJRbHR3LXVUckdqZGlNazNKWk9YeTBGYnhONkRFQzNwWlBsSklhcm8tbjczMWppQ2UzbGdtajBZakw2T0xBU3dqMEFCRQ?oc=5",
+   "source": "자치의정브리핑",
+   "source_url": "https://www.jachiuijeong.co.kr",
+   "published": "2026-12-30T03:16:12+00:00",
+   "id": "c5b91d31ac",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "구재용 서해구청장, 2027년 구조적 재정 불균형 해소 총력…원도심 정비·광역교통망 확충 추진",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZM1FiWEM1Nkg0RThaWWhLb3kyejByRkhZcElIRklqWEJScWE1NmFJOXdJN0p1M3pBcEE5dWZJWXE4TFFYVGtRLXN4U3FWV1NrSFRRR1R3bkpCbVZkWTJMNw?oc=5",
+   "source": "자치의정브리핑",
+   "source_url": "https://www.jachiuijeong.co.kr",
+   "published": "2026-12-30T03:16:01+00:00",
+   "id": "a015b3e035",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"회원대표 표결도 안 끝났는데…\" 공제회 전북행 무더기 입법 [fn마켓워치]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45dmE3SXhBal9fejFvdDlXU0lFT0dUVXNoXzJTU290RDEwNzRNTF94OFhLdHlfSzdKVlFfdDZpVXp4b1JFTV9wSFA5SkJlaU41MWZnRFNRaVdtdw?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-30T03:11:30+00:00",
+   "id": "caaf604e10",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "합천군, 미래전략추진단 신설…역세권 개발·양수발전소 사업 속도",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PQkhmUEVQY01PVHkteVJKQXZDNUVIQTJ3d09qTXFhUEdIdDNnR3A1aElzWXpzVWpRRUlIQXE5UDBnQ1JKTzlBTHlJNHhEZU1BcFNYRkg5dVFoTE80U1VGbnFXY0Z4bUF6UTdR?oc=5",
    "source": "경남미디어",
@@ -34638,6 +34844,19 @@
    "regions": [
     "인천"
    ]
+  },
+  {
+   "title": "LA한인타운 일대 내년에도 주택 건설 '후끈'",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZTjRMaUd5OVhycm91NTF1TnVZT3lqc1hQbjBDRVJLcU15V2tiS09vSnZJV3JzY1pydkEwMEdjOWw3LVhlQm1SV2NEdVZPZ3JuQzBBY0hUcDgyMmxJSTcxYWF3?oc=5",
+   "source": "미주중앙일보",
+   "source_url": "https://www.koreadaily.com",
+   "published": "2026-12-30T02:30:00+00:00",
+   "id": "ea0c8721cb",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "대우건설, 북천안 AI 데이터센터·완주 공동주택 수주...8670억원 규모",
@@ -34783,6 +35002,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "푸토성은 4개의 경제 구역, 3개의 회랑, 그리고 5개의 개발 축을 설정하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGNiMWY5WnVPVGUxVHl6TmZ0N19ZNDRQSDYxQW1HXzBpNVlYUFcwdTUwZWF0bUItQnE5S0JIMmplMEhuOWkyRFk3bVNGaXR0bzdJbHc2MVB0NVQ0ekREXzhwY1VRaHhvUU0tTWJwWEg0WHhWaGk3SVpnV2stWjBqcWY0YjNzMHFpQnF4eXBzZjRCZTJ4T3c?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-30T01:45:04+00:00",
+   "id": "35b75303e9",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -38027,6 +38259,19 @@
    "regions": []
   },
   {
+   "title": "당진 10대 성과…마을 돌봄부터 AI 투자까지",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iVnl1dUxzQ3U1dWdFTGYySGtQNkllVXkzTWFBNzYzT0Y2a2haUEp4RFpkLVYyc2l5MTZpaXFzMVIwcWZBSlgxQXJ3X0s0RnhpSFRLTjMyeUY0R1c4WWU5RzRqZXFQcXpGczlIeTBITjY5Zw?oc=5",
+   "source": "투데이충남",
+   "source_url": "https://www.todaychungnam.net",
+   "published": "2026-12-29T00:31:50+00:00",
+   "id": "3699e3f07c",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "플랜티넷, ‘오피스가드 SV’ 보안기능 확인서 획득",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdnZYam1RNFZsRXBjYlU2czFMV0RmTFBSR25GWHJaMk0tZ3NzV3RwNGhOVzhmSEtHM1FZZXZRWUljWlhWX2NPTV9GNzJEckJPOVB0YkJ3VnJUTXZyM1JicTYtSGg5UDkyYXFSWTZKYmk?oc=5",
    "source": "이머니뉴스",
@@ -41157,6 +41402,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[인사] 대신파이낸셜그룹",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4bEF0NjZmbnZLWFhwS21pVjM2enJwamg4WUo4ckdaYjE3Q0pBTXhfaThpYnFzMFFNNFZBLXNBZ21ZbldCREhBdGdqM3hMWm1PTnVLX3hWN1VJLWx2SlBTbm5hRWRIY0Z4WThrLS1KZ2EzVV92?oc=5",
+   "source": "파이낸셜포스트",
+   "source_url": "https://www.financialpost.co.kr",
+   "published": "2026-12-28T01:50:51+00:00",
+   "id": "98e840eb56",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
