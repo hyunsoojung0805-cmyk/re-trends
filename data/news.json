@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:58+09:00",
+ "updated": "2026-12-30T23:51+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2339,
+ "count": 2342,
  "items": [
   {
    "title": "KCH그룹, 명동2지구 오피스 개발 2100억 브릿지론 조달…NH證 주관",
@@ -314,15 +314,32 @@
    "id": "d61d2b71ba",
    "tags": [
     "development:hotel",
+    "development:mixed",
     "development:office",
     "shinsegae:group",
     "shinsegae:property"
    ],
    "raw_tags": [
     "development:hotel",
+    "development:mixed",
     "development:office",
     "shinsegae:group",
     "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "MTS로도 증명서 발급…한국투자증권, 모바일 금융서비스 확대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1scGs1TmFId1lUOFhWME5SU3c3RnV3MGlXTWlvUVBCT0dRdkRTX3lGeVpWTVpFZkJlOFp0TnZ5WTh2elpRVnVqbmFLMlh3QjJiYXZuZnhmb0RMNDRyVzl6ckJrNy1RMmtrS1HSAW5BVV95cUxPTUNaUF9FaWxUQ09aTjB0Mjh0SWtsX29zbVVKN244V2RjZWI3MERZZ3VKenZiVzZHdjBOZVZqdFpteTZxZXNvYzByckZvbmhyVFhfeXoyVzZmVWdYRi1IVjVIU05ZT21hUTVrN29yQQ?oc=5",
+   "source": "파이낸셜투데이",
+   "source_url": "http://www.ftoday.co.kr",
+   "published": "2026-12-30T07:59:11+00:00",
+   "id": "a689a8f0e0",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -350,6 +367,21 @@
    "source_url": "https://www.safemoney.co.kr",
    "published": "2026-12-30T07:51:17+00:00",
    "id": "1420389c08",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 역세권 민간 복합개발 용적률 500% 원칙",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQmp4REZRS24yUWxkNk12ZGJoLWNaYmxmQkZOdWF5UXdvZm01SXhtNWRzaGprV0cxOVNHNm10Mmp5YWI1TFVwSVNWM0tmMTJ4YS1PdlAzOFpNOE5kX185TThUZTFmRjRpSXYyNUV3?oc=5",
+   "source": "세이프머니",
+   "source_url": "https://www.safemoney.co.kr",
+   "published": "2026-12-30T07:51:17+00:00",
+   "id": "279f6041eb",
    "tags": [
     "development:mixed"
    ],
@@ -4437,6 +4469,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "현대차그룹, 피지컬 AI 수요 직접 만든다…제조 이어 물류 공략",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUVN5YTUweEh5SVVNdlJ1bEh0bzNHZ1AzbnhFUEdZTGN6YjdWRFJ4TC1hWG5DbnZVQXB4UkM5UUxjNHVWczRFM1M5T0xEZ3ZZLUYxVmxwZDdkSHFCXzVMZ3Ftb0Q?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-29T05:13:02+00:00",
+   "id": "9803359e80",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -10306,10 +10353,14 @@
    "id": "bc21cb83dc",
    "tags": [
     "capital:investor",
+    "development:hotel",
+    "development:logistics",
     "development:office"
    ],
    "raw_tags": [
     "capital:investor",
+    "development:hotel",
+    "development:logistics",
     "development:office"
    ],
    "regions": [],
@@ -36423,6 +36474,19 @@
  ],
  "hidden": [
   {
+   "title": "경남도·진주시, 신진주역세권 청년주택 공모 선정···124호 공급",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xb1dfa1FxWWJwbHhMUk04RW15OVVBeXpmcllSS0I5ajlVMlNzZ05jV2JFNEx1X1lUQ2ZQc3QyNVFIU1FhZk5Sb2pUMm8zZVdBT2JnanBQbWM4Q3kyRzVuVENoRVZ5TFRudW9aalVR?oc=5",
+   "source": "https://www.newfilenews.com/",
+   "source_url": "https://www.newfilenews.com",
+   "published": "2026-12-30T14:33:32+00:00",
+   "id": "97e582c0ce",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "전주 대형 상업시설 잇단 매각 추진…상권 지형 바뀌나?",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fb3F4VW1mbjFSTjk3VEp5YmhnRDVkTXV1OEk5WTZxVHNRSEFMUlpvQTVqeFY3TVBmUWQ0UHVWUHpNVzFlOTQ3eTZnZjdXQ1paaXhZNDhfM3FzNHNfMjdqSEdTVUZUUkpHLXl1ZDBn?oc=5",
    "source": "KBS 뉴스",
@@ -36432,6 +36496,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[증권言言] 한화투자증권 \"신세계, 2027년 소비 회복 기대…주가 반등 전망\"",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pbzNfSEx5R1g1Um5sZnZZbFYyOGVCVWR2UGdJdHlvQkpBdEh0R0F6MXgySUJoakdJdkMxQUdSQ0U1NlBSWTYwNUNSdkszYU1KczVSLVU1bkNpdmpnS3JNbFNock9oTmRCWDFN?oc=5",
+   "source": "마일드경제",
+   "source_url": "https://www.todaymild.com",
+   "published": "2026-12-30T12:21:00+00:00",
+   "id": "afec66d4df",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -36722,6 +36799,21 @@
    ]
   },
   {
+   "title": "인천시 민선 9기 공약 204개 확정…56조원 어디에 쓰이나",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tV0xBSmlUS2prcXRuckpGaFlTRE1tOVUyaE9jNjJOTGtjNm1DTGx2V0pGZ21jaVc4MThDTEY5NFJlUUM2UFBVcnJnZVlqWGMtVE5CMzdfWkZva3FNMjkwQmppa0xhN3JE?oc=5",
+   "source": "한국NGO신문",
+   "source_url": "https://www.ngonews.kr",
+   "published": "2026-12-30T08:14:58+00:00",
+   "id": "bc2089fd8c",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
+  {
    "title": "신한은행, 잠실 스포츠·MICE 복합개발 4조9806억 원 금융주선",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NSWVlZnFsTHowQy05Wk55ejFjN1NZZ0tmOFB5SzJ2X3Jna1FydV9kcnBLM1V6cjcwVDdYdGVhQm5qZDl6Y1c0cENPcVF4dm02WjVpQk9kM1JFRUthdHh1NlZTWkNxbkpD0gFrQVVfeXFMT2pwZ3N4V0RHbm95T0NpcllSSEhnQjVCSEQwRkpIYk5XQTlJVkZjTjhYWng3RHZwdC0wVjFpWFNOcTRpdjMwSWQ3dTY2azFidjFPdXFjQ1Jod2FYSjF6SmNKams3czNFZEpVb3c?oc=5",
    "source": "민주신문",
@@ -36772,6 +36864,19 @@
    "source_url": "https://www.meconomynews.com",
    "published": "2026-12-30T08:04:06+00:00",
    "id": "2b044dd54c",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한투공 전북행 국부 손실 지름길... '인재 엑소더스·한국형 테마섹 좌초' 우려",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xRTFxVXhRa01tTDRpOWtRT0hZT0N0eHBWNGR1c0pnc3dUeHdPRU56YXRCTzVOaDF3eHlPQUxlbGVJOVJWWmJ3MlV5d0xGNWh3azlkX0hpUnFId1dBUk90RDNMTXc0QUtZYlZNUTdnUHk?oc=5",
+   "source": "시장경제신문",
+   "source_url": "https://www.meconomynews.com",
+   "published": "2026-12-30T08:04:06+00:00",
+   "id": "1fc5bb9b73",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -36976,6 +37081,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국민연금 10월 말 수익률 8.25%…한달새 73조 감소",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2VnVHUTNlWWJYaHlfMm00Tjk0M3N6N0pRREladHRoejVmTVQwVVVwVkthUUpVR250elZ6MlpGblJUazZFNFlZOUtSWmpoa2wtekpPWDFFdmfSAVhBVV95cUxQdlZ1R1EzZVliWGh5XzJtNE45NDNzejdKUURJWnR0aHo1Zk1UMFVVcFZLYVFKVUdudHpWejJaRm5SVGs2RTRZWTlLUlpqaGtsLXpKT1gxRXZn?oc=5",
+   "source": "SBS Biz",
+   "source_url": "https://biz.sbs.co.kr",
+   "published": "2026-12-30T07:15:00+00:00",
+   "id": "e7bc5394be",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -39354,6 +39472,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "금양그린파워, 수소발전에 264억 베팅…다른 투자자 풋옵션까지 부담",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQTFxZ2E0LVpQaG9GczdFaDg2VTRpSGV4a1BSZXVRZVhrZE5BSUp6akNua21QU1VlUWNBcU1WNFo5dW9mMlpVS2VtLVdzVGVCWFhaM05hQUJqTDl6WXBWZmhxVUN6eU9T0gFsQVVfeXFMUDh3SUNHTm80MUdaYURTa2drVDN0ZENLT0dPakFTVlBpeTUyYXBETHQwNUNKaDBwemVFOHpsbG44a0JDSzlZdVBxSEVjNWlEdEwzVy0zSEVHTTJod0lBSG1IcVV0Y0YtODNJaldv?oc=5",
+   "source": "블로터",
+   "source_url": "https://www.bloter.net",
+   "published": "2026-12-29T08:12:27+00:00",
+   "id": "e42e5f60cd",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -47683,6 +47814,19 @@
    "source_url": "https://www.vietnam.vn",
    "published": "2026-12-26T08:23:05+00:00",
    "id": "ff212fe7c3",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "인프라를 성장 동력으로 삼자.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkhfbVp0b1o0dTl3LWJVNWJWaEJDbWI1QWtQNkh2QWJGRXEzRC1BZkIzRVM2eXJ1SmhCeGM0ZUwwRlhLVUMwYXdMY2dYLThiRDl3bGY5eFVPM182N0EzRG1weFpwa2w3WExVOEFrMzQ4dTVpTmZ3MUt2aldvbnRjN1Z3?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-26T07:52:09+00:00",
+   "id": "5b1e3a4965",
    "tags": [],
    "raw_tags": [
     "development:logistics"
