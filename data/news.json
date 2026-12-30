@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:00+09:00",
+ "updated": "2026-12-31T03:47+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2352,
+ "count": 2353,
  "items": [
   {
    "title": "'6000억 신화' 스타일난다 김소희…명동 건물 4채에 성수동까지 '1500억대 부동산'",
@@ -10557,6 +10557,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "IPARK현대산업개발, '5500억원' 숙대입구역세권 재개발 수주 도전",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qR1ZhMnhZSWZLUXQtTkxKMEQtNGlPLTREdjNBZUVocHNHSjNHRXkyWmhiWUFHTXRrYmVxSlY2QWRHMDFzU0hyemVvcnhkRkszUXhWLVBZMUhOSDh0UXN5c3NjUHUwdEJ5X2dwUmtYLS1hdmtrZ2s4Zl8welrSAVhBVV95cUxNMXhBUUxfYjBiMmdqQ3ZGUTA4ZnYwWjlSRDBCd20tcl9xN2NWWUdTQ3BuYmtWeEpUV0Zfb18zWDJIWmFCYmowS1BhbEFfWHBON01Vb0JWMDVx?oc=5",
+   "source": "SBS Biz",
+   "source_url": "https://biz.sbs.co.kr",
+   "published": "2026-12-26T04:17:28+00:00",
+   "id": "39b75b2c84",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -36682,6 +36697,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "김남정 동원 회장, AI 에이전트 '정직원' 채용…사원증 주고 분기마다 성과평가",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40SjFrX0tJaXVmOHBVcm5sLUVnVmhlcms3TmtnamZqRGpCaHJRU3c0RTdTYnk1R0RROExjV3NwN3dGNGxLb1MwUVgtMFMtaVpvcVBETndhNTBoNW9DUFljSXpBWEppdUhmX002S3lRa9IBc0FVX3lxTE1JdnZsTVQ4ckpVbGRCdmlwekRXQzhtRlZHbGUtT2cyR0VRX19LUVBCbWRfSVNxV3FzNGs2aGIzZ09iN3VHMDhLLXF2VnpRcHd2bXhxWlJodUFRUW00YXpZX3g3S1lsQ29pWUNrenR2RnBVYUU?oc=5",
+   "source": "뉴스웍스",
+   "source_url": "https://www.newsworks.co.kr",
+   "published": "2026-12-30T14:47:49+00:00",
+   "id": "dac47eee61",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
