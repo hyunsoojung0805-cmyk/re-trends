@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:51+09:00",
+ "updated": "2026-12-31T00:48+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,57 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2342,
+ "count": 2346,
  "items": [
+  {
+   "title": "'6000억 신화' 스타일난다 김소희…명동 건물 4채에 성수동까지 '1500억대 부동산'",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ULUd2SEd3bnBicWdWQWQwVVdLYnJ3cDBKX3BQa2RMeE9fdXBCaDI5bkM3TWJ5czBQR1h1LTlQLVljSGlZaUlNdmZhNy1wXzk4bnVPQlBROGwzTVQyQWpTQ9IBeEFVX3lxTE1Bb18yV29aeGwyZHdsQzB3SEJjRUVOSzU2Y0FpR2tKOXZZQXlINnNkZi1YRGt5UGM4ZDdydGpCNEF0NkpyRXBqSFo3QnZpdXAwRDRhcUJ1eW0wR1dZWjMxX0pwaHU4eUhkclpnOElXa04xMzgwRWNocA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-30T15:00:00+00:00",
+   "id": "ff87d56d78",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "성수"
+   ]
+  },
+  {
+   "title": "서울 역세권 민간 도심복합개발 용적률 500% 허용 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xcjRjRWdCRkozMFhQLU9zcEpET2ZzYVRubmM1a2wxYzUyVzRQZHJuLU9QX2xWeG53RnhjODU4U1B1aHd1U0tLYnlYSQ?oc=5",
+   "source": "더코리아",
+   "source_url": "https://www.thekorea.kr",
+   "published": "2026-12-30T11:59:02+00:00",
+   "id": "d62398e0e1",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "30일이면 된다던 계약이 16개월째 멈췄다…인천도시공사 지분가치 보전 논란",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJLXdvTFFRbHJwUnVwekVnSFdlZk5Ial9oZjVvUXI5aWJ6ZndYY0R4M0RqZnI3Wk9mY0VPQXVjcmlMR1JiUzFDeHVWVGpUbXVyQWVJUDlZaHhsMXJvREJFeUw0MkdtUQ?oc=5",
+   "source": "https://www.kgdm.kr/",
+   "source_url": "https://www.kgdm.kr",
+   "published": "2026-12-30T11:33:10+00:00",
+   "id": "78ddd702c1",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
   {
    "title": "KCH그룹, 명동2지구 오피스 개발 2100억 브릿지론 조달…NH證 주관",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeF9PZ3lkNXpfWEpvQmdYbTBGUHFXa2xuLVk0bXVXeFhNelpkMjJHUklzSUtmYll0bWs3eTlHX2VYclRSUnNYdC1EUUhETnMxOXpFSl9KY0czdmdkVVVfYXlsaGUybVVPZkRKWnlaeHUxY1pxWDZ3R255TzRyem1IWDN2Q2dMMmVHS1I1WVc2LXBMdEV2aTNxZmtoaFlWWnZOVmtsWE04T2xTMnpx?oc=5",
@@ -103,6 +152,23 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "삼성물산, 광주 신가동 재개발 사업 시공사 최종 선정",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMVJQQzNnYnZJYnB5a2Z5elBybWNQdmFWelpHZ01FMk5DUzZvSDJSUmUydGN6SjNxSmhEa2dfLW1US2R3c2t2V0tic0pQbjdQVkFfMExZWkxZTjY4UEV2SEd0Ymd1QQ?oc=5",
+   "source": "이슈투데이",
+   "source_url": "https://www.issuetoday.co.kr",
+   "published": "2026-12-30T09:06:18+00:00",
+   "id": "f9c93288eb",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "광주"
+   ]
   },
   {
    "title": "2027년 1월 1일부터 달라지는 경제·부동산·세금 제도 총정리 (+ 관련 업종·투자 일정) / 📢 [최근 이슈]",
@@ -36474,6 +36540,32 @@
  ],
  "hidden": [
   {
+   "title": "작년 꼴찌 원유 올해 수익률 1위로…금·은·비트코인 투자자 울었다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVRXVTdJR3lKNlNNejlsc3Y2SEtxUEtJSF9qSjhIR2RhajJPaU9vUkNtdUdoZnpYZkNHTXN1M2s5b24zc3paME5rMkkxX2hURXNjaDh1UXdLZw?oc=5",
+   "source": "경북매일",
+   "source_url": "https://www.kbmaeil.com",
+   "published": "2026-12-30T15:09:00+00:00",
+   "id": "e00e21e24f",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사] 2027년 새해 맞은 서해구, 지속가능 발전과 주민 행복 다짐",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBza0gzbEdqLUhYSkpiOHJjOHhXYXVyYlNtLTNaREcwOHNqT2FSVzMtZG9mMFAzUWYzTWNsVThRYkJZN1lfSlF4T284ZTdZbUNkVE1LMFR5TWFSRHMxeWRGWGhLVTFKVERIdGc?oc=5",
+   "source": "경기도민일보 미디어",
+   "source_url": "https://www.kgdm.co.kr",
+   "published": "2026-12-30T14:58:56+00:00",
+   "id": "93cd2d518f",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "경남도·진주시, 신진주역세권 청년주택 공모 선정···124호 공급",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xb1dfa1FxWWJwbHhMUk04RW15OVVBeXpmcllSS0I5ajlVMlNzZ05jV2JFNEx1X1lUQ2ZQc3QyNVFIU1FhZk5Sb2pUMm8zZVdBT2JnanBQbWM4Q3kyRzVuVENoRVZ5TFRudW9aalVR?oc=5",
    "source": "https://www.newfilenews.com/",
@@ -36483,6 +36575,19 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사]구재용 서해구청장 “더 단단한 서해구 만들겠다”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BWmZZRmlZWXlmNzBzMHc3b2JBYTcxdG4tbEFsd3I0S0Jnb1hlMnYtd1p2dDNFa2NyUDNPZEpWUlo0MURwN01yelVudEd6RjZkaHRRWGZhZFUyZ2hFcklBbHA4ZVpKRmVZMUFGYm04ZlHSAXRBVV95cUxOVjFORmRkbGR4c25HalI0cTEwY1QzN3pDRjNhQWtqZDN1QkV6ZmotdnRJM0Z1QUF2elI3dE0zU0dvUVdfYVNVejFLWXRvc21kMGRrTXQ5QmJnQlh0UktETkJiUWY1Z1FoRHh1WkwwZklMRGx2MA?oc=5",
+   "source": "뉴스클레임",
+   "source_url": "https://www.newsclaim.co.kr",
+   "published": "2026-12-30T13:08:32+00:00",
+   "id": "c5f2c15562",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
