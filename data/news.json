@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:21+09:00",
+ "updated": "2026-12-31T08:56+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2381,
+ "count": 2386,
  "items": [
+  {
+   "title": "[AI 고속도로] 데이터센터 전력 신청 12GW…실제 공급까지 얼마나 걸릴까",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DSndLWjB3M2h2TVZ1VjB1aEEydGNCYXo5emR5b00xNU1tLUNZaHRHSF9pNUZwNzNBYUhwTk8tRlpvdzRZWUhuRkR0Z3N0bS1LNFFSYU9R?oc=5",
+   "source": "지디넷코리아",
+   "source_url": "https://zdnet.co.kr",
+   "published": "2026-12-30T23:43:04+00:00",
+   "id": "2acb08ab5d",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "데이터센터가 바꾸는 하드웨어 시장…대덕전자·서버 부품주 주시하라",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aV2luUnhEZkJxZUxUcEV3dExkZl9Zcjl2eTVXYVZZdmpwcFFmWWx5dldFT214SWZkRnc0a1htMkJIb2lFQnFkcHFoaktFcWNyMTBHaWtfd2FENkswQzVjdGZZUlMzOVdrMjdMNm15UTktUlE?oc=5",
@@ -166,6 +181,22 @@
    "pro": "딜사이트"
   },
   {
+   "title": "CBRE코리아, 자산운용사 설립 추진",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vS1hpZTBPRHVweVdiM0sxNW1LSjJOQmx0Y2FrOG1NSzJuZEZwRnFRQ1hKd0x1RlVERm1MUnRXamFxWGNWRk5GUGNIOXdkSXZSUmRVZEJiNFRDOEE?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-30T21:45:53+00:00",
+   "id": "dc468cbc12",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
    "title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51LUs4RXRQM0hiMmNPWFRTM2FLWk80bmJ2ZGh2SXFSb0FlT2hLZEVETUlJOHhVNnZ2Y1F5V0RXbEFiSmJzSnN0UzRfa192OW1jUVpxbUpTQVZHVmk5eHpXOGRn?oc=5",
    "source": "서울Pn",
@@ -187,6 +218,21 @@
    "source_url": "https://www.dailian.co.kr",
    "published": "2026-12-30T21:02:00+00:00",
    "id": "5425d97970",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정부, 데이터센터 외국인 투자 유치 위한 안내서 발간",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5ZmVnU1I5eU52aHlkMXNpclZYbE1IUWg4R1g5MFNEUm81LXpkd1VqVEdZUjdMajNCRmZQaFEtRnFTZURLMGN0T2NTTEI0NHpXOTRHaXR3QjdBUDA?oc=5",
+   "source": "KBS 뉴스",
+   "source_url": "https://news.kbs.co.kr",
+   "published": "2026-12-30T21:02:00+00:00",
+   "id": "03602aac94",
    "tags": [
     "development:datacenter"
    ],
@@ -1750,10 +1796,12 @@
    "published": "2026-12-30T04:31:44+00:00",
    "id": "e003dd3c94",
    "tags": [
-    "development:hotel"
+    "development:hotel",
+    "development:office"
    ],
    "raw_tags": [
-    "development:hotel"
+    "development:hotel",
+    "development:office"
    ],
    "regions": [
     "강남"
@@ -2583,6 +2631,21 @@
    "regions": [
     "성수"
    ]
+  },
+  {
+   "title": "신세계프라퍼티 스타필드 별마당도서관, 'READ THE LIBRARY' 캠페인 펼쳐",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JNlZKWFpiS21lQWJvT2diV014Nk5iYVFnbjZEX2d1RVV2YkM1WmU2Q0p2Z2NNdE1lVm95SkdzZVZtM1ZOOEZKdS04c0Q5eU1oc041NGJiZU1UZ05Ib0ZNYUk2RUVtTkU5ZGdyd3F6NXhJTDdzdXViMVpWZ0g?oc=5",
+   "source": "글로벌에픽",
+   "source_url": "https://www.globalepic.co.kr",
+   "published": "2026-12-30T01:11:04+00:00",
+   "id": "ad0e584dac",
+   "tags": [
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
   },
   {
    "title": "[속보] 지엔씨에너지, 1306억원 규모 AI 데이터센터 발전기 공급계약 체결…지난해 매출액 대비 49.8%",
@@ -4232,6 +4295,22 @@
     "development:logistics"
    ],
    "regions": []
+  },
+  {
+   "title": "[thebell note] 도시정비로 향하는 신탁사",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzBEMzE4MTJCcG9ZaVZ4REFCbjJLZ05jVUtCc0NhOHhPcmV5dmZGRzJHSlQxeGtQUHpoNHRzOEhjVnZRelNYdTJZOEdVLUliT0tsMVgzLVB2dFoyOUhGZW1MNjNqUHJXOVN0eGRFdTVVcFpGOVJwbUEwclpYbzBoTHozZG1sbGhBb3lJ?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-29T08:00:00+00:00",
+   "id": "2d6ccb8773",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "KIEP \"AI 데이터센터 경쟁, 전력·용수 인프라로 이동\"… 韓 기반시설 해법은?",
@@ -37082,6 +37161,32 @@
  ],
  "hidden": [
   {
+   "title": "이마트 '와우샵' 동네 슈퍼로 확대…다이소 추격 속도",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUc3pBYTFqLVVuTXhjRzU4YmstMGNOc01pSHpoTFBsOUF3Q0FSUlRhRDhCUHRZUGZNaHdOckVrXzF4VHVZSmxtako5WldndnUyZjdhX1VUbFRTa1NCWWVIOG9rSjQ1VVZt?oc=5",
+   "source": "동행일보",
+   "source_url": "https://www.dhilbo.co.kr",
+   "published": "2026-12-30T23:37:00+00:00",
+   "id": "e627b91cdc",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "미국 크루즈주 거래 집중…카니발·로열 캐리비안에 투자자 몰렸다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Eck1WMWlVRmg1MFY3cWxRVl9FTnZjMlZIY3V1M1QxUDBYSHduTm55aUw5YW56Q1Rqdnk1ZXNfQ0lXM3JnLXpHYjhVNFNWT1ZScmxUSDVTRWlEMVZRSXZpSWstVzhkamNqQzB5Q3cxemhWYWs?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-30T23:32:25+00:00",
+   "id": "07a3959cd9",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트 자연주의, 설 선물세트 웰니스 상품 강화",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Da0lmX2ozTmZTNnFWeFNUNTZSUU5sUm5tOFlvNVlGdnJTUngxQUNnd2dTb2pOQ3JvbEdjRmZaMkdUZWlFX1dORm5uOGhqMkFadXpUV3NDdFZNMnhxWkJDdjZBWU1ueEFEZXU0U1RnUHJRZ2s?oc=5",
    "source": "핀포인트뉴스",
@@ -38688,6 +38793,19 @@
    "source_url": "https://www.globalepic.co.kr",
    "published": "2026-12-30T03:01:37+00:00",
    "id": "59d9ed0a83",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“AI직원 200명이 35만 시간 아꼈다”…동원그룹, AI 경진대회 개최",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qT3c1VXVSWVJFY1JMNE43XzFTelJmQ21QRXBfVng2MjdscWRLTEZLc2ZGaU9MT1gtRnRza2tFX3hDcTluV0J2R3hvMzhvVk5Dc2ZVbkUzbjVDaWhFQnQ1TUZvU29IXzJB0gFsQVVfeXFMT2d3ZlV2YnJwSXdPYjhjdDMxX0c4TTlfRktCLXZDcnV4SkZxQ0h3VGVOczZPR3lBVTNDOWp5RzRPSm84UnhVSzVwVmtraTJzc1F5aWt3MzlDclBZRmQxNS1IMjNRcGtUcTZvdDNy?oc=5",
+   "source": "더게이트",
+   "source_url": "http://www.spochoo.com",
+   "published": "2026-12-30T03:00:00+00:00",
+   "id": "f655a7a149",
    "tags": [],
    "raw_tags": [
     "development:logistics"
