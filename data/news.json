@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:32+09:00",
+ "updated": "2026-12-31T02:19+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2348,
+ "count": 2350,
  "items": [
   {
    "title": "'6000억 신화' 스타일난다 김소희…명동 건물 4채에 성수동까지 '1500억대 부동산'",
@@ -1986,6 +1986,23 @@
    "regions": []
   },
   {
+   "title": "삼성물산, 2조원 규모 광주 신가동 재개발 수주…올해 누적 '14.8조' 역대 최대 [공시pick]",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlM3ZmxNVUkyeEI1d3lpSjlsVGZaX0xLUVItbE80dzlEVzJTYzlscFJLbFRiTUxFck40Um80ejRCSGd5UE80b0g2Rng1Q3JXRzdodVpDMEF6SVVGRzh3?oc=5",
+   "source": "조세일보",
+   "source_url": "https://m.joseilbo.com",
+   "published": "2026-12-30T01:42:50+00:00",
+   "id": "51831c60f8",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "광주"
+   ]
+  },
+  {
    "title": "서울특별시 주거중심형 복합개발사업 운영기준(2026.12.29.)",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VM2IxUE1uamJ0ZTNmSXBaNkFZdkRzVU1tWmVmNnMtNlM0TWx5UmFTWXRIZUc0LS00cVk5YXlhQnA3RnpYVHNXclF3QlBUVjJWR0ROcWRoYkp6T0ZyaE9B?oc=5",
    "source": "분야별 정보",
@@ -2074,6 +2091,21 @@
    ],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "부동산 프로젝트 금융(PF) 상황 점검회의 개최",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50QWJReFZCeW96MDZKWVE5STNGbUtwNk1qc1JRb3BJcy1DNkJOSWhPZXdGTEpad1lmU0FOTGsyTnJWTS1ZcFNIcmJhWlRxYktsTEhQZEdWODA0VWZOREQ1VzZWbTF3b1k4MHJuSDJxVldDNVZUTkxVaVNtQQ?oc=5",
+   "source": "이즈보험",
+   "source_url": "https://dazabi.com",
+   "published": "2026-12-30T01:24:12+00:00",
+   "id": "a100502d8e",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -36810,6 +36842,19 @@
    "regions": []
   },
   {
+   "title": "더블유게임즈, 자사주 소각 대신 현금배당 늘린다",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40V1JldFhNRFBXX3hJNmdkTmxlUXFISlFaQnluWU9aVG92bTNGa3NfNUsyUDhEQ29lWkczUHBzNmtkWkVuUUFTeG5qd2FkNHFTYWdwbzJBeU_SAVtBVV95cUxQME5ORzVvb2hTcjVCZC1qeThFeU80eXd6S3daejlvekhlSnN0clJjWXBzZW9sc1dpUXRtNmxCby1FLVpfMGNBUkxmTERiZ1k4T084c3Q1Q0tTSERR?oc=5",
+   "source": "게임메카",
+   "source_url": "https://www.gamemeca.com",
+   "published": "2026-12-30T09:17:07+00:00",
+   "id": "b13c177cb5",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "글로벌M&A, AI 열풍에 역대 두번째 호황",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zaVRuV2NlSnJDMjAxVGZKMTlUVWtQSGoxTmF0NHVmVzhzX2Y2TnplZlFDQW85YUxLRVcybmZKSmtaX00ya3lqd1o1WnJVYUlZRFI0M0doNnkydw?oc=5",
    "source": "파이낸셜뉴스",
@@ -37846,6 +37891,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[Ceo’s Speech] 김남정 동원그룹 회장 \"AI 직원과 조화롭게 협업할 역량 중요\"",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yX0NwRS1oZG5WR1JqTW9yekRZWVhwdnplcVZmTGp1b0RmZklRNXlLU3hreEpEUmpEeExPVWNYRzJtNUVDOGdhZEdRVk9JR1pzQU5ONmpRUmpyZlEtckVOVU1BWUpoOTNCcVROZ3ZOeTR4c3QzWEJxWFBKcWU?oc=5",
+   "source": "글로벌에픽",
+   "source_url": "https://www.globalepic.co.kr",
+   "published": "2026-12-30T03:01:37+00:00",
+   "id": "59d9ed0a83",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
