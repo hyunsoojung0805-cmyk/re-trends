@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:52+09:00",
+ "updated": "2026-12-30T22:58+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2338,
+ "count": 2339,
  "items": [
   {
    "title": "KCH그룹, 명동2지구 오피스 개발 2100억 브릿지론 조달…NH證 주관",
@@ -1258,6 +1258,23 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "SK하이닉스, 거액 펀드 조성·강남 신사옥 매입...씀씀이 달라졌다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xVHZBUFZEMTU1azdjbDNITURHNDRhVzNRRXhtY181YVNiaVkweG1FOEY0NTZWZS00V0diVzNEQ2pTRU5fWFA4TlhtY083UFA4RnB0U0ZDNGxjZFpQc3V4b3p2VF9kQndnM2lfZ0xPQ0pISHPSAXdBVV95cUxQYmFPTlh4NGpwU3l4ajJRTkdRVlk0OW0zNkVMVktWNEMtM1NQbVNRUDhUcFY3MFc2djRyLTZVVnU1SGNHX1lHZnhWYmxuU2VaWlNvdUVneFBCZEQ2bDI5ZzNMQVAzSkhIWThIVHRoc1JHYXlWdDdqSQ?oc=5",
+   "source": "인사이트코리아",
+   "source_url": "https://www.insightkorea.co.kr",
+   "published": "2026-12-30T04:31:44+00:00",
+   "id": "e003dd3c94",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "[신국부론 기획 ②] AI는 땅·전력·연결 위에 선다… 과천 145만 평에서 찾는 미래도시의 해법",
@@ -36406,6 +36423,19 @@
  ],
  "hidden": [
   {
+   "title": "전주 대형 상업시설 잇단 매각 추진…상권 지형 바뀌나?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fb3F4VW1mbjFSTjk3VEp5YmhnRDVkTXV1OEk5WTZxVHNRSEFMUlpvQTVqeFY3TVBmUWQ0UHVWUHpNVzFlOTQ3eTZnZjdXQ1paaXhZNDhfM3FzNHNfMjdqSEdTVUZUUkpHLXl1ZDBn?oc=5",
+   "source": "KBS 뉴스",
+   "source_url": "https://news.kbs.co.kr",
+   "published": "2026-12-30T12:58:00+00:00",
+   "id": "440ed83145",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "껀터시는 2027년까지 새로운 행정 중심지를 건설하고자 합니다.",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUTczZUd5OG8wWDFQWF9yekVhQkt4S19kS1k3alNxeDdoY2lCUlVjME9wTHNQWVhoY1lyN1hYaGRNZUtyWjV4VFpjeEVyY1dNRHdkQjQxSGZ3bzZHSWQtM1FCelNtdkU2a2VkQnFYTF9oYjVWQzhZZ0dlSVk1R3NVV05rT19XZXZj?oc=5",
    "source": "Vietnam.vn",
@@ -36415,6 +36445,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "블루마크 그룹(DXG)은 자회사에서 개발 중인 젬 스카이 월드 프로젝트에 1조 5천만 VND를 추가 투자했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHNwdjNfVFlkRGdWdGJYdlA4TWxWazR0Rzh6NGswazZ6cGstdmpfb01wSVJMbWcwcTJNQl9WV1oyS3JGbXoxLUg2QUg4THFEMHhXczQyR2hjWjQ4MjBOV09zblc4Z0wtRW84bU1oMzFSRFoxcE8tR2NpSlN0Q24wV0ptNWhxX0ZCVXltQnZkbGtIanMxNnI0aHRuQjNNSHBnSWFZVzVsd1IyWXNtRThYZTE0WlQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-30T12:04:13+00:00",
+   "id": "3dff73876b",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -36456,6 +36499,33 @@
     "development:logistics"
    ],
    "regions": []
+  },
+  {
+   "title": "베트남 최초의 암호화폐 거래소는 누가 설립했나요?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnVNOWs3S0hUQ1VZenhHZnkyMks1bVFaLS1OMUxyd19MUzZNaEtibDVhYl9pbnFZZTVsOW9aUEhIbGF1QWJxY09GNGZQQXZsQ01lRVhuWFVxcWZPa3JaZS1qZEVSQkRvR1VSc1puU2djSWtmb2J2YWNqMzVrUlBJY2dTdEw5dWpnVEFPOUxB?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-30T11:23:29+00:00",
+   "id": "d2bb5b2c49",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "유진이엔티, YTN 최대주주 승인 취소에 법적 대응 예고",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ud2prVThEUmFJVWI2cDFyamZzOHZRZ3cwY1dXWTZqWUxKbUFON1R1SHkxZGhiYTNCRmtQS0ZLanp6eXotTmkwX3lBa1djVkk?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-30T10:53:54+00:00",
+   "id": "c6aa2eede5",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "신한은행, 잠실 스포츠·MICE 개발에 5조원 금융주선…국내 민자사업 금융약정 역대 최대",
@@ -36924,6 +36994,19 @@
     "인천",
     "경기"
    ]
+  },
+  {
+   "title": "2027년 건강보험료율 동결·장기요양보험료율 인상, 월급에서 빠지는 금액은?",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNENpZ3FvNUpqRkI3bElUbFlzbXNOMWlsWlZSM3RpM0lJeHVoY0ZHMkw5amxrcUVuWXd3TE1BOUdscFlMbTI2STgtZDZhNGZfOWs2Sk9Jb0RHYmpfaTIxcVZLcTlNLWJzQ0dpYUhaSXp6SnlxY1l0SU1FQzNtclpEc3ZYeDExM1BKLW85VnpFZG1HcFpoQ1JEb2h6TXJLRF9XaXpEY3VpU21oNUdJa3ktcklRQnNrMjV3eWdPdjR2NWtJeW5HRngyeFh3NDdtc2xWUW1GV0ZqZTM1NU11QjM2RzJnaklPbTluYTNqWTYwYmRXRFVjd3lmaUpyZWphNER1YkRoc3FPekRfa3B6SWJqYXVR?oc=5",
+   "source": "데일리바이트",
+   "source_url": "https://www.mydailybyte.com",
+   "published": "2026-12-30T07:10:00+00:00",
+   "id": "46c9644451",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
   },
   {
    "title": "국민연금, 기금운용 전문가 20명 공개채용",
@@ -37735,6 +37818,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "경찰, 최경식 전 남원시장 소환…‘승진 개입 의혹’ 보완 수사",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIVkZ5dk9oNXNLTG9pbWpsb2VuMURPU0xQLWJBRDc4aHlvT2d3akptbUY1QUwxT0c4MDNiQzhHcU0tNmdRTEZ3LWltT1Nud2JuSnJ5U2taQUlxd2s?oc=5",
+   "source": "KBS 뉴스",
+   "source_url": "https://news.kbs.co.kr",
+   "published": "2026-12-30T01:47:00+00:00",
+   "id": "4be471337a",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -43206,6 +43302,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "외환당국·국민연금, 650억 달러 외환스왑 1년 연장 … 환율 안정 총력",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5X1VaT0NfczRtcUpGeER2MzdkR05MdnowWkh0b0dpczRJeUFjNzdyOW5zMi0xbjB2ZWd1UkdZeHNMb2UzajFrc3BRY0JKQlFLQkF0eFZWVVZEb2NWc0Z3STJzWUNDNl9UNDNKZTdUX3NCVVVwZ2RaRWtrVdIBgAFBVV95cUxOZk1nV0xUNld2NUh5SGFtZzhzSlBmV3pTbnliMGZjdHVUVmpZTTRfRHFueXR2OFRvSmY1LS1NRXFDQlRwenNyWDVLMmxTSmdwREhpck5CWjI0MF92QVNkcGlINHVjc2dQOVBFd0pjczFCMTEzcl9pbVgzcXNUZURDTg?oc=5",
+   "source": "뉴데일리 경제",
+   "source_url": "https://biz.newdaily.co.kr",
+   "published": "2026-12-28T05:48:13+00:00",
+   "id": "4079c77f32",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -64946,7 +65055,8 @@
    "regions": [],
    "raw_tags": [
     "development:datacenter"
-   ]
+   ],
+   "source_url": "https://news.jtbc.co.kr"
   },
   {
    "title": "나이키, '중국 부진' 등 영향에 2분기 매출 감소…턴어라운드 전략 지속",
