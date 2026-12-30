@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:19+09:00",
+ "updated": "2026-12-31T03:00+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2350,
+ "count": 2352,
  "items": [
   {
    "title": "'6000억 신화' 스타일난다 김소희…명동 건물 4채에 성수동까지 '1500억대 부동산'",
@@ -2693,6 +2693,21 @@
    ],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 역세권 주택 공급 확대 위한 새 기준 발표",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZVU5lZWtXWnNOMGFhMWVEdTJndHZzMHFVVG9GOTNLdFFpYTlRdzNYM1VRbnBRZ29zLTM5S2VSYzBUTmRzTE5kNTd0dWpLb3VIUXZjT01zNGF5S2JWRUNhR2hLNmNEZlVV0gFoQVVfeXFMT1lVTmVla1dac04wYWExZUR1Mmd0dnMwcVVUb0Y5M0t0UWlhOVF3M1gzVVFucFFnb3MtMzlLZVJjMFROZHNMTmQ1N3R1aktvdUhRdmNPTXM0YXlLYlZFQ2FHaEs2Y0RmVVU?oc=5",
+   "source": "미디어시시비비",
+   "source_url": "https://mediaccbb.com",
+   "published": "2026-12-29T23:53:44+00:00",
+   "id": "2212dd5036",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -11489,6 +11504,21 @@
    ],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "SK하이닉스, 반도체로 번 돈 AI에 투자…13.4조 펀드 출자",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRlRfR2dmYUhnUFRObzJDQmZlWnNibkwwcXhGTVJJS29rUlBEajdpSkRWbWY0U25MWXFWUHFGWTRoVUxPRllNOTBqbGhmMmlrRFNqbmZXOVQzWnpjRkpJRElnbFVqc1VGdUE?oc=5",
+   "source": "한겨레",
+   "source_url": "https://www.hani.co.kr",
+   "published": "2026-12-24T10:29:00+00:00",
+   "id": "baca29bcbf",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -36604,6 +36634,19 @@
  ],
  "hidden": [
   {
+   "title": "디플러스 기아, 자체 매각 불발로 LCK 리그 퇴출 수순",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11N3JDNjRybmxGaFlrTU1GNVZPSnd5YVNZZGlGYkFySU1TVlhVdjE5T2VzQldYUkJXNnUtbnhpQWxrR3pyMkRuSDVfZnJMSUN6dEJnMnlTSUprd256QVJxYS1GVVY?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-30T16:20:00+00:00",
+   "id": "41b64d2dfe",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "[단독] 수백억원 쏟아부은 노무라, 가상자산 자회사 매각｜Global Money Club",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oQ2V0S0MxcWo1OHJlZDY2RDd5MkNmSGlTQXJnN2l0MUV2aGJWZ0k5bTZFbjhCVENDZXVtYzA1QUlQX2U3dllSWFd2Z25DNWs4bjBSc3BwZHczRlU?oc=5",
    "source": "중앙일보",
@@ -36678,6 +36721,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "NRG, AI 데이터센터 계약 위해 텍사스 가스 발전소에 32억 달러 투자",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fa1RZNDQ5SEdjU19tZlU2MzMzUlhoTl9QdFZ1M1R3TVhlSEZtTzR1Z0JBaFZpalRibkk4eVZzZGZLbGJHTUh3VUFKSzJrN3hvNGhmYXN5RnlJQXp1VVlabEg0eDNDbW5FMzZmbHdOeXUwcV9lNEdwNw?oc=5",
+   "source": "TradingView",
+   "source_url": "https://www.tradingview.com",
+   "published": "2026-12-30T12:37:27+00:00",
+   "id": "1f8f4bb363",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -51065,6 +51121,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "시세 60~70%에 신혼부부 주거 지원…'미리내집' 86가구 공급",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lS2JQdF8yZ29NVFhBenFnMUJTVTczdUpWazdFenR1WlkyQlpXQTQ4VE5BNFhUZ211ekE0V1dXWEtxRmdYak5OVHRuUzdZaHFPUU5QdG1Ec0taWUE?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-24T06:47:09+00:00",
+   "id": "f013ac169e",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
