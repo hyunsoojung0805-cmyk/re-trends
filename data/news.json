@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:16+09:00",
+ "updated": "2026-12-31T06:57+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2368,
+ "count": 2369,
  "items": [
   {
    "title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간",
@@ -1475,6 +1475,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "데이터센터 인허가·환경규제 총정리…정부, ‘투자 가이드북’ 발간",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ecld4VE9FRXBfNkpLdF94aUc2WGpfZmRSOWdlMW4tal84bHhmdndGMWk0QzBnR3BWWkVrT2FoV05fYjVnakRYd0pObjE4YXBBZ2oyaS1xQVVFY1Ntd0JZQg?oc=5",
+   "source": "헤럴드경제 미주판",
+   "source_url": "https://www.heraldk.com",
+   "published": "2026-12-30T04:48:00+00:00",
+   "id": "45730584d2",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -36879,6 +36894,33 @@
  ],
  "hidden": [
   {
+   "title": "[2026 유통업계 10대 뉴스 下] 내수 한파에 해외로, AI·물류로…유통업계 ‘생존의 새판’",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeHdxRGYwTWxMeDFDM0JkWkVUaFpvZzFrX2k5dUhsb2NSZDFDT2Z3ZHZYOFhTWFRDcG96dDFxTVNkM2VfYnFEMDFzdDhQb3l5LW8yR1lPXzhGNG9kVE5EdUZGQWlmV21vckJ2Zg?oc=5",
+   "source": "뉴시안",
+   "source_url": "https://www.newsian.co.kr",
+   "published": "2026-12-30T21:40:42+00:00",
+   "id": "fa46cd1fec",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "반도체 팹ㆍAIDC 건립 열풍에…PHC파일 전성기 맞았다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzM21lOXZKZkdNQTY2UTM0eDcxSmpOZWNBODhPZzhMalZKdlVHZ0ViWlgxdWlmdzh5TmM3ZTg1Qm9lT0xYNTN4d3V4RmtDbkg0YXJaYnczSF84enpmZGdaQWlYaUUyV21Ua0pGM3ZaNHRaQmpp?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-30T21:00:27+00:00",
+   "id": "7c76b1e4f6",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
    "title": "[2026 건설 돌아보기] 대형사는 일감 쓸어 담고, 중소사는 문 닫았다",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1COEt2YVFPSkFGY1MxSGVYVzZDYzhIV2lQVDFkU0ROYnNqZ3JMMF9ScXVmZVZsWF9nUjBFSi10M2RIWl9wdHJqUENINkhhbTNHMzVqeXdWSlo1LVJ3?oc=5",
    "source": "뉴스핌",
@@ -36914,6 +36956,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회…법 개정 놓고 공방 확산",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tb0tLZHdHNmNhV19Ub2w2aEo5cEpwTlA4d3VuTU1CdU1tNXgxd0hBdHVPUnNBaHI0dnRSNkI5aFA4UFotcjhlTXd4ejRpWTdoRmR3TnJpM0JPRlVnOVhPSkJ5NE50dHllSlFuX21kMllTcFF4UE50bNIBeEFVX3lxTE4tb0tLZHdHNmNhV19Ub2w2aEo5cEpwTlA4d3VuTU1CdU1tNXgxd0hBdHVPUnNBaHI0dnRSNkI5aFA4UFotcjhlTXd4ejRpWTdoRmR3TnJpM0JPRlVnOVhPSkJ5NE50dHllSlFuX21kMllTcFF4UE50bA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://mobile.newsis.com",
+   "published": "2026-12-30T21:00:00+00:00",
+   "id": "43f67de0b4",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -52446,6 +52501,20 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "TS인베, 쿼타랩에 CB 조기상환 청구…로고스 지분 향방은",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQVdEM3ctMFNOYjJ4ZUNrbnJvOGR3dDVUV3dybHlJVW5nVkt4UXdRYUZZUGh0a2RaLW9wTElJTWh4QjRyZ3BQM2xKWThmYnJnYzRVN3JxQ04wODFZbXNqOXc0Q2xUQ3RTRnhOdVE4ZEFxb2NUVjRCQ3BheDRjSE56N21kWGdqVFI4WERj?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-24T02:13:11+00:00",
+   "id": "27e7d8d5db",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억달러 출자",
