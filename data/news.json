@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:55+09:00",
+ "updated": "2026-12-30T21:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2336,
+ "count": 2338,
  "items": [
   {
    "title": "KCH그룹, 명동2지구 오피스 개발 2100억 브릿지론 조달…NH證 주관",
@@ -732,6 +732,23 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "[건설 레이더] IPARK몰·삼성물산·IPARK현대산업개발, 고객 공략… 맥스데이·광주 수주·목련마을",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0SzZSWTRrNWxqaGVXeHQzVGlkMkZzVExjUUlsUlViWHppV1F1YzBWcU45eTVGVVFra1c2b1pYa0ZHSndZcHF6d3pqUDItZmI4QjU1Qg?oc=5",
+   "source": "더밸류뉴스",
+   "source_url": "https://www.thevaluenews.co.kr",
+   "published": "2026-12-30T06:33:50+00:00",
+   "id": "c9a8b57527",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "광주"
+   ]
   },
   {
    "title": "SM 팔아 5270억 현금 쥔 이수만…청담동 땅에 A20 LITE 새 사옥",
@@ -2154,6 +2171,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "9월 말 부동산 PF 익스포저 168조 5천억 원…전분기보다 3천억 원 감소",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KV1dEWUpxeTliRzdXaHNXblFpRm85OG5wRVJoQzd2NnE2cmhtdkNFSDQ1cmFmMkxyZllZRWlvalFzX1ZESWNCQmVYUXZaUlBCTHhKc1drSk9NTHk4QllpdVdXT1FiRHpmUkE?oc=5",
+   "source": "이즈보험",
+   "source_url": "https://dazabi.com",
+   "published": "2026-12-30T00:46:23+00:00",
+   "id": "6a9f66b432",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -9196,9 +9228,11 @@
    "published": "2026-12-27T22:10:37+00:00",
    "id": "de3121865d",
    "tags": [
+    "development:logistics",
     "development:office"
    ],
    "raw_tags": [
+    "development:logistics",
     "development:office"
    ],
    "regions": [],
@@ -36372,6 +36406,19 @@
  ],
  "hidden": [
   {
+   "title": "껀터시는 2027년까지 새로운 행정 중심지를 건설하고자 합니다.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUTczZUd5OG8wWDFQWF9yekVhQkt4S19kS1k3alNxeDdoY2lCUlVjME9wTHNQWVhoY1lyN1hYaGRNZUtyWjV4VFpjeEVyY1dNRHdkQjQxSGZ3bzZHSWQtM1FCelNtdkU2a2VkQnFYTF9oYjVWQzhZZ0dlSVk1R3NVV05rT19XZXZj?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-30T12:12:30+00:00",
+   "id": "30974cea6b",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "2026년, 지아라이는 관광으로 36조 VND 이상의 수익을 올릴 것이며, 꾸이년은 더 많은 관광객을 유치할 것이다.",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnVNVVZqcVRWb0REYk1wLTY0U2ZWYU1ObWJsdmEwb0dpTnRIQWtheEFLOFFSS3NXLS00SXBHZDhjQ3IzZHdPdzR3Slp2cUVfekJtN2YyNE93VU40YVBxeTdZSkk1LVBicmR1eUtSaVVxWU1fdkNsWU1hZEZKcU9vSmlwdFJLZDJZanB2WV9xLUlPRHM4ZEtlZTVmTQ?oc=5",
    "source": "Vietnam.vn",
@@ -36409,6 +36456,35 @@
     "development:logistics"
    ],
    "regions": []
+  },
+  {
+   "title": "신한은행, 잠실 스포츠·MICE 개발에 5조원 금융주선…국내 민자사업 금융약정 역대 최대",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jVG9sS21TSUJrZy13WHczN0NxOEh2VTlWTkxId2lSQWd2WUxoMDU3WTIwSTMwbEctR2VRbktSV2FoLWduM0NTUFkxb3dINVV4azVhX1kwWGhJeGhmM2NveFFpY1g?oc=5",
+   "source": "베타뉴스",
+   "source_url": "https://www.betanews.net",
+   "published": "2026-12-30T10:32:37+00:00",
+   "id": "cad9cc7d21",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "잠실"
+   ]
+  },
+  {
+   "title": "[News Briefing] 보스턴다이내믹스, 1조 유상증자 추진",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTRjTGRjY3VYblpDLTk5NUZ3cnIwNF8tdWZaOEFvUUt3ZWt1Ry1tS0hwTFRBenMxTHNHZm5iTlRQeklpVjQ1b0J5WlFLck9jZ1pFcVVkQ2dSVUw5OXpzYlQ0Mkd0TmpzV25SMU4zTXM4dXpMczRUTGpSQUtvWVpGNTBfQnYyQWVM?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-30T10:13:57+00:00",
+   "id": "63f9dd90f4",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "경남도·진주시, 신진주역세권 청년특화주택 124호 공급 사업 공모 선정",
@@ -36915,6 +36991,19 @@
    "regions": []
   },
   {
+   "title": "\"80MW급 AI 데이터센터 구축\"...대우건설, 6500억원 규모 북천안 사업 수주",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WdGhpc2FNS0JvcXpBZ3BXMFdudnFUUTRrR2xQd09TLXlIOC16SERvLXlTMHUteXJ6d3NkQjZ1dU9QM2EtRkxoaFJkQVAwUHl6X1VtSW5BY0VkS1VQVWp6ekVUQS02SC1ySGc?oc=5",
+   "source": "한국면세뉴스",
+   "source_url": "https://www.kdfnews.com",
+   "published": "2026-12-30T06:29:19+00:00",
+   "id": "ef15b4d48c",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "국민연금, 기금운용 전문가 20명 공개채용…AI 부정행위 차단",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JUm1SUzhiZms3T050eWNWTS1sU3BJdDZfc3RXcUtwWWg1dUF2UUlyUmNhb0h1cjFlYXc3RUJvSFpldXN2azR0QkRUalUtR1I2bUdEQ1lweVVhSF9lbW9VUUFiREk4Und1cGhpUDZrMDXSAXRBVV95cUxPMlFEZXNnMm9YUFdKSzhSV01OOVhGVzd2dFctQmxwYWNSSjlwUDJoUUk4NTFnaWlITDlvTW1ueG4zUk5mQzgxMnZUdmVFU3djTTJ0TEs1cnlRSWxnV0FZVlpMWlhESUlIT0s2TWpyY0hnZEFzTw?oc=5",
    "source": "더페어",
@@ -37002,6 +37091,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "지엔씨에너지, 구미데이터인프라솔루션에 1307억 규모 구미 AI 클러스터 데이터센터 발전기 공급",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2NWlDa2MwVk5xaG1qVVNGbU9qSHUxSnFfeFBfZFlnVVZYcDRWTE1pTmJuV3F0bWpNd21zV2FSNTgwRnpmeVRDLUYzYklkcGNKdVNfaFZoQjJLQkxfOHJhRWlBaDJHZjFrRGo0?oc=5",
+   "source": "FA저널",
+   "source_url": "https://www.fajournal.com",
+   "published": "2026-12-30T05:58:44+00:00",
+   "id": "0b4cf7e6c0",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -38139,6 +38241,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "시스코·아리스타에 거래대금 집중…AI 네트워크 시장 커진다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsVDJUYkl1ckRfdGxobmtzREY4SlJkc0JDT2JDU1NPUFQ2SnYyR1NvNTc2cnlGbGFodnpIZzNPeVNuREVKMVBWdTM3cFJPc2xOaXdud2doMS05Ml9zRk1mbDRmWGdJYWhSNFhHYmktWjljVXM?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-29T23:18:37+00:00",
+   "id": "732b42eca5",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -39724,6 +39839,19 @@
    "regions": []
   },
   {
+   "title": "338호 경제인사이드) 코스피 급등락·환율 불안…2027 금융시장의 방향을 묻다",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wN25vNU5MWUN3aFFyWjBxMkdfTkJpQ1ZtLWZlMUhwOG9tbFJxWGgtWWV1VVNXajluZ0Z1NDF6TXZqN0VaeHE1VnlFR1p2Y09DSTViR1pYaWVSSWxQcVNhQUJ3?oc=5",
+   "source": "시사매거진",
+   "source_url": "https://www.sisamagazine.co.kr",
+   "published": "2026-12-29T05:48:22+00:00",
+   "id": "0479facf01",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "공제회·KIC·농협 노조, 전북 이전에 공동 반발…“자산운용 역량 훼손”",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zZ1V2QTYzeUlKQXp4VkZkdURITk9ZWEhBRDZmNDEyRUJubWNxdUYtZU91TlBJSVhqOUVOSmRpX2RJOUpVeURNeUJfWERQYk93MWpDbQ?oc=5",
    "source": "이투데이",
@@ -41069,6 +41197,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "근조화환 놓인 한국교직원공제회",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzcXlnZjdrUXdXVmhfeElnX3lCVTFKbFRzT1VYUnQ1ZGVlZ0l1YVFpS1VreFJON3RiTnBVUlg2dFNBVVppdF9Lb0VXZmhobVVOUGU2LXZwZks0SWpxaVFUWdIBYEFVX3lxTFBzcXlnZjdrUXdXVmhfeElnX3lCVTFKbFRzT1VYUnQ1ZGVlZ0l1YVFpS1VreFJON3RiTnBVUlg2dFNBVVppdF9Lb0VXZmhobVVOUGU2LXZwZks0SWpxaVFUWQ?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-29T00:22:21+00:00",
+   "id": "264e9a1880",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
