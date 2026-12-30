@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:34+09:00",
+ "updated": "2026-12-30T09:09+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,145 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2153,
+ "count": 2164,
  "items": [
+  {
+   "title": "스타필드 별마당도서관, 한국 설화 담은 크리스마스 캠페인에 440만명 방문",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOb3N4ZEFEUV9raUpkMUJaZXRndmh0dUczYTc3dXFuaFVrZXMtaGZoNC10ODN1M0s1SGY0SEE3ZkJHMWNwZHM2eTB3VWNLb0l4MncwZlJORjBxaVFLMFZWZ3Zkc3pHSWtsNUZoWGwyZndUZFFKSWFtcW5B?oc=5",
+   "source": "로이슈",
+   "source_url": "https://www.lawissue.co.kr",
+   "published": "2026-12-29T23:55:59+00:00",
+   "id": "efe2051ff6",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트, 상품 판매 넘어 공간사업으로 성장축 넓힌다",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHYnZXUkpidXM2Um8yNDQ0VEdJaWJyNHNjWjBvb1hXcWFWZWJuWVZtY2NGaTNuYkV4OW9HTVpaZHZDNDVoOEVENzhHdTVlZWw2SnFNRkw3djVOYjlKQ0ow?oc=5",
+   "source": "데이터뉴스",
+   "source_url": "https://datanews.co.kr",
+   "published": "2026-12-29T23:48:36+00:00",
+   "id": "defce3769d",
+   "tags": [
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "스타필드 코엑스몰, 'K-크리스마스' 통했다…43일간 440만명 방문",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZTmNNQ1pLQjBWOGVjS0NBTDNjbDZtTnd4QmxMZFBqVTlLb3RadFBydGtPcnVSLXZ4ZDg1c3dsX3NJVGp1SkFwRVBubzE3c2dtQk9rYzQ1VVJTQm1YMFh3?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-29T23:48:12+00:00",
+   "id": "35f944afdf",
+   "tags": [
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
+   "title": "임대료 더 내도 쾌적한 사무실..삼표그룹, DMC 복합 오피스 조성",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xdEVRQ3B0SC1DclY5RzhlT0hleGxILTk4blRXX1QwYmdLbkdiVDVKSy0zT25SRWEzb1RGN0Q1SXFVUVpRaV9sVld1XzFybmhic0E?oc=5",
+   "source": "한국정경신문",
+   "source_url": "https://kpenews.com",
+   "published": "2026-12-29T23:40:04+00:00",
+   "id": "802aed4176",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 역세권 주거중심형 도심복합개발 기준 마련",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZFdsNUViVEhfRDBWa1FtZmxWOXZBUEZxbVdFSEZLQi1QRVJuaU5kcEdTWTR1RTFxSkc5V29YOHhnUWxZZmZDQnk1aWhOV3JoUm1YQkZ1ZWI2cGNaTy14N3VXWXM?oc=5",
+   "source": "서울경제TV",
+   "source_url": "https://www.sentv.co.kr",
+   "published": "2026-12-29T23:38:16+00:00",
+   "id": "9bfad883a0",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울 역세권 민간 복합개발 본격화…용적률 500% 이내 원칙",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xeFZfT0J2NW1lYXpLRVZWWlBqZ2lyd3R2WXppZElOOGI1TnNMX2JQTEtudTBfQWIwYTJ6a1JBZTFBeDB2QVEtSVBoRDBIcDc2V1VuSFJyS3FWdw?oc=5",
+   "source": "아주경제",
+   "source_url": "https://www.ajunews.com",
+   "published": "2026-12-29T23:35:37+00:00",
+   "id": "d6f90a1c07",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울 역세권 노후지역 복합개발…용적률 500% 적용",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EZkFjRnN1Vmt6SEtHaEstT3ZrM3pBZnBMVG16Vzg3bHRlRFJ1UW8tMDZYaXJ6dGp1T21wR1JjSG0zWnZVX3dsZmpZN2JxSUhXZE9GLXlOU1VkZkFHOE8taHVRclhwdE9UNy1F0gFvQVVfeXFMT245dHhLVkk3eGRKSVI2OElWNEo1X0pfcEZkQ1I0UGNpc3BKMEF4NTFOaEtfa3YwOHlWVXdpTEhIUTRJTkNaZWhnUjBXSWlGOVJHaEsyazA4NEJtaHRVeDNiWFNoZUljanVnWmdwdUcw?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-29T23:34:34+00:00",
+   "id": "e0b71222de",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동탄 유통3부지에 물류센터 대신 아파트 공급 추진",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tUkprM3A2Z3g4ZlMxbWFVSGQ5TFRqM2hoY2NKbWFUYTM1QzdqMVpQUUJsRS1kOFg1T0lvbXZ0TEliZWxsZXZfbTUzdGZrLUF5ZVh4c0RuVjVSSDYtSm96M9IBeEFVX3lxTE90WGlseTdUTHhNWVlXWTN5dXViWjZNY1pneTdIQVFtMUcxSHlTRHNaUkZyNGJ2SnBWN3FLM29Bbm43U1Q3ckt0dnVCSExSX1F5Ul9feFJFSHNHMGpVNHR5OWZlYXB2MTNYSm9FbDQ3UUxLbzFFS0FsSQ?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-29T23:27:53+00:00",
+   "id": "51a0a3936d",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "서울시, 역세권 민간 도심복합개발 추진…용적률 500% 이내 적용",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90a2lrWldSV1JZcnhJVDl6dlJHWW1MaVFXV05pdmFJOGNuR1BmMjNDTTdCZDNCYi1DSWQtS2QyY3gwOGNITHlYenVUemk4UjZGem85V1BsdHl1cWRuTVFlWFNiX2s?oc=5",
+   "source": "www.entv.kr",
+   "source_url": "https://www.entv.kr",
+   "published": "2026-12-29T23:17:05+00:00",
+   "id": "3e4d53c259",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "역세권 노후지역에 용적률 500%⋯ 서울시, 민간도심복합개발 운영기준 마련",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjBpZHlVZDNodGp5Y242aHlsRHplZ0JEbVRndlM4cHNEbTZQRTJ4dFJ6RUtSczhLNlVERkRRbFZXOFlHdk15OWtyekJjaWN4MjRGT0hxQkRzcWVvd255ZEduOTJjMEtrZ0ZHQS1DYmxiQWlISktROTFjTGVEYW4tdjFiMHdUSXdndWRQTS1BNHlEWEFvbFozS9IBrAFBVV95cUxNeVRyZ2NwYXNzMkNMeGZLNk01aGJFZkxSNU9JRVVFei01clF0eTJ3akNNU2M1X1NRVjM5RlNBM3dtc1R2eFl1Szh6Q2JfUWFvcHRTZlFCXzlMSTA5dm80OUItNkFuTDNZa2dNbEc4N1hFWFdQNEw1V3JfNTNWTmtVbmZoRVpZOGZqcngxREVZOVVZOWdiZHM1ejdYS1g5MUNNMGI1SWFQbVNNN1Fk?oc=5",
@@ -99,6 +236,22 @@
     "shinsegae:property"
    ],
    "regions": []
+  },
+  {
+   "title": "상장 앞둔 구다이글로벌, 토리든 지분 일부 인수",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1hqU0xoc2xfYWRWLWNUNUQtVEItQjd2Xy02NHJSdmMwcXV1eTkzVThuMVFCb1prYjR0X291MFdtX3l6YzlWdVNHOUFIOWtFUGxLNzZZU1NfU1Y4WEo4WnM5d09wdTc4djhWcWlwaEM2RFhHdUpGSHZhamFfWWdoaVBrblRVelI3d1dF?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-29T22:39:54+00:00",
+   "id": "81ec510eb3",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "더벨"
   },
   {
    "title": "시카고 부동산 시장을 뒤흔든 구글 1K 풀턴 중서부 HQ 개발 [프롤로그]",
@@ -3739,10 +3892,14 @@
    "published": "2026-12-28T09:06:01+00:00",
    "id": "396f7b8721",
    "tags": [
-    "capital:pf"
+    "capital:pf",
+    "development:datacenter",
+    "development:logistics"
    ],
    "raw_tags": [
-    "capital:pf"
+    "capital:pf",
+    "development:datacenter",
+    "development:logistics"
    ],
    "regions": [],
    "pro": "딜북뉴스"
@@ -6555,6 +6712,22 @@
    "raw_tags": [
     "capital:pf",
     "development:mixed"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
+   "title": "[2026 도시정비 결산] ‘달라진 평판’ 신탁사, 노후도시특별법 타고 판 키웠다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DWC1xamN6dGtUZmZ6cWhuOEg5QXFNWFhZZzhZTW9kaGNqS2FZdVJqS1hKNE1rMFMwVEtadnV6dElmOW9IWHpUQ0hiSHlzMDlnM2R0d1JnYy0ySE81RXRyMHhYaUdZMkJjaDNVWUtfVV9jSDg3?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-27T20:00:24+00:00",
+   "id": "b97bec02e7",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": [],
    "pro": "대한경제"
@@ -33493,6 +33666,71 @@
  ],
  "hidden": [
   {
+   "title": "[인사] 한국교직원공제회",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KUHB3bV9abVd4aTNkei1aRWowU181X05DUTdiM0hWZTRBbEpCdDFkYzE3c0dOdUtIY3o5b29VbUVvREU5a19VeVBXcmZ4VUlZdkdZVUlvakg1SDNGd3pkLQ?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-30T00:06:26+00:00",
+   "id": "f223a4e32a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한국교직원공제회 인사",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nVmVUS1hBR1dnSVliY2Z6OFBwVnNPRUFhWHFPMzdiX09qTTNZSG1ZdjFHQjV0OElSZUJrOGk4NUFYd3J3VV9vMjFLYmJkZU1PQ0cxenV1aUlOZERWenZvOHZOWEozdXB2QU5Peg?oc=5",
+   "source": "데일리경제",
+   "source_url": "https://www.kdpress.co.kr",
+   "published": "2026-12-30T00:03:21+00:00",
+   "id": "6eca4d446a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "키움證 \"이마트, 자회사 실적 반등 기대…목표가 9.6만원 상향\"",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44RlBYR1IxalpEU2dHN2pLSUtveVhzSEZUcHAxazZqUU1XcW9hUlhvUU0zVS1qVF9yWHZDY1FLeXVReEhnMEZzS2lfTy05MGxOb0YyWjFxcjNyc2p3dkxn?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-29T23:53:46+00:00",
+   "id": "a005488cbd",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"AI 직원과 협업할 역량 중요해졌다\"…김남정 동원 회장의 주문",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwRGxaUGdLWnBWbFdfbjU3V3BxRUxOejNUMXlLSEFnV05ZQi1OVkdoM2N6aWU5Ym1yZDJpSGJZSEdEdjN1T0FsU3pKQUdiQk1OZWFVX1NjTHpTUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-29T23:34:39+00:00",
+   "id": "0b33a634de",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"홈플러스 떠난 손님, 이마트 온다\" 내년 영업익 두배 증가 기대",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XN2t4UUdFM0pZS0hRZTYxWGJ1aEtMdWF4ZzhndjR2Rjl6d204dUZqeHFWUlJqX3cxN0FoX0pHUi1nU2FBaVBvejRIWTMwVl9Xc0hZS2hVcW5adw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-29T23:30:02+00:00",
+   "id": "baf8463560",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "신세계그룹, 20년간 아동 2만명에 '희망 배달'…1200억 후원",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtUmltUFd1SGZmUFBGX2ZJR3c4WjNoUlU3dFpGM1NaZmZaSDVfZXFNM0RWOXlpbTNoLUFpNGhlTmo0V2NVRW5NYmwxN2t3T0otcjE4YlhHWVhBRWNu?oc=5",
    "source": "뉴스핌",
@@ -33541,7 +33779,8 @@
    "id": "814aada288",
    "tags": [],
    "raw_tags": [
-    "capital:investor"
+    "capital:investor",
+    "development:datacenter"
    ],
    "regions": []
   },
