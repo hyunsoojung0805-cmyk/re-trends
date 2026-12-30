@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:36+09:00",
+ "updated": "2026-12-30T19:23+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2325,
+ "count": 2326,
  "items": [
+  {
+   "title": "[건설소식] 삼성물산 건설부문·호반그룹·부영그룹·IPARK현대산업개발·한화 건설부문·중흥그룹·대우건설",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OenBVejFLb3FldzZkSVZ6Nmxtb2UxUUxzbDdnaVZ2OWFOUWxPTHQ2STcyNV94Y3lpVjI4Y2VqbTVoUkc4TURfaVlKblYxcU9ZNEhWNktxSXpTUFNXM3R1LWt6WEQtdU1ab3BZcW9Qdm7SAXRBVV95cUxPT2NTNms2cFlLaUJYMG1HVWpPNXZoSGwxcjRIQmdaanhWeUliY0ttUy1vNWhjMFo0RWlMTWU0SkNrblBBVDg5MGRlRGh2LXJrU3R4NndRbHJwX2czUjJzd0NsTzB0aHdpNUw1OUdtQUUxRFd5Sw?oc=5",
+   "source": "스포츠한국",
+   "source_url": "https://sports.hankooki.com",
+   "published": "2026-12-30T10:03:54+00:00",
+   "id": "37986d2a74",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "서울시, 주거중심형 민간 도심복합개발 기준 마련…내년 상반기 공모계획 수립",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGc3FYT3pyTDcwcTdsQS0tOUFHaGluSzE5Z1M5NWtCS05qLXRWdkg2aFdVVDdlSEVBdnJGTlloQWpKQ01vdjZZclNNeVgzbV9pN1gxcmlsMktHcWx5VnlnSEhad2pyenFT?oc=5",
@@ -36243,6 +36258,19 @@
    "regions": []
   },
   {
+   "title": "불황 속 포항 철강업계…‘AI 데이터센터·AX’서 돌파구 찾는다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV1YwRW40VERXQTlocGduVzdoa1Y3a1RJakhtV3BjMW11cmdzaVNrcFBmVFlfU0ladEJCc0wxRGNpUFF3TllOWUQ4N2toVTI0bllmd0w0VzdMdw?oc=5",
+   "source": "경북매일",
+   "source_url": "https://www.kbmaeil.com",
+   "published": "2026-12-30T08:50:00+00:00",
+   "id": "9a0bc8b56a",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obEJkc1pwVXhmWU9QTnhsS1pqZHkwUkUtclEwZGpncDRuQVpYTEdRbm1YaGgzWWNSeVNmRGU5QmgwYUVDRGRldF9WQklsVnlqdFNnU2xiZFVIbUXSAWBBVV95cUxQOFVId3NfTjJhOUYyZ2tzZTRmcm52TjlDSVVmVmdaa0pCeWtWdHVEXzRqWUVvb19OZlJFdnJEekZicFlpdjBwc0JpS0NwY2lQN3p5MUZSVmlUQ0RyRjcwYTM?oc=5",
    "source": "연합뉴스",
@@ -36970,6 +36998,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "증권사 해외 진출 성과 가시화… 미래에셋증권 존재감 부각",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VZTRvRnlPRUVFek9kamgxeXZBUjhNZmZORG5lZjF3VnR4WWNZYXRzZE1EemFqZERKZVpmMXg3ZUwwdi1hZUdkbFh0X2tYMWdyU3ZqYVhXeTA0ckNqdzdFRDlCZjBNaktZWXk4Wl9UZw?oc=5",
+   "source": "이코리아",
+   "source_url": "https://www.ekoreanews.co.kr",
+   "published": "2026-12-30T04:03:08+00:00",
+   "id": "ab1f813f68",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -38511,6 +38552,19 @@
    "regions": [
     "부산"
    ]
+  },
+  {
+   "title": "에코글로우, 서울 성동구 오피스 5개 호실 양수...약 61억 9천만 원 규모",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtcnZiR2JNc1ZJYm16d3hFR3VTUGRkTlNuNzBtR3loWndNckltcUlRUF9GVl9LZXZOVmJ4VjFYUXc4VXNzeVV3ZzFDamNZNXNES0dURWVpQmIyN2ozdzg1NXdEMmx6eC1ZbHJ0Z0gyRVJ0aVk?oc=5",
+   "source": "Investing.com 한국어",
+   "source_url": "https://kr.investing.com",
+   "published": "2026-12-29T09:36:00+00:00",
+   "id": "bd12b08fac",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "DL이앤씨, 자회사 더파인더씨앤디 2425억원 규모 토지·건물 취득",
