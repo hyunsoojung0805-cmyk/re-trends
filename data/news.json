@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:32+09:00",
+ "updated": "2027-01-01T03:13+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2526,
+ "count": 2527,
  "items": [
   {
    "title": "서울시 '다핵도시' 재편 시동…역삼·자양 등 새 성장거점으로",
@@ -569,6 +569,21 @@
    ],
    "raw_tags": [
     "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "여주시, 일자리 따라온 인구 붙잡는다…역세권에 300가구 공급",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sWm54OGJ5NERSX090OWg0bVJGa3BmWVc2U3VoYnZIbV9iQ2xSWWE4UElYTlJ2Z3BJU0VaUVRFWU5kaWdsZDBxNUNpbEFKNDI5MlZpNmwxLXNJNDNJX05pQk5JQnFscnN4YXAyYVQ4WGPSAXRBVV95cUxNekc1WUZMbkdBZlNRZFlnVV9sWUQ5ODgxNWZXazhSQnpjRlpPVEZxek95S0xzUHBzN2hvaENBOGRwZFJ6d1Q3VTFXbHJsNXdFMElDLUtFM3pOZjcxTkcybUpUOE00Tlk5Q2VtYl82YjFtZUl0dw?oc=5",
+   "source": "주간한국",
+   "source_url": "https://weekly.hankooki.com",
+   "published": "2026-12-31T06:22:30+00:00",
+   "id": "ca18e03e8c",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
@@ -41872,6 +41887,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "제5과: 초기 성공과 개선 영역",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWc5X0F3MWlVbjkxcDdNX0d0aGR5Vm1vRU96NnpJWDktR2JDdkZvZkRya04xTi1lQ2tkd2NBd3hVcEY0MzBiakw4R0k2eWVTeXlsN0Roa0I1bWtIZ2FXUGRLS3VvVkk2Mk9ockFScjhKTlZHc09yZGZrRE5mdE5EZUcyZ1pWODQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-30T16:47:05+00:00",
+   "id": "d5a4df39b3",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
