@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:13+09:00",
+ "updated": "2027-01-01T04:03+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -39355,6 +39355,19 @@
  ],
  "hidden": [
   {
+   "title": "6억달러 넘던 시애틀 US뱅크 빌딩, 7년 만에 반값도 못 받았다",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uMVBhQVNxVHA0ZHhOYmJ4ZDVNX1I5N01mVGdCZmFKMGNiNzVDbzdwV0NmRDdRX1JsMjdJN1BCcTJlNEpJMlcydjhEWQ?oc=5",
+   "source": "시애틀N",
+   "source_url": "https://www.seattlen.com",
+   "published": "2026-12-31T18:10:14+00:00",
+   "id": "70e8cef042",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "[신년사] 황인호 동구청장 \"대전역, 동구의 새로운 시작 돼야\"",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OcXI5dmNsVUN3a1ByNmppMzgtQ0haTzJCWFVKRGpreUJhaF9xR3pIWkFHNUpCWTk4TWJxejA5SG9LUnktRXp5T1ZiQXpvSmQwaTFTR0RZak5JbUJJbWhvMEVTaV9tdUpVaHYtYjBqd3JtQQ?oc=5",
    "source": "굿모닝충청",
@@ -39368,6 +39381,19 @@
    "regions": [
     "대전"
    ]
+  },
+  {
+   "title": "중국 정부, 국유기업 자사주 매입 독려…경영평가 가산점 부여",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xVGFnWFRwNnV0XzI1LWZ3WFFWNkJmMHJUSWJ2eU1zbXJ6TlFHU3FabjFlazZTNk1vZ19XWDcza1lVRHVwSFhZeXdUb1g0R0NnUDlRejZfT2xiVHJRRmlVNjE0bHI?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-31T17:18:00+00:00",
+   "id": "44a6e97ac5",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "[2027 신년기획] 구재용 인천 서해구청장, 재정위기 극복과 원도심·신도시 균형발전 역점",
@@ -41337,6 +41363,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "전주대 학생총회, 대법원장 탄핵 규탄 결의안 가결…군산·우석대는 무산",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zZ3BNYTFsX1Zpc2Y4Q2JEVjhqQU01MVc0djhvemd3dmp5cjNxaDczQTM2TWtENG1ERm1DNUo1UFR0SEVQNkpMX1FBajZ0YlZaQ1pXdlBKSHFETWM?oc=5",
+   "source": "KBS 뉴스",
+   "source_url": "https://news.kbs.co.kr",
+   "published": "2026-12-31T00:58:00+00:00",
+   "id": "f9b8d0d86b",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
