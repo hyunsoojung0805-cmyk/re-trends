@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:44+09:00",
+ "updated": "2027-01-01T05:24+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2528,
+ "count": 2529,
  "items": [
   {
    "title": "[2027 신년특집②] 달라지는 대한민국…혼인지원금 신설에서 부동산 세제 개편까지",
@@ -69,6 +69,23 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "[신년사] 성용순 동구의회 의장, “공공기관 유치·대전역 역세권 개발 적극 뒷받침”",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGa2lXZUViY2g4aWcwbjFSc3dfMzNLZkt2M3ZmdG5hMmdkY2E3OF9kRE41RnFYYkdYR2oyMmpxYm9DSHk4MC1HaXVLOW1WeXo0b0ZKUjJ5NWVVQVdlMXA0M1RkZWxNRlBrYjAtWGRQSQ?oc=5",
+   "source": "다원뉴스",
+   "source_url": "https://www.dawonnews.co.kr",
+   "published": "2026-12-31T13:59:06+00:00",
+   "id": "236ee81bc4",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "[신년사] 성용순 대전 동구의회 의장, “공공기관 유치·대전역 역세권 개발 적극 뒷받침”",
@@ -40754,6 +40771,19 @@
    "source_url": "https://www.gukjenews.com",
    "published": "2026-12-31T02:15:54+00:00",
    "id": "61d5e2a230",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "새해엔 이것부터 확인하세요! 달라지는 생활 속 변화 7가지",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NTzFCR25rUzNZeVFIaVc4aC1vWlBieUEtUjJrSEFPV19GT2tvVzVPVHFrV1JvcS1tUEFXUFFaNHM4VEY3Y3VaaERkZzRlZzZETXg1aXQta2V5dFZZM3c?oc=5",
+   "source": "데일리바이트",
+   "source_url": "https://www.mydailybyte.com",
+   "published": "2026-12-31T02:15:44+00:00",
+   "id": "df797e4e32",
    "tags": [],
    "raw_tags": [
     "capital:pension"
