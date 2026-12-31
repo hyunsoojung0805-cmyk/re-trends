@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:20+09:00",
+ "updated": "2027-01-01T08:54+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2538,
+ "count": 2539,
  "items": [
+  {
+   "title": "[신년사] 강진원 강진군수 “기본소득·AI 데이터센터 양축으로 지역경제 자립 기반 구축하겠다”",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WeGYzN016VTUzdlR1WmhEZmJoQlNZWEhiM0hyQ2E0alZvMTRqVTBUUGdEQVYwSjZMaDlhLUk2VjVmandPQ1Q2SXJmZFpyVzhuR0ozUnRFX3oza3FHTTFZc1JMeW0?oc=5",
+   "source": "서울경제TV",
+   "source_url": "https://www.sentv.co.kr",
+   "published": "2026-12-31T23:30:05+00:00",
+   "id": "3d1f750a9e",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "이재명 대통령 신년사.. '부동산·일자리·금융' 민생 회복 드라이브 > 뉴스",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11dFZIRHYwMEJXa0tPWVh1enJOWFo5QXpnR2owVnl3ZXZPMUtUUWJrbFB4YXhULW1nLWJQd3RQVkZVM2lrQmdSY2VzQWRKcVpSQnl4QUZsR2VNYm1YRy1WeTl5eWVfQmxkY3FVSw?oc=5",
@@ -3900,10 +3915,12 @@
    "id": "e3a4f05340",
    "tags": [
     "capital:investor",
+    "development:datacenter",
     "development:hotel"
    ],
    "raw_tags": [
     "capital:investor",
+    "development:datacenter",
     "development:hotel"
    ],
    "regions": [
@@ -39792,6 +39809,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "캐나다 | 더크슨 수상 \"BC주 떠나지 말라, 투자 몰려올 것\"",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamdNWWF6bjZXazl1ZGZwX25WaC1FRXdMaXRUbFNpX090Z29jWER1Ym0wNldpRkNaQXl4alZRSUJVQzdGYkZaU3c5ODlKZDRma00zS216bTVyWjhkSzMtTGdKQ0ljMWp6QzdxcVYwZFlVZ3NzcV9vOGN0YVlObEUwMDVqU0dWcl9QeEZlZ1B3?oc=5",
+   "source": "밴쿠버 중앙일보",
+   "source_url": "https://joinsmediacanada.com",
+   "published": "2026-12-31T14:28:23+00:00",
+   "id": "91ffb37aee",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
