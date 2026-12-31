@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:05+09:00",
+ "updated": "2027-01-01T00:51+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2520,
+ "count": 2522,
  "items": [
   {
    "title": "서울시 '다핵도시' 재편 시동…역삼·자양 등 새 성장거점으로",
@@ -854,6 +854,25 @@
    ],
    "regions": [
     "광화문"
+   ]
+  },
+  {
+   "title": "부산 북항에 5만 명 수용 돔구장 추진…인천 문학경기장도 선정, 2034년 준공 목표",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yTGppWVFQeHV1dFZCcnBfVXJxQmh2WDRQN3ZtZFpoZTNjRGdla0cyUm5JUTVSMmJRZ2tBb0RoWEYtblE3bEhZMjcxVEk1QlZqVzJj?oc=5",
+   "source": "유스연합",
+   "source_url": "https://www.youthassembly.kr",
+   "published": "2026-12-31T03:36:36+00:00",
+   "id": "165ed69747",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "부산",
+    "인천",
+    "경기"
    ]
   },
   {
@@ -2069,6 +2088,21 @@
    ],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "짝퉁 걱정 덜고 물류망 더해… 유통가 새 금맥 된 ‘리커머스’",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03SVVRZDhRd2VrNVlGYTVpcGEzX3FraXFoMC1mWjRaS2xHT0lhY2pJYlYtY1pTT1RVVEVzQlQxaGtkUGEzTkVtT2tDWDF1T1BIQ29nYzA3eWN3V2pSOUFxbWFBLWpvYTRTeHcyUGVUQTc?oc=5",
+   "source": "서울Eye",
+   "source_url": "https://m.eye.seoul.co.kr",
+   "published": "2026-12-30T14:37:19+00:00",
+   "id": "29d66c615c",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -39246,6 +39280,32 @@
  ],
  "hidden": [
   {
+   "title": "청년 年 최대 1400만원 월세 세액공제… 우리아이자립펀드 출시",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RWEo0MHBsaG5CTTBjSFNoMVI1UFJRQjJPVGVZVWpZbGxMTFlma04zbXltNFBmbWNSQlczei1FcXlGVzRmQVNVaTBkVXhwQS1ySFpaTEdQNVFIdXVhU0ZWc0ZKR05sb1VKTlJFdjFObG5nR1EtSUHSAWZBVV95cUxNZW9RQ25DSTJJNndaVnB4V1hFY2pOcjVMcmNoS1lKT29zN01FeUtBVDdvUlJHcGdXclpYWmREQUpmVDU1aloxOWtack94WjF0dnhKaEN5NXc2eko3MVIwbHo2VHd5NkE?oc=5",
+   "source": "동아일보",
+   "source_url": "https://www.donga.com",
+   "published": "2026-12-31T15:30:00+00:00",
+   "id": "278b9b95b4",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "변우석 '130억 한남더힐'·임영웅 '51억 펜트하우스'…양띠 스타들 부동산은",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xeFlDd2dQTWt0SkVBTnVWU2FlWlp4bzNNSmRxLXhaYllZTFcxUTdVdUg4M1EzZ2VkWjVuRnlMODVEOVZ5WFFDN29ZZnp0XzQ4NDM1b2ExM1ZUcjY0cUZUR9IBeEFVX3lxTFA2dnRqcjF6c25nY1Zmcl9JMTFqN2pyZ2FZenQxNWdmQXpiV0ZEczYyNkN5cWZROWwtSnhlWUR6OFZFaVpFY1U2c0FncDFZNXFkejJWSi1rQkdkOU1Dck5tejdyRThzdVJGSWNIRGxoczViV2g0SGtrTg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-31T15:00:00+00:00",
+   "id": "3761b540b4",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "정용진 신세계 회장, ‘한국판 아마존’ 밑그림 그린다",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16T0k4cjBUYU04emFxczdCUXh3cGpDN2pLaWM2YVU4UkFrZzZtdDFLeHdvLXM0azBEQ2l1RG44eW04SXl1VVl6TGdtdjB2MUJqb00xRG16RGRDVC1PMEF1SHZKbzJ5dDZiTlNsUXBBMGlrQUdqZk1n?oc=5",
    "source": "이코노미트리뷴",
@@ -41348,6 +41408,19 @@
    "regions": []
   },
   {
+   "title": "여론으로 살펴본 2027년 국정운영 3대 과제…민생·외교·통합",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KWUVNR05ubFN2Uk82ZDBybkR3TXdyT2JIamNrRC1qNUlVcGFGVEdjM1dxRTNELVY2cmlJeGxkbVM1V2ZpZVhVQjRwazBoTXZBZXR5VTJxdlI1TkE1SHk5cjJpT3FvUXYybDVuUWlIS25laEnSAXdBVV95cUxOSFRpVTZOREZKbldnbl8ycGxkbXJCS1RuQnlOUUdNZ3A1TlNoQjVGdURHUngzN0lNcVBWT29MaUJacUZoMWFqQWdUem5ad0V5QkdOdm5xWnpIRFgyTEw2UVkzb3ZIZzJZUnVLZnQ1TnhHM29fX0JmZw?oc=5",
+   "source": "스트레이트뉴스",
+   "source_url": "https://www.straightnews.co.kr",
+   "published": "2026-12-30T23:01:00+00:00",
+   "id": "df10ad8dae",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "[제약바이오 CEO 연임 기상도] 이제영 부광약품 대표, 첫 연임 변수는 OCI '지분 30%'",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03aUdTMm1IMlo1TmVxTS1jMUF1bU5sVEpnb21BLW1EZFJsbmJzVklheUFZVm55YnFBZ1prS0lmVk14N0lFdm8xdmR3ejdCRms?oc=5",
    "source": "딜사이트",
@@ -41589,6 +41662,19 @@
    "raw_tags": [
     "development:hotel",
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“책임있는 인수자로 신뢰” 대기업 재편 꿰찬 日 PEF [시그널]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZMlZ5el9yTjUta185UEdWNWNLRVYxak9xZUMxY052Q3pYMHlnR0E3Y3BvbHMxM1poYWR4RnpuYmpMQVMwVk9DSGtZVmkxUFVma1HSAVNBVV95cUxPS1VSY21vMUMzSEZrME9pS1ZoWmxPUGpCcGRiWTZJa2xuTGFUdk1HZHJLVWhFTHVBUHdXMGNxektsQWNzMEdLZ0RNY01sOEtaalpkdw?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-30T20:58:00+00:00",
+   "id": "e620224522",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
