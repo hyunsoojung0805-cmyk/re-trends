@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:39+09:00",
+ "updated": "2026-12-31T15:41+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,119 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2456,
+ "count": 2469,
  "items": [
+  {
+   "title": "손보사 부동산PF 부실채권 비율 반년 새 1.8배…생보사의 3.5배",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tQmowcGpLbFF2WVk0ZFVQUUlZa3dyNVladzN1UFQxUU9sSWpZcndxSEs2WHNJZVZ3SEwtQUVOOTQ1QzhNUXg5c3U2RDN4ZjFrcl9JazVnR3hxdw?oc=5",
+   "source": "아주경제",
+   "source_url": "https://www.ajunews.com",
+   "published": "2026-12-31T06:30:00+00:00",
+   "id": "26ec07f909",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"호텔·데이터센터 시장 수요 늘고 오피스는 공실 우려…자산별 경쟁력 따져야\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oMEhzYkVwQnFIUk1wc0ZVVHJfeXM5X1RhTXNzeXA5WXVGX0NFanlRNGI3aXFvcU5YdTBPRmtranh5dXh2UFNyZFlocVJWMjUwWWNSSWl6NFR5QQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-31T06:21:50+00:00",
+   "id": "08ff9725af",
+   "tags": [
+    "development:datacenter",
+    "development:hotel",
+    "development:logistics",
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:datacenter",
+    "development:hotel",
+    "development:logistics",
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“트럼프, 쿠바 국영자산 매각 요구 거부되자 공습했다”",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPem5Zb1haYkxWYW51R2gyVDBObEhtSXRaUlM2emF3bWxYX2JybkI5amRpZkN2eU5QckpTZWl0bGpySWpxS0l2cEloN29sMGdlMlVVQVZDcFFZN0RZRUd1S0M3c2NkZnliNG1uZkhFMEIxMDN0bzJpRm00LS04Zk9vckZn?oc=5",
+   "source": "한겨레",
+   "source_url": "https://www.hani.co.kr",
+   "published": "2026-12-31T06:19:00+00:00",
+   "id": "161ee1ac3c",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장, 트럼프 신년행사 참석…美 첨단산업 투자 확대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qOUxsVndGWFQzY1BoNXFOMmNaV3NMZElBemx6bEQ3ajRHZzQ3ZXYyTFdnVlZveGNsTjhDMFlxdW8tSmdlVDBZNnZvWnBMRTRmZDk0QTlrUXdVQ1RNdVFmVGZXanhubnpTTjYw?oc=5",
+   "source": "CNB뉴스",
+   "source_url": "https://www.cnbnews.com",
+   "published": "2026-12-31T06:09:32+00:00",
+   "id": "917ca5dbe6",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[아듀 2026] 하우징타임즈가 뽑은 도시정비사업 2026년 11대 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05RW1ZYUluWW5HVkphOTE3dWhtZHdlOU10TGVsZWd3QkZwYVRNemg4V2dMY0ExeHdLci1tdVZNVVFUcVAwTHB6SXUwYkhxMy1UQ1dPUXVyNk8tYlJObW5LNWJZSUtzUlhmRVhTN3RLYjM?oc=5",
+   "source": "하우징타임즈",
+   "source_url": "https://www.housingtimes.co.kr",
+   "published": "2026-12-31T06:00:00+00:00",
+   "id": "2ac43a5df9",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "美서 새해 맞는 정용진…신세계그룹 미래사업 확장 ‘가속 페달’",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JcXo4VE9OWWVTbDJXY3FDeVZHTEgwU041aXhfTFRWVTRwNk83X1RaQ0NzX0tqdlVjU1ZQdXY0RFRKem0wM3JZTHllNkhpQXB3NzRDUHRSVXZqOW51SE1rVl90bw?oc=5",
+   "source": "에너지경제신문",
+   "source_url": "https://www.ekn.kr",
+   "published": "2026-12-31T05:59:37+00:00",
+   "id": "ab1ed858d0",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "태웅로직스 인니 법인, 물류·유통 할랄인증 취득",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HeWNuVU5OX1IwM2h1VVdycXlrUVFhODI3Tlc4aHNPN3hDeVMzcDVJRGE3a1pmTWlZbmpXQkg0bnhuLU5kemljRXhDVjJ2VXlmd2lJRkhqdmRXODNaRE5oSEdlOEt4Zw?oc=5",
+   "source": "콜드체인뉴스",
+   "source_url": "https://www.coldchainnews.kr",
+   "published": "2026-12-31T05:57:34+00:00",
+   "id": "abe728e8f6",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
   {
    "title": "이천시, 반도체·역세권·경마공원으로 ‘미래 성장판’ 키운다",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqQVVjQXgtYUxvekpGbDNqRWRxbktJd1RHVWZQN00xZUE3amVicmJnY1gwV0Z5a3ZxdUhNak1iODlTQUpUTzZhRVZGd2Mwd3RtTFlsSHZWM251SG94bzJtVXA1VUllWUVJYmszUjAwSlE3Zw?oc=5",
@@ -103,6 +214,23 @@
    "regions": []
   },
   {
+   "title": "부산 북항 돔구장 최종 후보지 선정…1조 6천억 투입 계획, 2034년 준공 목표",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRc0pzdDNWMlpOVFZBZmlNSnpiU2hkN1hRcF9IRC1PSm5XREduRlRvdWZ6SjBSVnB0ZDROVTk2clJuVEJKdUVCWm1HcnNGZw?oc=5",
+   "source": "한국IT산업뉴스",
+   "source_url": "https://www.koreaiin.com",
+   "published": "2026-12-31T04:37:55+00:00",
+   "id": "b2766c939b",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
    "title": "'짧은 계약·긴 체류', 패스트파이브의 공유오피스 데이터로 본 기업의 임차 행태",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNmdCZWM0d0NnS2pkb29oOEViemNBNUxNUnlkUndmblVMWW9HeHZKbGVUMmRBUG9FTWotVkRBeU95LVhiUGFLY1czZ1NpUV8tVkNEbmtESHQzWjg?oc=5",
    "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
@@ -132,6 +260,23 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "광화문G스퀘어 1210억에 산 매수자는 종근당고촌재단…자산총계 웃도는 투자 셈법",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iSU9ObmNQUGYzclFjNWNIUE5GdTBjdDBMTEpVaXJyd3Q3Vk1UcTAxeHVqOWZiV1B5RWtVWkhmZ2VvM2U4QzBPd3UycFkxc3ZtV2xMSTdkb0NwckpDdnBobG8tWUJOUQ?oc=5",
+   "source": "일요신문",
+   "source_url": "https://www.ilyo.co.kr",
+   "published": "2026-12-31T03:39:20+00:00",
+   "id": "59a74e070b",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "광화문"
+   ]
   },
   {
    "title": "신세계 정용진, 트럼프·머스크 만난다…美 첨단산업 투자로 신세계 미래 그린다",
@@ -366,6 +511,21 @@
    "regions": []
   },
   {
+   "title": "[롯데 2026 성적표②] 신동빈 롯데 '37조 투자' 청사진 4년의 변화, 헬스케어 접었고 '전기차 도입' 렌탈도 팔았다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43azVyQ2hhZ2w0anZUQ2Y3MFRFdW13TEtEVUJMMFJBRGFvM2RuUHk2dEJ5R040TWs3YjNQd0xhRGQ1NldwWTBpSThnLVhtZ2xSMlVibjVPeUQxSEdpdXhSSWhoRWRJNV9JcktnMDdSVEVPRkU?oc=5",
+   "source": "비즈니스포스트",
+   "source_url": "https://www.businesspost.co.kr",
+   "published": "2026-12-31T01:42:13+00:00",
+   "id": "3d66b6b200",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "‘트럼프 신년행사 참석’ 정용진 신세계 회장, 첨단산업 투자 협력 확대",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZEFFWGJvX25FcTd4TWEyTDZzVWdGa3UzMDNnSjlmVzJRcXY1MDg5emxvNktXdzJpTEJBQUxsWExCd2R0Nzl6UG04RmQxRWJORV9YREEtX1pZb3h4SElDOE8ySUprRG82MUhyeA?oc=5",
    "source": "뉴스웰",
@@ -417,6 +577,21 @@
    "source_url": "https://www.businesspost.co.kr",
    "published": "2026-12-31T01:38:16+00:00",
    "id": "2299cc74b5",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계그룹 회장 정용진 트럼프 주최 신년행사 참석한다, 미국 첨단산업 투자 확대 논의",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yY2Yzb0cyMzRZN2U4ZVd0dGNVVjk5Zjk4Ul9BbEdxT19qUzJWNnNRczlmU1ZKRHEzSm9TUWdMNUthVldRR0dETXBPUXZzb2t6SE5EWVRsZWx1em5iNGdBc3lDV1lVRUNjTkFRY19LUEhwMFU?oc=5",
+   "source": "비즈니스포스트",
+   "source_url": "https://www.businesspost.co.kr",
+   "published": "2026-12-31T01:38:16+00:00",
+   "id": "2e9b6235f4",
    "tags": [
     "shinsegae:group"
    ],
@@ -731,6 +906,21 @@
    "pro": "딜북뉴스"
   },
   {
+   "title": "파주시, ㈜신세계사이먼 파주 프리미엄 아울렛으로부터 이웃 돕기 성금 2천만 원 기탁 받아… 꾸준한 나눔 이어가",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ROHJRTWFXZW9Ca2o4X0dWSGJUOGtuLVRBa3BOeUJnZ2UyMjVtdXFNODlXWnZKbEdGa1ZRODJ0bDQ4Rk5BYVZ1dVBhWkh4aGJKMV96ZFBPMmZIT3JVc0h4dg?oc=5",
+   "source": "비전21뉴스",
+   "source_url": "https://www.vision21.kr",
+   "published": "2026-12-31T00:10:13+00:00",
+   "id": "2d8269fa01",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "정부, 외국인투자가 위한 '한국 데이터센터 투자 가이드북' 발간",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQM24zWEs5X0psMmc3RktyUW9nNFBKVEFVSUdWaWFGSzE1Q2NOUVB5RDBWenVEZTlZTXd3Wk5vMHd5a2hNNXJxdVlIMWh5OFAxdkhtMWRUWHRmd19lUTFSLUh3TVFzVjYwWGM0MXBWRzJhWFpRUk9CS0wzRkpOWTg2b2t4MFdMcU0wbmFIb0ZYLVluRWVyUy1jRlV6a3A3cks2SWd3ejQtMEcxUWRDaENQQUpNd1RPSWRwMlM1eXB1bUNScWo1YlkzX3lXMnVqeWZQUUJxc3FOVDZJcVZJSDRtWW5KUFdwaFVGdXE1UDZmemEwdGpLXzI5aXJXRVNUZXNWaGd0aUNqME00eTFQM2Y4b0xiZ2pBQkRmVUMwSl9yemF3VWc?oc=5",
    "source": "데일리안",
@@ -782,6 +972,21 @@
    "source_url": "https://zdnet.co.kr",
    "published": "2026-12-30T23:43:04+00:00",
    "id": "2acb08ab5d",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI투자자들 \"데이터 센터에서 우주 인프라로\"",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhSzJJeDhnQVgyV29TZFFsbVd2WmtRSnhGZklMVjQ2M1hhSno4T0t5eGdtVm04cGdZLVBDb3hkT3Z4MG9na0ZCQ080Z3BWX1JBc1o1MUJWQVd1OEpETzJYWUdoeGEyS3JReEZ6VHdKNA?oc=5",
+   "source": "초이스경제",
+   "source_url": "http://www.choicenews.co.kr",
+   "published": "2026-12-30T23:42:02+00:00",
+   "id": "2dde2098aa",
    "tags": [
     "development:datacenter"
    ],
@@ -38238,6 +38443,73 @@
  ],
  "hidden": [
   {
+   "title": "[포토] 한은·예보 등 6개 기관 노조, 공공기관 지방 이전 반대 집회",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wRVRaWWRfOGUyTHB2dGJPQThqUkxWb2FSYm42ZV9nRGM2cWJaWEhzcnZnOF83RUs0N05HeWpmcWpMNm13QmpCNDQwbC0taHVNS1VxbnJFUEVXZGFpS3VvS1VQUjVKMjFTbHFsTg?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2026-12-31T06:23:13+00:00",
+   "id": "3b76dc3d38",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교직원공제회, 지방이전 철회 결의…대의원 96.3% 찬성·반대 '0표'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyRW9YallmMkxHYnFKU3BEbUpvckh0LVJoYndfSUdBUC00VzRtdWxCRXp3Rm80SDFabHBpWXhnQy1MbnZhSHA2NlBfVmxJT2huQWdjaWNDR3Ywdw?oc=5",
+   "source": "아주경제",
+   "source_url": "https://www.ajunews.com",
+   "published": "2026-12-31T06:07:19+00:00",
+   "id": "cde1447df3",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "공제회 노조, 광화문 집결…범금융권으로 번진 지방이전 반대",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nVGxTVVRLc3Q5SFdZcE1yenVVUFZjQ3JXN0tvQ2NjdUxVNXNwU1hiWjBzMDhRS1I2UnNYT2dDMDgza2lQUHlaZ2JyTmM1RW4zSDByblFLdkUtLTBIVHdpVWJUV0dSUDd4bEtUdkpRWVAtZ3ZD?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2026-12-31T06:06:00+00:00",
+   "id": "66e99ec906",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [
+    "광화문"
+   ]
+  },
+  {
+   "title": "\"투자-회수 선순환 확립\"…VC협회, 새해 벤처투자 3대 과제 제시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IcDlRTFFBRWJ5TDhka1VpdUFsUTdjOEh5Z09CUlpueTcxck04YjM1OTBVVnV0OUYzelY0N1B0WkpRellTbF9sSXZoSW13QkE5Q2hiWmd2eUpTY1hsQlgxNXU1emZLU2lHYmt5MQ?oc=5",
+   "source": "유니콘팩토리",
+   "source_url": "https://www.unicornfactory.co.kr",
+   "published": "2026-12-31T06:00:00+00:00",
+   "id": "96758ed884",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프 신년 행사 참석…미국 첨단산업 투자 논의",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1ZEZQRUFJUjN5Q2NzR2o4amdHU1d3RWgyYTh3cVhMejJQZEM0U3pMOXg1aWJOdEk2VE9oTkxJRWI2a1VyVUt2LWdWMy1lRmZVOTBxTTFUdHNVejB2a0hSTUppMXJUUnFxZFFBOVk5ek8zd2JH?oc=5",
+   "source": "부산일보",
+   "source_url": "https://www.busan.com",
+   "published": "2026-12-31T05:49:39+00:00",
+   "id": "9666b75c7f",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "정용진, 트럼프 주최 마러라고 신년행사 참석…AI·첨단산업 투자 논의",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HVkdXajN6VXpQTUJFUmxYUkVibG1IbDJGYXA4UWEwSm5hM3BrMXFvY1ZhVHc3OTZySjdRajlVZS0wenBpLXlzaXk3NFE5b0dTN0J2RFhmaGluTlYwMEhhZExpdFZ5cE1MNEJaQnluYw?oc=5",
    "source": "전남일보|진일보",
@@ -38248,6 +38520,32 @@
    "raw_tags": [
     "development:retail",
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 3년째 마러라고행, 이제 인맥을 성과로 바꿀 차례 : 미국 일본 대만 정·재계 이어 신세계 영토 확장",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QY0NYcmxrR1ZVcWtlVUxXeUFKdHN0T1RwVnNxb1J2NmdjMzR0amRpMzhVR0ZiUndFdzZrajAyREJHdVBweG1oNkp0NjVnVlZMcUdQVlVQSQ?oc=5",
+   "source": "허프포스트코리아",
+   "source_url": "https://www.huffingtonpost.kr",
+   "published": "2026-12-31T05:31:36+00:00",
+   "id": "5fea91a3f6",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "꾸이년은 다양한 국제 호텔 및 서비스 브랜드를 유치하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzRVVXJla05FUnpienloUWRfLVZmN1VSelFCV3FjdFVMZ3liWTJiMmNZTWN3VmhOU0pMTmUxTHpxNmdubHNlaGtIRzFhcHJIbmtKUTBIcHJtLS03WHV1VTBpUzJtWUVIT3NTNU1NRXI4UnNaaGZaRElrcjBjWGZkcXYwUC1SekozVlRxRnh3?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-31T05:23:17+00:00",
+   "id": "7ae8e47ee9",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -38425,6 +38723,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "충북 주택 매매거래 증가율 전국 1위",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16SWY0ZllvMHNmZHFadG5uWWRXMFNvdGxWQWhLVjFzLUxGVUc0a1Rad1JvTEtVS09sems3cmoxQTBidWQyUjMwRXVueTlib2RyaGpuaU1qQlpOWW1uVjMxYlRCNWtfQWRuWUHSAW5BVV95cUxNcGdta0FuM0NLSnZuc3NNbV9oSzh5MWdvSk9maGNGN3hTbFFJa0Y3VkhPV3lTWmtGMVU1UUVsU0dMZUdSbml6Nk9VaVBPTlZUMkV5Z00yblZQUDhhclVyRG1uQlBZOThMMUhacmp2Zw?oc=5",
+   "source": "중부매일",
+   "source_url": "https://www.jbnews.com",
+   "published": "2026-12-31T04:31:12+00:00",
+   "id": "b3a8456e40",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -39131,6 +39442,20 @@
    "regions": []
   },
   {
+   "title": "[유통딜리버리] 쿠팡ㆍ이마트ㆍG마켓ㆍCJ올리브영ㆍCUㆍ세븐일레븐ㆍGS샵ㆍ무신사ㆍKT알파 쇼핑",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xd1BtZkpGNlBySFN1U0VvZEg2Vi05bEdHQnlkWEtyMGMyOW5hSXNmakJqSUtnQmZTSXFiNm04OHB3SHUwWDZGTjNhY2JaZkxGbVV0ZVdRdXhrRENvSUJqOUVWZ1o5bW1mYW9wNHpUMDRfNk0?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-31T01:22:50+00:00",
+   "id": "e0e03629c4",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [],
+   "pro": "대한경제"
+  },
+  {
    "title": "[뉴스워커_신세계그룹] 정용진 회장, 트럼프 주최 신년행사 참석…美 첨단산업 협력 모색",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zMWhKYV9pNGQ5dUY0X1pFbV9DVDgyMjk0WHlQU2RXeEJacG1qWXJxaHZDcWY1WkUwX3JQUnFaYlhpaWZlaGNhT2tiQldWbW43Vk1xa2ZRNWlYbFRGQXBTNDVYTHU0UDV4UHRVNG9ndUbSAXRBVV95cUxOcjczWGtpQ1F6ZkpjUFFLYzR6bFJSVThVZm5fMGxkUU95aVVudzJ5NHZ0UW5ieURxMkFXMl8yUFZwZFd3V2NSdnFWUkVZd1RKa3NsRWlwNUx5S0Z1cUlPZVc2bXRVa2VfZm45VWZpNTVxR3M2ZQ?oc=5",
    "source": "뉴스워커",
@@ -39619,6 +39944,19 @@
    "regions": []
   },
   {
+   "title": "전력산업 도약 위한 전력거래 전문 인재 양성 요람",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JbWE2bVFvRXFIeWxaSUp2THhSWGkwdndqb2ZPVEFSeHE3S3JpWWV4QkwyRWpjcTZlQ2FSWFljdk9MbEVHZ2dXVEt2b203OTVRUFRVcU9tOElVMUw1WlNZaGd1aC10dnVY?oc=5",
+   "source": "전기공업신문",
+   "source_url": "https://www.elenews.co.kr",
+   "published": "2026-12-30T22:40:00+00:00",
+   "id": "3ddff14346",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "美 공습에 주가 75% 폭등…‘쿠바 개방’에 베팅하는 투자자들",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1MWg5YldTU3FzV2VFOVVwSU9OSW51NzBHTDFaWmpPaHVXazN2OTR4ejlVcTRhVFdpcndEWU9rT0Rza296ek9UeWU4RzI0NDZhRElaVmlveVZjQQ?oc=5",
    "source": "한국경제",
@@ -39630,6 +39968,20 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "아이텍 유상증자 이슈 기사목록",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kWm1SeDBNZktIa0duMEI4dW1zNE14U0c3dTFXLTRPYV9EWEFteEMzb2RDazJnZFVOZUJsUzZlVUs2bE1aOVBOTTQtSDJFWmstam93?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-30T22:20:00+00:00",
+   "id": "9f8c83b00a",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "공제회·KIC 전주행에 이직 고민 깊어진 여의도 주니어들",
@@ -42130,6 +42482,7 @@
    "id": "cec79a91eb",
    "tags": [],
    "raw_tags": [
+    "development:retail",
     "shinsegae:group",
     "shinsegae:property"
    ],
@@ -43463,6 +43816,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "9000피 무색했던 IPO 시장…'대어' 복귀에 내년 반등 기대",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XRF8yVWl3Q0lUWmk5VUF0YzJVQjd6TFhqV21ETG00MTVuUWQ4M2ZNbkx4VzBRX3kySXdQYkg5cUVXSG56UVZ1ODJoNm5wdURJblQ1RHYxWlhLcE5CZ2RRQURMR0ZuY1k30gFuQVVfeXFMUEh6M1ZxV0VwR3YzSXZNNW95S2JINy1ZZ0tCVVNKQzhEcUEyUVJuREI4bTZWVUJFb1lYUFVrclRxOG4zWHpVUThLWnRFaVNBUXU5dnFjb1lpWWcyN1dKMUdlOTdDVGZTQldwTGIweHc?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-29T06:40:21+00:00",
+   "id": "8364519005",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -47683,6 +48049,21 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "[신년인터뷰] 신수정 전남광주 북구청장 \"첨단산업 육성·주민주권 실현\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TdTMzaU9vS0MxSnNnTHZpRGpjekNfeVJabTZGMVhOQlFpUTBCV1ZzMFVRWnEyeWpzZ2l3ZlE2dV9vUXlvY0V6WjRjbGUwMW1TUl9fdkZ5OGR1QjjSAWBBVV95cUxOZ3hCeENsSzYzZ1FRaTBDcFlCYU0wd0JIdXZzUFk4R2VrZzViZnpoN2tIQWVRaTdpanZWZFRvQW5DZFc4WndDYzRvREg0Yjd3M0RBSnZycVRBMWJiWkIycEs?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-28T03:14:00+00:00",
+   "id": "74ae429ffc",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "광주"
+   ]
   },
   {
    "title": "‘회원 부담금 운영’ 교직원공제회, 전북행 반발 첫 야외집회",
