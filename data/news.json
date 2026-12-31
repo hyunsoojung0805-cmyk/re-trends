@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:52+09:00",
+ "updated": "2026-12-31T10:57+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,251 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2395,
+ "count": 2415,
  "items": [
+  {
+   "title": "마스턴·TPG, 명동 마이티빌딩 700억에 매각...40대 개인 매수",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkJ5MnpXMy1kOVFFLWdHZzlGbHBDRmwtOGlRUTBMNnQzc2ZuRl9zSzluT1NmMFoyVTJHOGQ2YnhhSWY2cHdERjFMSzJuYWZvV0RDbjVVR1JIWTRSNUQ5SEJBV3VRN245bTZWeXpVU0lsbmRhdnliMldpZ0pCRU5UU29LbG5td0JKenF6Y1l2R1Y1aW9SZFRGNg?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2026-12-31T01:47:40+00:00",
+   "id": "cd5142f506",
+   "tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
+  {
+   "title": "신세계 정용진, 트럼프와 '마러라고 회동'…미래사업 구상",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tZkNyRmJSSkxpNkQwaThNMW1tX2F4My1KX29lUC1nb2JEdmNqemMyQ2FvXzFETVB6NXpCSmZodnNqTndnSzRYbGwzM2puLTF6eFpyNHlZaDVPdDBuMjkyR1JaaHJnYTRnNlprZ3FKVEc?oc=5",
+   "source": "신아일보",
+   "source_url": "https://www.shinailbo.co.kr",
+   "published": "2026-12-31T01:44:43+00:00",
+   "id": "ebe991ea80",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "‘트럼프 신년행사 참석’ 정용진 신세계 회장, 첨단산업 투자 협력 확대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZEFFWGJvX25FcTd4TWEyTDZzVWdGa3UzMDNnSjlmVzJRcXY1MDg5emxvNktXdzJpTEJBQUxsWExCd2R0Nzl6UG04RmQxRWJORV9YREEtX1pZb3h4SElDOE8ySUprRG82MUhyeA?oc=5",
+   "source": "뉴스웰",
+   "source_url": "https://www.newswell.co.kr",
+   "published": "2026-12-31T01:42:08+00:00",
+   "id": "11d24789a2",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[오늘의 PICK!] 정용진 신세계 회장, 트럼프 주최 마러라고 신년행사 참석…미 첨단산업 투자 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MYmVJS1p2UmlzLWdUS2M4bWYxbDIyZnFqbHduYlNXUGhCeEkzOGNsNGpMZUk2azMtaHNlbVBZN1ktNkpMLVY5X1BBU0I0NXN0UDgtdjJGUV9LamRoUDJsci0tN2JNRndkblh1enF3?oc=5",
+   "source": "코리아포스트 한글판",
+   "source_url": "https://www.koreapost.co.kr",
+   "published": "2026-12-31T01:41:07+00:00",
+   "id": "c117d727b1",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "임창열 의원, 구리 수택A구역 민간 도심복합개발사업 주요 현안 논의",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXQ21Zazh1WlAwcFpqUktBSGxPTWNscW0wdkZLa1Z5eWdnYXdOVnRyeVE3WkVUS2tlWm1NWUdiVjVNSkhMM3J6MXg4U2hpWkJFNGtlVUh6YzRSV2FKWVJ3Q2dWSkgwdGFfLWZJ?oc=5",
+   "source": "서울뉴스통신",
+   "source_url": "http://www.snakorea.com",
+   "published": "2026-12-31T01:39:04+00:00",
+   "id": "3e1f0c2a38",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계그룹 정용진 트럼프 주최 신년행사 참석, 미국 첨단산업 투자 확대 논의",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yY2Yzb0cyMzRZN2U4ZVd0dGNVVjk5Zjk4Ul9BbEdxT19qUzJWNnNRczlmU1ZKRHEzSm9TUWdMNUthVldRR0dETXBPUXZzb2t6SE5EWVRsZWx1em5iNGdBc3lDV1lVRUNjTkFRY19LUEhwMFU?oc=5",
+   "source": "비즈니스포스트",
+   "source_url": "https://www.businesspost.co.kr",
+   "published": "2026-12-31T01:38:16+00:00",
+   "id": "2299cc74b5",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2027년 숙박업 투자, 이제는 모텔도 유형을 선택해서 사라! - 이길원",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81OTAtNGhFZU41eXV2M2FKd0lFTjVyWTdrV3ptbmVJSEIzdWpGVk9sSnI3ZVlXTUs1Q3NRLThTVzlhUTVqajJBbkNuTmI3TU1wUE9NN3B6Y2Q2N3JqVFVYNXdEZEhkWlZhcDJmRkFUQnI?oc=5",
+   "source": "숙박매거진",
+   "source_url": "http://www.sukbakmagazine.com",
+   "published": "2026-12-31T01:36:15+00:00",
+   "id": "8b3facbe1f",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 트럼프 신년행사 참석…美첨단 산업 투자 협력 논의",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vbXBneXR0UG41QXBHRmF1enFiQ0xCTnU0LWx6S2NEdEpudmh2T1hGa1J1T0xOOXFURFh6VEJsNGp4dDVpazRLa3JDOU9oSmdvNHd3aDZaR3UwUQ?oc=5",
+   "source": "아주경제",
+   "source_url": "https://www.ajunews.com",
+   "published": "2026-12-31T01:28:32+00:00",
+   "id": "c468858983",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 트럼프·일론 머스크 만난다…새해 글로벌 투자 행보",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOWhxcGRDMy1Dcld6S0tUVFBZd1JZc0VPdUhkQk43Wk13QjlCYkhEMnVKTmpqdXdDUGR3TjM3bmNSZTVwUWZRUy1qZHNaSXp5b0ZPVFdyZnVmOWxLZTRlcjM3MlRleVdO?oc=5",
+   "source": "키즈맘",
+   "source_url": "https://www.kizmom.com",
+   "published": "2026-12-31T01:28:24+00:00",
+   "id": "a7fecfef98",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "10년 넘게 외면받던 랜드마크 부지, 마지막 퍼즐 맞췄다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UaThJc0hlS1hONFFGUzNlYjBWLUxrU1o0WmZjM0hwMklSSEdOVHY3ZmxTcWVJUDY4X0lTMlNKbktraEpENUF5VnZuR2JNRi1OMVBhRVFKWGoyeDVVVUd6aC1YQk1qRFMwY3A2OTdtb3pHUGxI?oc=5",
+   "source": "부산일보",
+   "source_url": "https://www.busan.com",
+   "published": "2026-12-31T01:28:09+00:00",
+   "id": "8089754ff9",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 유통 넘어 미래산업으로..美 첨단산업 투자 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SWE40QTJETlJzVzZ6QXdzQTVOUlhmcHFfYnlhT2gyUGtKZ0hORzBlV3FVU2hrUk04Umd3dXhLVFk3bGJIZEtCbXAzbzN1VU14OHc?oc=5",
+   "source": "한국정경신문",
+   "source_url": "https://kpenews.com",
+   "published": "2026-12-31T01:13:41+00:00",
+   "id": "6ece5a2e52",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장, 트럼프 신년행사 참석…美 첨단산업 투자 보폭 넓힌다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEN0xWSlFsMGp3QVNtUV9jczVXSWp4b1RaNzFMUkh2dVJWOWhfWFV2eFQya0dvMmlEZlhQQnJzOUgzS1JOaDVLYm81TUxoM2VlUzB3WmJ1aGhTUFlHd2ZRUFdpRlhORkhqZ3F2WFpVdFRmbGc2?oc=5",
+   "source": "파이낸셜포스트",
+   "source_url": "https://www.financialpost.co.kr",
+   "published": "2026-12-31T01:12:07+00:00",
+   "id": "651afd7d8a",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장, 트럼프 주최 신년행사 참석…미국 첨단산업 투자·협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55Z2FyOUxZRXRGMHFFd1JwZ0pUVUZoTE8wdW5IWWhEd05NU1lGOHlSbHh3OXUzUnhrUGpYMm95T3RqdEl4M1lxUW5LR0ZQUmpDZFdQelZxMWxiVENkNkVpWGdzU3N4RW5YUklnVEpRSQ?oc=5",
+   "source": "이코노뉴스",
+   "source_url": "https://www.econonews.co.kr",
+   "published": "2026-12-31T01:10:00+00:00",
+   "id": "b70c893df1",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 트럼프 신년행사 참석…사업 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOVQ1QVlUOUpUdnNrSDJjdXkySmo5dFVpT21VU2h3MENBcEhKbjY1WTQ4cmNjQjN3OXVvS0xaLXVBbFVtREl5bXgyTE9jQ3g1eEgxVzdaX0I0TE1ndHhfV0hGdmlEeUl2R20yaGlYT0FLZDJEV05CRkEzVDNiYkNDYlYyaXVJbDFXZ3JaR005cVU0OFZHTU1WaHk0SkxzM0QtbkNCMnVVMkJZTi1idE04bU56N1pFWDRWWjF6SGRiWl85OE82akIwRFJycGgyTTZUa0hSVXJhcGtCaDlmMUFlLVRYVHpOUlZQUFZLMmJLaG1uOFNMLUN6cWFSUHl5THJDN2pFWVJPbHZuQ19WT1hUeVE5Z1JjdTg?oc=5",
+   "source": "데일리안",
+   "source_url": "https://www.dailian.co.kr",
+   "published": "2026-12-31T01:09:00+00:00",
+   "id": "65cc3fa328",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 트럼프 신년행사 참석…美 첨단산업 투자 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WMHk1REpCQ1ZtbE1YbU5oMzZmZ21OUEw0S2pWbXU2am9qSlpyVHc2N3RVcGkycEtBSWNjUTM1aUZlb1NsSlpCamtwT0pwakVzVHMxeHZKcWExVlJsUzcyRU5CRXk?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-31T01:05:25+00:00",
+   "id": "fee4ef00d0",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "지방 AI데이터센터 전력 규제 완화…대규모 투자엔 특별보조금 [2027년 이렇게 달라집니다]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3QWh0RUMtWG1BZ1FNWW9KWjBlWEpuamxDdTNYLWplMnFSRGJiaG5XTmYxbVcwUGtYWm5QWGdRTmVkeXN0TFhvd1FJakpOSlhod2fSAVNBVV95cUxObkV5cEY2M05Sb1ZDWG1vNWpGZXl0TENiODFiVkw0ZDFSUHZ5VHVfSFhybW1ZYVF5VktHbU1CX3lSTWdfUURXLWJUdmxabDVNdXNwQQ?oc=5",
+   "source": "서울경제",
+   "source_url": "https://www.sedaily.com",
+   "published": "2026-12-31T01:00:05+00:00",
+   "id": "e9c26bddf8",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "'부동산 PF' 부실우려 여신 12.3조원으로 다시 늘어",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0aVI1eXlJeUxlYXQ2aFR2NkRkZzlUTTBHX0pmdWF0cXZ5TTM5NmRuRDcwQ1dsSnNGcjBLRmZlcDB0SVluSUdYcmJZZEYxbUVEMWRsU2tTeS1meDVoYThEbW8wUG5sSHV1?oc=5",
@@ -292,6 +535,23 @@
    "regions": []
   },
   {
+   "title": "[서초구 고속터미널역 역세권 활성화사업] 고속터미널역 20층 업무시설…공공기여 495억원 전액 현금",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Gb0o0RUNfcWRURXluNzAtaTEtTy1vdmZjVGs5Q1hZZ0paY3lDamh0dWhaWjhLbnp0NEJqd2RCak1QMUR5bXY5Y0R5NUVrdVVNTXBKN1ZLSFcyX1hqeFQxQUNEYXZpeXY4c1hvZXB30gFwQVVfeXFMT2p3RmFVSDZZN1JHM3pOUW5ja3I4S2RUVHFzMm9UREVqWXBmNFlqODFteWVfSGtmTl9aM0laVy1jZHFCeVE0UWRuYThZbU5tbnp5SVJwMjRhQWgwLUNyNlFhVlJxaDREV1l5TmhvbGhDNg?oc=5",
+   "source": "한국도시환경헤럴드",
+   "source_url": "https://www.kueherald.co.kr",
+   "published": "2026-12-30T22:00:00+00:00",
+   "id": "3073bf24b5",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "서초"
+   ]
+  },
+  {
    "title": "CBRE코리아, 자산운용사 설립 추진",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vS1hpZTBPRHVweVdiM0sxNW1LSjJOQmx0Y2FrOG1NSzJuZEZwRnFRQ1hKd0x1RlVERm1MUnRXamFxWGNWRk5GUGNIOXdkSXZSUmRVZEJiNFRDOEE?oc=5",
    "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
@@ -504,6 +764,38 @@
    "regions": [
     "성수"
    ]
+  },
+  {
+   "title": "엣지 넘어 하이퍼스케일로 확장하는 마스턴, 디지털엣지와 파주서 수전용량 60MW 규모 AIDC 개발",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hTDhGOVVhTkdqbXJBNVBPWFAxOUlnSENZbkhRSjAtX0ZsUEtMcHQtWkVQbDZGV0xLNVJqSldHNC05aERIUHdoRXppUU9DMDBGaV8zNHFwXzNrSEk?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-30T14:35:01+00:00",
+   "id": "0253a4192b",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
+  },
+  {
+   "title": "찹쌀떡 한 알이 앵커가 되는 시대부터 주요 소비 주체로 자리 잡은 외국인까지, 2026 리테일 부동산 트렌드",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZWWFYMEFaUFVsSThLQTBhWXVKQjRrYXBZYVE0Q1hLdWxQemgyTDBYcEhfUEF3X0VKWDVYNGdzbjhaOHh5WkNkMmdwWV90NG9KV2VzTGcwd0xMMFk?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-30T12:18:20+00:00",
+   "id": "54a183fab0",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
   },
   {
    "title": "서울 역세권 민간 도심복합개발 용적률 500% 허용 > 뉴스",
@@ -4004,6 +4296,21 @@
    "source_url": "https://knewsatlanta.com",
    "published": "2026-12-29T13:14:36+00:00",
    "id": "6c98c81f1b",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "국토부, 2030년까지 신공항 개발 등에 16조 4,000억 원 투자",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81ajl4OVlYV0xJUmJPYkc5U0doLTZBeEpPY09NLUxkQlNFWGtFd0F4UmdOWXhWX1pYMzBjRVhURXBfaHFNT21OQ2JZbkJ4bnRYNUs1MGdEUl9qeFhBbmZyTGZvTU1peWVqckpR?oc=5",
+   "source": "물류신문",
+   "source_url": "https://www.klnews.co.kr",
+   "published": "2026-12-29T11:19:08+00:00",
+   "id": "e20506f477",
    "tags": [
     "development:logistics"
    ],
@@ -37302,6 +37609,435 @@
  ],
  "hidden": [
   {
+   "title": "\"쿠바 아바나에 타지마할 짓겠다\"…트럼프 30년 꿈 재조명 [美, 쿠바 공습]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWZnBOZWhMNjhFcUxyNHpJWWdtMkllcm1wZms1OHk3SHBVN3FwdGgwZUVJdnpjRkxsMGZ2eFdxXzk1S1FieXJnOUY3OWhtN1QyZjJ1alktd3UtZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-31T01:49:48+00:00",
+   "id": "480ddd632b",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 트럼프 만난다...美 첨단산업 협력 논의",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SYTBpTUs1V3N4b296dHNjbWV0LWJyMXphejBYT2Q2VmF1S2QzeDI2U1BXS0s0ZnFYeE9RRGVRWDdKUHozZExFN1lrcWlQVmNERTctSmlvbHQ2VHZzbEZDWTlLbzFXS2ZYUHRwTTRISQ?oc=5",
+   "source": "이코노미사이언스",
+   "source_url": "https://www.e-science.co.kr",
+   "published": "2026-12-31T01:48:33+00:00",
+   "id": "a00a7942a5",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 마러라고서 트럼프 대통령 만난다… 美 첨단산업 투자·협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xY252QjRJYzJYVGxEd3Rja0gyYlRnV0tlVE1RbEkzd2RIMmpzMDRBUzRYY3VIelFacmNoV01BUDBCOUxVeVRFZnYzYjlhOENqMFA1MkpiYzZQZw?oc=5",
+   "source": "브릿지경제",
+   "source_url": "https://www.viva100.com",
+   "published": "2026-12-31T01:44:00+00:00",
+   "id": "9c829d3d61",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진, 美 정·재계 인사 만난다…AI 사업 협력 논의",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Sd2hRSlNXT2R0UXI1TXJxQVh6Y0dZT2l3a01Qek9HQ2JWVkhSVFF0QnpxQ2JQUGJmTHl2Zm8xbmZQX3VtOU5pVXFobE01VnhYSXRaRGRBMS1ZUTRDeVB1cVRqV2tRbU9HdXd3?oc=5",
+   "source": "라이센스뉴스",
+   "source_url": "https://www.lcnews.co.kr",
+   "published": "2026-12-31T01:42:44+00:00",
+   "id": "e1d7aceaf8",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "마러라고서 판 넓히는 정용진…美 기술·亞 자본 잇는다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5NDZFVmNWZ1ZLQTZkSjhaQ1RlSFE1RUNXS0dQRXlScFo5VUxleHozNnlzeVRtNFFSamREWm9jRjVjYW5ndDZmRXRjcXBERlJxbUpIdHFNd0VqY010TDZEWVk1YnJwWncyejlZOWlB?oc=5",
+   "source": "아시아투데이",
+   "source_url": "https://www.asiatoday.co.kr",
+   "published": "2026-12-31T01:40:28+00:00",
+   "id": "9f2a5746c6",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 美 트럼프 대통령 신년 행사 참석",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mOTk3WGg1anktTGQwS0pDQjVyTW5HMl9QZ3Jfa19lRkxxRXFLTU5nbFQ2TGk1SDIxeEhUQk1sNDlEM2dkbkstbXpUS2hnRHZMSzYyby1IQW5xVlpqU3J6aWZnMENidVdqMW5VRUJWVHFwTHg4VWNDZA?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2026-12-31T01:40:00+00:00",
+   "id": "0ae50b4564",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "트럼프 만나는 정용진…美 첨단산업서 신세계 미래 찾는다",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDMyTXNlbk5ObFpxV2NDdEVWUTR0S1VoRUZpaWpmaGVTN0FKcWdhNHNOT0twT1pCWUpJdTVJdkFQLTMzTHREeTk0NzQ0dG41eng5X1B5bXNWMHZGUjhaMFJROGdOMlRfVlZCVVNHOExGLXpwWTAzc3Ffa0xGOFE4eQ?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-31T01:36:57+00:00",
+   "id": "213ccee15d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "구재용 서해구청장, 출범 이후 첫 신년사…‘원도심·신도시 동반성장’ 청사진 제시",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OOFQ3M1FCSzRsMExubUFQV1ZZMzYxMG1sVjdibm8tSFdERmZxNWtjdjJKeXc0YjVzVzlfTmVnVEltTFlwbjNMZS04ZHNxWUY1Ti0zY1AwdWR6YjNJVEpwaHJrTElMZk5BMFhGZ3BvdGtDQQ?oc=5",
+   "source": "스포츠동아",
+   "source_url": "https://sports.donga.com",
+   "published": "2026-12-31T01:31:38+00:00",
+   "id": "527a3be292",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프·머스크 만난다…美 첨단산업 투자 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XWDJTV1JDLU9zcVVXNmJCZlNZeUhxQl93dEtQa2tKdnhudGtuRHJNTDJxenBwc1pPTDNfVExKNUxhTmdta1FybGg2SnpIcWZzbGkteXdYSmtFUm5RZmdnV1JzUV9CSUhrVUpxS21B?oc=5",
+   "source": "이슈밸리",
+   "source_url": "https://www.issuevalley.com",
+   "published": "2026-12-31T01:29:50+00:00",
+   "id": "f314334e59",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진, 트럼프·머스크 만난다…美 첨단산업서 신세계 미래 찾는다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbTlQVGRHY25kZGFxYVdlYXM3eUlHTVA0UjVWenh4VjRENUdRRzZjdEtTbl9QYTZTbW5vXzZoUHRKRjRuSEg2RW5ienpOeWFCaTk5VmxJelhLd3dlTXpLXzh4dk4wUU51cWR4LXJ3?oc=5",
+   "source": "뉴스인사이드",
+   "source_url": "https://www.newsinside.kr",
+   "published": "2026-12-31T01:27:32+00:00",
+   "id": "e57c3e29c3",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프·머스크 만난다…美 첨단산업 투자 확대 논의",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96T2FVaHVTRDBQS1JmbjNUdHVId25pdmU2Zk9DV1VoanJRbzF3ejlSYUxvdTE0Z3BDQ3pLOTNhQVpwcWJJNkJGbGNVcUFFbHZGWWNJX3ExeXhWUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://www.fnnews.com",
+   "published": "2026-12-31T01:27:22+00:00",
+   "id": "857defae2b",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진, 트럼프·머스크 만난다…美 첨단산업 투자 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OOU5vcWhIalhLbEJZUnQwbURNaWhfbldsbDhicEJTVmpQc0V2QVBIdWFyMmZSX2lyZ3NtdEoyUThQbHZUblFDWG5RRXljUQ?oc=5",
+   "source": "전자신문",
+   "source_url": "https://www.etnews.com",
+   "published": "2026-12-31T01:26:30+00:00",
+   "id": "2d6c828edc",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진, 트럼프·머스크 만난다…美 첨단산업 투자 확대 모색",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yS2UwbnJOMW56c2hyV09wWTVpcFJuUTh4MThtOF9xRzdNc0R5WE5TUEhnaGNXLWVzRjF6SVhxemxZb0ZsWjU1dXBleGx6dHVZX0VaZ2hNek9GUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-31T01:26:02+00:00",
+   "id": "3db34c7041",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프 주최 신년행사 참석…글로벌 협력 확대 모색",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HUGNqa2R5SXZMLTQzRG9HNkhpYjRpLVMxVU5CcWdVRnhXdERUZGhIbUZzS0tOc05GRkgwY0RRWF9pUTNOSmEyd2hVc0Z2eTdqXzBBSzFGU3hGSTJVZlE?oc=5",
+   "source": "뉴스투데이",
+   "source_url": "https://www.news2day.co.kr",
+   "published": "2026-12-31T01:26:00+00:00",
+   "id": "e5befb766b",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프 대통령 주최 마러라고 회담 참석…“첨단 산업 투자 논의”",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NZFpLcjFyWWh6cldEVDFMcXBpNDJ2Rlg3VlBSZ0tkcVZaVS1lN0VMZ1A2NGJ1ZUVRaXI1Z1FMa19xWjNGQlM3SFdUbkZLaXppb3dncFBQLUVSanpFRldfV0RGTk9VbXVJNlHSAW5BVV95cUxOS3NIYUpEeE9QR0Z0N3J1eDF5QTFiRG9ZSjlGTjdNSGV0RFlFQ1JGUzBXT0tsd1pvMldyVTlxY2FNZTFTWHpybUZkZGdBN09vS3Q0M0lRZDdjeEs3ZW9UVm8zNHN5UU9vVFpETkF6UQ?oc=5",
+   "source": "파이낸셜투데이",
+   "source_url": "http://www.ftoday.co.kr",
+   "published": "2026-12-31T01:25:12+00:00",
+   "id": "808bc5ab2d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 트럼프 신년행사 참석…美첨단산업 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMUDFQQm5TZzdtQkltNnUycV9CSjVDWGExdmI4SmxUVF81ckZIbGU0MmJ0NXRjQjJoNV9wVHMzR3NjdTJGUlRvNWJ3VUJ4Sml4MTNmbWdhc01taHVaZUd4ZkdEbjVwQURmNTRrNmVSbHM?oc=5",
+   "source": "위키리크스한국",
+   "source_url": "https://www.wikileaks-kr.org",
+   "published": "2026-12-31T01:25:00+00:00",
+   "id": "a65f5f27f1",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장, 트럼프 주최 마러라고 신년행사 참석 … 글로벌 협력 확대 모색",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NcC1ZYlRZaFdDenhwNzAyQ0NLS3RtU3ptWkM3cUZ1bnlhNzB1MkhsYlVjd2d4UlR1QXNYRVVmNTJXdzZkdWhNU0lLWTFIc0JzSnFKWWFUbzhodmxveWZYRnk0MGszVzhJanVYeQ?oc=5",
+   "source": "워크투데이",
+   "source_url": "http://www.worktoday.co.kr",
+   "published": "2026-12-31T01:23:57+00:00",
+   "id": "91f966cafc",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[뉴스워커_신세계그룹] 정용진 회장, 트럼프 주최 신년행사 참석…美 첨단산업 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zMWhKYV9pNGQ5dUY0X1pFbV9DVDgyMjk0WHlQU2RXeEJacG1qWXJxaHZDcWY1WkUwX3JQUnFaYlhpaWZlaGNhT2tiQldWbW43Vk1xa2ZRNWlYbFRGQXBTNDVYTHU0UDV4UHRVNG9ndUbSAXRBVV95cUxOcjczWGtpQ1F6ZkpjUFFLYzR6bFJSVThVZm5fMGxkUU95aVVudzJ5NHZ0UW5ieURxMkFXMl8yUFZwZFd3V2NSdnFWUkVZd1RKa3NsRWlwNUx5S0Z1cUlPZVc2bXRVa2VfZm45VWZpNTVxR3M2ZQ?oc=5",
+   "source": "뉴스워커",
+   "source_url": "https://www.newsworker.co.kr",
+   "published": "2026-12-31T01:19:40+00:00",
+   "id": "05a6d1991f",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프 신년 행사 참석…美 첨단산업 투자 논의",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiS01PWlRrLXY2SE9adHlkeDYxSm9vZzZTT1hNNXBOMW1ZQmVqR1RRZTdJcENESjBQTHZpXzBFV2VQSVNmMzQ2SE85YVJHUDdNNmdpTVpUN3NWYTDSAWBBVV95cUxPZUQ4OXhYVjhFUzBWUHh6Um1QM3pSd3N1WXB2QS1lWEZQdHBpem43MGNHWUthRjNNNW9KQndIOGh4ZHJpSEVrVzdxb2ZzMmd1TWw5dTBCUjVoTVRUS1J4Y3A?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-31T01:16:51+00:00",
+   "id": "85c45e0b9e",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진, 마러라고 신년행사 참석…트럼프·머스크 만나 미래산업 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tV1ktS2V0WGlxZV9tdjlMam0waWxUdEN0bk0xVllUaE5Say1WVXlJQWZhaHRSdzNxd2xBcHZvS3lvS2kwaDdPZ293Zl8tMHRvdTRyclJXMjJ5ZndVMnVv?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-31T01:15:11+00:00",
+   "id": "ba6d04920d",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프 대통령과 美마러라고 신년행사 참석",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTkh1QTF3TzFHN3dJTEM1ZkZoZVN0Q3NGTUlRcnF0MnlpdjNKVl9NZENFdEVkMXUxUVJUNjd3bUxneDZTajRQT3JUZ0Z3ZmZCQWZ6RDBR?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-31T01:13:56+00:00",
+   "id": "1f27c4f65a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 트럼프 대통령 신년맞이 행사 참석 위해 마러라고行",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdzJ1VHZQV2NkTnEwazBxVTdlY0RNRlNudEcxa0RLR3RsUzVUUzR2TTZtd2QycWNDLXpvVlYyaVhnX29SY091OXJSRUZJVEVORk5QVUFCcTZoZmNtSWVsQmNUTkJMdU8xSTBj?oc=5",
+   "source": "서울타임즈뉴스",
+   "source_url": "https://www.seoultimes.news",
+   "published": "2026-12-31T01:13:15+00:00",
+   "id": "d038d69779",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[위클리오늘] 신세계그룹, 자주(JAJU)(12.31)",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iZnNtTVNmV0VUNDc5NGQtcW1hMDZjUUhZVnVWVzEybXdrZmRGUkV5ckhDdUcyOWEwbjMyZlJlVnpRUmFUQmhkdkZPNDlTbGtBVFdoWTkyUlJ1X3o2Rnp2MmFRa24wWVczR1NHNHJn?oc=5",
+   "source": "위클리오늘",
+   "source_url": "http://www.weeklytoday.com",
+   "published": "2026-12-31T01:13:08+00:00",
+   "id": "c441fbade0",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진, 트럼프 신년행사 간다…美 첨단산업 투자 확대 논의",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PdVY5ZDM0Nm4xaXFwNnRobHRzS3ZVOG80VWNJdTFLV29JN25RRURsaFVyOEc1eTcyRjNab2dFYThiV3QzSFF4VWRMaUZDV1hKUllsYUVxRXBUYThPYXZuQnY2aGJ5R2xYYWE2czZOTGc3UQ?oc=5",
+   "source": "KB Think",
+   "source_url": "https://kbthink.com",
+   "published": "2026-12-31T01:10:44+00:00",
+   "id": "e264ee7b61",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계 회장, 트럼프 주최 마러라고 신년행사 참석…글로벌 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFdNWVFiemdiVkZJUDViLXN4bV9wMlZLNlJESXZVUWZfYl9jVmxLWm90TnZDbWtIMUtuV0pzYnBCbEZRTlJwN25SM1lreGlYWmFNeEVLNy1SRTBXVHZhODdLNGlhLU0?oc=5",
+   "source": "이로운넷",
+   "source_url": "https://www.eroun.net",
+   "published": "2026-12-31T01:10:29+00:00",
+   "id": "5959030754",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진, 트럼프 신년 행사 참석… 美 첨단산업 투자 논의",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaW90V0QyRjhoVTluNDVZTnN4dlo4WWFYNG1YcXpnbWx4bWM0NS1jQkFYYUpiRHo4NF9VYXREb3BBOFpPZ3I1WTFvYUJCT1d5Nkt2dVp6Si15Y3JEZ2RoUGtjSHZVRTcxWjJnbW1LUlFKdVppSm9qeUQ0OGZkMTZuOGI1cjFSdmVZc1HSAZ4BQVVfeXFMTmNtUmRwV3BwU2p6UTFnUEg5TVJCN0Q5MmVxNHVYc1EzZlNNU01fMllTeDdRLWtMejJ1OUNudmtjbE5QMm1GeXBCd3NZd0QzbTczcFBIQ2praGotV3hDOUttelFQZVc4QlQ3Yno2Y2xld21Qa1JzcU1NTko3OGhMSHYxUkFKRnVMN29IRWVlYVNQLUREdTJmMFY1eU5tQ3c?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-31T01:08:00+00:00",
+   "id": "b799e327ab",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프와 마러라고 회담...美첨단산업 투자 논의",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuSmhGdUFsUDd3SnJfZmVlak5xQ1Nnd0sydE9NdFdwU1FLRVpQNmtUOGRwT0prLTFFV1dwNmRPUkpmNnQ0MXYzNDZMdm42clZ6VWZERVZPUXFFSF9xTzN1TlV1cWozZw?oc=5",
+   "source": "싱글리스트",
+   "source_url": "https://www.slist.kr",
+   "published": "2026-12-31T01:07:03+00:00",
+   "id": "56c0aaf58e",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장, 트럼프 주최 마러라고 신년행사 참석…美 첨단산업 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mbU5Vbkw2V0kxQWtGWGh5QUFJWl96QjJyWXFYc1h6Nnppb2FEbGdzejhfOUdPZjdSeWRLd0R5U0Q1a2tiZDNRV3hzTFk0VENDVWZmSTJFNnkwamo1LTdBWG42VlFTR3pScUlvRDJSWUhCTWc?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-31T01:05:53+00:00",
+   "id": "41af7ccc9f",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장 “美 혁신 기술과 아시아 산업 경쟁력 잇는 가교 될 것”",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yRE0zLXVPeUxYdzNoUG5XZEY5RVliYXR0TXI1b2tSWXdZNk9lM2w0WUt5ZnBMYWktd0l0TXNJQnNLaVBJd2ZOWDBUOHRMWGlCb1E2djVXWjcxYlFfNENqaEs2ZXE4aDhERm9CbXA4Z9IBckFVX3lxTE9VZXE5RlBGaUJMUDgta0FoRDFISDVJZFpMR21RSFJSVnE2WmdweWJfa1VuUGpuQklsUEk1YkFHYmNpOHpJaS1MejFhLU9pNmJueXl2RHZ5Q0F1ZTMtN2ZrRWZJRk5fQzdkeXo2SnlaYXZmUQ?oc=5",
+   "source": "팝콘뉴스",
+   "source_url": "https://www.popcornnews.net",
+   "published": "2026-12-31T01:04:42+00:00",
+   "id": "e5a5b27dd0",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프 마러라고 회담…미국·일본·대만 산업 협력 확대",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13clc2MjVnZjI0dWs1YzBfS2ZGTzNyZjB5NFZLcEdsZHVTYmJSSzhlSU5GQ1VsQVptOHRSZmRTckw5emVWc1ItemZHdG0zZnpZUnZtbkpJRWx0NUNvY3p5MFBRU2R4N01WQ1pEWGMyODXSAXRBVV95cUxQeHlLcU5tZGhldEpEajNOcEpXT25STGVwRnRNU0IxR3JRNld5aEdiem9uOXAyX3YzdGtfZWxEUmdRVHE5NDEtRzNFSkUyM19UZjhReE1YSzZnenpndlZuRVdOZ200UFRkdV9oSElHSmhFOXVOMA?oc=5",
+   "source": "더페어",
+   "source_url": "https://www.thefairnews.co.kr",
+   "published": "2026-12-31T01:04:31+00:00",
+   "id": "90899d99b7",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 회장, 트럼프 대통령과 마러라고 회담…美 첨단산업 투자협력 논의",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX2FlTjFQZW1tWXZLWTByRy0tYmtIM3BXYTdUS3BYVWJJUXJRZzJldGZmbWtKT1RlQ2d6TW14cUpuTXk5VEFGNDZzVnNUWlNud21ZcWNSeFFMOTN4SG1BM3NuU0s4YkhZblhvVzJHUGZuV3JvUUJxVVd4MkZUYm9oUXBCWkFmOFNZUE1r?oc=5",
+   "source": "글로벌이코노믹",
+   "source_url": "https://www.g-enews.com",
+   "published": "2026-12-31T01:03:35+00:00",
+   "id": "c8200a6432",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2027 금융리포트/환율下] 수출보다 기업·투자자 수급 둘러싼 고차방정식",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcW5nZmZWbXhkQi1JcEdVaDdVbEVCX1dEemt1U2lOUVJGb1FPYm5lVnFmQVp6cHRsRWlySkxicnc1a2c3NWVNR0JSUHp4OFZfYW9YcjZSTDgwcUVNRnpTS3hRWl90dDEyaFE?oc=5",
+   "source": "서울파이낸스",
+   "source_url": "https://www.seoulfn.com",
+   "published": "2026-12-31T01:00:00+00:00",
+   "id": "f52fbff6b7",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "다이소와 골목상권 놓고 한판 승부…이마트 '와우샵' 초저가 시장 공략",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5czlOY1o5VGJwM3BwYllNSDhpaWlTMWFHWVRXNlJpNzNTai15Qmg4NWJDS2lqM3VWNXA0MEtwRm5TZ045U1ZCRDJNM18zVjJlWEJEckt4bld2cHRnWldKdW81cnBybXZVZ3c?oc=5",
+   "source": "Queen 이코노미퀸",
+   "source_url": "https://www.queen.co.kr",
+   "published": "2026-12-31T00:48:42+00:00",
+   "id": "e5b46f20fd",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "설 선물도 ‘웰니스’가 대세…이마트, ‘자연주의’ 선물세트 확대",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQT2lFSE1XbEFkRWxmVzVTLTRsTTZreEprT3RBenpfQXN2QUN3YlJmYVMyajlScVFmejZlckRhQnkwWXI2OEQteF9OWmJ4ODdlTVI4UWd3?oc=5",
    "source": "헤럴드경제",
@@ -37341,6 +38077,20 @@
    "regions": []
   },
   {
+   "title": "[LP Radar] 성장금융 혁신성장펀드 GP 선정…자산운용사 9곳 독식",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOclhEZG50QmJpR2NFejJEVF9MUWY4MXRTd3hnbWdQb2k0MzVCX3ZmV2RjM1ZrZDBVYkRYRjU4NW5kakpiaUVTekhnZjZfV0FIQV9meS1WX0JuRWhqQUtOU1FQRjJ4emwwQzFXSVNnSzVhZVdwN2toVzJ2eS1YYmxpTXZtUjFxc0lw?oc=5",
+   "source": "더벨",
+   "source_url": "https://www.thebell.co.kr",
+   "published": "2026-12-31T00:02:21+00:00",
+   "id": "9462e151a6",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "더벨"
+  },
+  {
    "title": "[신년기획 / 유통 3세 경영本色①] 신유열 사장 체제 출범···롯데 미래 성장·승계 기반 다진다",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWTB4RUtlM3I3LTRucjNMY0JnUy1valF5SnotSFJNR0JHdVRzSnd1cC1HU2V5UFVyd2FLYUFYanBpQVdRY1NNMndvMi1oYWxFRUtjYjlqUHhTeS1oS0ZTOVNxZF8yREV1eXc?oc=5",
    "source": "서울파이낸스",
@@ -37365,6 +38115,20 @@
     "development:logistics"
    ],
    "regions": []
+  },
+  {
+   "title": "2026 머니스토리 결산",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IMEpoTWN2RzVJSGVGTXhReXJVYzdsSVFBMmhJR2lGQ2pKa3AyRkVfOVl6Nk1NU0N0dG05WUFXcVp5dDl3Nm8xTE5aRjlnUk8tWlBPSmdMUjlNNzA?oc=5",
+   "source": "네이버페이 머니스토리",
+   "source_url": "https://story.pay.naver.com",
+   "published": "2026-12-30T23:53:31+00:00",
+   "id": "c293c9b290",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": [],
+   "pro": "네이버페이 부동산"
   },
   {
    "title": "맥쿼리인프라, 잠실 스포츠·MICE 복합개발에 8000억 투자",
@@ -37964,6 +38728,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GWnZGQWdKMkJFM3RMRVRCVWZqZFphMHUtYmRUeEp3YVhTbWM5TmRDRXpiSloxUFY3SjRJcFJHdXFnazdlNHBhSWtudGFocmp1Y1NyUVBZbHo4Zw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-30T09:00:15+00:00",
+   "id": "38b451eed1",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
