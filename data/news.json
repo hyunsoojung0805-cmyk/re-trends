@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:15+09:00",
+ "updated": "2026-12-31T22:14+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2510,
+ "count": 2514,
  "items": [
+  {
+   "title": "인도네시아, 8% 성장 목표 달성 위해 데이터 센터 투자 가속",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQQmxGc1gtN3hCa0lFTzIwYm0zUU9KR0VGb25sdENhVkZFWGhzQzhVVzR6OGg4aTBlT1VMTmN5LXJZSDdSaC0tbFNYT2JPaVlySms4b2xiUWIwMWlVZ2d5SkdrejlvVDQxNnZtMEhnV1hJUEJ6c09sU0MwNlc1dXBoWE80UXBEalZpTUFBZ04tSXVQVEw3OTAtYVNfUDlmSmZJbzZzU2lmUnBQR1MwTk1PZFZjX1hPc1JXVFJJOGV4M1JQcXhaczN1dTg2VHBRUC05cllIblZ0eWRiOHNDb2FGMnFuOFFpZ2tkRENlZlJYLVpZTDJnNnpScEVzb3pHdnREcmlTcnExd3k2Ukw5alNKRlhOQlFsTC1SamxPVXNHRTNleDJvd3FGbXllT0J3Y1VOdmctSDRrRDFxeDhmYVJteWJCWXBmYzlObmd1NjBTdUliN1Z0ZThNYTdoLVFLcGdpRVdOQ1ZZMEFUckZY?oc=5",
+   "source": "IDNFinancials",
+   "source_url": "https://www.idnfinancials.com",
+   "published": "2026-12-31T12:30:00+00:00",
+   "id": "32106b751f",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[영웅시대] 트럼프 부동산 야욕이 쿠바 공습 동기?…30년 전 연설에 담긴 '아바나에 타지마할' 30년 꿈",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fVTlZcEFKOFFOM3JJUEpxU3RVelRyMlRUb3NxRjEwLVBwcmRLUUV0UFpOSG5WcXhzbVR6ZE5tU2xKcS1iMDVWU0JXLTlydFBrZHZLY3F0dFp2dW9jV0FORg?oc=5",
+   "source": "뉴스스페이스",
+   "source_url": "https://www.newsspace.kr",
+   "published": "2026-12-31T12:26:17+00:00",
+   "id": "19fc2f0cae",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "[신년사] 성용순 대전 동구의회 의장 “공공기관 유치·역세권 개발로 동구 재도약 견인”",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XN1drREg1ZVBsbVg5cFpOdklUbWtra3dWbWtYUzFIRmFCU1JIU1VEMGRrTEVkbVlIUF92ZTJPMnBoNXE1WGxNSk1UeEI3Y3Iza2t0WURYSzFpQ0ExZi1UT2FIQnFGUQ?oc=5",
@@ -290,6 +320,21 @@
    ],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "소노호텔앤리조트, 고객 개인정보 유출…숙박 내역·차량번호 일부 포함",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xdlFWbGNHOTFKcDR2QTRJUHUyRWhDSDBySlFkU0VmYURCd2hRUjlIWlNkWWdCT2I4U3pGRE8yVE9PVHdEYXlJd3Y5Y0tfR2FwTHpBVTFPRU51UXhvSXBibNIBeEFVX3lxTE1HVHVlWV92c3RVQXRNTmZjNmtqWmlVT0oydjE0YUlUUEY5LTZWWmtuRG40UUVxUWZCajFfdXpLQllzQnBNV2VoRmZpSWZtcnZpYjRwQWktTkZYbE9CNFJJdlBvdDd6ZDlYYzZjMThFdzg2aF90akt4NA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-31T08:14:36+00:00",
+   "id": "31fc6f306c",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -789,6 +834,23 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pdzlIaHdhd0RBUEdTNFY3dzF0cUVVckhJTV85WVpuakRtbk10ai0tNmM2RGVGVXpEOXVXcGtHdUQ4eEpYaFFrel81U0V4eS1hZzFMQzFPemI3SjRjU3pOUtIBeEFVX3lxTE9VMndJMTJMOUxXUG9Db0tmcE1ieklmd2pCRDZlWVc5RXlZS0c1SUJKbElBMkMwZXVJV0VCQ1BrdkNGZEsxc1RYNlFJMEhmWURaNDBwaGpzRVpURnMycHlpYzlPXy1iSXZYd0p5M2x1TVRfM0d4TkJaXw?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-31T03:12:15+00:00",
+   "id": "bf395ef423",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "전재수, 롯데 홈 사직 재건축이냐 이전은 \"추후 설명\"",
@@ -39087,6 +39149,19 @@
   }
  ],
  "hidden": [
+  {
+   "title": "베트남, 태국 제치고 동남아 영화시장 2위…자국 영화 점유율 60% 돌파",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BNXZDeGhmZTlPbVNoeWw4TUNfMG5kcnpGNWVWcm9ROElrOHIxMFBFNko2eThBS2tIQVRiUUdKN214U0t4cnFTUDZ5MjhiOUN3cmt6RWdwcTdSaWxGRmFBaTlENFBBSnI0RFZyVFpzN3U?oc=5",
+   "source": "굿모닝베트남미디어",
+   "source_url": "https://www.goodmorningvietnam.co.kr",
+   "published": "2026-12-31T12:24:22+00:00",
+   "id": "e41abca2a8",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "아이 용품 이렇게 모여 있다고? 전주 모다아울렛 베이비 키즈 페어 #shorts",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yVVRFdFlPaUtyTWFKVlBwTVVSS3cwMHZndnlvV1dVaUhxQ21Id1dfZjlOSHVyclQ0QmlzMHl4QW1MaVZtTmVNZ29pWmx0WTFsS1F2X1pid3lyZ3d0cTlsRTFNWW5NUjBuR0E?oc=5",
