@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:33+09:00",
+ "updated": "2026-12-31T21:15+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,25 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2508,
+ "count": 2510,
  "items": [
+  {
+   "title": "[신년사] 성용순 대전 동구의회 의장 “공공기관 유치·역세권 개발로 동구 재도약 견인”",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XN1drREg1ZVBsbVg5cFpOdklUbWtra3dWbWtYUzFIRmFCU1JIU1VEMGRrTEVkbVlIUF92ZTJPMnBoNXE1WGxNSk1UeEI3Y3Iza2t0WURYSzFpQ0ExZi1UT2FIQnFGUQ?oc=5",
+   "source": "엔지오충청",
+   "source_url": "https://www.ngocc.net",
+   "published": "2026-12-31T11:41:34+00:00",
+   "id": "4f177d4ba8",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
   {
    "title": "지역 농산물 19.6톤 매입한 증평군 먹거리통합지원센터 운영",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84VmgxTzVkNlZHeHJEWmlLcHBSb0NTT0twOUo1WE5kYVVBRkN5cDdISXA5R2U0WEtHUmtXR1k1VjJ3a1JucXFieTlncTIxNE1oNUFTblBDd00zeExHQkhORmpwRWdoNE4zVUE?oc=5",
@@ -1330,6 +1347,21 @@
    "source_url": "https://www.sedaily.com",
    "published": "2026-12-31T01:00:05+00:00",
    "id": "e9c26bddf8",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "외국인 투자자 위한 한국 데이터센터 안내서 국·영문 발간",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBENnc2ajFyM2hTYk1IdTRQOXNoemkwQXR5WEFUQVVtYUZ6Mnk5dUtGNmlGVHg2MDFuRVg4TTB2VGd3dUJydmlFUkFmLVJITTR4d2F4ai1oRk9JelpKckhrQlNYX0xTM2RNSVE?oc=5",
+   "source": "이즈보험",
+   "source_url": "https://dazabi.com",
+   "published": "2026-12-31T00:44:33+00:00",
+   "id": "851364dfd4",
    "tags": [
     "development:datacenter"
    ],
@@ -39056,12 +39088,38 @@
  ],
  "hidden": [
   {
+   "title": "아이 용품 이렇게 모여 있다고? 전주 모다아울렛 베이비 키즈 페어 #shorts",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yVVRFdFlPaUtyTWFKVlBwTVVSS3cwMHZndnlvV1dVaUhxQ21Id1dfZjlOSHVyclQ0QmlzMHl4QW1MaVZtTmVNZ29pWmx0WTFsS1F2X1pid3lyZ3d0cTlsRTFNWW5NUjBuR0E?oc=5",
+   "source": "전북시사저널",
+   "source_url": "https://www.jbsisa.co.kr",
+   "published": "2026-12-31T11:22:06+00:00",
+   "id": "aa2aee9b00",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "동원그룹, AI직원 200여 명 채용…올해 업무시간 35만 시간 절감",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFYlpYekUwQXlzVDlWSThjVkNvZmJiREo5YmNlSk1JZzlTc0xVTGpGNEx6NjRiRXhTOGR6SEM4cWptR0o1T0xFcl9JakJTR1poVmRuSzAwSDA5Y2ViNDVzZ1pMSW5GUQ?oc=5",
    "source": "PRESS9",
    "source_url": "https://www.press9.kr",
    "published": "2026-12-31T10:06:18+00:00",
    "id": "0234ecda0b",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2026년 베트남 물류 산업의 10대 핵심 이벤트",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaEJ5eVNBTHN2QmpOM1Nsc3JpVFZaVXZZbW1XUjZpNVRmNThNcXZqQUU3MGtOd2dONlYyb1l2ZWlFNEZnelN4OXpEdHJMV3B2RzdodkRsT1V1dWctc0JkMmlYc0FnelZEbkdHT2xMaXE5ZEtrRWNuOVRjYTQ1X2dJamp4RlVveVk?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-31T10:01:12+00:00",
+   "id": "d25105c62b",
    "tags": [],
    "raw_tags": [
     "development:logistics"
@@ -40912,6 +40970,19 @@
    "source_url": "https://www.seoulfn.com",
    "published": "2026-12-31T00:00:00+00:00",
    "id": "eeb99a8d95",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년기획 / 유통 3세 경영본색①] 신유열 사장 체제 출범···롯데 미래 성장·승계 기반 다진다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWTB4RUtlM3I3LTRucjNMY0JnUy1valF5SnotSFJNR0JHdVRzSnd1cC1HU2V5UFVyd2FLYUFYanBpQVdRY1NNMndvMi1oYWxFRUtjYjlqUHhTeS1oS0ZTOVNxZF8yREV1eXc?oc=5",
+   "source": "서울파이낸스",
+   "source_url": "https://www.seoulfn.com",
+   "published": "2026-12-31T00:00:00+00:00",
+   "id": "7a770ccd54",
    "tags": [],
    "raw_tags": [
     "development:hotel"
