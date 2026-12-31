@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:24+09:00",
+ "updated": "2027-01-01T06:13+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,55 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2529,
+ "count": 2532,
  "items": [
+  {
+   "title": "[5대 금융회장 전망] ③ 가계대출 숨통…서울 아파트값 전망 엇갈려",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVRlWmpZVl9KN29fQWdsZXk3Z015a04yQktfLVZpdVk5eDV2NWxtMUM1NmItMkltWTBOaEI0S0FxRWFvSUJtckdydHdMNjZ4X1RNZGlOa1psOVE?oc=5",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "published": "2026-12-31T21:01:03+00:00",
+   "id": "a368dc2c28",
+   "tags": [
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사]성용순 대전 동구의회 의장 \"새해 공공기관 유치·대전역세권 개발 총력\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjZ3dMbGhqZm9XUU9Hc29hbnl2N0F1RzlBSHl5OGMzbTdlcGlpSjZOdV9VcVhYbll4cDJCdnh4Z2VMdlVVWmdUd1QtaFJma0FKNzhXQzZvUk9KMWJENVhBZQ?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2026-12-31T21:00:00+00:00",
+   "id": "0504e4d03b",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "미 FCC, 스페이스X 이어 스타클라우드 우주 데이터센터 승인",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mZXpjOUlxMjZSUFFlTUlLc2Zpa3h3UW5ubXpELXpjc2ZRRk1SdlRoeWFySTB3SEkxbVJCbzVKYklKa1NzVjgwbDJKZ2k0eV9wdVZuUVpOcU4?oc=5",
+   "source": "블록미디어",
+   "source_url": "https://www.blockmedia.co.kr",
+   "published": "2026-12-31T20:22:38+00:00",
+   "id": "e3ac4c6c2b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "[2027 신년특집②] 달라지는 대한민국…혼인지원금 신설에서 부동산 세제 개편까지",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uVTBva3EzRUlHZUhvQ3Y1VVA4WWxmVFdxQ211dG5xRUMyYTlmMENyV3BxaXV6Mkh3MjYtajROSEMxakdpelYtMDNFdU9YR2tfVXJyamg5VEEzYk4td3ZzTzZjWGtORV93dDVuZQ?oc=5",
@@ -39386,6 +39433,45 @@
   }
  ],
  "hidden": [
+  {
+   "title": "AI에 500조 찍고 출렁인 ETF 시장… 본부장 6인이 바라본 새해는",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBycXZtSVpzaFZSYlBvYWprVTd6dno1TzM3b3FSa0p1bXlDd0o4ZEpPcUFwZlNnWUdDZUtlWWY1UVNBQkkxU3BQcG9peTlFejdIRjY0REhRVGEyNDlnMndqbDdQOGN1TUhn0gFuQVVfeXFMTTRROXl3M2s0bjBhWS1VVmlUZHZiekZ4VXd6QWZNaEtRMUNQMHFmWXBmSlVXRWQ2VnFHSTZERWtIYzN6bVVmbW5mY1dvM1d6aHFmNGRaVnBkX1lmUDEtLUI5ZEFHY1VDOHpBb1kwVmc?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-31T21:00:00+00:00",
+   "id": "e0210b4388",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "미국 너머 찾는 투자 기회…아시아로 보폭 넓힌다",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9MZmo1UW5KYTB6SHc1SkpZRXdWMVFyOU5NUEVKWUtlTGpQaFc0blBISm1XYjVqU0k1dkxFVWZTOVkyWmNaY0RzQzNqX0dHaV9qdHFsQUJpYjF0XzFPRFhPSlBiLUk4SzE2TnVBWnRWUlZkeHhBUHYzRWFBTTN3cg?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-31T20:35:06+00:00",
+   "id": "2cdab7b533",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "불륜으로 떠들썩했지만 “사랑해요 젠슨” … 대만인들이 그를 감쌀 수 밖에 없는 이유",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fODI4eXM4YlNLeGN4YWNNZ2hCMGZwTXlpb3ctMWFYTEZFY0duRkkzMW5HU09PTFBtNFpTRFBmWEZlVXpWODR6emFkQk5mZml2bnc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-31T20:20:00+00:00",
+   "id": "753fce1bd5",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
   {
    "title": "6억달러 넘던 시애틀 US뱅크 빌딩, 7년 만에 반값도 못 받았다",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uMVBhQVNxVHA0ZHhOYmJ4ZDVNX1I5N01mVGdCZmFKMGNiNzVDbzdwV0NmRDdRX1JsMjdJN1BCcTJlNEpJMlcydjhEWQ?oc=5",
