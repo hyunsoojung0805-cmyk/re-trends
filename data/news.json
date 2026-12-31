@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:03+09:00",
+ "updated": "2027-01-01T04:44+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2527,
+ "count": 2528,
  "items": [
+  {
+   "title": "[2027 신년특집②] 달라지는 대한민국…혼인지원금 신설에서 부동산 세제 개편까지",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uVTBva3EzRUlHZUhvQ3Y1VVA4WWxmVFdxQ211dG5xRUMyYTlmMENyV3BxaXV6Mkh3MjYtajROSEMxakdpelYtMDNFdU9YR2tfVXJyamg5VEEzYk4td3ZzTzZjWGtORV93dDVuZQ?oc=5",
+   "source": "폴리타임즈",
+   "source_url": "https://www.polytimes.co.kr",
+   "published": "2026-12-31T19:11:21+00:00",
+   "id": "87c663d025",
+   "tags": [
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
   {
    "title": "서울시 '다핵도시' 재편 시동…역삼·자양 등 새 성장거점으로",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93Umtnd2ptZTA3b1prQ3BGYXNMak5LcFIwYndLTVhFNDVXdml2RVhJeDRqejlBXzBHanV4OHVRX3NzRUJhZkdPeUQ0cWRlSFN1eUE?oc=5",
@@ -39514,6 +39529,32 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "베트남이 데이터센터 용량을 약 2.7배 늘리려면 무엇을 해야 할까요?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa21ucmRpTXJaZmU2OWxvelZrSnFoLThlOXBGeUQ0WTM4b1FnZ0pjNlJ3OWtISmpmN2xZdzJKSEdwQkpRTkdaazQ1SEI3SlZlaEEydWExOUZhMmdRWmI0OGNaeDRZV203akM1dHRoM0dBWEQtcUJnbEkwVVE4R0o5YjdSeW95b1FYUXNSa3Bub3pnQQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-31T11:52:48+00:00",
+   "id": "3c2d6e2cbe",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "산업용 부동산 시장은 토지 매입에서 수익 창출 자산 추구로 전환하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1N1Z25JT2sxNlFEZjc3dnJkX2ZaakNGa0NIaGVxT2ozSTZDcHVnRTFlVm5kaUtjZlE1M0ozMkFTT05uVUlDU3RTN0ZFVVJ2SUp5bWNrazh2OXJQR3g2dXVFTmFWWllOTExTTXVrblRCVGs5aWdYa2xESzlNRnhIalRVbk5KYm90SXpTR21uRmNSVnNDRjQzRUJNUGZKRDVmdzJ1WDNpZw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-31T11:45:22+00:00",
+   "id": "71254445f2",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
