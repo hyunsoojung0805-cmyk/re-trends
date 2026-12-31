@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:13+09:00",
+ "updated": "2027-01-01T06:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2532,
+ "count": 2533,
  "items": [
   {
    "title": "[5대 금융회장 전망] ③ 가계대출 숨통…서울 아파트값 전망 엇갈려",
@@ -1045,6 +1045,21 @@
    "regions": [
     "강남"
    ]
+  },
+  {
+   "title": "홍성군, AI 관련 3개사와 2700억 원 규모 AI 데이터센터 투자협약 체결",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONHZNQlBPd2tuT3VKNlNqWFRVM2VsNWxLcXRHWFlURHBtMHJTV1NVdTIwaDA5bkgzWGtGVUpja3VGbXRZcnRIMjl5VU5IZGVQWEREVVdpcVhIQUhaRFByMmtta093aGxJdUtyRFk3V3k5NXQ1ajQ1VkQ5dW50aUlNODJzNkk4Vmh6UG9CVVRqLTlRYnV2UzJxRm82UWxEVVY1X1A2N1BuZVlzdE5lbzlVUGtQMVFRMjNyc0NNQWs0S2xFZWUwUzh0ZTgxQQ?oc=5",
+   "source": "뉴스파고",
+   "source_url": "https://www.newspago.com",
+   "published": "2026-12-31T02:46:00+00:00",
+   "id": "e282595f9e",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "전재수, 롯데 홈 사직 재건축이냐 이전은 \"추후 설명\"",
@@ -39434,6 +39449,19 @@
  ],
  "hidden": [
   {
+   "title": "노드슨, 개인 투자자 지분 4.7% 정정 신고… 보유 주식 261만주",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZaFBzVnktRHFPeTFlOXYxeEd1TER0Z19TLUJ5enh3TGpmQ1dyX29qa2lsSVI2WjNqanBSN3lXUmxKdElaaWY5UVVKeWdvdHp5dDgyNWY1WTEyV3gyN2FmSDk5ejR5anlCaHFYOA?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2026-12-31T21:14:02+00:00",
+   "id": "f330a40dc2",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "AI에 500조 찍고 출렁인 ETF 시장… 본부장 6인이 바라본 새해는",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBycXZtSVpzaFZSYlBvYWprVTd6dno1TzM3b3FSa0p1bXlDd0o4ZEpPcUFwZlNnWUdDZUtlWWY1UVNBQkkxU3BQcG9peTlFejdIRjY0REhRVGEyNDlnMndqbDdQOGN1TUhn0gFuQVVfeXFMTTRROXl3M2s0bjBhWS1VVmlUZHZiekZ4VXd6QWZNaEtRMUNQMHFmWXBmSlVXRWQ2VnFHSTZERWtIYzN6bVVmbW5mY1dvM1d6aHFmNGRaVnBkX1lmUDEtLUI5ZEFHY1VDOHpBb1kwVmc?oc=5",
    "source": "머니투데이",
@@ -39443,6 +39471,32 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[글로벌 건설현장을 가다] 땅 매립부터 초고층까지…싱가포르 누비는 현대건설",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84UHZTQWE2bm50OTdnMTNwWDBhdjdJYVZpVlJPT0k3RXBoTnFTS1hIcHdHVmtpSDZ4Vkh4WGIxQl9XS1cxdTVVaWNfcjVKNmZURFpHM19VSnNoYUs1?oc=5",
+   "source": "뉴스핌",
+   "source_url": "https://www.newspim.com",
+   "published": "2026-12-31T21:00:00+00:00",
+   "id": "3443572dca",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'가평~원주' 28분 시대..리조트·전원주택·물류센터 지각변동",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lU2NjVVpOOGtVNkRHSllkbkxnSWtMakQ0NUhxakJhOU1zeWVVS2Znd09ndUUwa3RKcWdlSmFHV09ubjBmTFc3YjYteFJIM1VVMFV3ZlYta2owRFdGdDRkT0JVMi1uOUhwVlJJUHd0OFA2UWZyQmdJcXc4Wl82T2PSAXNBVV95cUxQVkxJWU1DSjhOZG5wWFh2N2Q0TlBjTTRHVUptUmptYkRjcjl5aGdvazg5UmNaM1BzNU9peW9RNmtpSHVyQzNwRDFGenRfeV9GM2RLbjNwQ3A2MERKWHJDNUVNamNvbzdyLUFtTVNwbXpOTWxr?oc=5",
+   "source": "땅집고",
+   "source_url": "https://realty.chosun.com",
+   "published": "2026-12-31T21:00:00+00:00",
+   "id": "5b75c56adf",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -39788,6 +39842,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "경제에 목소리 낸 한동훈 “코스피 수치는 목표 아닌 결과였어야”",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zbktUWWlLbVhObXNIUXdEZGY2bEd1cUNrOHN2cjZESlpjMkFDX0lHTWZSaUw4VFM2cHVQYjF1dDFhTDBhQzREc1kyZmpYdw?oc=5",
+   "source": "www.dt.co.kr",
+   "source_url": "https://www.dt.co.kr",
+   "published": "2026-12-31T08:10:27+00:00",
+   "id": "ce7b470060",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
