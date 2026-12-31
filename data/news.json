@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:52+09:00",
+ "updated": "2027-01-01T07:38+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,68 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2533,
+ "count": 2537,
  "items": [
+  {
+   "title": "이재명 대통령 신년사.. '부동산·일자리·금융' 민생 회복 드라이브 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11dFZIRHYwMEJXa0tPWVh1enJOWFo5QXpnR2owVnl3ZXZPMUtUUWJrbFB4YXhULW1nLWJQd3RQVkZVM2lrQmdSY2VzQWRKcVpSQnl4QUZsR2VNYm1YRy1WeTl5eWVfQmxkY3FVSw?oc=5",
+   "source": "지데일리",
+   "source_url": "http://www.gdaily.kr",
+   "published": "2026-12-31T22:27:00+00:00",
+   "id": "34d7236092",
+   "tags": [
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2027 건설산업 전망] 건설사, 도시정비 넘어 첨단산업으로…반도체·AI·원전 미래 먹거리 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0lNMExwWkVFQlJsX3NLX3F4cWpKTE5jR2RaSkZRT2ozSzZlY3VWeWtFRm5VWUlYX0o0c0dRaFk2bWZEYVZxc054dC1KNVdPLXMwVlM0Nks3djZhb295NVFscTJINDJuVkpZRHJteTk5b1BpVjFMQ3dRdFh4UVV0TVozcFQ?oc=5",
+   "source": "글로벌이코노믹",
+   "source_url": "https://www.g-enews.com",
+   "published": "2026-12-31T22:00:00+00:00",
+   "id": "233c4923ea",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2027 신년사] 유병욱 시흥도시공사 사장, 월곶역세권 개발로 미래 성장 기반 확대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45S29Db3kzeFQ0YVlFQkdTVFpUVjVwRGQ3YkxUcGhueEVWUTZQT0pPbVBNaHhVdTF2YjQwaVJCeWV0UmtNUERWa1JPemN6ZGdreThzakFIa2dnQkpvMV8xYnQ0UDQ3d3FfcWc?oc=5",
+   "source": "천지일보",
+   "source_url": "https://www.newscj.com",
+   "published": "2026-12-31T22:00:00+00:00",
+   "id": "040b15979e",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "빅테크 AI 투자 1조5000억 달러 전망…데이터센터 보유 기업 주목",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMGd0bnpIck8tR1FpTHpXOEttOFprRFRFSTlnX2xzTThoZXJDUE9UanNMb2c2VFNMUGhTaE1UX2s1TEFOMWNjcF9QdWt2UDZBWUZSSmhtQklIb2JUcmVNZtIBZkFVX3lxTE1yQ0szQ1VlczByeTZTbllQU2F0RE43MFNlYnF4eHFtTWlRaU9lbXhES2l2MXUxbGxyNldGR21wQWZfUFVKaVVWUVdSQ293TDR4UU5WeG9TOHRLV2pwRk1BaVlBWGZDZw?oc=5",
+   "source": "토큰포스트",
+   "source_url": "https://www.tokenpost.kr",
+   "published": "2026-12-31T21:12:11+00:00",
+   "id": "55e6d65e41",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "[5대 금융회장 전망] ③ 가계대출 숨통…서울 아파트값 전망 엇갈려",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVRlWmpZVl9KN29fQWdsZXk3Z015a04yQktfLVZpdVk5eDV2NWxtMUM1NmItMkltWTBOaEI0S0FxRWFvSUJtckdydHdMNjZ4X1RNZGlOa1psOVE?oc=5",
@@ -39449,6 +39509,32 @@
  ],
  "hidden": [
   {
+   "title": "5대 금융회장 2027년 전망, 서울 아파트 엇갈리고 주식 선호",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KaDJyV1UyMGsxTUxwMmlaeHE0S3NpblNZU2VXQTFsVmdiRXRWU0s5V3lMQ2l4NS1sV014alNJRGxMVkJZMmVRYlNrSmhUeEx6Vk5UVDNhdFhjeHhQNV9pRVUtaVp4MDJBc3c?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-31T22:16:00+00:00",
+   "id": "7e37c076a6",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "양띠 이명희·신동빈이 맞는 새해…신세계는 홀로서기, 롯데는 체질 개선",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rZDNBMzY3X0FhVmYyUDVZdHNtakdHLVhKNW9fMkJXZ2JXTGdoNmhYQXc2RmlwZnF3aXRuWEQ1bDJxSEdueWN2eGZVOWpxN1oyemp4MkJidmNjTHdrbFU3bG5B?oc=5",
+   "source": "디지털데일리",
+   "source_url": "https://m.ddaily.co.kr",
+   "published": "2026-12-31T22:00:00+00:00",
+   "id": "9175a1b461",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "노드슨, 개인 투자자 지분 4.7% 정정 신고… 보유 주식 261만주",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZaFBzVnktRHFPeTFlOXYxeEd1TER0Z19TLUJ5enh3TGpmQ1dyX29qa2lsSVI2WjNqanBSN3lXUmxKdElaaWY5UVVKeWdvdHp5dDgyNWY1WTEyV3gyN2FmSDk5ejR5anlCaHFYOA?oc=5",
    "source": "파이낸스투데이",
@@ -40043,6 +40129,19 @@
    "regions": []
   },
   {
+   "title": "통합재정수지와 관리재정수지, 나라 살림 적자를 재는 두 기준",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcHN1UG11MGc1Q1MwcmxYbjZzM0ZRMFZ3OF9uTG5kRmVobGU4dklvNVV4NVVwRHNKVVAwbWFTQkxBT2h2WWRXMW5od09jczhORUJ2NlEyYWxYVmxTaVI1cnktZmNUQzFXVU80NkxCSkp1Q3hHRlZrNzd4ZVJZeXlVbVctTnlfRFNGYkRPcS1VUmJualB6cnNEUnJjTzBrSHpadzNGdUhJYk8xNDlwdDYtN3FVZGgwX3NpbV85Qkpjam1UZVRHUFhLMGV4aUZVVlg5QjBNZ2hUXzZqOHdGY2lYMWs2X2Z4dTRaN3VocUV1LVlEaWtoWkJaMnJvV1hieXU0MTEyZVh5ZFl2U0Ex?oc=5",
+   "source": "데일리바이트",
+   "source_url": "https://www.mydailybyte.com",
+   "published": "2026-12-31T07:00:00+00:00",
+   "id": "53a26e644b",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "검암역세권 공공주택 1023세대 통합심의 통과…2027년 착공·2030년 준공 목표",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rUGQ5N0hRVjY1LVl1Z0FpTlRQTUVFdVFPcEJpR3FSTVZac2dnZ01Uclc1ODhKaGZUM0V1dWdFclVsQ2Itb1p4eW44emRmWlRyMnlSdjVONHZfRUZGWE9FMg?oc=5",
    "source": "자치의정브리핑",
@@ -40416,6 +40515,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한동훈 “2026년 ‘롤러코스피’·‘부동산 패닉’으로 기억될 것”",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hck1rcHZBOWtKRHZjSFYxaWJVTU1fTDlRa09mcUd2c1lJYlprMHRmTk11eDF1VmtaZnNEVUcwZjg0TEpPb1dweXR5dGs4RzhxaVZpZkNB?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-31T04:55:17+00:00",
+   "id": "06a585fa3e",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -41916,6 +42028,19 @@
    "source_url": "https://www.hankyung.com",
    "published": "2026-12-30T22:21:21+00:00",
    "id": "a67be666ea",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "美 공습에 주가 75% 폭등…돈 냄새 맡고 베팅",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1MWg5YldTU3FzV2VFOVVwSU9OSW51NzBHTDFaWmpPaHVXazN2OTR4ejlVcTRhVFdpcndEWU9rT0Rza296ek9UeWU4RzI0NDZhRElaVmlveVZjQQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-30T22:21:21+00:00",
+   "id": "e176a5ae12",
    "tags": [],
    "raw_tags": [
     "capital:investor"
@@ -45645,6 +45770,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트 트레이더스, 의정부에 25호점 개점…매출 5조원 추진",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50c290RUl2YXZHYzNSWFp3bWw3VXhlZlJCenZyRXVVeE5CRndMOEpkSFdsWnNFWTRBclVGN2lkUU5BS3FITGhUeUh3WnFXT01rVHZycTV6bEdnemV0T1RZRUh1dkhHVWpialVRMEd3?oc=5",
+   "source": "시사신문",
+   "source_url": "https://www.sisasinmun.com",
+   "published": "2026-12-29T08:00:00+00:00",
+   "id": "3323b5326a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
