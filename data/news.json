@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:37+09:00",
+ "updated": "2026-12-31T20:33+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2506,
+ "count": 2508,
  "items": [
+  {
+   "title": "지역 농산물 19.6톤 매입한 증평군 먹거리통합지원센터 운영",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84VmgxTzVkNlZHeHJEWmlLcHBSb0NTT0twOUo1WE5kYVVBRkN5cDdISXA5R2U0WEtHUmtXR1k1VjJ3a1JucXFieTlncTIxNE1oNUFTblBDd00zeExHQkhORmpwRWdoNE4zVUE?oc=5",
+   "source": "한국투데이",
+   "source_url": "https://www.hantoday.net",
+   "published": "2026-12-31T10:34:00+00:00",
+   "id": "0989f22e9e",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정용진 신세계그룹 회장, 마러라고 리조트서 트럼프 주최 신년행사 참석",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTVFZxODd0VW1lWHVDX3VmX1Y2U1M2RGhNLU9oZl9BWHhfVFVZQkJoTm1NdmhrNkQ4Z2h1SDRPRDJhLW5PMU9aWkJLV09qT0k1dTBwczY4dGFZbXZBR29ESU1selpjVWZ5?oc=5",
+   "source": "핀테크경제신문",
+   "source_url": "https://www.fintechtimes.co.kr",
+   "published": "2026-12-31T09:52:59+00:00",
+   "id": "8bc5f0bce8",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
   {
    "title": "보안부터 AI·태양광·역세권 개발까지…금융권 주요 이슈 한눈에",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kODRkYXJKRy11MllURk4zREtFbTc0cjZ4T2hDcE13N0dIdlZTSnNwWmFXQUtoRFNYMDcwSzAtY1pCbmkwTkdsSjhVN1BLeXR1dU1uekx0S2ZrZmRGejJnLWJGTGZFSVRS?oc=5",
@@ -47970,6 +48000,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "펄어비스 해외오피스 소개 ‘도쿄 오피스’",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YYmJtMThmSGk5MHFEMmpkY3EyX1hCSGdQM0hOU3lyeHdtVGlzVjN1MmdYcnRVNnlxc28tVW1DSnhIUjg0b2Z1VUdmcEJHUnYxQnJ4Z0RQZUo4VEpfUzhrNFhicU5tVjg5QkJR?oc=5",
+   "source": "펄어비스 공식 홈페이지",
+   "source_url": "http://www.pearlabyss.com",
+   "published": "2026-12-28T08:00:00+00:00",
+   "id": "b947a59189",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
