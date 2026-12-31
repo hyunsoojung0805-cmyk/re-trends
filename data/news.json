@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:51+09:00",
+ "updated": "2027-01-01T01:48+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2522,
+ "count": 2525,
  "items": [
   {
    "title": "서울시 '다핵도시' 재편 시동…역삼·자양 등 새 성장거점으로",
@@ -773,6 +773,21 @@
    ],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "‘2026년 지속가능 교통도시 평가’ 우수도시 선정 등",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1sOV8zbUh6VkxaWGR0YjI2b0lXdHBVLU8tb3AxLXRnSWpkcDU4R3ZQZGhjNDY0Y05JaE1KSGQyTQ?oc=5",
+   "source": "사회적경제뉴스",
+   "source_url": "http://www.senews.kr",
+   "published": "2026-12-31T04:38:00+00:00",
+   "id": "88b1481bb9",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -5343,6 +5358,21 @@
    "regions": []
   },
   {
+   "title": "\"상업용 부동산, 옥석 가리기 치열해질 듯…변수는 임대료\"",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YWGVlTDFSQ3ZrU0k4NzB1SmpzRm16Y192SGU3MTNlakR6U3RDbHVraFZqSENOTFQwWFlyTnh4Mkd5eDQ5cHRiRDd3cndhcE9YZTZtVTZ6alYwaUlNcDhMdXNybEJsSGd6?oc=5",
+   "source": "TradingView",
+   "source_url": "https://tw.tradingview.com",
+   "published": "2026-12-29T22:09:34+00:00",
+   "id": "3c52164d45",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "스타필드 별마당도서관, 장식 대신 서사로 채운 연말… ‘도깨비 산타’ 웹북에 2만여 건 접속",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPbnVYUjlvbEU4NDEtYzV3V2tyZWZRWnNpODg3SkQ5SXd0cGQ3cXpWVkFnUEdSeTBfd0xwSVlLUDBDV2dLR1gzV1A3amt3S0MtaVNtTlVoZGo4STlEMElHNHoweUJGRjJpdnppR0xsY9IBckFVX3lxTE5DV1hObmRnc3Btc2pQYVRPTUJwc2YxZDNxWWVhWHNvLWZIdUtwaUZwdC1YUTVXWkRVN0VUWHlYODE3TmgtbmJtbGtiaWU1WFhBc1JtaENYNFRUOVBlU0Qtck9IYnRLTC01c1I3anF0OHVvZw?oc=5",
    "source": "팝콘뉴스",
@@ -9443,6 +9473,21 @@
    ],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[데이터센터 REPORT ⑤] 데이터센터로 돈을 버는 기업들… 디지털 인프라의 새로운 지배자",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NZVRia04xSXFZWlZlcU5WbktGSVU5SVZQOGVtSDgxc1NXZTFVeXVxQlVxQ3J3OV9ibzdMeUhHR05kbHZYXzZCUF8weU5zREg5QXZaLVZDWW1lZnIyQ3cxV0JHcHZ6dEJ2S2pOSA?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2026-12-28T08:00:00+00:00",
+   "id": "ea1de6b68d",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -39280,6 +39325,21 @@
  ],
  "hidden": [
   {
+   "title": "한대희 군포시장 “2027년은 군포 대전환 실행의 해”",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52ZFYtdWhVQWtBZm1zWUIzRWU4T0lsdThMTWVpaHU2ZFk0a0I3T1BEN3FzUWlxNjZldzFGLXFlQmd6WGc?oc=5",
+   "source": "군포시민신문",
+   "source_url": "http://mediagunpo.co.kr",
+   "published": "2026-12-31T15:52:00+00:00",
+   "id": "de8388eddf",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
    "title": "청년 年 최대 1400만원 월세 세액공제… 우리아이자립펀드 출시",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RWEo0MHBsaG5CTTBjSFNoMVI1UFJRQjJPVGVZVWpZbGxMTFlma04zbXltNFBmbWNSQlczei1FcXlGVzRmQVNVaTBkVXhwQS1ySFpaTEdQNVFIdXVhU0ZWc0ZKR05sb1VKTlJFdjFObG5nR1EtSUHSAWZBVV95cUxNZW9RQ25DSTJJNndaVnB4V1hFY2pOcjVMcmNoS1lKT29zN01FeUtBVDdvUlJHcGdXclpYWmREQUpmVDU1aloxOWtack94WjF0dnhKaEN5NXc2eko3MVIwbHo2VHd5NkE?oc=5",
    "source": "동아일보",
@@ -39289,6 +39349,33 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "엑셀 에너지, 80억달러 데이터센터 전력 공급 계약...주가↑",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KQVItQVRRMHVqVmhaODlBdDNTdEJvRnFob0t2bHJjamFxTU1sZnJEdjhvWWdXby0tcWdyd05vck9TWGFwMmhFWVdfT0pVVlRmeVhObEw3LUFxNlNaWm01cUM0WUEyc0t5blZZOXYwbGF1cVk?oc=5",
+   "source": "마켓인",
+   "source_url": "https://marketin.edaily.co.kr",
+   "published": "2026-12-31T15:23:18+00:00",
+   "id": "1b6982ccda",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "새해 2027년 이슈 전망 10",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMjJFYVhSVGhvU3lSbkhlOE5yMkNPMjhGU3JoYUJmRkZHUnIzYk1hUDJsVVRDOGw0aEF5TjJyNG5sZ1hCOVVMS1FfQ1A?oc=5",
+   "source": "테넌트뉴스",
+   "source_url": "https://tnnews.co.kr",
+   "published": "2026-12-31T15:20:15+00:00",
+   "id": "0c09d8e8e8",
+   "tags": [],
+   "raw_tags": [
+    "development:retail",
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -39410,6 +39497,19 @@
    "regions": []
   },
   {
+   "title": "트럼프와 만난 정용진, 10조 AI 승부수 던졌다... 신세계 다음 카드는",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PM0tEcmhzVDFVelhqSncyR2N1a1Y3RmVYa2tBMTd3RWdjY1lfa2JwRXo3QXVhNEpzblBBQVRsWXFxckYwUHZnZW9aTDIxR1hCbDI0cTkwZl9qbmxVS3VxcjdQT1k0VG_SAWpBVV95cUxNN0pydE5DZ0hTSDMweWxQN2pTNXFKQ3dWQm9ldS1IZ0hMU016T0txRmFxWUxaX3hyVXhsdWd1eVRjRnVCQU0zQlNqdVFzekNHN1NRYXZJcFFmaVgxaVdNUHpCRXlJbkp5MjZR?oc=5",
+   "source": "센트럴경제",
+   "source_url": "https://www.newskr.kr",
+   "published": "2026-12-31T09:00:00+00:00",
+   "id": "6da14a550c",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트, 동네 슈퍼까지 ‘와우샵’…유통망 앞세워 다이소 추격",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96OHFiUGRjelUwbkdmZzdmamt6Nkt2NE1TV0p3SEdEdDV3RlVQbnJ2NjJSSjZYU3pxc1JyQ0VMNXZzUjVVd0RiOE5EdzZNSC1HdXptY1J0S0hjQ1d0dHdYQnpVNkQ?oc=5",
    "source": "서울경제TV",
@@ -39432,6 +39532,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "비엣텔은 시장 확장과 기술 숙달을 통해 2,610억 VND의 매출을 달성했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1RtXzVqOHdrUENhd0REdzNMSHI5Wlo5eDNDQUZrQnBGWWpkdWQ3WUhvRTc4Y09jd3U1WXdJWXdDZkFvcDlKNDZyQ0x3OVFMeWJ0cTMzVHA4dDdFM2k2amEzYV9pVVJSdHRscWhjQmVJa2xlYkJSU09QOWhObi1LX3RwV2t0eVd4ak4tWW9HU0FhSTdRYV9IeFRYYi1PUGJjQ0ZFLXRsOWhOZw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-31T08:26:31+00:00",
+   "id": "d3fb3d6274",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -45145,6 +45258,19 @@
    "regions": []
   },
   {
+   "title": "호치민시-목바이 고속도로는 무역 회랑을 확장하여 떠이닌 지역의 도시 개발에 활력을 불어넣고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaURxWTBSYnozTVB0SW9aZVRXQWlSdUZEaDI4U2d6VVRzZGNfU29KNktkcW4zWDQtVmNreVdTRHFLMnZnbkl0LUhSdWVlZjdFOEhQdEZqVGxqel8xdWx4N0VWMlhRbVMySlpiWmRfcnFVR1N2NUNUcDN1UWo0S0h3VUZYZVVOSWFJLWE4a0QybjlWSlA5WmZBbENFSW83ZTNndWNKREVKTFFtbXZFNDAwM1FXN3dVaE01TVE?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-29T08:00:00+00:00",
+   "id": "fa43e110aa",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "한국첨단소재, 루센트조합 2,170만좌 이전 완료…비트맥스 신주 1,396만주 받아",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vZ0lPVG9pbXBmOUt0dUZrRkJDLXN1ejN1YkNzR01RS3J5OFJ0LXljN1lwYmpJemdvRmFKaEVrVTZ5bG4wS3FnNlhmeEZ6YTA4QlE4WjBSb0dwZTBlUVFTVXd2MEpuU18ydlppdQ?oc=5",
    "source": "파이낸스투데이",
@@ -48512,6 +48638,7 @@
    "tags": [],
    "raw_tags": [
     "capital:equity",
+    "capital:investor",
     "development:office"
    ],
    "regions": [
