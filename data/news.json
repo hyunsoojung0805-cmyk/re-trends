@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:38+09:00",
+ "updated": "2027-01-01T08:20+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2537,
+ "count": 2538,
  "items": [
   {
    "title": "이재명 대통령 신년사.. '부동산·일자리·금융' 민생 회복 드라이브 > 뉴스",
@@ -12005,6 +12005,26 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "맥쿼리의 오스템임플란트 송도 사옥 인수는 왜 무산됐을까",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GSUdONEt0aTlZNjI1SC1aWGVlem12U254ZkdPLWVaUVp5WTNERW0xNFY3d0N5QlFBY1ZERE5CYkI0cE83bFlDR3dHSUZ1am9lV001X3d6OU5wZGc?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2026-12-27T23:19:17+00:00",
+   "id": "f78b4887aa",
+   "tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "development:office"
+   ],
+   "regions": [
+    "송도"
+   ],
+   "pro": "서울프라퍼티인사이트(SPI)"
   },
   {
    "title": "세종 LH 528억 원 규모 상업·근린용지 전량 유찰…공급조절 과제",
@@ -39509,6 +39529,32 @@
  ],
  "hidden": [
   {
+   "title": "로지텍 G, 이마트서 ‘럭키박스’ 승부수…게이머 공략 강화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsQnBrNy1mWU9FZEttOUhIU3loQ3hhNGxaLXFJTUluR1dTblBieFVNY3JFTE1paWgtNGdfX1BONVJNdDVyc0RIVXNpYmxUc0R3UHB1UGZKcXZfZ1hHWm4wUlZxUkF2ZV80WkVsMw?oc=5",
+   "source": "한스경제",
+   "source_url": "https://www.hansbiz.co.kr",
+   "published": "2026-12-31T23:10:00+00:00",
+   "id": "0c3c935421",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "MC몽, 결혼 앞두고 파혼설 확산 \"맹세코 제가 올린 글이…\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XZkhRbHprQWQ2LVFOY1RGTlNiMGU4bGJRU3ktVU5jUWJaYWNHUElDMkJaMDF2SFYxazZPdE1vVVU4RFRUazQ3eTdXYUEzVzA4eGtKX2ktS0VTb0JfbG5mNNIBeEFVX3lxTE9DVXlzMDFrSU50dnJvY09HRXJYbEJzUDJ4bTJ5UXR1b1NpaVljNGtuYVhtRDF1aEJtMnVxZEV6NmcyMUQ0QWFPTk1oMEdtVHhzTG5WLU9tS29aWnVvX002cGp3NkpYV2Q5NHphbUFNcWRmWTdOeS1CNA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2026-12-31T22:37:39+00:00",
+   "id": "60fc1c88ff",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "5대 금융회장 2027년 전망, 서울 아파트 엇갈리고 주식 선호",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KaDJyV1UyMGsxTUxwMmlaeHE0S3NpblNZU2VXQTFsVmdiRXRWU0s5V3lMQ2l4NS1sV014alNJRGxMVkJZMmVRYlNrSmhUeEx6Vk5UVDNhdFhjeHhQNV9pRVUtaVp4MDJBc3c?oc=5",
    "source": "Dosya Haber",
@@ -42688,6 +42734,19 @@
    "raw_tags": [
     "capital:investor",
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2050년까지의 껀터시 도시계획, 그리고 2075년까지의 비전",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFdjUVNEOXpFVlFwWHBLZy11a08ybXpqRy1FaXdoSHRieEdqZmlvV0xjV0lQQkdrSWw1TW1mSTFNeldNTG5HajEyLUVNMGYwRDRaNjRQY0dnRXgyR0EzY2tuVjNwNXpTS1ViMVgyYXJJWXlYMHAxcXhsLUE0dXV3YmpxaE1Qcy1s?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-30T08:51:22+00:00",
+   "id": "99e99ecf16",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
