@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:50+09:00",
+ "updated": "2026-12-31T19:37+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2503,
+ "count": 2506,
  "items": [
   {
    "title": "보안부터 AI·태양광·역세권 개발까지…금융권 주요 이슈 한눈에",
@@ -323,6 +323,21 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "용인엔 반도체, 새만금엔 AI센터···2027년 재계 투자 달력 보니",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1U0FKWDU4dUtZYW11TW1Pb2lReEFoREVPY3hJTVNQS0dCUFRETWMycmRMcXpIbHNZUVhRRjQ5NnFoTTVJNlNDSnlTc2E4Z01IQmduWjJuM3NnT0FJeld1Q0hITjFUSjlldGVKMHppR1Q3UdIBdkFVX3lxTE5sX0lzNFc5aEtoYXhGZkdXU3g4bXVzbXc4Q0w1UDhrX0ZDTExVa25nYzhkci1aMXFoR29LUEc5Ml9QNFJFeHJ4cWR5WXVOYnRraEJZWlZHV2YyamVld0JzZHNZZU5tY0hSbVQtdURzWVpLbzd4VUE?oc=5",
+   "source": "시사저널e",
+   "source_url": "https://www.sisajournal-e.com",
+   "published": "2026-12-31T07:23:07+00:00",
+   "id": "b94f38103f",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "'상장 리츠 첫 디폴트' 제이알리츠, 벨기에 빌딩 차환 조건 합의",
@@ -2222,10 +2237,12 @@
    "published": "2026-12-30T08:28:00+00:00",
    "id": "4eb29a6156",
    "tags": [
+    "capital:investor",
     "capital:pension",
     "capital:pf"
    ],
    "raw_tags": [
+    "capital:investor",
     "capital:pension",
     "capital:pf"
    ],
@@ -5690,6 +5707,24 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "국민의힘 인천시당 '스타필드 청라 개장 앞 교통대란 우려…인천시·서해구 대책 마련해야'",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45bURCWklSSWRwNVBGQ2FMaFplSFJPZXhXWFVEUWhSbXhVZENTVjV2YVQ1LTZ6YkRnNnhvSl9FRnZuRzlGRk1qOVFmYTNHOEI4bkxES2E1bDVsbXVHWDNyeVlVVmJkZkJjb0l6R1Q2WdIBckFVX3lxTE1MOV9xcGhRbk1uYzRVNHlrbFNHYUYtclN1XzJZRXpjWkZGcG90dlNQbDRNYWxEZXJwWmhHVXBqSUc1QmwwX0RzQWJPUXdsbi1PQndYOFlZOG4tT0lQcFJudHQ5WGxBYVdqOUdBblJOS29xQQ?oc=5",
+   "source": "포커스인천",
+   "source_url": "https://www.focusincheon.com",
+   "published": "2026-12-29T08:39:32+00:00",
+   "id": "7836798576",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "인천",
+    "청라"
+   ]
   },
   {
    "title": "5년간 공항에 16조4000억 투자···신공항 개발에 12조8000",
@@ -9248,6 +9283,21 @@
    ],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "iM뱅크, PF 대환 지원… 마포 재개발 사업장 공사비 조달 돕는다",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTng1YUNuQzVXei1zaEc3Q2stQzNhbEFKMzNRbzRQWlF3UG5fZmpLbUMwcjJtSlczT203SVlXYXl5ME5RZ29laUpuQ1NxZmc3LUw4akRaMExsV21Zb2hrR1VrajYtMGEzcTkyZ1F2MU1La21vcXA0dzVtNFZGWFhsNGNscG0?oc=5",
+   "source": "글로벌이코노믹",
+   "source_url": "https://www.g-enews.com",
+   "published": "2026-12-28T07:13:31+00:00",
+   "id": "6b7a4fecce",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -38976,6 +39026,32 @@
  ],
  "hidden": [
   {
+   "title": "동원그룹, AI직원 200여 명 채용…올해 업무시간 35만 시간 절감",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFYlpYekUwQXlzVDlWSThjVkNvZmJiREo5YmNlSk1JZzlTc0xVTGpGNEx6NjRiRXhTOGR6SEM4cWptR0o1T0xFcl9JakJTR1poVmRuSzAwSDA5Y2ViNDVzZ1pMSW5GUQ?oc=5",
+   "source": "PRESS9",
+   "source_url": "https://www.press9.kr",
+   "published": "2026-12-31T10:06:18+00:00",
+   "id": "0234ecda0b",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "공연·야구 연 300만명…韓 최대 실내시설",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORlB3UzN5Uk81Wk02cWt5VVdrTWxsQVllUjJFVUV6bDJtTkNnT3VCcWdHZTVicEQ1TXA3SVFaVXZDcGtoOXA5dVFqZ1dSdTVBNDg3aDdQa0c1T0RWSDg3YUJ5ZHFNNHNEbWQzMTBHQXlYNGc2TmJMaXVIY2x2dzlIcl96UWo5WlhLMEhaNHpFOUo2ZFk?oc=5",
+   "source": "국제신문",
+   "source_url": "http://www.kookje.co.kr",
+   "published": "2026-12-31T09:55:00+00:00",
+   "id": "8d13b6e869",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "본업 성적표의 변화...영업이익 셈법 달라진다",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUnBNWlRkRlVlNjhrNzFLdFRUQ3BUQU5Gb21rTVVtQ0E4dmR5R01aeFBOeEdCQllROUVKc0djalQwTDFadEpfS29LMWxYb2FBZkE1R2p2VWx1NGcyUjZRTU5oYzExUGIyUlHSAW5BVV95cUxOc2JXVmgyWmZ0Vk5jSmtvSGRydGl6R1MxMWxULWhnRGtZT3Z4dndOV1NRSHA0SlYxX3Ftbktpbi1oZHIxWFJBZmlzenBvMVBCSkZsdnFXc0kwRXZHc2VHREVSRmVVUWJXbmVRNTE4UQ?oc=5",
    "source": "공공뉴스",
@@ -39145,6 +39221,19 @@
    "regions": [
     "고양"
    ]
+  },
+  {
+   "title": "전기산업 수출, 내년 사상 첫 200억달러 돌파 전망",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QYTJmVS0xOFM2bDBMVzFnOTF3NUktOUpzQXN5TlZGM0lVVDZEbFU4R1hKWUJwUGxoMGV4eURNZzhkbDRmV0VtQ2pPaGRJcUktRE9yNTQ4X3NWYnh4dXg5N2tFQWdveW1VWVBKX1FoZjfSAXRBVV95cUxPeVlWSmJWdEtOeHc4aHY5ck1VSlZ2Q25vS2o5SURTZm5lYTJEMk45WG9HUWlLLWNoYXhTZ0NmZTIyZmhHVlFxV1RrcUkwejJLVjZGRlVUYlFJWkFvWHYxMmpkMGZFd25ZclNmRDZFdGVFMHFWRA?oc=5",
+   "source": "수소신문",
+   "source_url": "https://www.hydrogennews.co.kr",
+   "published": "2026-12-31T07:14:09+00:00",
+   "id": "8eb31d10a6",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "한은·예보 등 6개 기관 노조, 공공기관 지방 이전 반대 집단행동…6000명 집결",
