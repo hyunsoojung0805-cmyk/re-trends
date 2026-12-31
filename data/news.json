@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:48+09:00",
+ "updated": "2027-01-01T02:32+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2525,
+ "count": 2526,
  "items": [
   {
    "title": "서울시 '다핵도시' 재편 시동…역삼·자양 등 새 성장거점으로",
@@ -9483,6 +9483,21 @@
    "source_url": "https://www.climatepol.com",
    "published": "2026-12-28T08:00:00+00:00",
    "id": "ea1de6b68d",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[데이터센터 REPORT ①] 데이터센터, 새로운 산업 권력의 탄생",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40Sk9CZVZnY0Zza0ZMY3VVSFNFREFsQ3lkY0Z4SUs5TFdSUzdNTEtnaFVHa2hHdEpiVzI5ZmpXVHVBMTc2RGI5WmEwUmg5RzJSY3lJTkJUY2dkYWk0NlFCV2R1NEcxUU5JVmVxbw?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2026-12-28T08:00:00+00:00",
+   "id": "7450d8434a",
    "tags": [
     "development:datacenter"
    ],
@@ -39325,6 +39340,36 @@
  ],
  "hidden": [
   {
+   "title": "[신년사] 황인호 동구청장 \"대전역, 동구의 새로운 시작 돼야\"",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OcXI5dmNsVUN3a1ByNmppMzgtQ0haTzJCWFVKRGpreUJhaF9xR3pIWkFHNUpCWTk4TWJxejA5SG9LUnktRXp5T1ZiQXpvSmQwaTFTR0RZak5JbUJJbWhvMEVTaV9tdUpVaHYtYjBqd3JtQQ?oc=5",
+   "source": "굿모닝충청",
+   "source_url": "https://www.goodmorningcc.com",
+   "published": "2026-12-31T17:19:07+00:00",
+   "id": "14706bf8db",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "[2027 신년기획] 구재용 인천 서해구청장, 재정위기 극복과 원도심·신도시 균형발전 역점",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mazN5UGw5eWItVF94UG9FLXNWOG1Gb0RkM2JMTHdScHFiVnRabGRaUjU3dUZJOURjdU14TFc2aGs4ZHN3NWRxdGdYR3l5a0RieGQ0WElyVmdLOUU?oc=5",
+   "source": "에너지경제신문",
+   "source_url": "https://m.ekn.kr",
+   "published": "2026-12-31T17:07:01+00:00",
+   "id": "33b0de4bf4",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
+  {
    "title": "한대희 군포시장 “2027년은 군포 대전환 실행의 해”",
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52ZFYtdWhVQWtBZm1zWUIzRWU4T0lsdThMTWVpaHU2ZFk0a0I3T1BEN3FzUWlxNjZldzFGLXFlQmd6WGc?oc=5",
    "source": "군포시민신문",
@@ -39359,6 +39404,19 @@
    "source_url": "https://marketin.edaily.co.kr",
    "published": "2026-12-31T15:23:18+00:00",
    "id": "1b6982ccda",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[美특징주]엑셀 에너지, 80억달러 데이터센터 전력 공급 계약...주가↑",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlgxUTdOWWljUjNjZmlYLUF0Yk1lTG9EVDl1c3BrNVlUeTZQaDBmQVhyQm1mWGJLY2RSWlZtQVN3NEgzZERzeHlFejdZWXVYQWxzblNueGFVc3NaVUhrZEIyZ0V5dzlxNjRYdjRYRVRZSEthNXZYaTBLcXd1QnFWRg?oc=5",
+   "source": "이데일리",
+   "source_url": "https://www.edaily.co.kr",
+   "published": "2026-12-31T15:23:18+00:00",
+   "id": "dfd62f68ed",
    "tags": [],
    "raw_tags": [
     "development:datacenter"
@@ -41831,6 +41889,19 @@
    "regions": []
   },
   {
+   "title": "한양증권 'OK증권' 사명 변경설 전면 부인 \"검토한 바 없다\"",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41YjNZcnV2eW5KZC12MU52TkdaT2tKNGZVUE84d0k1RFNkTC1NQnlvNEtvM0swY1FEVkg4bm5QM3VmTnZyd2wyajZwZGtfdm5YMVRPYXJnZVA4NHg0Sjh0eVhYd1k?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-30T16:04:00+00:00",
+   "id": "1f925bfda3",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "[단독] 수백억원 쏟아부은 노무라, 가상자산 자회사 매각｜Global Money Club",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oQ2V0S0MxcWo1OHJlZDY2RDd5MkNmSGlTQXJnN2l0MUV2aGJWZ0k5bTZFbjhCVENDZXVtYzA1QUlQX2U3dllSWFd2Z25DNWs4bjBSc3BwZHczRlU?oc=5",
    "source": "중앙일보",
@@ -41894,6 +41965,22 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "스타일난다 창업자 김소희, 성수동 빌딩 470억 전액 현금 매입",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuaGVUVWFaaC1nOFNGdXhQQ3hKYW5BSDVYVHA2c2ZaNk5SNm5QeXByb3Z4UHNOVE5SRHRHdktwa1JGX0wtUmJiX283SVNxbkR3WXkyRVNVNm02M25wcFVreUN5Y1U?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-30T14:22:00+00:00",
+   "id": "7c80e42456",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel",
+    "development:logistics"
+   ],
+   "regions": [
+    "성수"
+   ]
   },
   {
    "title": "[신년사]구재용 서해구청장 “더 단단한 서해구 만들겠다”",
@@ -47376,6 +47463,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "중랑구, 중앙선·경춘선 지하화 경원선과 연계 추진",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKUmxjSjNSclFLcHY4TWMwbWctQm5tTHZaRWtMSDlGYnNRTUU1cnBQN0hySEVuLWZndzNKbGhoS0lkS0hOekxvYkoxa25wai1LeUFQWFhSbWw1MGU3c0VuRDNYakJsWkdLS08xRA?oc=5",
+   "source": "서울동북신문",
+   "source_url": "https://www.dongbuknews.com",
+   "published": "2026-12-28T23:51:00+00:00",
+   "id": "4040e1dafd",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
