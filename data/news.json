@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:34+09:00",
+ "updated": "2027-01-02T07:11+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2593,
+ "count": 2594,
  "items": [
   {
    "title": "AI 투자 1조6,000억 달러 전망에도 유가 90달러…2027년 세계 경제의 두 얼굴",
@@ -3615,6 +3615,21 @@
    ],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "비싸도 좋은 곳으로···오피스 시장도 '프리미엄' 바람",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ER3pPdjJzSHlTb2lpQms5LU1fY25US2hZQ2ZORW1DX2lNeWFQb0NINXoyZTI1eEppLWlFUFJzU3VXbjZxR1Z2RFl2VFdzOEtoVkxYdUplN09aeWZqdE9UcFJqaXVyVFhG?oc=5",
+   "source": "뉴스웨이",
+   "source_url": "http://www.newsway.co.kr",
+   "published": "2026-12-30T08:00:00+00:00",
+   "id": "ed0d9697f7",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -40432,6 +40447,21 @@
    "regions": []
   },
   {
+   "title": "'용산'에 몰빵한 제니, 50억 자택과 200억 빌딩 투자, 연예기획사도",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNEVKZFF0bmZybnNRdGFMR2VueHBWVXBnOHEzVjEtQVp1NjQzZ3luU2hQNHhDUUcwQk9XeGlVQkpDRXZPeTdpT2NTR3BoYUlFaFMzN2dQd3diYThKNHVwaXptOVZaVVNUcU90UEItRzlqeVV4SUh3VzJ4T0QzOEHSAXNBVV95cUxOWjdYVzBWVWR0VUxfVXllQUlVMm83V1F2R3UxZ2JnMjNHVjhQU0FOMkNubjFLU3FENzdpNVFfeDljMWpFbXZ0dmlrYWpqVF9kd1ZQUWI5MUNJSXVfVmkyUm83UXd2M1NGMThpNUlSMnRfcHk4?oc=5",
+   "source": "땅집고",
+   "source_url": "https://realty.chosun.com",
+   "published": "2027-01-01T21:00:00+00:00",
+   "id": "c9c4c0f78e",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "용산"
+   ]
+  },
+  {
    "title": "마운자로 열풍에 주가 95% 급락 ‘불똥’ … 빅사이즈 제국의 잔혹사",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43SUdmNVlWVjJCUVU4Q2N0emxnZE0wVnhvT0xXbmthMHNHWl82dzVBcVVBcy1fblJKVU9hQ2hXd1N3MGVhX1hvVHBpU0REYWN0Q2pMU3ln?oc=5",
    "source": "매일경제",
@@ -40641,6 +40671,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "한은·예보 등 6개 기관 노조, 지방이전 반대 집회",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15dk9ZTGNCT0FfUmg3R0JneUlKQkF2NXk1Sm1lVUs1RkFqd0xla1pZNndRUDJhenBzYmZyYlFNbndmT1dFVU94ajRpaG1SQVBCNk5IMk5xc2VYN1BzSzQ5QkRpalR0RHpDSlhROGJ2c9IBc0FVX3lxTE5nOWtrLV9OTFliS21XOWdoQTNjX3VjTlJZQUVEajRyR3dmeDd3WE1qN0NyVnREYzlGWDNkX2FDRjcwTmdqQ1lXLTV0NDNPeTVJSXBpa1FLTVBGZDBoNjFIYWRmcVlad0JlLTlRRTd4bWNMTWs?oc=5",
+   "source": "데일리한국",
+   "source_url": "https://daily.hankooki.com",
+   "published": "2027-01-01T06:10:54+00:00",
+   "id": "acbda589a8",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
@@ -42564,6 +42607,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "200억 땅, 50억 집 ‘현금플렉스’ 제니, 450억 사옥은 ‘월세’로 [초고가 주택 그들이 사는 세상]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoZlJtSkNGWHNUaG5lMGZwYVFpeDJCS05kMGwzQy1taHFkalNLenE0d1gza3JWRVE5SnBzVHdZTGpvV1NlbGh1b0NxMEl5RDI3ZnNkTGh3?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-31T04:29:43+00:00",
+   "id": "0a4c2f816e",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
