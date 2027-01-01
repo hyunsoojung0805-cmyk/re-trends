@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:10+09:00",
+ "updated": "2027-01-02T00:03+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2582,
+ "count": 2583,
  "items": [
   {
    "title": "[데이터센터 REPORT ⑮] 2035년, 데이터센터가 국가 경쟁력을 결정한다… 대한민국의 생존전략",
@@ -326,6 +326,22 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "2026년 물류센터 시장 몰아보기",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KWElHSlE2bHpCX1doQTc2VEdQaTExSGtWMzhaVVVIMWJ3Mmd5VkYxQUtLOHNjeUdKQkRBZkphLWVXQ0c0LVAyQUpKVnVZMWdoTWlZLWNlQnB0Ujg?oc=5",
+   "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "source_url": "https://seoulpi.io",
+   "published": "2027-01-01T03:00:36+00:00",
+   "id": "e1ad52d58d",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [],
+   "pro": "서울프라퍼티인사이트(SPI)"
   },
   {
    "title": "산업부, ‘2026 데이터센터 투자 가이드북’ 발간",
@@ -43651,7 +43667,8 @@
    "id": "c9af001c30",
    "tags": [],
    "raw_tags": [
-    "shinsegae:group"
+    "shinsegae:group",
+    "shinsegae:property"
    ],
    "regions": []
   },
@@ -45694,6 +45711,19 @@
    "tags": [],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사] 오화경 저축은행중앙회장 \"차등 규제 도입 추진…새로운 성장 기반 마련\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TelpwbWZDLURNUHItNDVBNGhsUk43TlZUazU1RXFyWEM1c1BOMkNELWtiRlk4dzRRSk0wU2RXZDYwLVFRYWM2T0tvQi1BVzVEMk5zYmFvRzVSdw?oc=5",
+   "source": "아주경제",
+   "source_url": "https://www.ajunews.com",
+   "published": "2026-12-30T01:51:31+00:00",
+   "id": "e45a3a98eb",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
