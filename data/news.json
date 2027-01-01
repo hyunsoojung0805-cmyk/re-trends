@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:53+09:00",
+ "updated": "2027-01-01T12:54+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2552,
+ "count": 2555,
  "items": [
+  {
+   "title": "산업부, ‘2026 데이터센터 투자 가이드북’ 발간",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FUElGc1Q5d21nQ2RCRzI3ay1tSTd4bzUtdGpUYUZrNFVkcUFMTjRIaEN4N21ValZ3T01OVzJqTUNrZW9xZmpjMUJlTUZJbVByTE5ncWpfdUFFZlIwenpydTFEZUljWnFDZTV5SA?oc=5",
+   "source": "IT비즈뉴스",
+   "source_url": "https://www.itbiznews.com",
+   "published": "2027-01-01T03:00:00+00:00",
+   "id": "46a30b88ac",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "하나자산신탁 리츠, '케이카 오산동탄 직영센터' 매각 착수",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWdodndjSXJOb3dVYS1DMHk4WEUyblNfR0xIMGs4dC1WRE10QkJ1LWFOWDMwVDd0ZmtQQkNXMkttQzI5bjB4OWJVSTd3SEhrOWJQdXR4VjNiQ3B3QTNBNWNrVnNPTHhSeVkwT2gzTlh1ZTk5amFaUFlpMHJRcEtPZ2JwOE5sSC1hUjBkUXgwbjFCenA0enBlYk1fSQ?oc=5",
@@ -83,9 +98,11 @@
    "published": "2027-01-01T01:52:14+00:00",
    "id": "2105b4a4e1",
    "tags": [
+    "capital:investor",
     "development:hotel"
    ],
    "raw_tags": [
+    "capital:investor",
     "development:hotel"
    ],
    "regions": [
@@ -145,6 +162,24 @@
    "regions": []
   },
   {
+   "title": "JB운용, 벤츠 송파서비스센터 307억 매각…10년 만에 엑시트",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcDNGMTdLVW9tdUVOSHJqV0w3aElXTkxnZnNxZ0Y3YmJTRk5pS3RqdDFLZ0NZWjQxV0Yxd253NlNLR19tVkZwNWNTT1VNbFczRXAxZUpaZ0FwQ1ZEdktmaFNWYWRTOWc0TmdUc0ZvVlU1OUR4LWlMa2YzT0Znb3VGM2ZYaUJGTmZyV193bE9TQ29Ua2lJVTNscnpNRG9LUXVZ?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2027-01-01T01:20:19+00:00",
+   "id": "72d95eeb07",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [
+    "송파"
+   ],
+   "pro": "딜북뉴스"
+  },
+  {
    "title": "멈춘 '대전역세권 개발' 다시…황인호 대전 동구청장 새해 구상",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMHJLOHRubjl3OWljZjhHVldMRkxNeVR0cmFSV0VPMm5lUng1dEVkNTZZM29NMDh3MV9YMHZUcjdtdHdHSGhFUWxJQVFQU3FfaEVhYV94cjVzMjFDWHBiYzVHc1lUMW50b3lHWDdNb0I?oc=5",
    "source": "로컬투데이",
@@ -192,6 +227,22 @@
    "regions": [
     "대전"
    ]
+  },
+  {
+   "title": "[오늘의 딜 PICK] [영상] 새해엔 대출이자 줄어들까…한은이 물가를 강조한 이유",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00QVhXZFlfeV9DaWo2c0hjdDNzUlRYV0FGdlpIV1kwTG5ld3FMTHVra2Z0Sm9UVlctNzZmTmliZ2N5QTdXY2hrUi1HTjhNMVk?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2027-01-01T01:00:00+00:00",
+   "id": "8f519e77b9",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "이재명 대통령 작심 선언.. '부동산·일자리·서민금융' 전면전 > 뉴스",
@@ -39759,6 +39810,46 @@
  ],
  "hidden": [
   {
+   "title": "[굿맨그룹] 호주 증시서 약세 마감하며 28.94호주달러 기록",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yUVozRC0yYl9tSkJhVm56bVA1a0JXU1JsT3ZBTmt5Y2duMXE3LTJlWTN2TmZWSjJEaDBhOTdNQWdHQmM0bktscVpLdw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2027-01-01T03:42:05+00:00",
+   "id": "ed7ec60b80",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter",
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "글로벌 가치 사슬에서 베트남 기업의 위상을 높입니다.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUTZuTlAxdURVdFluQnZVR0ZVQUZGZzBTc2p3YTBtTzlUWVUzNy1uREJpcnZHMVl6TVVjY3pGNjJnMENPUGtsMmNxVlR2S3lNMUU3dEhzOFJEMk5aNDJLdDNQRmJQemFGMWFwSi1UTEJENGNuMWd1ckhUbVhUX3dQOWsySk1QXy13?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-01T03:22:34+00:00",
+   "id": "f064fe134b",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "전재수표 북항 돔구장 시동…1조6000억 프로젝트 본격화 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tT04yZUVWOEx6aUVXRnFxOElvWUFzXy1ZNTdhLUlJQ1NiU1pkVzJVY09sdkJVMGxMMDkydjkxeWQ0bFBCRmpMdU1RcE5sVlBOblhiUVprbVYtX0wzdDk1aFpJT20tTzl2TWQ5cg?oc=5",
+   "source": "지데일리",
+   "source_url": "http://www.gdaily.kr",
+   "published": "2027-01-01T02:43:00+00:00",
+   "id": "b3101849d8",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "전략적 연결 허브에서 새로운 기회를 포착하세요.",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNbmppTm93Wm1XeEpJNklPVXZLLUZKMF9HaDN5T1FERHRMSVBKWlFHOW1SMW44aER6Qml3SkxXR1VyOG0tdDNYX2JXSTc4MWhkcktHdmdyelpKcmRtNVZ3ZmhFUHhxV3E2SzZOcDdLQTE0YWptb1prTlRCZEh0NWc?oc=5",
    "source": "Vietnam.vn",
@@ -39822,6 +39913,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "이마트·하림 맞손...2027년도 유기동물 나눔 이어간다",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRGRfbmFRVzZpVVpURDcyNU1Eb19LWnFyRm1ka1c3eTBYemZTRUVqTFJLcGxnb1NjY29VaUNQZjMxRG9peC1VTlpaSE1faWZPY0puSC1VWjhSekk4aDdGY1dpVERKUdIBakFVX3lxTE5TZGhWam9pRXpqelVNY1MzbmRNanhBclFNNlRneUtzS1B1cHdKQm9SMHRkZGxONG5fWVRsMzMzZHJxUURubmJMc1lmNHlpdHNaQWdXdDdXLVlQcHdkNkZfd1JaS0hyZW1NSEE?oc=5",
+   "source": "테크M",
+   "source_url": "https://www.techm.kr",
+   "published": "2027-01-01T01:17:51+00:00",
+   "id": "0ec7bc8756",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
