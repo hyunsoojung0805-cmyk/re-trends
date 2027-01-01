@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:13+09:00",
+ "updated": "2027-01-01T23:10+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2581,
+ "count": 2582,
  "items": [
   {
    "title": "[데이터센터 REPORT ⑮] 2035년, 데이터센터가 국가 경쟁력을 결정한다… 대한민국의 생존전략",
@@ -186,6 +186,23 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "[세계 수소경제 대전환 ⑬] 두산퓨얼셀의 승부수…AI 데이터센터가 연료전지 산업을 구할 것인가",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nTDB6VG94UHQtRXRPZm9BMFRqR0ViRkNvUWdLNVFBNXhzSEF3UWZtTDFPTHJpQ0ZrSEtHWElYV3pOSlNMNjAtamhLMnZrR3NIdWhRMVVqbWpnZW1rMl9IU3FzdUdvLUh3MWFSTg?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2027-01-01T07:32:59+00:00",
+   "id": "b063a84f30",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "[심층분석] SK텔레콤, 2027년 AI 사업화 원년 선언…통신 AX·AI 데이터센터로 성장구조 재편",
@@ -40242,6 +40259,19 @@
    ]
   },
   {
+   "title": "람동성은 1,550억 VND 이상의 투자 자본을 유치하는 것을 목표로 하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVV1ZndCUFRFMExlMEtPSC1HRFBtM0hPeUxIVjZROHU1TGtuSHUwZVFuUFFWTnQwakR4b0x6d09pX1QxZUl3SDl3VVhaNU1ZQ2N4TjIwd0xBcXl5c3VCMm9QeXppOW1GN1pTQjZVMnNSYXg0V1daNWJTb0lyN0g5MFBnaFduOVY3U082dTFwS3A?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-01T11:43:48+00:00",
+   "id": "735c328fab",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "푸토시는 홍강과 뤄강을 따라 중심 도시 지역을 개발하는 것을 목표로 하고 있습니다.",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWJuMFpydk1Ob3VFR2lKZlhDdVF1cDR0ZElfME5zZTZZLU0td19zdXl2eTcxN1V1RVZiWkQxSVUyRlRJWC1PUk9OeHRSc1R6NkluNlljLXkxblg0UFNSR25jNHJWYVByUXBDd2xhbmdySnJQdU1mZXA5cThPcUR4TGphX0hZbThjbEpROENaMnNGZFp1eDNRUQ?oc=5",
    "source": "Vietnam.vn",
@@ -42125,6 +42155,19 @@
    "regions": [
     "광화문"
    ]
+  },
+  {
+   "title": "[기자수첩] 이커머스 경쟁, 소모전 넘어 성장의 기회로",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tODlQbU5GOUE0TThPUHRLTWpvLWZEemFucWROclBlaTE5bzVEejZJMmZQMldyeE9xd0JrU09OTndVLWxxM2VvbjVkdC1TcDFHYVVPMm5SNmJQMko1a2g4TUNGamtHbkVRa0Vn0gFvQVVfeXFMTk5OT1J4TUxfSy1TOXJTUW1TYkdiM1A1cnFaOGVlcC0wR2UzV2pyMkxCTHROVWwzUFJLMHFZdEpmYy0zRjh0WWQ3dmdXSHYwWFlVR0dDOXh5ZkJLUWZnRUU2N2hZcnZiNHJlOEt2MkY0?oc=5",
+   "source": "한스경제",
+   "source_url": "http://www.hansbiz.co.kr",
+   "published": "2026-12-31T04:40:54+00:00",
+   "id": "8f648fe604",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
   },
   {
    "title": "KB금융·국민연금공단, 지역사회 환원형 ‘NPS 햇빛발전소’ 준공",
@@ -44387,6 +44430,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교직원공제회 대의원회, 지방이전 철회 결의문 채택",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83ZjRSeldDMnY5eFBIZDFXM3NVVm15R3dWVWlnQ2czLU8zQW9yeFg3RmVMalFldWdDcHBqa2dJSEFTVzNMcjFLSVZhV0NMbzZkLUpyMGNhUE55Z3p0dDlWZQ?oc=5",
+   "source": "아시아경제",
+   "source_url": "https://www.asiae.co.kr",
+   "published": "2026-12-30T08:18:33+00:00",
+   "id": "2d95bbbaf1",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
