@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:11+09:00",
+ "updated": "2027-01-02T07:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -40434,6 +40434,19 @@
  ],
  "hidden": [
   {
+   "title": "GS25는 우량 입지, CU는 틈새 상권...편의점업계, 정미년 출점 경쟁 다변화",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tcTZ2Q0VxOGk4SVFkbUtodVBHNHRMQUlIamFvMld5YmFsUXlGaHNpWU1HVWlsUUl1WV8tZHRYd0hPaHhQSlNYdzRWeVgzS3kxcTlUOFNkbHU2V3N1NHhlSkRPTml1T3pOZ1HSAW9BVV95cUxQRU1XQ0NFaUhZSmpBaGV3ME1TWmhlSFNzSGhlb01ublluanUxU0FWRXljQU56cDBoTVFYSF8yUlZjTXprUGhjdElILWhwMmtRcFlHSHR1OUFrR2pEQm9RMnN6T2pDNUhfbVFyN2Vnemc?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2027-01-01T22:30:00+00:00",
+   "id": "9eed0f8c51",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "이마트 몰리스, 유기동물 사료 2.6톤 기부…4년째 나눔 실천",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jeHU5NEVHcllDRG1fLWotc2VQaGFEb1BVVVdUakx1ekRHZGZfTVotVDgxbGdDUFlnOGQ2VnRrTm96TmlzYnJYT002Qk5Db3VXT0hlYVZKSW9wR3hhakk4a212cHR0ZHFnTE1jVF9KRmxTQzg?oc=5",
    "source": "핀포인트뉴스",
@@ -44053,6 +44066,19 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "허프포스트코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnODVFMzI4ZU4zOFBtdktxT1FlUlFoWUVMWlpDTnd4SC1MdGhWSGdHRlEwMU5PVkNKcFJ6dmJOTmZSbEJvYmdtd1VzWTlKUXFjUDU4Mw?oc=5",
+   "source": "허프포스트코리아",
+   "source_url": "https://www.huffingtonpost.kr",
+   "published": "2026-12-30T22:00:04+00:00",
+   "id": "58343e3977",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
   },
   {
    "title": "공제회·KIC 전주행에 이직 고민 깊어진 여의도 주니어들",
@@ -49806,6 +49832,20 @@
    "regions": []
   },
   {
+   "title": "3년 후 미국 데이터센터 가동률 50% 될 위기…왜?",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVVkgxa0RTd2xaemRST0V5Y0VXWmNyUnc3QzItQlg2STkwRTVscjVKSGUteTZucGI4RjVzN0Z1a0RfM3JlN1BCbllOcEdmUDNLZnB6SlNXZ3g?oc=5",
+   "source": "네이버페이 머니스토리",
+   "source_url": "https://story.pay.naver.com",
+   "published": "2026-12-29T00:33:18+00:00",
+   "id": "7b65272ebf",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [],
+   "pro": "네이버페이 부동산"
+  },
+  {
    "title": "당진 10대 성과…마을 돌봄부터 AI 투자까지",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iVnl1dUxzQ3U1dWdFTGYySGtQNkllVXkzTWFBNzYzT0Y2a2haUEp4RFpkLVYyc2l5MTZpaXFzMVIwcWZBSlgxQXJ3X0s0RnhpSFRLTjMyeUY0R1c4WWU5RzRqZXFQcXpGczlIeTBITjY5Zw?oc=5",
    "source": "투데이충남",
@@ -54667,6 +54707,21 @@
    ],
    "regions": [],
    "pro": "더벨"
+  },
+  {
+   "title": "[12/28, 매경부동산 추천매물] 평택 안중역세권 사옥용 빌딩 급매 15억원 등",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfRElleGJsYTZsUFZtWU02WDFMWF94T3FuT2U3bHdsSG85QlVyLTlTSnhUMVV2enVSUFZWR2NaT1pBWHZWQ25EajZzNHlwM0YxSG1haXpub1M?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-27T22:48:32+00:00",
+   "id": "5bca9f3b65",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "평택"
+   ]
   },
   {
    "title": "통합 인프라 투자: 지속 가능한 새로운 개발 공간 조성.",
