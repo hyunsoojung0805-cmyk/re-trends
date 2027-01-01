@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:03+09:00",
+ "updated": "2027-01-02T00:49+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2583,
+ "count": 2584,
  "items": [
+  {
+   "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yRXRWdGcydFJIeUZYZW01RlBaa0tNNnZUWEc0YW1oQWlwWm1uTFhWXzVscWJON0V0QUIxTDA5aUM4S2lfU3JZd1pYR0pNVUdwU2FNOEN3?oc=5",
+   "source": "중앙일보",
+   "source_url": "https://www.joongang.co.kr",
+   "published": "2027-01-01T15:01:00+00:00",
+   "id": "f9ab7cd46c",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "[데이터센터 REPORT ⑮] 2035년, 데이터센터가 국가 경쟁력을 결정한다… 대한민국의 생존전략",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95RzI5RkJHU293WHRZRktBTzVKblpFVTVhZDlhR010ZTc5MHQ5QnVhRmZmeXJxbHdSaHI3UTFYRmtJVG9DMWdNa2gxRGJTcmR6Q3JhVHc1TEVaeTdNWEVTM0tOQlpFRTV5emFIRw?oc=5",
@@ -40260,6 +40275,45 @@
  ],
  "hidden": [
   {
+   "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xRWVwWGlLem9UMzgyYm9aclBVTWN0XzVrU0k5LUFzYXFWQ0tvbWFTZ21RSmhRX1RKaGZVR0cyR1hkNUpUSjhmaGh5NHpXTWNQWWdadlZ1QUg5a3h3VVRGTA?oc=5",
+   "source": "더구루",
+   "source_url": "https://theguru.co.kr",
+   "published": "2027-01-01T15:00:50+00:00",
+   "id": "ea78fd84b3",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "출점 경쟁서 점포 경쟁력으로…2027년 유통업계 '선택과 집중'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcndSYjh6akI2Q3gwcXVoVXZaeWJUZkhLSUVrSHFaNG5FLUEtNUp0QnJ6SjhJQXp4dVQzSVhRMmh1QVRBUHBjbmNNTDlIa1gzWlQ4dzJTT1VYZ9IBVEFVX3lxTE1xTWdxQ1BKR2p5Z3hiSkhlenpUdUtwQ3ZtS0U2dy1BTUVpeE1vTER1YktBbHIzN2JaVlF6Mlg4UExkSzhodTB6WUFzdXJSbHZ3N2J4MA?oc=5",
+   "source": "더팩트",
+   "source_url": "https://news.tf.co.kr",
+   "published": "2027-01-01T15:00:02+00:00",
+   "id": "6cab2b8514",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"20년 벌어 50년 써야\"…49세 퇴직 후 '소득 공백기' 대비법은",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4VUl3NVVlUHhMUWswV0MyWm1xM0Z6TEhKS21hOWViamg4eGhfWTh4QTB0YjU4bEtHYjZpYmdVcHZoY0psSDk5OGU2WmZkUC1SaWVyUUs5d2JwZ25tbFBhb9IBeEFVX3lxTE9ETTZmeWJjZFZfR3ktZUVRZnpaZy1odjYwWXprcXJTSXYwNF9FOS13eUlFaUR4UWtwanlyVFdtVGdsXzlMTFBYemg0SG1PcnhPQ2djd0tUb2ZGSVJ6WlNTOUZjV241UWx1RldmRlZTc2ctM1ZwNzRZWA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-01T15:00:00+00:00",
+   "id": "280616859a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "[DATA CENTER REPORT ⑭] 제주 데이터센터는 성공할 수 있을까… 그린 AI와 특화 발전전략",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NREktLWlUeVllQmx6ckpFbjdENVlPTElxd3VuT2N1ejVzTkdQTVpLcHlkTW55Y0FFYTdkUjhMLXVrY3g4UTZtRzdOWWpEOXNVMlpmc3pqQzlLTHBKY0c1UGV4OXdKZTYwMy0xdQ?oc=5",
    "source": "https://www.climatepol.com/",
@@ -44056,6 +44110,19 @@
    "source_url": "https://news.kbs.co.kr",
    "published": "2026-12-30T12:58:00+00:00",
    "id": "440ed83145",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "완주 ‘얼굴 없는 천사’…19년째 쌀 기부",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2WE9NZ3FRNUVCaWFwZHpIQWtGVDY2NGxmbXM0OHRSX2M3azJXWVJmSzVvN2ZwMlIzUWNUUGM5TTVaaUotd3BLdF9FbWdXeDNZQnV0MzFTMkdNVkk?oc=5",
+   "source": "KBS 뉴스",
+   "source_url": "https://news.kbs.co.kr",
+   "published": "2026-12-30T12:54:00+00:00",
+   "id": "8a6e83b369",
    "tags": [],
    "raw_tags": [
     "development:retail"
