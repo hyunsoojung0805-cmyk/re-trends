@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:30+09:00",
+ "updated": "2027-01-01T21:13+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2575,
+ "count": 2578,
  "items": [
+  {
+   "title": "[데이터센터 REPORT ⑬] 데이터센터 투자 버블은 오는가… AI 산업의 수익성과 과잉투자 위험",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KMlFia0pUSGxWT25yazFaWFJGMTZyUVhCYnl0cDdIdUpnZW1uYXRRblVBUmYxYjNLT2N0RERlR25rb2NDOXZSWU14NGxMYUstNC1DcDJ1TllMUWpFSkRfSTVfS3JYZEhLVmdrWA?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2027-01-01T11:28:02+00:00",
+   "id": "3fa442d1ec",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "[데이터센터 REPORT ⑫] 데이터센터는 기후위기의 새로운 주범인가… 탄소배출·용수·냉각기술의 대전환",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Nnp4cldVbHRPNjRxQzkzVUNEemdMREZ3eGFrR3VwVmM5a3p4TGhISGEzZk1EZXdmU1FpNjFEbms4LVRjam5ULWtyYkR1bHhfRjBoUDJmZUdYbEtJdlRabUV6UThUd1MtTWxMTQ?oc=5",
@@ -232,6 +247,21 @@
    ],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[KHARN칸] 정부, 데이터센터 외자유치 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94dlJDVEw0VjhNT2hNUVZkVFdxWTBORm1kMVRrejZfZjlueUJDeTZCb1VWdmtmckpidXUzMnNRTUhkQzNsMjhvZ0xpc2hoR1k3RU1fajYwemNIZ2pNbmc?oc=5",
+   "source": "냉난방공조 신재생 녹색건축 전문저널",
+   "source_url": "https://www.kharn.kr",
+   "published": "2027-01-01T03:58:02+00:00",
+   "id": "1240be767a",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
    ],
    "regions": []
   },
@@ -5396,6 +5426,23 @@
     "capital:pf"
    ],
    "regions": []
+  },
+  {
+   "title": "삼성물산, 광주 신가동 재개발 시공사 선정 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wV1IzM3JfR3R5eWpUREM1MjhNVkt0bjNoVkItaUVZeDJnUmFKNmlvVURyeGQ0REJyRFY4YkhFVHY1ZFRPdklhUXY5NGNUSEREbHJUVS1GdXFoTFNOT2hUM3c5dzNzUQ?oc=5",
+   "source": "한밭일보",
+   "source_url": "http://www.hanbatilbo.com",
+   "published": "2026-12-30T00:49:02+00:00",
+   "id": "9d0e81365b",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "광주"
+   ]
   },
   {
    "title": "광주역세권2 집단환지 논란…“과연 누구를 위한 개발인가”",
@@ -40135,6 +40182,21 @@
  ],
  "hidden": [
   {
+   "title": "[DATA CENTER REPORT ⑭] 제주 데이터센터는 성공할 수 있을까… 그린 AI와 특화 발전전략",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NREktLWlUeVllQmx6ckpFbjdENVlPTElxd3VuT2N1ejVzTkdQTVpLcHlkTW55Y0FFYTdkUjhMLXVrY3g4UTZtRzdOWWpEOXNVMlpmc3pqQzlLTHBKY0c1UGV4OXdKZTYwMy0xdQ?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2027-01-01T11:45:17+00:00",
+   "id": "f590701760",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "제주"
+   ]
+  },
+  {
    "title": "기술력보다 실용성…바퀴형 로봇이 돌아온다",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFYXhZSlhENnpqQkNlTXZMcW5Tb056NUduUlBxbjVFaXJwcVIzVW9vMmtrS0UteFQzcHRJNUgycG1sLXJqeE84bzkzbDc2MlUyUm5YVjJEX0ZNQQ?oc=5",
    "source": "한국경제",
@@ -43663,6 +43725,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“생활비 월 78만원 줄어 좋아했더니” … 자녀 떠난 집 저축액은 32% ‘뚝’",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OZkJqNGxMMDNhTXZaYzJsclFuWkNXZC1GNjBqQkpnQkpXd3ViQy0tQmZBbmxBWkYyaEZXblEzdGVreXl4aHJjYXFGU2tfZlNnSERGRA?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-30T20:40:00+00:00",
+   "id": "15a3dc4a65",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
