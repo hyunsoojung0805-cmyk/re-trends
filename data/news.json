@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:33+09:00",
+ "updated": "2027-01-02T02:18+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2586,
+ "count": 2587,
  "items": [
   {
    "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
@@ -696,6 +696,23 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "(신년사) 인제군, 고속철도 시대 맞아 도시 대전환…8,728억 역세권 개발 본격 추진",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92Tmk2RS1pZ3Y3aTNqaGpRY0JiX3ZNeGNiN1JFWlV5M2VWelc1dXpCWUowUENhWFB3c2FLVHB1OW9jUTlBaGhRYmY0cVY5NTJUcU9qZlBxX3NteXFsamxBUjhnSFZqeW9pYTVVOGYxa3FBUQ?oc=5",
+   "source": "www.reporternside.com",
+   "source_url": "https://www.reporternside.com",
+   "published": "2026-12-31T22:00:00+00:00",
+   "id": "5d36718de3",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "지난해 도시정비 수주 83조원 돌파…현대건설·삼성물산·GS건설 3강",
@@ -40305,6 +40322,19 @@
  ],
  "hidden": [
   {
+   "title": "집 한 채면 든든하다는 착각 버려야\"…100세 시대 노후 설계법",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ra1diaVVKaThaNmRCVEROV21uTUpSRnBQYjZoMHZmczNjWGwzNjBaZ1kyVUppZGw4Q2I2QjE0RmpZZGhuUl83SGdjS2N1YmhtUGdCYVY1dUtDLXpxR08zaw?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-01T17:00:00+00:00",
+   "id": "e303c9332f",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "이수만, 청담동 271억원 현금 매입 부지에 A2O 사옥 신축 추진",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tWTJxSmZiWkgwaEtNSmVla0Q3SlNiLUdlQzdvQ3hRM3l0a1hzZzQ0Q3hXNGd3R1pzcDhlRlpGeGVtUmZGM2hMOXZxdzFJMEx5UDBqLXZrT0REeml0d2JNOVl4QlJJb01ZNkV4V3JR?oc=5",
    "source": "국제뉴스",
@@ -49850,6 +49880,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "李대통령 \"서울 사무실·주택 비라고 공공기관 이전…막아도 할 일 한다\"",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81X2g3Z2ViamItcTEwVzFlY0xZbThOYnVTZEczcktkVUUtM0tycGF2Vk5pa0lYa0pVTmptTEN3cVFkeVpxVy1FRXJReGZNOWZKMHc1QldGZ2lhUFMtUGZ3aXlrTXpOcXdzbUt0QtIBckFVX3lxTE9mTmNza0hqdFhaVGRPeEdiWVdYTmxhZklRUjZYeFZPSVc4cDZqQWFxZ1dkZWVscFBXWlRjQjhGd3dQSW9FSGtXb3g0WllBWEkyMVZqNWpRblFlcVRzdjJBNWJkMEZnZDFsUG5RQ0NtVjUtUQ?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-28T23:35:05+00:00",
+   "id": "516f2159cb",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
