@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:52+09:00",
+ "updated": "2027-01-02T08:32+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,53 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2594,
+ "count": 2597,
  "items": [
+  {
+   "title": "임대료 30% 더 내도 간다…재택근무 줄자 달라진 오피스 시장",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdVY5MktlTmxDNGZtYzJwbG0xd0V1dVNFTUhfR3dyWjFfSnVWc3ZqS2dZX0Q5c3dmaTh4U1ZMNnNiSldSVTROTGx1TWNaT283a2g1WHlGNnNseUNINGh6Vi1lX21CajFkNW9TaFBpM3lDNF9aXzc4YmRDT0haX0E5QjBIYTUzWTJxZnVXYWRHdnpzUGFxWktqbzBQWl96OGdIc3RRcmM1b0JpMlpjRTd2OUtFQXhySHcxQjRhT0J5SGZvVnA4S3hSaWlqNEpSYkdmdEtJMnFLN3JaY0tZSnhvem84Ry1nbDB1UmZpVnNhZGt6cllVSnRyOTk5ZXRmUE9SQi1F?oc=5",
+   "source": "데일리안",
+   "source_url": "https://www.dailian.co.kr",
+   "published": "2027-01-01T23:02:00+00:00",
+   "id": "d4855af404",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"딸기 맛보고 한라산 걷고\" 취향 따라 즐기는 겨울 호캉스[주말&호텔·리조트]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53Z1VOQ1ZNOFZmd3VVN2R1eERQNUpjWldjam4yTnFOTzFiWWxvLURTYWRUMnE4WGoxeDJMeEhXSlh1ejVUTFBUOHUyRVdEQ2I5V3FYYlBnbTI3Y2sxQlBVbtIBeEFVX3lxTE5MdzA2NjJnZGU0ZTM3NjYzTHZIeWhpZzVvZUVlMHcwVjNfYnYzYkRYbUEwcE4tTWY1ZXVhb0txVUNjYXhlMG1xcUdBUnV6OURJYXZNTE4ySVhoV09NaWs3c3RGMGNlc3I0QWdWbnprM2k3MHRtUHdlNA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-01T23:00:00+00:00",
+   "id": "4833f1c0e9",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[IT백과] 간판은 빅테크인데 건물주는 따로?…데이터센터 짓는 3가지 방법",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LODdMa05LNHRjcTBJWXVLMGNwejBMSlUxejhBakpCOGhHbHgxRWxIZWdaQ1Blbzd2OEpqbE5XdFFEVDBBUWN1ZlMzelREcjZ6QllTc2c3eHBOUUhXekJHZHFB?oc=5",
+   "source": "디지털데일리",
+   "source_url": "https://m.ddaily.co.kr",
+   "published": "2027-01-01T23:00:00+00:00",
+   "id": "f9d9b64038",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "AI 투자 1조6,000억 달러 전망에도 유가 90달러…2027년 세계 경제의 두 얼굴",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1JvUnNmNGtNQXdIc21KMVltRkxlZ3pxTnd2WWlSNXJUTGxwNlU5ZnVBRmFHMWxHNUtPZ0owSEdXazhtVTM5SElUM0Z1TGxaSElRcWNCVnVsR3plTnBucWxTOVB5RFhpbmI5OTAwV1hlVTY5MG5SY0xiOVRfa0hJTkE0VC1xMFhG?oc=5",
@@ -6024,11 +6069,13 @@
    "published": "2026-12-29T23:59:44+00:00",
    "id": "bd2dce986c",
    "tags": [
+    "development:datacenter",
     "development:hotel",
     "development:logistics",
     "development:office"
    ],
    "raw_tags": [
+    "development:datacenter",
     "development:hotel",
     "development:logistics",
     "development:office"
@@ -40434,6 +40481,20 @@
  ],
  "hidden": [
   {
+   "title": "[헬로 2027] “전면 등판한 정용진, 홀로 선 정유경”… ‘계열분리 시대’ 맞는 신세계 남매 경영",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBId0JBMG1lMjBMVGhXYkM4MVpIWkJXUUUtS0RTT2NEOWVDX2g0YU12UndlQzU5TWRzbW9PNm5zOVZ5MDBsVEwxVk16S0QybkpQMklZWjI4R00wMm5ReTl4YzNRLWJKbkJlZXlWWC1BSzbSAXRBVV95cUxOUGo2UXJoM1htZWwzQlQtLVhMa1dvOUpNVGRqVkFYcnVsSUNaSGlnVUduckJkeGlpNGpvNEREN3hybUkwVWNmQXZrWXFTUHZVSDV1MV96cEpPSXdzLWpPWWhFdkVBVGxfV1ZsMnN0b3BtTWg5Zw?oc=5",
+   "source": "IT조선",
+   "source_url": "https://it.chosun.com",
+   "published": "2027-01-01T23:00:00+00:00",
+   "id": "75abef21c2",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group",
+    "shinsegae:property"
+   ],
+   "regions": []
+  },
+  {
    "title": "GS25는 우량 입지, CU는 틈새 상권...편의점업계, 정미년 출점 경쟁 다변화",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tcTZ2Q0VxOGk4SVFkbUtodVBHNHRMQUlIamFvMld5YmFsUXlGaHNpWU1HVWlsUUl1WV8tZHRYd0hPaHhQSlNYdzRWeVgzS3kxcTlUOFNkbHU2V3N1NHhlSkRPTml1T3pOZ1HSAW9BVV95cUxQRU1XQ0NFaUhZSmpBaGV3ME1TWmhlSFNzSGhlb01ublluanUxU0FWRXljQU56cDBoTVFYSF8yUlZjTXprUGhjdElILWhwMmtRcFlHSHR1OUFrR2pEQm9RMnN6T2pDNUhfbVFyN2Vnemc?oc=5",
    "source": "머니투데이",
@@ -41709,6 +41770,19 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사][2027] 오화경 저축은행중앙회장 \"차등 규제 추진…서민금융 강화\" : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWphZTFSQzFjRl9paGw0N04zcTg2ek5USFI0NnJqZVVOUzZxOWZYbTJfUVZWZVI4TGRqYl9QY1F5NElKREx4VmJFOE0xWmVNU2VyNlFPOUs1NERrOG9OanlJZFE0UDJPYUNGVkR2X29DeFVmcnR2c1cyUkNLUzVSUTRFMFFkV3FsMkNRX3M1OA?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-31T10:01:01+00:00",
+   "id": "cbdd99a35f",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
