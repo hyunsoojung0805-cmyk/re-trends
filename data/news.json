@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:56+09:00",
+ "updated": "2027-01-01T11:03+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,107 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2542,
+ "count": 2548,
  "items": [
+  {
+   "title": "건물 너머 운영사의 가치…호텔·물류·데이터센터를 사는 법",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORGJGdUppNG55Yi1CeHFJN3VsU2k4TWY3SDFrVUZKeldkZmU0VGh2anVnTzZ6VmN1N25KWUI2aGxONWJJMHBzYjMxdVhiYjM3R0EtbWo2MXptbDU1Uk9XQ2tuMGlGeUd5bjZUSXZrUXNOMmpHWG9pek5oYjNZZHFHdzdCLVljM3FYZ3YyeFZJbGFyM1FwRXhxRVNRbUVrZkktOGRz?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2027-01-01T01:35:53+00:00",
+   "id": "976db7fb6e",
+   "tags": [
+    "development:datacenter",
+    "development:hotel",
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:datacenter",
+    "development:hotel",
+    "development:logistics"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
+  {
+   "title": "HBM 다음은 전력인가…한국 AI 데이터센터 투자 확대의 진짜 병목",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xLTd4ZlpYNmpyZWl0NmlfS013RXVhTW9Bc2NUTkJ1QjVRZDk3b1d0LW96eFBoRGt0Tjd6NkJzV2l5T1h6ckxmMlFjaFM3RUZZVzlyaTNCODc3QTR1dnJmNlJpamRaU0NrTW5n?oc=5",
+   "source": "미디어원",
+   "source_url": "https://media1.or.kr",
+   "published": "2027-01-01T01:20:45+00:00",
+   "id": "7b013f640b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "멈춘 '대전역세권 개발' 다시…황인호 대전 동구청장 새해 구상",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMHJLOHRubjl3OWljZjhHVldMRkxNeVR0cmFSV0VPMm5lUng1dEVkNTZZM29NMDh3MV9YMHZUcjdtdHdHSGhFUWxJQVFQU3FfaEVhYV94cjVzMjFDWHBiYzVHc1lUMW50b3lHWDdNb0I?oc=5",
+   "source": "로컬투데이",
+   "source_url": "https://www.localtoday.co.kr",
+   "published": "2027-01-01T01:20:05+00:00",
+   "id": "8ad349ae6b",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "빅테크들 AI 투자 2배로 늘린다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CeHptN1BKemxkbkItRTd4bU5MUm9iMUhDS1plVlNJdDFnLURoX255YmRmMG5KcGdITjJJUnZydTNyUWVZamNzSmtIWmlqR0F4eW0xclVVXzR3VXpjUW1KSUdVWVJmdGhtdDBUZA?oc=5",
+   "source": "중소기업신문",
+   "source_url": "http://www.smedaily.co.kr",
+   "published": "2027-01-01T01:00:00+00:00",
+   "id": "bf193fcd6a",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "성용순 대전 동구의회 의장 “공공기관 유치·대전역세권 개발 뒷받침”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DeHc4QmpOQTllQXIxTWZ5a0xVSzE4d0tJWWVOcW5UWXQ4MmlXbHQyMUlkUVl3NkhXZDNaV3lDZ1AzV1hXeWJER25Wa3hLUEFWWnI1S1hKckZsSE5BZG8wbzhpM0lFMTJNV1c0?oc=5",
+   "source": "충청뉴스",
+   "source_url": "http://www.ccnnews.co.kr",
+   "published": "2027-01-01T01:00:00+00:00",
+   "id": "77af07e25c",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "이재명 대통령 작심 선언.. '부동산·일자리·서민금융' 전면전 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWcFB0VzNzajNnQjBGQWgwcHNpNm4wd25mS05lTjJNLVMwNFhERFpaUVBnSG50QjFRaTVjbUZSTWZXeVNnV0hoQkpfeXhaelNXTE1uREtraS1ZOXJ2ZmRPUFVuWEI0T3lCT29tZQ?oc=5",
+   "source": "지데일리",
+   "source_url": "http://www.gdaily.kr",
+   "published": "2027-01-01T00:52:00+00:00",
+   "id": "d73ebb967d",
+   "tags": [
+    "capital:pension"
+   ],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
   {
    "title": "한대희 군포시장 \"산본 재건축·광역교통망 확충에 집중\"",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtSEFsR1dnR3lfbW83LUh4RzNIanlNSnZHTjY5T1RGYkF6S0xZRTVoNDVsaU5iM2p0UWpONldFVFhaaU5STU85c1pTWUYxSmRIXzFBUHJSLUMtTHg5Sk9SbNIBeEFVX3lxTFBSeVJZTjlCblZlbnh2M29VME5LMnNFaXY1VGdvelVkTUhmejFCQXZfbXhKekRnZVpLNlBIZi1lak9TcUI2UjZVMVRKSGp5YW1HUUhBWUYySHNPd0ZFbnk2NkY4SlNoTmJ6QTNhMjU5RVRteU96OWs3MA?oc=5",
@@ -39645,6 +39744,19 @@
    ]
   },
   {
+   "title": "[한국도시환경헤럴드｜도시정비 학술연구 동향] 동국대 김덕기 교수, 일본 역세권 복합개발 사례로 한국형 도시정비의 방향 제시",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGWUt4RVYxNlVNSWZCRmtDdEdaUmVlZk11cXJxWlZlcDFMYkRTZFJjRll5OEJTZElHOHNLNDExaG54XzU3dzRaTkh3enZEdzk0UlpGRk1wOEREbDdDbTVvUHU3SzMwRUU3Yi1xSEhqQ0PSAXBBVV95cUxQRllLeEVWMTZVTUlmQkZrQ3RHWlJlZWZNdXFycVpWZXAxTGJEU2RSY0ZZeThCU2RJRzhzSzQxMWhueF81N3c0Wk5Id3p2RHc5NFJaRkZNcDhERGw3Q201b1B1N0szMEVFN2ItcUhIakND?oc=5",
+   "source": "한국도시환경헤럴드",
+   "source_url": "http://www.kueherald.co.kr",
+   "published": "2026-12-31T23:59:14+00:00",
+   "id": "4122cc5d78",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
    "title": "로지텍 G, 이마트서 ‘럭키박스’ 승부수…게이머 공략 강화",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsQnBrNy1mWU9FZEttOUhIU3loQ3hhNGxaLXFJTUluR1dTblBieFVNY3JFTE1paWgtNGdfX1BONVJNdDVyc0RIVXNpYmxUc0R3UHB1UGZKcXZfZ1hHWm4wUlZxUkF2ZV80WkVsMw?oc=5",
    "source": "한스경제",
@@ -39987,6 +40099,19 @@
    "tags": [],
    "raw_tags": [
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사][2027] 김경환 주금공 사장 “기업보증 확대해 주택공급 뒷받침” : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1kzUXQ5ODdHaGxmRVJiRlo5ZkEtV1phY0N3bUVTMG8tYVBNaWF0cFFsUjItSGwxMEF0WGx1RkN5d3hnUFEtRzNXVFZVVEFDT1BGT1ZDS3QxdmhGUFVETnVkNVVIZVhFcy1hU0pHc0NlQUpJUVZFTVBHbzl4UldVZnp2UHNjS2JpV3hvZ3JtMA?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-31T11:07:01+00:00",
+   "id": "ddcbb8c07a",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -42347,6 +42472,19 @@
    ],
    "regions": [],
    "pro": "딜사이트"
+  },
+  {
+   "title": "정부, 외국인 투자자용 데이터센터 투자 가이드북 발간",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kcjJfampSRy1HeTRpM1BDQzFqaF9Dd2lwVnlZVU1ESWxYeXRnVFc5a2d6c0NTNGJMSlozWjBSaVRQZHIzWGpPcDAzWDJJNHJtYnUyUGNhVE1sM0E5ZDNYSE9jVkk?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-30T21:18:00+00:00",
+   "id": "f68210f09e",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
   },
   {
    "title": "반도체 팹ㆍAIDC 건립 열풍에…PHC파일 전성기 맞았다",
@@ -47923,6 +48061,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[메자닌 레이더] 540억 넣었는데 열 달 만에 회생신청…증권·운용가 비상 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQXB0eFNUOUZ2UGhTeVNtZFZ2TFpFekZDUmd6amJZOW5yTTlvNGRLdlZZQktfMGpONWNkeEV2eTdMM1RlS0YwZFdGSElCWTdOX3Q2Qkt3bGhLWHk3NkhWODFoVHd0RHJpbzVCa1BPX29ub3Z5QWpwaHpkbl92WHUtWjA3NzlnLXJYd0F0NzM1UQ?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2026-12-29T00:19:00+00:00",
+   "id": "6372726889",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
