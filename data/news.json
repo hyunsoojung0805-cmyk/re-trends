@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:13+09:00",
+ "updated": "2027-01-01T22:13+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,53 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2578,
+ "count": 2581,
  "items": [
+  {
+   "title": "[데이터센터 REPORT ⑮] 2035년, 데이터센터가 국가 경쟁력을 결정한다… 대한민국의 생존전략",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95RzI5RkJHU293WHRZRktBTzVKblpFVTVhZDlhR010ZTc5MHQ5QnVhRmZmeXJxbHdSaHI3UTFYRmtJVG9DMWdNa2gxRGJTcmR6Q3JhVHc1TEVaeTdNWEVTM0tOQlpFRTV5emFIRw?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2027-01-01T12:51:22+00:00",
+   "id": "90d7876423",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "구리 관세에 프리포트 12% 급등, 데이터센터 부담은 0.1%",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQay1zSjNkVGNvUlZSZmtwSUx0OXNMdmU1OFlONmY5bVUzWE15OGt2SFNGY1JlNk53azVWQkhtdE01X0hKaUVZT1hQa0U4aG5DZlZQZWlFcGUxQ2JiT2hwSWhUNjBLdjlvVlRnMVYtWk1MQjdicWVreUd0am5HdWVFVkEzWVd5Nk9hYkI0a25qejNjWXVS?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "source_url": "https://contents.premium.naver.com",
+   "published": "2027-01-01T12:19:00+00:00",
+   "id": "c0588de6d1",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 데이터센터 투자 확대…변압기·HBM 수요도 뛴다",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oQWpYNUZmdWNCcTR3cEpFWG5LU0lIMWw2enhUU3ZhcG53VzVoVS15TTE3a2pPWmp1VFQxMkxnNThWQnBwUTdDc3pJWQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2027-01-01T12:10:23+00:00",
+   "id": "85f966dd86",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "[데이터센터 REPORT ⑬] 데이터센터 투자 버블은 오는가… AI 산업의 수익성과 과잉투자 위험",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KMlFia0pUSGxWT25yazFaWFJGMTZyUVhCYnl0cDdIdUpnZW1uYXRRblVBUmYxYjNLT2N0RERlR25rb2NDOXZSWU14NGxMYUstNC1DcDJ1TllMUWpFSkRfSTVfS3JYZEhLVmdrWA?oc=5",
@@ -40197,6 +40242,20 @@
    ]
   },
   {
+   "title": "푸토시는 홍강과 뤄강을 따라 중심 도시 지역을 개발하는 것을 목표로 하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWJuMFpydk1Ob3VFR2lKZlhDdVF1cDR0ZElfME5zZTZZLU0td19zdXl2eTcxN1V1RVZiWkQxSVUyRlRJWC1PUk9OeHRSc1R6NkluNlljLXkxblg0UFNSR25jNHJWYVByUXBDd2xhbmdySnJQdU1mZXA5cThPcUR4TGphX0hZbThjbEpROENaMnNGZFp1eDNRUQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-01T11:01:16+00:00",
+   "id": "a063ea4a27",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics",
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
    "title": "기술력보다 실용성…바퀴형 로봇이 돌아온다",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFYXhZSlhENnpqQkNlTXZMcW5Tb056NUduUlBxbjVFaXJwcVIzVW9vMmtrS0UteFQzcHRJNUgycG1sLXJqeE84bzkzbDc2MlUyUm5YVjJEX0ZNQQ?oc=5",
    "source": "한국경제",
@@ -42116,6 +42175,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "진주시, 신진주역세권에 청년특화주택 124호 건립···2032년 준공 목표",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FNjdETEV2SF9JVDNwN3hMWV92ZGhjYURTUVNEVi0xUWFpYXpCTEhwYmJkVlhRQVhmeVgtVFFfOU0wMmZwOUM2aEFEVWh2UGxMU2t3aXAyQmltcVJ0UktlYi1mZWY3NloyNHfSAW5BVV95cUxNdzVVN0xVT3F0U3REdDJoTjlJUWlqRVRtcGpOZ1BNc0xyTkFCeXdVYUExSUdwSjhFLW1yd2pRRzhIaXctVGZfeUcxRmlyY2V6cWFSbE5MQ2xfUUNrTnlXMGhKMTRQY2ZibllvUHU2Zw?oc=5",
+   "source": "경남탑뉴스",
+   "source_url": "https://www.topnews24.kr",
+   "published": "2026-12-31T04:26:51+00:00",
+   "id": "9119c3c195",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
