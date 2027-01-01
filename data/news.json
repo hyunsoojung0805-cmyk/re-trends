@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:47+09:00",
+ "updated": "2027-01-01T20:30+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,25 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2573,
+ "count": 2575,
  "items": [
+  {
+   "title": "[데이터센터 REPORT ⑫] 데이터센터는 기후위기의 새로운 주범인가… 탄소배출·용수·냉각기술의 대전환",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Nnp4cldVbHRPNjRxQzkzVUNEemdMREZ3eGFrR3VwVmM5a3p4TGhISGEzZk1EZXdmU1FpNjFEbms4LVRjam5ULWtyYkR1bHhfRjBoUDJmZUdYbEtJdlRabUV6UThUd1MtTWxMTQ?oc=5",
+   "source": "www.climatepol.com",
+   "source_url": "https://www.climatepol.com",
+   "published": "2027-01-01T10:43:07+00:00",
+   "id": "31636234a7",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
   {
    "title": "[데이터센터 REPORT ⑪] 블랙스톤은 왜 데이터센터를 사들이는가… 글로벌 금융자본의 AI 인프라 쟁탈전",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UWmtwT1hKMnBEQi0wV2YwU1pDRHB4eWxnbndRdmVZd2l5YWI3bEVDd1BwcG5DY3ZVd09fMHhPTHl4X3Z2NW5TelR4a0NhMlJIZ0VHS1hxam5TY1dvMVAyTFdITURmSW00cVRqbg?oc=5",
@@ -1660,6 +1677,23 @@
     "development:retail"
    ],
    "regions": []
+  },
+  {
+   "title": "부산 동구, 북항 돔구장 계기 원도심 미래발전 구상 착수",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nR3U5dWlIZnFwUU8xWXVVV2FNSWNOSVg5LXNzeklZV1ctdHAzeUpDT1JDaGlSRjlVVHdRS2VOdmRHekJ2dVcyQlI4N2stRjZxRHRJRDBhd0V6N3haMU93dXBDRHo3U05ELTF4Vg?oc=5",
+   "source": "한국사회복지저널",
+   "source_url": "https://www.ksw-news.com",
+   "published": "2026-12-31T02:35:57+00:00",
+   "id": "d56248af83",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "부산"
+   ]
   },
   {
    "title": "이동권 북구청장 “북울산역세권 개발”…공공기관 유치 총력",
@@ -40751,6 +40785,20 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "\"벤처펀드 13조 시대의 병목…새해 회수시장 회복해야\"",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2N0FLX29OOUNTNGJDZi1kS19wMTFCZGFKcEZYT2hSLWtRZjB6UkZaem5saWltdnY2VENwQVVKa0g4UjhzalIyaGRwMk5qZU0?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-31T21:12:33+00:00",
+   "id": "d41ec51073",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "AI에 500조 찍고 출렁인 ETF 시장… 본부장 6인이 바라본 새해는",
