@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:11+09:00",
+ "updated": "2027-01-02T05:55+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2590,
+ "count": 2591,
  "items": [
   {
    "title": "AI 데이터센터 투자 가이드북 발간…전력 확보가 관건",
@@ -432,6 +432,23 @@
     "development:datacenter"
    ],
    "regions": []
+  },
+  {
+   "title": "한대희 군포시장 도시 대전환 선언 GTX·재개발·AI 행정 역량 집중",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UNDJSM0xwXzFEWUVyZy1vTHdpSUl4bS1yd2M5VUNfQWpmN1l3RktwZFhIV0V4bklkc0pnamJTakJJT1NjSnNSV1Z0RFU1a21pTVMydXY2Vk9CcG5zTjV2akU1QUh4OEQxbmI0ZUhJa3jSAXRBVV95cUxPa09LZVZuejdBc2MwLXBFcVFueFU4UHBZbWtyZThwX09GQkQ0T2NwVEw3bm1CYl8waFlKcENnSkhSYU9UMVBxYVRDZzNEYXFCODg5TnJ6REpzZklyRHM3N0tBVG1rTlJnTHAzdElQWmhRVHhHbg?oc=5",
+   "source": "뉴스클레임",
+   "source_url": "https://www.newsclaim.co.kr",
+   "published": "2027-01-01T02:55:30+00:00",
+   "id": "22c173dc51",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "하나자산신탁 리츠, '케이카 오산동탄 직영센터' 매각 착수",
@@ -40372,6 +40389,19 @@
  ],
  "hidden": [
   {
+   "title": "마운자로 열풍에 주가 95% 급락 ‘불똥’ … 빅사이즈 제국의 잔혹사",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43SUdmNVlWVjJCUVU4Q2N0emxnZE0wVnhvT0xXbmthMHNHWl82dzVBcVVBcy1fblJKVU9hQ2hXd1N3MGVhX1hvVHBpU0REYWN0Q2pMU3ln?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2027-01-01T20:30:00+00:00",
+   "id": "c6971637e0",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "[CES 2027 프리뷰①] 춤추던 휴머노이드, 이제는 일한다…K로봇, 美·中과 한판승부",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNdmM0UGRmUDdRcGJJS2NDLUo2UUxDb3lSck9LeTdDNHZlRHdjSmxxSGFYeTVaTTJUTkRsRGF0SGl1LThkMEdRbkVYX251VXFFZEVDNlZZY001U24yNnRZdtIBeEFVX3lxTE96bFlqNE5FQVFrMmx4dVZ6bmlWYVpwUGVBWUY1RzNYeEV6aXkzOHQtYXdzX0RNcVBVelNJbVVmNjU3N25hamY0d0lNc0FlbERsV2xHRVdKbHo2SDMyTmhDaTZfZFpQbHhMRi1OdnA2dWVQcUQ5cWRXZw?oc=5",
    "source": "뉴시스",
@@ -41049,6 +41079,19 @@
    "regions": [
     "대전"
    ]
+  },
+  {
+   "title": "IPARK현대산업개발, 연말 맞아 전국서 릴레이 사회공헌… 영화 관람부터 쌀 나눔까지",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54SW5QY0ZaTkVSRlJaMElibjBLV3Q1UXFfdnpfTTJReVJzZ3JJY3VLRXMxM2RvUmpSWlJDZ3VNTGlUdjBzcG5BUEY4YWQxMDZzR205ZFA5UFlNdjBuNjdEWFJQNFRzVktrcHA2YXZ3aDbSAXRBVV95cUxPV0M0Y2xwdHFuUmw5Z2Fsam01U2FTQ0Vzc2pqVVlUZC1BNl9FQ0tFMkpQRlN0bE5PZml0UDhHRUhwVUtfNFZEY0hRMU5FZDBBQ3RGSjA4dzFSRk1aUVpfMUtwalhUOWpPbG5HOXFXNDdtYnhCUA?oc=5",
+   "source": "뉴스클레임",
+   "source_url": "https://www.newsclaim.co.kr",
+   "published": "2027-01-01T00:00:00+00:00",
+   "id": "96d846c246",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
   },
   {
    "title": "[한국도시환경헤럴드｜도시정비 학술연구 동향] 동국대 김덕기 교수, 일본 역세권 복합개발 사례로 한국형 도시정비의 방향 제시",
