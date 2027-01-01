@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:54+09:00",
+ "updated": "2027-01-01T09:56+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,38 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2539,
+ "count": 2542,
  "items": [
+  {
+   "title": "한대희 군포시장 \"산본 재건축·광역교통망 확충에 집중\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtSEFsR1dnR3lfbW83LUh4RzNIanlNSnZHTjY5T1RGYkF6S0xZRTVoNDVsaU5iM2p0UWpONldFVFhaaU5STU85c1pTWUYxSmRIXzFBUHJSLUMtTHg5Sk9SbNIBeEFVX3lxTFBSeVJZTjlCblZlbnh2M29VME5LMnNFaXY1VGdvelVkTUhmejFCQXZfbXhKekRnZVpLNlBIZi1lak9TcUI2UjZVMVRKSGp5YW1HUUhBWUYySHNPd0ZFbnk2NkY4SlNoTmJ6QTNhMjU5RVRteU96OWs3MA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-01T00:23:56+00:00",
+   "id": "74136a11e2",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "美 전력회사 2곳, AI 데이터센터에 장기 공급 계약…투자 14.9조 원",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtSUZaenlGTVZMNzFfVXFnbGdvMVlPQUllNEp4dFlLbnZYVnFvVF9SQllBSzB6UlpOX0NtTXJEaW4tMmpDNkJnZDZrc2dndm5JWWpUMg?oc=5",
+   "source": "AI 매터스",
+   "source_url": "https://aimatters.co.kr",
+   "published": "2026-12-31T23:44:13+00:00",
+   "id": "844e4ec837",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "[신년사] 강진원 강진군수 “기본소득·AI 데이터센터 양축으로 지역경제 자립 기반 구축하겠다”",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WeGYzN016VTUzdlR1WmhEZmJoQlNZWEhiM0hyQ2E0alZvMTRqVTBUUGdEQVYwSjZMaDlhLUk2VjVmandPQ1Q2SXJmZFpyVzhuR0ozUnRFX3oza3FHTTFZc1JMeW0?oc=5",
@@ -146,6 +176,21 @@
    "regions": [
     "대전"
    ]
+  },
+  {
+   "title": "[신년 특집] AI·데이터센터 수요 증가에 사상 최대 전기산업 수주 기대",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tS20wb3prRXExalhJZFlMcFRkNWlvQmJWa0JjM21HaENWSi1oeVBpUnJ3RXJNV3lWS1Z3S0tYald0TmdaZkdWUEdER1ZmMkpJU0REOTRrZGh3V1FERE92TVBtQ0lMVVnSAWtBVV95cUxQNW5XOThMdkJCVjk5dERNSnBZRGxXb1dpQ1hRcFlubUFVSzd6eUJpNFNvUTJfMjI2Wm9QbS1YZzd2R09VRlllbFdBa2hfR2pDRzRhbVJ2ODRtUGZTblZHRUlLODlqUktKcHNUdw?oc=5",
+   "source": "인사이트에너지뉴스",
+   "source_url": "https://www.inenews.kr",
+   "published": "2026-12-31T21:00:00+00:00",
+   "id": "2ca815b985",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "미 FCC, 스페이스X 이어 스타클라우드 우주 데이터센터 승인",
@@ -39546,6 +39591,60 @@
  ],
  "hidden": [
   {
+   "title": "로다주 파격 변신 통했나.. '어벤져스: 둠스데이' 논란 속 500만 돌파 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RNmt1Rm5tZ0Vvckd1Yl9hQmNCMDZPU0t5LUE5Q2pKU2laOE9rYWRwN0IzT2NPMFJhQnVpV1VtTW9QNC1lV2JSTXhieVBXU0RaUHJRR3FCbm1sOS1HZWc2RkZ6UFhjRjdsUXhKUw?oc=5",
+   "source": "지데일리",
+   "source_url": "http://www.gdaily.kr",
+   "published": "2027-01-01T00:35:00+00:00",
+   "id": "1622255af4",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "출연금 대신 지분투자…R&D펀드에 200억 투자[새해 달라지는 것]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iQllZcEVpenByRzhxUC1aS0ZCSGtrNjBrc19DMks2QWEwUUE3ZmluN2xZdVBnNHNuLS0zeUR1SURQNzdsLWJEX2tzUFozYnFQaDVjQ0NOc2d2OUdPaEpKNtIBeEFVX3lxTE5mNUlsT2hTSGd1STZWMVBmaDEtel9FRGZHTDl6cG9GZTJWckpQaklDTVFuRURXQm41cGZ0LVpOY0xKdmZDZ2FlbDY1TUVvOURQbTQzWlJrWWpkdGZ3NDlTWlowak1JZmVEQlpBZHQwZmNLcU9jZ2tzVA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-01T00:30:00+00:00",
+   "id": "8a52e2e4e4",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "달러 2015년 이후 최대 강세...유로·엔 밀릴 때 원화는 반도체 호황에 8.5% 절상",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOajc4SmNtOTU2RDNZV0hoWWJOTlh6d0pBa0Fxd3NwT3V2X1g0Rm1PS3drX2IzMDVOMDJNYUE3UUx6d0VYejFNSFkzTi1fdDdfNjJzVTJaNmJsVWM1NWJYZFhPZFd5OHlFLXBfSjdIWFYzOE9rbktMLS11REJlSVc4Qw?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2027-01-01T00:12:00+00:00",
+   "id": "2b07ce72fc",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사] 한대희 군포시장 \"2027년은 '군포 대전환 실행의 해'… 빠르고 확실한 변화로 답하겠다\"",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hMndKRk1LV2hVZWM3bjRScVpIby1UQzhYREt0RTM3Q3RBeS1zM3JpYnlZc01ITGpSaXk3czc1UmhYajRYOUx5UEs1WWdjWEpwTmoxbkRqdjZ4bWdEb0ZzM0R0SQ?oc=5",
+   "source": "뉴스팍",
+   "source_url": "https://www.newspak.co.kr",
+   "published": "2027-01-01T00:00:30+00:00",
+   "id": "cfeccb8a26",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
    "title": "로지텍 G, 이마트서 ‘럭키박스’ 승부수…게이머 공략 강화",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsQnBrNy1mWU9FZEttOUhIU3loQ3hhNGxaLXFJTUluR1dTblBieFVNY3JFTE1paWgtNGdfX1BONVJNdDVyc0RIVXNpYmxUc0R3UHB1UGZKcXZfZ1hHWm4wUlZxUkF2ZV80WkVsMw?oc=5",
    "source": "한스경제",
@@ -39873,6 +39972,7 @@
    "id": "71254445f2",
    "tags": [],
    "raw_tags": [
+    "capital:investor",
     "development:logistics"
    ],
    "regions": []
@@ -40118,6 +40218,19 @@
    "source_url": "https://www.globalnewsagency.kr",
    "published": "2026-12-31T07:18:35+00:00",
    "id": "66d69b14f9",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계그룹, 정용진 회장 美 트럼프 대통령 ‘마러라고(Mar-a-Lago)’ 회담 참석",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zdzZCNFFyUlRhNXlBbFVyN0p6SVRqT2VQX19KcmlEN1Q1aklRWExJYW9OWktEV1A4MUNBc1htTDhkQUxWX2JBUG5xb2o5cnFOUkJQSk1pYkVvTlZCMFV5MDFwcTRnYXRR?oc=5",
+   "source": "시사캐스트",
+   "source_url": "http://www.sisacast.kr",
+   "published": "2026-12-31T07:16:21+00:00",
+   "id": "f777c8a1e2",
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
