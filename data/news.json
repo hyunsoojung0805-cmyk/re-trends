@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:52+09:00",
+ "updated": "2027-01-01T19:47+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,63 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2566,
+ "count": 2573,
  "items": [
+  {
+   "title": "[데이터센터 REPORT ⑪] 블랙스톤은 왜 데이터센터를 사들이는가… 글로벌 금융자본의 AI 인프라 쟁탈전",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UWmtwT1hKMnBEQi0wV2YwU1pDRHB4eWxnbndRdmVZd2l5YWI3bEVDd1BwcG5DY3ZVd09fMHhPTHl4X3Z2NW5TelR4a0NhMlJIZ0VHS1hxam5TY1dvMVAyTFdITURmSW00cVRqbg?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2027-01-01T10:14:09+00:00",
+   "id": "804baec773",
+   "tags": [
+    "capital:investor",
+    "capital:pension",
+    "development:datacenter",
+    "development:logistics",
+    "development:office"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "capital:pension",
+    "development:datacenter",
+    "development:logistics",
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "프로젝트 파이낸싱(PF)이란? 뜻과 위험",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOGhNbTBQdW1LNnkzMW1kQUxPY0luYWUweGNJdVhubzg3TXY1d2NqbDExWXYxQnBITGtGb1VpV3g0RnQ1Y19NdkluSFprRmhRYmVCcU5tTFBiQzRlTmVNY3NkbmRXS212cFBCaEd4UDBJU1hLMHpsNUZjTWdDVE1yaUVkX3dSeE5aTk5KR0xmWXhueXpPOHZvdGlJbGlvbmxsOVFfUS1BZ2RLeXR0TUMwR2JiYTRjR0NqallvcXdNV0QwUWRxZVF1c2Z6Q21sVkNiMXd0T0pJSFJsdEdWeGRUTVhCWG93UHBVNEloWnpB?oc=5",
+   "source": "데일리바이트",
+   "source_url": "https://www.mydailybyte.com",
+   "published": "2027-01-01T10:00:00+00:00",
+   "id": "762f1ee2e4",
+   "tags": [
+    "capital:pf",
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "capital:pf",
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[데이터센터 REPORT ⑩] AI와 전력의 전쟁… 데이터센터가 대한민국 에너지 정책을 바꾼다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTMlAwOWhISDl4elV0ZW1fZE5OZDFxTGFQQVBBVmlaVUgwblJkcVliSG9qM1J4NDkzSTF2Y3pva0xpVEhzRVhVNUN5ZF92Y25NTDVQd2I3UlRhVzNRQTUtZHBYNlZIMW50azBFLQ?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2027-01-01T09:41:26+00:00",
+   "id": "829815c2a5",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "신세계 정용진, 트럼프 신년행사 참석…美 첨단산업 투자 확대 모색",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16b1FCT1RfeVd5UTNucDBVQkEzTDVoa1JOQ0dxeDZWbWkxT1lhRlhnRHQtTEJpVWxFS0l4aU10S3kwVC0yZU5TbkVYenU1Ym9lWVBqMHpPUFBURGwteGxFOWF5Z09nZEMxemF2ZGFKMjgxQQ?oc=5",
@@ -132,6 +187,21 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "월곶역세권 개발 첫발…유병욱 시흥도시공사 사장, 시민 곁 역할 다짐",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LLUEwUVUxcTdsNi00U3VBNzItalp3VFN5dFdxX1l2V04wVXlRcDdyd0ZwUHBKd3pjSVoxcF9QMTd0Um9RYUZkTw?oc=5",
+   "source": "미디어이슈",
+   "source_url": "http://www.mediaissue.net",
+   "published": "2027-01-01T04:58:00+00:00",
+   "id": "c76d7f0a08",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "SM 팔고 5270억 ‘현금 부자’된 이수만…청담동 땅에 새 사옥 짓는다",
@@ -449,6 +519,21 @@
    "source_url": "https://www.newscj.com",
    "published": "2026-12-31T22:00:00+00:00",
    "id": "040b15979e",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "지난해 도시정비 수주 83조원 돌파…현대건설·삼성물산·GS건설 3강",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FbEJVLXJsellBRkgtb09KajdOX0FFQ1E2NnN6c3cxU0VfemMtQUhSSjgyUGpiWGo4YmMxNW9EZk83dzFPa0wzdU43SnlQa3owLTJoZlEzY2tReHVXLVlCcFJPbWJVU2FDSTJydQ?oc=5",
+   "source": "뉴시안",
+   "source_url": "https://www.newsian.co.kr",
+   "published": "2026-12-31T21:58:40+00:00",
+   "id": "41252bc1a6",
    "tags": [
     "development:mixed"
    ],
@@ -839,6 +924,22 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "[공시모음] 계룡건설산업, 846억 규모 일원 재개발정비사업 수주 外",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZVk8wUzM0T3RFSkRtRTRFaE9qbjNwMV9YR1ZPelY5dG5KRkkwWmJJdFdSRXdQNk9QcUpfQmxsQmd1ckhyeGdrZVM0UjNQRGs?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-31T08:41:57+00:00",
+   "id": "e87701e552",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
   },
   {
    "title": "[정비사업 100조원 시대]①수주 신기록 쓴 2026년…2027년 100조 시대 예고",
@@ -3195,6 +3296,21 @@
    "source_url": "https://www.kmecnews.co.kr",
    "published": "2026-12-30T08:00:47+00:00",
    "id": "46569ffed9",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "현대건설, 도시정비 첫 ‘15조 클럽’ 시대 열었다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WemJxLXBVWUVvTGJfOW82bFBzOEIzdDBBRy04RE42SnhhSnVFUW9wUFhMazFGS24zd0d5MExuWXpRWDZfTm5oTVEtejVqUklFUkE4ODlseUFFVm5EaWZWUVkxb05LRzIx?oc=5",
+   "source": "한국주택경제신문",
+   "source_url": "https://www.arunews.com",
+   "published": "2026-12-30T08:00:00+00:00",
+   "id": "b9c0dfb6c0",
    "tags": [
     "development:mixed"
    ],
@@ -39998,6 +40114,19 @@
    "regions": []
   },
   {
+   "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFYXhZSlhENnpqQkNlTXZMcW5Tb056NUduUlBxbjVFaXJwcVIzVW9vMmtrS0UteFQzcHRJNUgycG1sLXJqeE84bzkzbDc2MlUyUm5YVjJEX0ZNQQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2027-01-01T08:59:56+00:00",
+   "id": "f751a8e19e",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "쩐홍민 건설부 장관: 전략적 인프라 개발, 성장 공간 확대 및 주택 공급 기회 확대.",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa1h2WTBUM0YtTTl1R0UxYmFtMkt4MmdnRk5KOGlnZTZMc3RCbWpMakdjSW5lSFRMcE81QWxfTldSNmFTS092bnU4LVM0QmpkREdTSDlUdm1zMFgzSHRxdUp2SEhmNTB2UmtubWUwWVlzblRrR0k3UFBQNHlHY1hZQV9Pb0N6VWpJeXhzRXAtUnZ3Vy1jSnBoVzV0bVVGTE5HSG5FM004cGIwMHFwMUt2RUlZQ2h2T21KNXhVekNEelJCMDlCV19jTVVwczBkb25mUHptQ2NR?oc=5",
    "source": "Vietnam.vn",
@@ -40354,6 +40483,19 @@
    "regions": [
     "청라"
    ]
+  },
+  {
+   "title": "[신년기획] 2027년 거제의 미래를 결정할 10대 현안",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YS3diNmpuYjkwS0hPeUVONFdOcll2Nmh1Y0drLW1iM042cl81Z1VZVFIxWV9TMjFDYkFCRUxTa3dVRkhzWTdSdlNkMFlST1FIQk5MQkUyYUZ0Mk83QjhOTU1PMkdBaVE?oc=5",
+   "source": "GIB 거제인터넷방송",
+   "source_url": "https://www.gibnews.kr",
+   "published": "2027-01-01T01:46:21+00:00",
+   "id": "c260c18040",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
   },
   {
    "title": "[新회계제도 시대 개막] 정용진 복귀 첫해…회계 변수에 요동칠 이마트 성적표 : 네이버 블로그",
@@ -43622,6 +43764,21 @@
    ],
    "regions": [
     "잠실"
+   ]
+  },
+  {
+   "title": "'수도권 넘어 전국 잇는다' GTX-D·E·인천발 KTX 공항 연장 국가계획 확정",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44VjR4UzFkWjRiMmtLSFAxV1poNkdZeHZCMllDSHU0algwVlFpOS1ROU1YdXpWLUlhdXpHTVhMWl8yU2RzUE9ScjhhUWFNcmRkUHZwM3NKYmsxVERZaEVUTzd4QmdBZ3pISG42TFhPUdIBckFVX3lxTE9fUGxtaW50eXU2N25ickp2dkJTMVdpcFlfak9ZSjNsR2dMLWpUb092TU5IS3I3dmVKcU83elFSODluSWh3bDFxOWpPOVhibWZ4WW0xUkJtc3pJaU9KcHkwTmJJcXoyWU1jVzhkTG5QaTRsZw?oc=5",
+   "source": "포커스인천",
+   "source_url": "https://www.focusincheon.com",
+   "published": "2026-12-30T13:45:09+00:00",
+   "id": "43b3b98200",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "인천"
    ]
   },
   {
@@ -47494,6 +47651,21 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "“내년 강남 부동산 시장, 거래 침체 속 급매·청약·보류지 선별 필요”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tQldoQmRETk4xNVR1LXl0d2xMVS1FMXRPemtZTXVaaFpka1IyMnpxRTQ0Vk5CVWhmT2RFZTJGeUgyMDBiN0FWMW11ZUxFdGRsWGdDNHJ6UXZyX2l5NUVGd3hsVHZwbmdJd2Y4?oc=5",
+   "source": "서울경제TV",
+   "source_url": "https://www.sentv.co.kr",
+   "published": "2026-12-29T06:18:46+00:00",
+   "id": "ae9944144c",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "“정부 쌈짓돈 취급”…강제 지방이전에 공제회·농협·KIC 거센 반발[마켓인]",
