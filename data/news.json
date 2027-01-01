@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:03+09:00",
+ "updated": "2027-01-01T11:53+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,60 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2548,
+ "count": 2552,
  "items": [
+  {
+   "title": "하나자산신탁 리츠, '케이카 오산동탄 직영센터' 매각 착수",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWdodndjSXJOb3dVYS1DMHk4WEUyblNfR0xIMGs4dC1WRE10QkJ1LWFOWDMwVDd0ZmtQQkNXMkttQzI5bjB4OWJVSTd3SEhrOWJQdXR4VjNiQ3B3QTNBNWNrVnNPTHhSeVkwT2gzTlh1ZTk5amFaUFlpMHJRcEtPZ2JwOE5sSC1hUjBkUXgwbjFCenA0enBlYk1fSQ?oc=5",
+   "source": "딜북뉴스",
+   "source_url": "https://www.dealbook.co.kr",
+   "published": "2027-01-01T02:05:34+00:00",
+   "id": "965490ed01",
+   "tags": [
+    "capital:investor",
+    "capital:pf",
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "capital:investor",
+    "capital:pf",
+    "development:hotel"
+   ],
+   "regions": [],
+   "pro": "딜북뉴스"
+  },
+  {
+   "title": "문경시, 국비 976억 투입해 'AI 클러스터·역세권 개발' 속도",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MdGxRcjVCNWlxcEpDdWJXTC1UX0xBeDBCbFpDZWtzaUJQUEtNVWZTNTBvdTk5UV9rVXc4S2o0MjVBRVEwWU52aGcyd19BQ1hqdHdBRVB3X2wyWmFldXpn?oc=5",
+   "source": "뉴스1",
+   "source_url": "https://www.news1.kr",
+   "published": "2027-01-01T02:00:00+00:00",
+   "id": "07125cbe59",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "코오롱그룹, 강남 '호텔 카푸치노' 763억에 매각…유동성 확보",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnc3psZUY0WVRqRVlldFZKMVFQN1pxRDcwZFRDRm5qdWtUcnRhMHM0eEQ1TmFQeWgyN21kdmtvYlJWRVdQTmFyNVgzOEJOMkJzODdDNXhtN1JqaU5yX0xjeGtweFRtS2k5Qm55Ug?oc=5",
+   "source": "스페셜경제",
+   "source_url": "https://www.speconomy.com",
+   "published": "2027-01-01T01:52:14+00:00",
+   "id": "2105b4a4e1",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
+  },
   {
    "title": "건물 너머 운영사의 가치…호텔·물류·데이터센터를 사는 법",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORGJGdUppNG55Yi1CeHFJN3VsU2k4TWY3SDFrVUZKeldkZmU0VGh2anVnTzZ6VmN1N25KWUI2aGxONWJJMHBzYjMxdVhiYjM3R0EtbWo2MXptbDU1Uk9XQ2tuMGlGeUd5bjZUSXZrUXNOMmpHWG9pek5oYjNZZHFHdzdCLVljM3FYZ3YyeFZJbGFyM1FwRXhxRVNRbUVrZkktOGRz?oc=5",
@@ -59,6 +111,23 @@
    ],
    "regions": [],
    "pro": "딜북뉴스"
+  },
+  {
+   "title": "김소희 전 스타일난다 대표 성수동 빌딩 470억 매입",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IYU04WE5FVEVMcW9KX0J5cjVWb2NPOTRzXzlFRnd6aWd3RGpyTllMWXExaFNlMkJTNDA0NkNSM2RVMlJWZ083eW1wWUpLQ0xxRklZTXpTY9IBXEFVX3lxTE82c2FnWUxBLXlLMlA3WE9tMzdRNGQ3Yno0ejRxRnlxVW9KMWpDYmNkWHBVRG9EYkVZT0hucl9IYm5uOWRmbHo0TzF3aE1jSW9SZW84YjJOMGNJVUJl?oc=5",
+   "source": "기독일보",
+   "source_url": "https://www.christiandaily.co.kr",
+   "published": "2027-01-01T01:23:15+00:00",
+   "id": "3cafbb0164",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "성수"
+   ]
   },
   {
    "title": "HBM 다음은 전력인가…한국 AI 데이터센터 투자 확대의 진짜 병목",
@@ -39690,6 +39759,73 @@
  ],
  "hidden": [
   {
+   "title": "전략적 연결 허브에서 새로운 기회를 포착하세요.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNbmppTm93Wm1XeEpJNklPVXZLLUZKMF9HaDN5T1FERHRMSVBKWlFHOW1SMW44aER6Qml3SkxXR1VyOG0tdDNYX2JXSTc4MWhkcktHdmdyelpKcmRtNVZ3ZmhFUHhxV3E2SzZOcDdLQTE0YWptb1prTlRCZEh0NWc?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-01T02:42:45+00:00",
+   "id": "a8a4890849",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "다음 성장 주기가 시작되기 전인 2027년에 어디에 투자해야 할까요?",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYW5Rb0FIb19iYm82c2VnbFZwVUpwR0FEUUtQaUxWTm45WXp5ajZIOGJXS3RUVVVLNHBBa0x2YWRXZFZpWGZEV213UVBXNFl2Y1lGdm1ibmxWSnVaY0s5YW9ZbG5ucV9yZnpJYTBjUTMtQjlUWVBTb19MaWZWSFZ3Wm5oTGo?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-01T02:28:50+00:00",
+   "id": "24b83d7895",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2027 신년사] 구재용 서해구청장 “재정위기 극복하고 원도심·신도시 균형발전 이끌겠다”",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yQW9uOEhrV1RFZnpJeV83alEyblo3Q0NjV3N4RmpzVjBJQTFFa2pQM2J3Vm5LaEhpZ1Ayd0s1UnNJY0pHcnpmSmRjbVRXUEZGQ1VPc3RReTltMERLZUFjS2xn?oc=5",
+   "source": "livesnews.com",
+   "source_url": "https://www.livesnews.com",
+   "published": "2027-01-01T02:05:55+00:00",
+   "id": "91a4fd2a39",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "구재용 서해구청장 “재정난에 발목 잡히지 않겠다”…원도심·청라 동시 재정비",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NV0k1NnhMaXhkcWZ3VmVYekh0U3ZyRmo1LUtBZ0FmajFSZlBpRmN4Slh6LVhvUzQtRldqaktQUzdSZDFzakpfYQ?oc=5",
+   "source": "미디어이슈",
+   "source_url": "http://www.mediaissue.net",
+   "published": "2027-01-01T01:59:00+00:00",
+   "id": "e87f9ff753",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "청라"
+   ]
+  },
+  {
+   "title": "교통 연결성이 지역 성장을 견인합니다.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WczRwQ3hKNVY0Tkw2ckY0N1Q0MEhtTjk5d29BZGg3RXVMYmNzZ0tqaFo4NHhNdm9lR3oxdGd2bVljUlFGeHU4bHlvYTVmMWE1MDhYZWo2Z0lqSmpZenQyNzJuVlp3eGw3Sms1cjN1NXpSdmRtaVZNRDVR?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-01T01:18:27+00:00",
+   "id": "47e2154a58",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "로다주 파격 변신 통했나.. '어벤져스: 둠스데이' 논란 속 500만 돌파 > 뉴스",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RNmt1Rm5tZ0Vvckd1Yl9hQmNCMDZPU0t5LUE5Q2pKU2laOE9rYWRwN0IzT2NPMFJhQnVpV1VtTW9QNC1lV2JSTXhieVBXU0RaUHJRR3FCbm1sOS1HZWc2RkZ6UFhjRjdsUXhKUw?oc=5",
    "source": "지데일리",
@@ -39768,6 +39904,21 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "부산저축은행 파산 14년 만에 캄코시티 자산 매각…피해자 구제는 미지수",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XamNrQ0hvYmE1OWNfZVdqTnlFLUJGY2RTRno0NTk4VEZDTmxKc2RKbzdhemJRa2RtSFBhck9kbFFqdktvY2Z5LTJiaUlzQVU3RUFES21KUVY5NHNwa2duOU1wbW8?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-31T23:08:00+00:00",
+   "id": "dccdc1fece",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [
+    "부산"
+   ]
   },
   {
    "title": "MC몽, 결혼 앞두고 파혼설 확산 \"맹세코 제가 올린 글이…\"",
@@ -39883,6 +40034,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[미주중알일보는 어디로 2] “한국판 디즈니” 꿈꾸던 미디어 제국 몰락과 파장",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPMFNQXzBkSTJOdEwtTkJSdUhOdmU2WFJwenpfVEZRNmd5bTBNUm8xdEhBZnJMcHM5UlNoMGktOW9tczhSNWhPY1QtUng4TkU2UXptTldxYjdBVWVJdXVXTXJuYjhLdFNRWFpMT0N0UldRSFlSUk5SOVg5Z0hRUHZQWGVxTXh6MmhSQl82NjQzY0tsMi1QcDNheUdJc1ZYaEtjbjhZSU80dHNocFB1aU5JUnZEaHZjZ3Q4ZldqQmNoYzNkcEhpU3RpWHBUUG5CbkFBYkJwTzVfb2hZR01XamVXSVVoVThaQzVQWDNpcDJoREQ1UWoxTmt4SWRfVVRVRGNRVUZiZnB4NVRpb1hhRFYxb2x2aWNIZmNPVXdmMTRHRGtMbkFtX1Rlbm1WVlhtYTNzUHlyeTVkWGo3U1hRYjc4?oc=5",
+   "source": "sundayjournalusa",
+   "source_url": "https://sundayjournalusa.com",
+   "published": "2026-12-31T19:49:54+00:00",
+   "id": "2d87508437",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
@@ -40788,6 +40952,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "中 물량공세 맞선 K로봇…몸체부터 두뇌까지 CES 총출동",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQV2dQb0lzREZVRV9nSFdWc0hoXzk0QWJZOFRMbEhFOU1ta3RqZnRqRzYyR3gyOVdfNHNhUnBBWFptSXJ1enRiOUt6R3M4UlQ2U0FwMmZiTnRmc0xVVUFXRXdScTMtZHNEU0Q3MGV5Z2xDdExVNC1nZndUSkJkM2hmYUVOUmVzZExvX0xnNFNhZFJmU3dYLXhWbTFJYUNBeWlhWmtObTFCZmZ6ZUpCSnRnQzFoUm5ySl92RzdiQmlkcTc0bTZLSlkxUEU3d05KeTI1V2xFZlZxYWNPc1RWMjRQSDNtYlM2SXZDVC1ET2Nwbzh5aGJXNEZNZTh3TDN3dFEyREVF?oc=5",
+   "source": "데일리안",
+   "source_url": "https://www.dailian.co.kr",
+   "published": "2026-12-31T05:04:00+00:00",
+   "id": "51b3c4e316",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -42723,6 +42900,21 @@
    ],
    "regions": [
     "성수"
+   ]
+  },
+  {
+   "title": "신한은행, 잠실 스포츠·MICE 복합개발에 5조원 육박하는 금융주선 완료",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YaWlKRks2enA2MG1nRDJtNVdrd2U5QmhUOV8xSF9IbkxnaXhURnY4MDZNQmc2Vm1CdmdycXFBQ2FBckQtbDJCMTNreHlMb1RDNkZjXzJ0eVF2clpNVXhRUnV5c3FlZzUybXhLV0NLUFdiUdIBdEFVX3lxTE9mMVZfcTBZOGZrVWoyRXZxQkJrTERjRmlqRE1ZOWg2NUVoLUVFRkdWWndQMUpad2hTMkNRWDhpQWItWVdyQVlMY1dHMHdHYmd5SlFxWU11azR4LUF2YVo2bjNqNE1rZ2FJVWNScWpycUZOZ3pt?oc=5",
+   "source": "더퍼스트미디어",
+   "source_url": "https://www.thefirstmedia.net",
+   "published": "2026-12-30T13:52:15+00:00",
+   "id": "563ea90b7d",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "잠실"
    ]
   },
   {
