@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:49+09:00",
+ "updated": "2027-01-02T01:33+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2584,
+ "count": 2586,
  "items": [
   {
    "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
@@ -131,6 +131,21 @@
    "regions": [
     "대전"
    ]
+  },
+  {
+   "title": "[AI서머리] 2026년 수출 1조 달러 돌파‧외국 투자가 겨냥 ‘韓 데이터센터 투자 가이드북’ 발간",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96VC1wVDg3bV9JTm0xazVZdk9HOGZFY1UwS0FkQThGQmxHUjVFai03WVI3RXdIRUlIWUhYQ21BbXFYajJRV2dDQ1RmSnRjRG1sLXJ5cjI3cw?oc=5",
+   "source": "스타트업레시피",
+   "source_url": "https://startuprecipe.co.kr",
+   "published": "2027-01-01T10:23:22+00:00",
+   "id": "3a67acd2f1",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
   },
   {
    "title": "[데이터센터 REPORT ⑪] 블랙스톤은 왜 데이터센터를 사들이는가… 글로벌 금융자본의 AI 인프라 쟁탈전",
@@ -264,6 +279,21 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "캐나다, 5년간 1조 달러 투자 유치 나선다 '투자 정상회의' 개막",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzBLS1dvMXBLZmNwY0d4eEFnSDFWMVYtUEd3a0FWNHhMZTJyakJzaWYxd1J3aDB4QWFxMFM2Sy1HMURsVWx4eFBXUThjcEpIWEw5Sm15WkdmSllwYnZ4aWpqSWpicGg5MWNMOWx4aFBINGFJRUlhLS15Nzhya2hfUHE0REI2VTRNQ004anhHLVdFQQ?oc=5",
+   "source": "밴쿠버 중앙일보",
+   "source_url": "https://joinsmediacanada.com",
+   "published": "2027-01-01T05:29:53+00:00",
+   "id": "ca189b1e35",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
   },
   {
    "title": "[정비사업 100조원 시대]⑤ 재초환부터 인허가까지…정비사업 가로막는 규제 손질해야",
@@ -40275,6 +40305,19 @@
  ],
  "hidden": [
   {
+   "title": "이수만, 청담동 271억원 현금 매입 부지에 A2O 사옥 신축 추진",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tWTJxSmZiWkgwaEtNSmVla0Q3SlNiLUdlQzdvQ3hRM3l0a1hzZzQ0Q3hXNGd3R1pzcDhlRlpGeGVtUmZGM2hMOXZxdzFJMEx5UDBqLXZrT0REeml0d2JNOVl4QlJJb01ZNkV4V3JR?oc=5",
+   "source": "국제뉴스",
+   "source_url": "https://www.gukjenews.com",
+   "published": "2027-01-01T16:05:23+00:00",
+   "id": "5dddef7212",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xRWVwWGlLem9UMzgyYm9aclBVTWN0XzVrU0k5LUFzYXFWQ0tvbWFTZ21RSmhRX1RKaGZVR0cyR1hkNUpUSjhmaGh5NHpXTWNQWWdadlZ1QUg5a3h3VVRGTA?oc=5",
    "source": "더구루",
@@ -40656,6 +40699,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "케이엠제약,서울 사옥 113억 매각…R&D·글로벌 영업 확대 속도",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWVPSnZhSDFUdi04S1pmd1hhZU9XV2MtX3laVjd4akM5V2o0M1hXemExcUpDaEY1OTVFOGZRNVExaGdKTTh0MlRrOXBOenE1eWExTTBZbXhiRkpLa3F4T2duX3MyQmxzVzRUeTBlZzVkcDkwZ1NuempZOE1wSGxJYWxuRENhR2RReXhBVDg1elZMUGg1LXcxMTlMaXltRllKRjlNY1BpQUpoelU5VThaY1JTSmVyR19PaFQySU1Wc1gtS1Z6aWhxTDhB?oc=5",
+   "source": "약업닷컴",
+   "source_url": "http://m.yakup.com",
+   "published": "2027-01-01T03:19:51+00:00",
+   "id": "83eaf0bd77",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -44274,6 +44330,19 @@
    "regions": [
     "잠실"
    ]
+  },
+  {
+   "title": "경찰, 해넘이·해맞이 행사장 교통 관리 추진",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vV2dIdUl5Wkx0OURxa0NwTmZ2V3hGXzFRcXprbnRGUzh2RnJla0N2UldrMGJ4YVpWdU4wX0VGWWtwY3lQVUVkSVVJeEdZek5aOVBtbkQ0OG1pX3c?oc=5",
+   "source": "KBS 뉴스",
+   "source_url": "https://news.kbs.co.kr",
+   "published": "2026-12-30T10:29:00+00:00",
+   "id": "0841422c3c",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
   },
   {
    "title": "[News Briefing] 보스턴다이내믹스, 1조 유상증자 추진",
