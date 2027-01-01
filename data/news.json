@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:55+09:00",
+ "updated": "2027-01-02T06:34+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2591,
+ "count": 2593,
  "items": [
+  {
+   "title": "AI 투자 1조6,000억 달러 전망에도 유가 90달러…2027년 세계 경제의 두 얼굴",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1JvUnNmNGtNQXdIc21KMVltRkxlZ3pxTnd2WWlSNXJUTGxwNlU5ZnVBRmFHMWxHNUtPZ0owSEdXazhtVTM5SElUM0Z1TGxaSElRcWNCVnVsR3plTnBucWxTOVB5RFhpbmI5OTAwV1hlVTY5MG5SY0xiOVRfa0hJTkE0VC1xMFhG?oc=5",
+   "source": "미디어원",
+   "source_url": "https://media1.or.kr",
+   "published": "2027-01-01T21:03:17+00:00",
+   "id": "69b1445f7d",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "AI 데이터센터 투자 가이드북 발간…전력 확보가 관건",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPMUF5TmhaRXZQZ2FaQklwLVEydlNsX2lqb0UwMGhQcXFUbmdKcVVSZG9fUUNiMnBCbENmQjIyU2kxZkFXLVJNcFBfOA?oc=5",
@@ -1190,6 +1205,21 @@
    ],
    "regions": [],
    "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "스타필드 별마당도서관, 'K-크리스마스'로 440만 명 모았다… 독서·체험 결합 눈길",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZTHk4aVlzLWRGU1EzbWE5MmtzREtRN09NeWJ2NHdOMU1hbHFXV0R5bG9DbFFMSldqaVRsY3JEcURwY1FnOExvbjRvMGtpXzFUV1BtR2NfaVdTdmFEMk1qTmloZDIzeUVQeGhjdlFR0gFyQVVfeXFMUEtZX0ZUM2xiVXdQMzJyV1Z4Rml6RGZ4TGF3NmIza3padlhkMVVLZTdvSjNLb2lQQVVWb2NlZ3k3d1hjQXJma2VuWkZLcVhQZklFUWN2a0pVSzJOek9Rb0JYZXBUYW5ETkRoNUl1ZGU0Nl9R?oc=5",
+   "source": "포커스인천",
+   "source_url": "http://www.focusincheon.com",
+   "published": "2026-12-31T08:33:50+00:00",
+   "id": "88b13d0b88",
+   "tags": [
+    "shinsegae:property"
+   ],
+   "raw_tags": [
+    "shinsegae:property"
+   ],
+   "regions": []
   },
   {
    "title": "부지 매입은 ‘도시공사’ 시설 건립은 ‘국비+민간 투자’ [북항 돔 아레나 유치]",
@@ -40389,6 +40419,19 @@
  ],
  "hidden": [
   {
+   "title": "이마트 몰리스, 유기동물 사료 2.6톤 기부…4년째 나눔 실천",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jeHU5NEVHcllDRG1fLWotc2VQaGFEb1BVVVdUakx1ekRHZGZfTVotVDgxbGdDUFlnOGQ2VnRrTm96TmlzYnJYT002Qk5Db3VXT0hlYVZKSW9wR3hhakk4a212cHR0ZHFnTE1jVF9KRmxTQzg?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2027-01-01T21:30:00+00:00",
+   "id": "9dbfef2929",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "마운자로 열풍에 주가 95% 급락 ‘불똥’ … 빅사이즈 제국의 잔혹사",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43SUdmNVlWVjJCUVU4Q2N0emxnZE0wVnhvT0xXbmthMHNHWl82dzVBcVVBcy1fblJKVU9hQ2hXd1N3MGVhX1hvVHBpU0REYWN0Q2pMU3ln?oc=5",
    "source": "매일경제",
@@ -40476,6 +40519,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "호치민시: 탄탄(Tan Thanh)은 주요 교통 프로젝트를 위한 부지 정리 작업을 가속화하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGVIcXRGRnBZMlZrQjVwM1NVdTZha3FPTUNRaXFoel9ucjVJVzhMVFhIYlhKQ0tWTXI2Yl9yZ1FaZnJJN0x0c19VV1IxM2dIVlYyZU14b2E0Wnhhc2NiRVNJNlhjdTFYak54NVlXOEE4YVo0cEpCdEFpOXV1TkhYcXdrV2pLZDZ5OG1fN05BZEMwUVJvOUkxdWhtQUhOZmJjeXZabm9jU2hfc0tzX2RyY0VVT0tXZDd4eW45NjNmd0NBUQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-01T13:19:25+00:00",
+   "id": "9912f5b55f",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
