@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:31+09:00",
+ "updated": "2027-01-02T05:11+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2589,
+ "count": 2590,
  "items": [
+  {
+   "title": "AI 데이터센터 투자 가이드북 발간…전력 확보가 관건",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPMUF5TmhaRXZQZ2FaQklwLVEydlNsX2lqb0UwMGhQcXFUbmdKcVVSZG9fUUNiMnBCbENmQjIyU2kxZkFXLVJNcFBfOA?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2027-01-01T17:19:00+00:00",
+   "id": "7b8d62554b",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "공실 물류센터 출구, 코트라가 열어야",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52Yjk1SUp2Vjc5c19ZdDI0MkkyejZfZUkzVThDa19yNmkybGxBWHhnNUpYVHFpQmhSOC1LdGF3SkFhOHFDSEJxWkxpdC1rZllHeVV5YmRocVpESjdSQ3E2ZmVCQmFabEVKWkNicHo0NklzQQ?oc=5",
@@ -40357,6 +40372,19 @@
  ],
  "hidden": [
   {
+   "title": "[CES 2027 프리뷰①] 춤추던 휴머노이드, 이제는 일한다…K로봇, 美·中과 한판승부",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNdmM0UGRmUDdRcGJJS2NDLUo2UUxDb3lSck9LeTdDNHZlRHdjSmxxSGFYeTVaTTJUTkRsRGF0SGl1LThkMEdRbkVYX251VXFFZEVDNlZZY001U24yNnRZdtIBeEFVX3lxTE96bFlqNE5FQVFrMmx4dVZ6bmlWYVpwUGVBWUY1RzNYeEV6aXkzOHQtYXdzX0RNcVBVelNJbVVmNjU3N25hamY0d0lNc0FlbERsV2xHRVdKbHo2SDMyTmhDaTZfZFpQbHhMRi1OdnA2dWVQcUQ5cWRXZw?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-01T20:00:00+00:00",
+   "id": "f474ff22e4",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "집 한 채면 든든하다는 착각 버려야\"…100세 시대 노후 설계법",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ra1diaVVKaThaNmRCVEROV21uTUpSRnBQYjZoMHZmczNjWGwzNjBaZ1kyVUppZGw4Q2I2QjE0RmpZZGhuUl83SGdjS2N1YmhtUGdCYVY1dUtDLXpxR08zaw?oc=5",
    "source": "뉴시스",
@@ -43370,6 +43398,19 @@
    "regions": []
   },
   {
+   "title": "일·식사·쇼핑·휴식 한 건물에서… 삼표 SP 타워 임차 기업 모집",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NWm96Z3RDOWhKVzhsUHJlTlM5WmxMRTJtMUZlNGhRSmRzZHRxcEktNnpuUUpGWUlqZHU4LVJMbC12VHhMMWhCNTdpanYzSnNfM0ZQbHRlRXJRLS1HNm0yTk91UHEtZ9IBZkFVX3lxTE5NWm96Z3RDOWhKVzhsUHJlTlM5WmxMRTJtMUZlNGhRSmRzZHRxcEktNnpuUUpGWUlqZHU4LVJMbC12VHhMMWhCNTdpanYzSnNfM0ZQbHRlRXJRLS1HNm0yTk91UHEtZw?oc=5",
+   "source": "동아일보",
+   "source_url": "https://www.donga.com",
+   "published": "2026-12-31T01:12:15+00:00",
+   "id": "48fdcff964",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "정용진, 트럼프 신년행사 간다…美 첨단산업 투자 확대 논의",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PdVY5ZDM0Nm4xaXFwNnRobHRzS3ZVOG80VWNJdTFLV29JN25RRURsaFVyOEc1eTcyRjNab2dFYThiV3QzSFF4VWRMaUZDV1hKUllsYUVxRXBUYThPYXZuQnY2aGJ5R2xYYWE2czZOTGc3UQ?oc=5",
    "source": "KB Think",
@@ -45088,6 +45129,22 @@
     "capital:pension"
    ],
    "regions": []
+  },
+  {
+   "title": "분양가 25%로 입주한다… LH, 고양창릉 ‘지분적립형’ 284가구 공급",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ibHBnc2xxRTVEOUZCeHJQNF9Hd0k5ZVo3NjZOWjg2UXNlOHBkeU42NFl5RzJUaEhReTk3RndxUi1HaDJOM1pqMGRla1dUUG5PUnFJcXJ6ZGtlTnJpMUM1LVdNRFcyRzllWjBNWlAycHpqS05p?oc=5",
+   "source": "대한경제",
+   "source_url": "https://www.dnews.co.kr",
+   "published": "2026-12-30T07:04:29+00:00",
+   "id": "44dc7bd337",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [
+    "고양"
+   ],
+   "pro": "대한경제"
   },
   {
    "title": "국민연금, 기금운용 전문가 20명 공개채용",
