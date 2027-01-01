@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:05+09:00",
+ "updated": "2027-01-01T17:16+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,53 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2560,
+ "count": 2563,
  "items": [
+  {
+   "title": "신세계 정용진, 트럼프 신년행사 참석…美 첨단산업 투자 확대 모색",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16b1FCT1RfeVd5UTNucDBVQkEzTDVoa1JOQ0dxeDZWbWkxT1lhRlhnRHQtTEJpVWxFS0l4aU10S3kwVC0yZU5TbkVYenU1Ym9lWVBqMHpPUFBURGwteGxFOWF5Z09nZEMxemF2ZGFKMjgxQQ?oc=5",
+   "source": "인더스트리뉴스",
+   "source_url": "https://www.industrynews.co.kr",
+   "published": "2027-01-01T07:52:52+00:00",
+   "id": "e7c458f367",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[심층분석] SK텔레콤, 2027년 AI 사업화 원년 선언…통신 AX·AI 데이터센터로 성장구조 재편",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsdi1nUHBiNkVGZWhwa1JXUGo4dktXR01vVE5BV3hCUTA2elJSLTQ3aW03YVhLMHRKcGtUTmFmZnVJVDF0dzdkUndXUmJEUWhoWEFZc3hMRkh4akR2dDNpM09jLW1qaGIzanc?oc=5",
+   "source": "뉴스밸류",
+   "source_url": "https://www.newsvalue.kr",
+   "published": "2027-01-01T07:02:47+00:00",
+   "id": "cd48fb4369",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정부, 새해 지분 투자·회수로 R&D 재투자…업계선 \"M&A·구주 시장 확대해야\"",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMW81Zmt2ZUhFY19UQWVSMWI4dGlJUU9KV2Nwc3I5OG1qMHJiM3Voc0tYMjE1c050dEktbzVLd3BuN1hXdDZXejQ2OFNnbWZYei1lblNEZ1VtYTdsLXowb2pGV2NTaHN0MHRabGZwQTZkVVJ2NlMtSEVpN1NXUlhRbkprTQ?oc=5",
+   "source": "조선일보",
+   "source_url": "https://www.chosun.com",
+   "published": "2027-01-01T06:06:00+00:00",
+   "id": "2ec7c24164",
+   "tags": [
+    "capital:equity"
+   ],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": []
+  },
   {
    "title": "가락프라자 재건축, 사업시행계획 변경인가…전용 84㎡ 486세대 공급",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wcFYyYW9QRkdnSlJXUUszZTlTWFRqR1phTUlOeWZQZ09jY0ZkMzJEdldKeXlTUHlGamFsemo5TzIyRUZkcGR4Z2RZR0dWVDAxWFZkQUp5bkJibUQxSDJaUExvSDI2clE4?oc=5",
@@ -39890,6 +39935,19 @@
  ],
  "hidden": [
   {
+   "title": "이수만, 청담동 부지 271억 현금으로 매입해 새 사옥 준비",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hYkloVlg4VVdEV09QcFpvX2s4U1U5U1FZalNTV3lPVmwxSFc4a3hhaUhQQjdmVUhHWWFDWDI0SGtSU0IzejljTUFkQ01xQlhMSVUxemY5LVlXX1FUMnlMaXdMOGlUSkttanFNb3Ezaw?oc=5",
+   "source": "전남일보|진일보",
+   "source_url": "https://www.jnilbo.com",
+   "published": "2027-01-01T07:27:42+00:00",
+   "id": "5aa7a4de90",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVDVkZDVOd0E3MXNsU21VWjhCQnpvckNvb0dkWTBIQUEwVml3WkUwbDV6dTRlOGNrdGhVZXFUczRGOW9TTUpURTdLRjZ0UHVCeC1zVzJjY29melFmSENsaGpSX2VYcUNqaU1ReHp4bDjSAXRBVV95cUxPUElNOWdZcC1DSV9nbXBmSUJSY2R4NFJJVWp4cUpJNzlDMWExLW1lSVptRnVUdHVabTQta09PRlgtdHpwUENYQjloTnRpN1Y4aHBQYnl4ZlNpZHNVaTdITWExUy1sak5WVEo5ajhBX2tSaWhCbg?oc=5",
    "source": "IT조선",
@@ -40181,6 +40239,19 @@
    ]
   },
   {
+   "title": "[新회계제도 시대 개막] 정용진 복귀 첫해…회계 변수에 요동칠 이마트 성적표 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWW0zZERNVGpMN3Y2aFpQclRVaWlqSnlidnhJdGdxNE5DNXZORVRBbTU0NFkzZEVJemdka2tYQTJrRGVvZy1DOG9MSVQtVDBkZ1luY1ZId2Q1aHlCYUk5TjRDb2t6TDF0M0ZXOHIwVGc2bzVzUWVLSF84blFSeEZXZDNnZks3ZmNvNGFjOHM2NA?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2027-01-01T01:38:05+00:00",
+   "id": "c9cbd21cd5",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "교통 연결성이 지역 성장을 견인합니다.",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WczRwQ3hKNVY0Tkw2ckY0N1Q0MEhtTjk5d29BZGg3RXVMYmNzZ0tqaFo4NHhNdm9lR3oxdGd2bVljUlFGeHU4bHlvYTVmMWE1MDhYZWo2Z0lqSmpZenQyNzJuVlp3eGw3Sms1cjN1NXpSdmRtaVZNRDVR?oc=5",
    "source": "Vietnam.vn",
@@ -40203,6 +40274,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"윌로비에 6만평 센트럴 파크\" 박경준 한인회장, 시의원 도전",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVBDTk9QaGpKYWJZenlCLThvaUNqR1pPeGQ5Sm40elFhbjFPVDg0Zy1fczR1WkNyLVZoS0pBcmpySHhtY0x3dmdoazFnNEc2c3NQbEFMSG16UFM1Vm02YlYyZElaV0xtYUIwUmRqaElVa0pscXRNMExlNll1M2xIM0IxbDU?oc=5",
+   "source": "밴쿠버 중앙일보",
+   "source_url": "https://joinsmediacanada.com",
+   "published": "2027-01-01T00:47:21+00:00",
+   "id": "71e9000ce5",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -40274,6 +40358,21 @@
    ]
   },
   {
+   "title": "한대희 군포시장 “2027년은 ‘대전환 실행의 해’…오직 결과와 속도로 답할 것”",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HSmhJdjJGbkVfZjlRY193YklBVk9UelFIa21oN0xGU3ZPN2d5V3FSN3NhRm5xam1HZ1djVHdyOE5oODV3X202dm5rZDl3ZmszODB1a2UtMkIwVjR2TUJTZTh6QQ?oc=5",
+   "source": "뉴스팍",
+   "source_url": "https://www.newspak.co.kr",
+   "published": "2027-01-01T00:00:03+00:00",
+   "id": "f6745bf1e9",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
    "title": "[한국도시환경헤럴드｜도시정비 학술연구 동향] 동국대 김덕기 교수, 일본 역세권 복합개발 사례로 한국형 도시정비의 방향 제시",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGWUt4RVYxNlVNSWZCRmtDdEdaUmVlZk11cXJxWlZlcDFMYkRTZFJjRll5OEJTZElHOHNLNDExaG54XzU3dzRaTkh3enZEdzk0UlpGRk1wOEREbDdDbTVvUHU3SzMwRUU3Yi1xSEhqQ0PSAXBBVV95cUxQRllLeEVWMTZVTUlmQkZrQ3RHWlJlZWZNdXFycVpWZXAxTGJEU2RSY0ZZeThCU2RJRzhzSzQxMWhueF81N3c0Wk5Id3p2RHc5NFJaRkZNcDhERGw3Q201b1B1N0szMEVFN2ItcUhIakND?oc=5",
    "source": "한국도시환경헤럴드",
@@ -40309,6 +40408,21 @@
    "tags": [],
    "raw_tags": [
     "development:logistics"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
+   "title": "부산 북항, 스포츠·공연 복합형 돔구장 건립 후보지 최종 선정",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43dzFfdWE2SUJHLXhNS1NoQkdtVGNPSXZtTXJ5NmFZeTdvRzEtNnIwQTBuWE5JVTlZcS1kNE5hMEJjOGJDQXpkb28yb3VSMjVIc3lHdVB2cmhEampvNmI5aHk0eEJOOC1ieGNUcmV3bw?oc=5",
+   "source": "부울경뉴스",
+   "source_url": "https://www.bulgungnews.com",
+   "published": "2026-12-31T22:51:08+00:00",
+   "id": "98446a4711",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": [
     "부산"
@@ -40451,6 +40565,19 @@
    "source_url": "https://sundayjournalusa.com",
    "published": "2026-12-31T19:49:54+00:00",
    "id": "2d87508437",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "영화시장, 3년 만에 반등…하지만 허리는 끊어졌다 [2026년 영화산업 결산]",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Zd3BSRVpUMkNvN2RGRmJ4UmRCcTlpT1BNQjNoUTlmRzV3bEpTb3NzLUxKd3gySFZRcEs4b0ZreVhJTnh6ekdQMDc2bHQwT3hBSmdyczBhemE4N1VOUERaNC14Q1RobThFV1VBOA?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "source_url": "https://www.econovill.com",
+   "published": "2026-12-31T19:32:00+00:00",
+   "id": "a47ddfe955",
    "tags": [],
    "raw_tags": [
     "development:office"
