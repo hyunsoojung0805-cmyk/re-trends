@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:48+09:00",
+ "updated": "2027-01-02T04:31+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2587,
+ "count": 2589,
  "items": [
+  {
+   "title": "공실 물류센터 출구, 코트라가 열어야",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52Yjk1SUp2Vjc5c19ZdDI0MkkyejZfZUkzVThDa19yNmkybGxBWHhnNUpYVHFpQmhSOC1LdGF3SkFhOHFDSEJxWkxpdC1rZllHeVV5YmRocVpESjdSQ3E2ZmVCQmFabEVKWkNicHo0NklzQQ?oc=5",
+   "source": "일요시사",
+   "source_url": "https://www.ilyosisa.co.kr",
+   "published": "2027-01-01T16:17:39+00:00",
+   "id": "540cc4cec9",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
   {
    "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yRXRWdGcydFJIeUZYZW01RlBaa0tNNnZUWEc0YW1oQWlwWm1uTFhWXzVscWJON0V0QUIxTDA5aUM4S2lfU3JZd1pYR0pNVUdwU2FNOEN3?oc=5",
@@ -2954,6 +2969,24 @@
     "capital:investor"
    ],
    "regions": []
+  },
+  {
+   "title": "강남3구 하락장, 재건축이 더 아프다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mbXpqeUVDdXVYeHQzaVA4T2RBZXBMWlBJaHZsWG9SS2g0MVNwTnhTczUzd2RFaFRqQllzRG8ySFpqODBKQTFnMkVzS1dJYlVMNEZqc0xkU2FveUx4eW56Y0ZZcUhFV1dnQzRCVW5MVmU4M3M?oc=5",
+   "source": "대한경제",
+   "source_url": "https://m.dnews.co.kr",
+   "published": "2026-12-30T20:00:21+00:00",
+   "id": "ed9d5f291e",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "강남"
+   ],
+   "pro": "대한경제"
   },
   {
    "title": "오라클도 코어위브도 하락…AI 데이터센터 투자 부담 커졌나",
@@ -6197,9 +6230,11 @@
    "published": "2026-12-29T22:50:58+00:00",
    "id": "cbe00b9a97",
    "tags": [
+    "capital:investor",
     "capital:pf"
    ],
    "raw_tags": [
+    "capital:investor",
     "capital:pf"
    ],
    "regions": []
@@ -40402,6 +40437,21 @@
    ]
   },
   {
+   "title": "[데이터센터 REPORT ⑭] 제주 데이터센터는 성공할 수 있을까… 그린 AI와 특화 발전전략",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NREktLWlUeVllQmx6ckpFbjdENVlPTElxd3VuT2N1ejVzTkdQTVpLcHlkTW55Y0FFYTdkUjhMLXVrY3g4UTZtRzdOWWpEOXNVMlpmc3pqQzlLTHBKY0c1UGV4OXdKZTYwMy0xdQ?oc=5",
+   "source": "https://www.climatepol.com/",
+   "source_url": "https://www.climatepol.com",
+   "published": "2027-01-01T11:45:17+00:00",
+   "id": "6c91620411",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": [
+    "제주"
+   ]
+  },
+  {
    "title": "람동성은 1,550억 VND 이상의 투자 자본을 유치하는 것을 목표로 하고 있습니다.",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVV1ZndCUFRFMExlMEtPSC1HRFBtM0hPeUxIVjZROHU1TGtuSHUwZVFuUFFWTnQwakR4b0x6d09pX1QxZUl3SDl3VVhaNU1ZQ2N4TjIwd0xBcXl5c3VCMm9QeXppOW1GN1pTQjZVMnNSYXg0V1daNWJTb0lyN0g5MFBnaFduOVY3U082dTFwS3A?oc=5",
    "source": "Vietnam.vn",
@@ -41358,6 +41408,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "JW 메리어트 호텔 서울, 졸업·입학 '2+1' 뷔페 프로모션 선봬",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fSEFRQTNuQUdHUm8tSVpmWC1DWkM4MkxES0w1a3FOeDRRaXVIcG5lenBJTWMtdTF4aThMU1R1MjI1YWQtcE1tYXE3dElLVDlSRS1FaXE1aVBFRDJCZmZGZUNYeW8zLW5sOEHSAW9BVV95cUxQNVc3dWtlM0pNQ1RROGo5MzVBcE9IclJuU0JEOWpCQlpubElwTUcwWXVpNThuTllKN09PWFdRaHBrVnZ0OEtmV0kyT3JuaHNGYV9jUjhVWEozcjZrRlNRbnNqS1prbF92Sms1ZnZjREE?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2026-12-31T13:15:55+00:00",
+   "id": "f80345457b",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
@@ -42507,6 +42570,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "3,464억원 대위변제가 건물 소유권 취득의 근거인가…효성중공업과 신사L타워, 백지 동의서와 유치권의 법적 쟁점",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xQ25KNDVFdjF6YTBHS1AtQlFyOXZnNVg1TWZwejA3YlZzVnJzSkZ4eWstbjFIcnNGSXpkcjFVU2U0OFdJMXpCeTJ3Wm1lNldERXVB?oc=5",
+   "source": "유스연합",
+   "source_url": "https://www.youthassembly.kr",
+   "published": "2026-12-31T03:24:49+00:00",
+   "id": "b8b3b02397",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
