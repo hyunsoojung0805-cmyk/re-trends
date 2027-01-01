@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:56+09:00",
+ "updated": "2027-01-01T16:05+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,24 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2559,
+ "count": 2560,
  "items": [
+  {
+   "title": "가락프라자 재건축, 사업시행계획 변경인가…전용 84㎡ 486세대 공급",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wcFYyYW9QRkdnSlJXUUszZTlTWFRqR1phTUlOeWZQZ09jY0ZkMzJEdldKeXlTUHlGamFsemo5TzIyRUZkcGR4Z2RZR0dWVDAxWFZkQUp5bkJibUQxSDJaUExvSDI2clE4?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2027-01-01T05:42:17+00:00",
+   "id": "a1516d849c",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
   {
    "title": "[정비사업 100조원 시대]⑤ 재초환부터 인허가까지…정비사업 가로막는 규제 손질해야",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5UVBIdFZVQVNjYjhXeEFPOHkzMU1BQ3RhUXl6MFJnWF9XV25QM0t1ODVsTWZ0d2dDbkc3ZFNRNHZrWHdyelhGQmZRWTg3VE9LeHFaZ2xMSnlCeDdiSmtiUkh3T1kxTTVZ?oc=5",
@@ -39874,6 +39890,19 @@
  ],
  "hidden": [
   {
+   "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVDVkZDVOd0E3MXNsU21VWjhCQnpvckNvb0dkWTBIQUEwVml3WkUwbDV6dTRlOGNrdGhVZXFUczRGOW9TTUpURTdLRjZ0UHVCeC1zVzJjY29melFmSENsaGpSX2VYcUNqaU1ReHp4bDjSAXRBVV95cUxPUElNOWdZcC1DSV9nbXBmSUJSY2R4NFJJVWp4cUpJNzlDMWExLW1lSVptRnVUdHVabTQta09PRlgtdHpwUENYQjloTnRpN1Y4aHBQYnl4ZlNpZHNVaTdITWExUy1sak5WVEo5ajhBX2tSaWhCbg?oc=5",
+   "source": "IT조선",
+   "source_url": "https://it.chosun.com",
+   "published": "2027-01-01T06:00:13+00:00",
+   "id": "fcea633da6",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "정용진 신세계그룹 회장, 트럼프 대통령과 美 첨단산업 협력 모색",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2U3JPQ1NIdlZGT3FYbGhZWml4UjlPVzlkaGVBN09hSHZtSHhrV0dDZnFLYURTc1hFeXRKdERrT05QYXlzU2d6bGhkYTh0VFJCUkVfcGNLQnRldF9wWmZ0bktjQWI2bl9SZ3pJ?oc=5",
    "source": "파이낸셜신문",
@@ -39896,6 +39925,32 @@
    "tags": [],
    "raw_tags": [
     "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "구재용 서해구청장, 재정 체질 개선·원도심 정비에 구정 역량 집중",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xeF9LWnc2WE14ZkZUYlV1Y3N4VUlnSlpOZzQtSzZRSlhpWE5uRFNITlZlcDU1bDBJMlJvR0t3SlZueEUwS01yeQ?oc=5",
+   "source": "미디어이슈",
+   "source_url": "http://www.mediaissue.net",
+   "published": "2027-01-01T05:19:00+00:00",
+   "id": "278273d231",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2027년 신년사] 구재용 서해구청장 신년사",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mb1dFcTNMV2x0ZWFsOUEtUW04X0IyRGw4czVLWGVqNHlsbzFsOXlCeW9KeHVGS0NGSURadHprRFpmcmdDcmVWajd6VlQ?oc=5",
+   "source": "시사일보",
+   "source_url": "http://www.koreasisailbo.com",
+   "published": "2027-01-01T05:19:00+00:00",
+   "id": "bf9b279616",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -39984,6 +40039,19 @@
    "source_url": "https://www.hankyung.com",
    "published": "2027-01-01T04:00:02+00:00",
    "id": "9d57fef886",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"월세 감당 못해\" 결국 문 닫더니…먹자골목 빈자리 채운 정체 [벼랑 끝 자영업①]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kaUtPSEdkbENjWV9vRXZ1QnpfUzdKQTRpNUVGcDBsOGtpWXJvRnYteHlzT1FIaU03akdUSDUycmZjMVV2TGNtY2tQMmlXaG9WcUlBN1hKOFNqUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2027-01-01T04:00:02+00:00",
+   "id": "20e94c4064",
    "tags": [],
    "raw_tags": [
     "development:office"
@@ -40145,6 +40213,19 @@
    "source_url": "http://www.gdaily.kr",
    "published": "2027-01-01T00:35:00+00:00",
    "id": "1622255af4",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'어벤져스: 둠스데이' 논란 속 500만 돌파.. 파격 변신 통했나 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RNmt1Rm5tZ0Vvckd1Yl9hQmNCMDZPU0t5LUE5Q2pKU2laOE9rYWRwN0IzT2NPMFJhQnVpV1VtTW9QNC1lV2JSTXhieVBXU0RaUHJRR3FCbm1sOS1HZWc2RkZ6UFhjRjdsUXhKUw?oc=5",
+   "source": "지데일리",
+   "source_url": "http://www.gdaily.kr",
+   "published": "2027-01-01T00:35:00+00:00",
+   "id": "a833f7a5b0",
    "tags": [],
    "raw_tags": [
     "development:office"
@@ -40562,6 +40643,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "중국 지난해 박스오피스 수입 34.2% 급감, 관객 수도 30% 줄어",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FQVMySzg4RmZObUo5Y0VzdG5TeXZaTWREM0p4NVlIbzYtMEZHTDQxcnNsaDRXWlVQVEtXU0xqNmt0R3Z4SjlyM0ZMWXdCZVhlMk5rVncyWENuQlJVRUgzRlJjVFNWYng4N08w?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-31T11:52:00+00:00",
+   "id": "bad08d3435",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
