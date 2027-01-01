@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:05+09:00",
+ "updated": "2027-01-01T18:52+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2565,
+ "count": 2566,
  "items": [
   {
    "title": "신세계 정용진, 트럼프 신년행사 참석…美 첨단산업 투자 확대 모색",
@@ -1080,6 +1080,21 @@
    "source_url": "https://www.womentimes.co.kr",
    "published": "2026-12-31T07:16:00+00:00",
    "id": "f2dd238285",
+   "tags": [
+    "shinsegae:group"
+   ],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "신세계그룹 정용진 회장, 美 마러라고서 트럼프·머스크 만난다…첨단산업 투자 논의",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oSHBDU0hXWXpjbldwM3VKVGNvaUxWQ0FWWW93WHZQN0lueGtZYjBBN1lTbUVmdkZFbnI3NlpFZjdzUlVLcElIay01UmtVQWZaZlJYVVJkeHcySUhYTlZlemNEUXhjQW9jV1JyV0pyd9IBc0FVX3lxTFBWRWpadGZCZ1BHVjQ0VGNzSTBudkhGRHVzYW9xQm95d1dfb1ZYdlQydmNvd2hKMjc1cFRKRjd4ZGFsd1ZEZWlqUHRVUUJKRWpsUVZmRnRfZkRXQ2JlaEpqQ041ck9WX3BfUk5taHJvaDlTa0k?oc=5",
+   "source": "데일리포스트",
+   "source_url": "https://www.thedailypost.kr",
+   "published": "2026-12-31T07:05:00+00:00",
+   "id": "6ed4cca9bb",
    "tags": [
     "shinsegae:group"
    ],
@@ -40061,6 +40076,21 @@
    "regions": []
   },
   {
+   "title": "지커 공식 딜러 지케이모빌리티, 스타필드 하남서 중형 전기 SUV ‘지커 7X’ 팝업스토어 오픈",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xUVUyTVZUVVhpTWFJVGx5SjktNktxUlBORFR3TXBFYTY4R21FajlLWGNMcXhPOFNPZDd0TEJrSFhOLW85VEdjYWhWZHFpaDl6SkpkWVQwT1ZLZXR3XzV1bWVvb2o0aXRhTmc?oc=5",
+   "source": "다나와 자동차",
+   "source_url": "https://auto.danawa.com",
+   "published": "2027-01-01T05:19:30+00:00",
+   "id": "d3d89bd979",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": [
+    "하남"
+   ]
+  },
+  {
    "title": "구재용 서해구청장, 재정 체질 개선·원도심 정비에 구정 역량 집중",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xeF9LWnc2WE14ZkZUYlV1Y3N4VUlnSlpOZzQtSzZRSlhpWE5uRFNITlZlcDU1bDBJMlJvR0t3SlZueEUwS01yeQ?oc=5",
    "source": "미디어이슈",
@@ -45117,6 +45147,19 @@
    "source_url": "https://www.hankyung.com",
    "published": "2026-12-30T02:17:35+00:00",
    "id": "4f389d872f",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "증평군 먹거리통합지원센터, 첫해 지역농산물 1억 5000만 원 매입",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Gc1k2dlZpNF84M3ZyVHJEZnAtWExPVDVFT1dJVlpsbklNVmxVY0lJZnI0SnRPUHJEV0Jhc05JMjlITThBVzVLM3loTWd3YXg0c29lN1A4YUpwR1JCWlBkbWxmeFkxNW9mSWc?oc=5",
+   "source": "금강일보",
+   "source_url": "https://www.ggilbo.com",
+   "published": "2026-12-30T02:17:10+00:00",
+   "id": "ece3340bb1",
    "tags": [],
    "raw_tags": [
     "development:logistics"
