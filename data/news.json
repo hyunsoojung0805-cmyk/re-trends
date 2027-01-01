@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:58+09:00",
+ "updated": "2027-01-01T14:56+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,40 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2556,
+ "count": 2559,
  "items": [
+  {
+   "title": "[정비사업 100조원 시대]⑤ 재초환부터 인허가까지…정비사업 가로막는 규제 손질해야",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5UVBIdFZVQVNjYjhXeEFPOHkzMU1BQ3RhUXl6MFJnWF9XV25QM0t1ODVsTWZ0d2dDbkc3ZFNRNHZrWHdyelhGQmZRWTg3VE9LeHFaZ2xMSnlCeDdiSmtiUkh3T1kxTTVZ?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2027-01-01T05:19:46+00:00",
+   "id": "11f5c62eda",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "[정비사업 100조원 시대]④ 목동부터 1기 신도시까지…2027년 수주 시장 판 커진다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZOFA3TW5YMVU3akRabFlDZENtMm10OVFsT1NTUVJ0cG03QmR6VlVkZW9FOUFJQ3c2WE1hTjJ4Ri04WVlXd0ZvNGw2VGJ2WGJiNExJSXhPcE1kTEtfR2tKSmd2clVjOEct?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2027-01-01T05:19:41+00:00",
+   "id": "8ff7d7ec0d",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
   {
    "title": "SM 팔고 5270억 ‘현금 부자’된 이수만…청담동 땅에 새 사옥 짓는다",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VZHRsYktyaEtJOVpWeXJZcGxMZ1gtVVFWTDFUMHk4NGwzZllOWnBORGFZcGs1b0lpSXR0Z0dWM3lzUUhKN0hnNloxcFN1MHBHRVFRcTBn?oc=5",
@@ -1264,9 +1296,11 @@
    "published": "2026-12-31T04:32:37+00:00",
    "id": "d79f921047",
    "tags": [
+    "development:datacenter",
     "development:office"
    ],
    "raw_tags": [
+    "development:datacenter",
     "development:office"
    ],
    "regions": [],
@@ -13487,6 +13521,21 @@
    "raw_tags": [
     "capital:equity",
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "미래에셋·브레인 국민성장펀드 자펀드, 넥스플렉스 CB 300억 투자 검토",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORk5SZDR0TDVJS21hOHJZUmhiNk1rQlZ0N09IS2Q5cGhRYWVVSFRZdHZsTkE2RkJ6bjNFMV9CTjF1Y3pfdUlYYUNrcm4za2NaemJSRjlCSnZRa3B2RWx0b3ExSjBRZk1qQlhoVlhUcFprM3pjalZzMnFnZElfZWhzQWhCQUd2ZFnSAZsBQVVfeXFMT2I5b3pYN01pN0d1VmMzR25FQkxlWUM3c2RFYWFCdmdwZW9GcEVVWHNBV19kV0l3QXByRXRMRFZNSElON0JvdV85aGNKQ052WG5xdFNmVUh5c3IwbjJpN2MyUkpwNjNsRlhwa3ZUMFhuODMtY3pmV2NRMmNIdTR2Q0VGRVBPOFU0WWltOGxvRHI3Mk1MblFEb1Y1OTg?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-26T21:00:00+00:00",
+   "id": "425553d352",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -39825,6 +39874,71 @@
  ],
  "hidden": [
   {
+   "title": "정용진 신세계그룹 회장, 트럼프 대통령과 美 첨단산업 협력 모색",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2U3JPQ1NIdlZGT3FYbGhZWml4UjlPVzlkaGVBN09hSHZtSHhrV0dDZnFLYURTc1hFeXRKdERrT05QYXlzU2d6bGhkYTh0VFJCUkVfcGNLQnRldF9wWmZ0bktjQWI2bl9SZ3pJ?oc=5",
+   "source": "파이낸셜신문",
+   "source_url": "https://www.efnews.co.kr",
+   "published": "2027-01-01T05:47:40+00:00",
+   "id": "44cc69294c",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년기획] 2027년 거제, 구상의 시대에서 실행의 시대로",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QZmtWTE51bE5DY2loTjFMbUM0a3gzNnI4aEIyUmI5S1VadGZJcUo5OTZOT1Jvdk9kcl9fbmhuNU41RjhXSHlKcGtXMU9DdDE4MEdscWtXWkVDcEg3V3NSeG1IMzMwUmJVN3ow?oc=5",
+   "source": "새거제신문",
+   "source_url": "https://www.saegeoje.com",
+   "published": "2027-01-01T05:42:03+00:00",
+   "id": "631bbe0a5a",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "제도를 변화시켜 실질적인 성과를 창출합니다.",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yUHQ3UDF6MFNiT1h0MjNudUxta0cyS0YzS1dZSGZ2MzFrc2JIc3RwLXRUem82QlhvOVNidGE2SURjUE03bWRtREw2bzg0WklQaWRfc1BNVFByTGMyLUFSU3Z6NXNaYU5mRG00bm5RVU1DQVYw?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-01T05:17:24+00:00",
+   "id": "aa561486d2",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"1년마다 간판 갈아치웠다\"…잘나가던 먹자골목에 무슨 일? [벼랑 끝 자영업①]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kaUtPSEdkbENjWV9vRXZ1QnpfUzdKQTRpNUVGcDBsOGtpWXJvRnYteHlzT1FIaU03akdUSDUycmZjMVV2TGNtY2tQMmlXaG9WcUlBN1hKOFNqUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2027-01-01T05:06:00+00:00",
+   "id": "e2c163e724",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "새해 첫날 강원랜드 호텔 리노베이션 현장",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aU3VGdmJXUm5EX3FQZmpFNWNPRDVueWZkVV93bFd5aEpJRk5vUXg5U3NQeG5xU0x3Z0VkZkFHc2xvVE01cGJTZWw2YkhoYUVCMHBUQ2psMWlHUnA0TEdMag?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-01T04:45:38+00:00",
+   "id": "7b97f9df43",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
+  {
    "title": "샤론AI, 3.3억 달러 조달…호주 AI센터 짓는다",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbzdpSGRiTU11Z1c0dHlHbUhocGFQcnFPeDlaR1hRaWx3NlVSSEFqSUtoZnZYdWwzRXVqSTFWem9LUUpTaVhQQk54cGhsYms?oc=5",
    "source": "와우테일",
@@ -40142,6 +40256,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[기획] 표준화의 대명사 편의점…이제는 ‘차별화’ 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HdUxFU3RQVnFaNjNFM0Jkb184U2FTckFvZlVpT3dCcW5XRTRpZVhRbl96Z21LNmR2ekJLRjRjSkJyT0dFSTVaTm9SdVVSOWtaQmViR0pfU0ctdjVZbXhkLUVMLTY?oc=5",
+   "source": "서울경제TV",
+   "source_url": "https://www.sentv.co.kr",
+   "published": "2026-12-31T22:00:06+00:00",
+   "id": "35084a5a40",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -48132,6 +48259,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "농심, 中 상하이 힐튼호텔에 신라면 체험 공간 조성…현지 접점 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwZ0RwLTJ2OERhUDUyTC1hOHVBY1NoOHVtUHRjUkJ1bGpnNU1EZDV1R3pMS0V0QURrQ3NMZ1pDQXdwcl9mRTBmYXV5QmlmMVR5NVBRS0ZncUlGc05Vb1llUmpORTg?oc=5",
+   "source": "매일일보",
+   "source_url": "https://www.m-i.kr",
+   "published": "2026-12-29T01:18:07+00:00",
+   "id": "9a225d6de2",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
    ],
    "regions": []
   },
