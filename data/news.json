@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:54+09:00",
+ "updated": "2027-01-01T13:58+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2555,
+ "count": 2556,
  "items": [
+  {
+   "title": "SM 팔고 5270억 ‘현금 부자’된 이수만…청담동 땅에 새 사옥 짓는다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VZHRsYktyaEtJOVpWeXJZcGxMZ1gtVVFWTDFUMHk4NGwzZllOWnBORGFZcGs1b0lpSXR0Z0dWM3lzUUhKN0hnNloxcFN1MHBHRVFRcTBn?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2027-01-01T04:44:47+00:00",
+   "id": "9dca2a8b16",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
   {
    "title": "산업부, ‘2026 데이터센터 투자 가이드북’ 발간",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FUElGc1Q5d21nQ2RCRzI3ay1tSTd4bzUtdGpUYUZrNFVkcUFMTjRIaEN4N21ValZ3T01OVzJqTUNrZW9xZmpjMUJlTUZJbVByTE5ncWpfdUFFZlIwenpydTFEZUljWnFDZTV5SA?oc=5",
@@ -39810,6 +39825,86 @@
  ],
  "hidden": [
   {
+   "title": "샤론AI, 3.3억 달러 조달…호주 AI센터 짓는다",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbzdpSGRiTU11Z1c0dHlHbUhocGFQcnFPeDlaR1hRaWx3NlVSSEFqSUtoZnZYdWwzRXVqSTFWem9LUUpTaVhQQk54cGhsYms?oc=5",
+   "source": "와우테일",
+   "source_url": "https://wowtale.net",
+   "published": "2027-01-01T04:32:47+00:00",
+   "id": "f7003ab2a5",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "중국 영화시장 지난해 34% 급감…관객 3억7천만명 줄어",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qdmV2SV8tbzIxQXFRR3ZiTGNFak1iNW9nM2w3S2FuRzhPUHItMVFvOEFtVEwxdEdnRnJhVUZnSEZyUzllX09hWkY4UQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2027-01-01T04:29:17+00:00",
+   "id": "f1f3461446",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "中 작년 박스오피스 수입 34% 급감…관객도 30% 줄어",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsaWE5ZlludFZDMm1KNHp6T1NzZWxLcTR2YXMzWFpoYWg4Tld6UzhRNFpNOS05X29EMXZkZ0thdl9YV3M2RjV1MXY3bHo3X1g0NjcybWh3RThkaWcwT1FjNzY4RFlHNnJuU0hxVzhHYUVyN3pi?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "source_url": "https://www.koreancenter.or.kr",
+   "published": "2027-01-01T04:03:00+00:00",
+   "id": "996eaf0d86",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "먹자골목도 무너졌다…식당 떠난 자리 채우는 '무인·뽑기방' [벼랑 끝 자영업①]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kaUtPSEdkbENjWV9vRXZ1QnpfUzdKQTRpNUVGcDBsOGtpWXJvRnYteHlzT1FIaU03akdUSDUycmZjMVV2TGNtY2tQMmlXaG9WcUlBN1hKOFNqUQ?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2027-01-01T04:00:02+00:00",
+   "id": "9d57fef886",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[탐방] 가온전선",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOHNYcFFDeTVPci1CaFFZVWtEUlpYMGpKNmZUS0J1ZHdXcnVFV1FKd2JsR012TzR4d2gyZFNoeHZLNWJrY2xmeEN0cFA4dDNFZ3NFNHVVaDNXY2ZfeGN4VEVZVDRDYmM0RkFKRg?oc=5",
+   "source": "투데이에너지",
+   "source_url": "http://www.todayenergy.kr",
+   "published": "2027-01-01T03:57:17+00:00",
+   "id": "e50679605d",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "맥쿼리인프라, 잠실 스포츠·MICE에 8000억원 투자… 2027년 상반기 착공·40년간 운영",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5YjZrTGhITlByLWk2Q3JjbHVhUS1SbGQzY0JvZGFTNE0yUGdOU3B6ZjZqTHVvOUxDa3NNYXBfUF9nREhMVS05ZWl0V0tvbHdiV0t0LXRvSmszdVJPUEFrUk9sUlJuWDlla0E?oc=5",
+   "source": "천지일보",
+   "source_url": "https://www.newscj.com",
+   "published": "2027-01-01T03:53:51+00:00",
+   "id": "9375c5d77a",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [
+    "잠실"
+   ]
+  },
+  {
    "title": "[굿맨그룹] 호주 증시서 약세 마감하며 28.94호주달러 기록",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yUVozRC0yYl9tSkJhVm56bVA1a0JXU1JsT3ZBTmt5Y2duMXE3LTJlWTN2TmZWSjJEaDBhOTdNQWdHQmM0bktscVpLdw?oc=5",
    "source": "재경일보",
@@ -40462,6 +40557,21 @@
    "regions": []
   },
   {
+   "title": "부산, 광명·천안 제치고 돔구장 유치…북항에 4만석 규모",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KeW9PcEdQLUVQdzM4YjVSQW13SEV5dXJQS2xHTEY4bTM1d2NUZ1czVzdoU1ZHNUVMNGtvZXBnV2lzWnF3VVFRbDBrUUpEOTU3bEgxVl9KTkh6dTZaeGNzd0VuMXJJelJYcTZxenEyONIBc0FVX3lxTFB0Zm5CemlXdUtFeklSTFJtaVhndERvSkdmOUJ5cFlIdEZIUkV2RDNsQ01COU1jN0xqeV8xZk9xdFBMV0ZtMlgyOWY2WXo1RFotWVNvQ0JsWVlYRWZCQ09KbkVlN0ZJREo5XzhfRFUwRnNTR3M?oc=5",
+   "source": "시사저널",
+   "source_url": "https://www.sisajournal.com",
+   "published": "2026-12-31T08:50:45+00:00",
+   "id": "fbf1db68dc",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
    "title": "이마트, 동네 슈퍼까지 ‘와우샵’…유통망 앞세워 다이소 추격",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96OHFiUGRjelUwbkdmZzdmamt6Nkt2NE1TV0p3SEdEdDV3RlVQbnJ2NjJSSjZYU3pxc1JyQ0VMNXZzUjVVd0RiOE5EdzZNSC1HdXptY1J0S0hjQ1d0dHdYQnpVNkQ?oc=5",
    "source": "서울경제TV",
@@ -40668,6 +40778,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[더바넷] 2026년 이슈 브랜드 – 테넌트뉴스 창간 10주년 특별 기획",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DS2N3U1Zqd1JvNDFSdFN4MmxtZ3BKN2lYV1NyeUdhZjViMGRHQmVkd2k2WUxYWkUtbno0M0Z6eHd0SUxlYzJBMldXZ2U?oc=5",
+   "source": "테넌트뉴스",
+   "source_url": "https://tnnews.co.kr",
+   "published": "2026-12-31T07:07:48+00:00",
+   "id": "b0f87712d7",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
