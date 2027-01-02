@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:54+09:00",
+ "updated": "2027-01-02T19:33+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2629,
+ "count": 2630,
  "items": [
   {
    "title": "정부, 외국인 데이터센터 투자 안내서 발간…3월 시행 인공지능 특별법도 수록",
@@ -9348,6 +9348,21 @@
    "source_url": "https://www.mt.co.kr",
    "published": "2026-12-29T03:00:00+00:00",
    "id": "8eb4140f40",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
+  {
+   "title": "PF 금융규제 완화 조치, 내년 상반기까지 6개월 연장",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NbXZNT1NwYkVDODluQmtLOFJyOVhheWpmQUFOQ1VyOThBb2JYeDJla2JMWTREd3RoU0Rvdy1LLVZMaGdZdWxCQWtsSC1xYU5TZnZPNnRR?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2026-12-29T03:00:00+00:00",
+   "id": "a9dca7af42",
    "tags": [
     "capital:pf"
    ],
