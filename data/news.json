@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:27+09:00",
+ "updated": "2027-01-02T13:22+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2611,
+ "count": 2615,
  "items": [
+  {
+   "title": "한겨울 새빨간 유혹…호텔가 딸기 뷔페 ①JW 메리어트 동대문[미각지대]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15MU5zbHgzay0xcXRhTjVEb1ZSMUpCZEVTd0JQN0VBTzZ3cEx6UnRXMGRZd21YVzB5VERaQ3hOdnp2dlRqWUdpejZIVEFDNUFXX3BXajlGT3FITlhKbEZSbdIBeEFVX3lxTE9GbEsyUzg1bWZtVXI3X0JkYUNiQ0VvemdudzVfT0I1azVKWHhTSlFaVVVJSFZJQ0RRcDJKRXdtNUx6dm56ZU4xV1VGR0RKb09mMjM5VXExcFJ5ZjQyYjZVMGxwZTVER3NIUXJ0LVZzWW5yVVNTaGRZbA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-02T03:53:45+00:00",
+   "id": "e80ae658df",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
+  },
   {
    "title": "갤럭시디지털($GLXY), 투자 축소해 RWA·데이터센터 집중",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43UWN5SW9VeDI1V1JDOXhxM1FVVmpWVVg1TFhUVTdvVVk1VVdRdWdMMXNzd3RYdnUzaWdPaXh6SXlWSFJoQlVEQ0VkZlpjQzl3YW42a2h5bXZNZnpHMUlfOdIBZkFVX3lxTE9DZEp5RWZnY1dEaENfc2hDN21JcDZBY043Uk94RjhEQ284VGFNT1lfUXdDZ0QtRS11Z1JsX2MwRDhhcWZ1WXQxWEtrVTYxN3VnVmFfYkVvdHJmLWxfMFZ3Q2ZZaW03dw?oc=5",
@@ -631,6 +646,21 @@
    "regions": []
   },
   {
+   "title": "SM 팔고 5270억 ‘현금 부자’된 이수만…청담동 접수하나, 새 사옥 짓는다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VZHRsYktyaEtJOVpWeXJZcGxMZ1gtVVFWTDFUMHk4NGwzZllOWnBORGFZcGs1b0lpSXR0Z0dWM3lzUUhKN0hnNloxcFN1MHBHRVFRcTBn?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2027-01-01T04:44:47+00:00",
+   "id": "39cbfd4e4c",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "[KHARN칸] 정부, 데이터센터 외자유치 본격화",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94dlJDVEw0VjhNT2hNUVZkVFdxWTBORm1kMVRrejZfZjlueUJDeTZCb1VWdmtmckpidXUzMnNRTUhkQzNsMjhvZ0xpc2hoR1k3RU1fajYwemNIZ2pNbmc?oc=5",
    "source": "냉난방공조 신재생 녹색건축 전문저널",
@@ -921,6 +951,23 @@
    "regions": []
   },
   {
+   "title": "[신년사] 황인호 대전 동구청장 \"대전역세권 개발 정상화·골목경제 활성화로 동구 도약\"",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjWndtdlFNVkVEN2pNMGlMeVg4MTc5cGNkYUJIbjV3eGpKc1RPQVh1dlZFLVh0Z0Zfa0FPZUFrUm9SbU9kOTJ2RkxQWjVjaTR0MUNsSl9faGtMQ3Z6RzN4VGtXNHV4eFh1YVhzREQ2QVd2Zw?oc=5",
+   "source": "충남일보",
+   "source_url": "http://www.chungnamilbo.co.kr",
+   "published": "2027-01-01T00:00:00+00:00",
+   "id": "5990de1a9f",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "대전"
+   ]
+  },
+  {
    "title": "美 전력회사 2곳, AI 데이터센터에 장기 공급 계약…투자 14.9조 원",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtSUZaenlGTVZMNzFfVXFnbGdvMVlPQUllNEp4dFlLbnZYVnFvVF9SQllBSzB6UlpOX0NtTXJEaW4tMmpDNkJnZDZrc2dndm5JWWpUMg?oc=5",
    "source": "AI 매터스",
@@ -947,6 +994,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "스마트스톱 셀프 스토리지 리츠, 2027년 1월 주당 0.1333달러 월배당 결의",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYVTRETVpjamxmeWItMU5XYnZmNlUtNFVERkdPR0dLUm1vV1d4RVZCVHNQV2ZfeTc4VFRENTdxc3JXN0t6SmxVaGRCZFdsQndVcC1VQVNmdGtab3BXc0ptV2JsdjJiRnhUb09qVmktSllJZEU?oc=5",
+   "source": "데이터투자",
+   "source_url": "https://www.datatooza.com",
+   "published": "2026-12-31T23:18:39+00:00",
+   "id": "75d2efdbcf",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -40704,6 +40766,58 @@
  ],
  "hidden": [
   {
+   "title": "IPARK현대산업개발, 실적 개선으로 재무건전성·주주가치 제고",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TZ2JPVmljUUROYUZLcnZkTVQzNllwbG8yOVhNNllqQ3RUTnJ2cnJzOUIwTVhMdlJQMWFiLWVBV21qTldtWG9MU1FGMUE4TnVlMXVVdVZuU1Ixd01GRndCMnVLYXVQMjNHSXhiTG00S1BiZw?oc=5",
+   "source": "KB Think",
+   "source_url": "https://kbthink.com",
+   "published": "2027-01-02T04:00:01+00:00",
+   "id": "516f4feff0",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정부 공공기관 15곳 전북 이전 추진…인프라 부족 논란",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IOFQwY2ZTVTdKRDY3eEZoQWUxeDg1QXpZT3BsUnlndllpMUlUejBNQk85c3B3ZEVIMTd3bU85eC1waTVXeHNMSndnYw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2027-01-02T03:54:15+00:00",
+   "id": "065198ce68",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "항구를 확장하고 상품 유입을 환영하십시오.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdklWV0V4S2ZReG1RRTN1R0thbUJlcDdIOGtLdWo3RVZHZjFhZDVFRTN6SVNEb0dwaWc3SEQ1ZDQxLUZ6M0ZhbjhPVG12OTFCcGFJM0NSUlB4WGRwa3dR?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-02T03:42:56+00:00",
+   "id": "113c6ce48f",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "자산 늘었지만 격차 여전…가구 평균 5억9,478만원",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KYlBkY3Fvd0txeUtkY1lUUXpWYkRSUTY5b2puRDhvLTRhTVBQTXRTVUhpc1poYXVMdG5LbDd0WWF0NFpnenhHOGd1dw?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2027-01-02T03:23:21+00:00",
+   "id": "122489b063",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "구로마누스DC PFV, 구로 렌터카 차고지 데이터센터로 탈바꿈 : 네이버 블로그",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMV9qZXcxS2J5aTZuOW1KV0xaTlhQZEVkZEc0Qjd1ZF9HVUJhUFBOSkV2dzVpb0pjRXU3dzBuNkxIRk9zTUlsZjFsX3I4QlpOZzJ5X3BWR0g2WVBCNTJfZHJOQ0R0bGFsdlZUaGRPRy1udUxkYk12TFBJRmxCX3A0c3cxV1o0NXdJM1BYQ19wNA?oc=5",
    "source": "Naver Blog",
@@ -40816,7 +40930,8 @@
    "id": "7c5a3a616c",
    "tags": [],
    "raw_tags": [
-    "development:retail"
+    "development:retail",
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -40874,6 +40989,34 @@
    "regions": []
   },
   {
+   "title": "산업연구원, 올해 한국 경제 3.5% 성장 전망…반도체 수출 30% 육박",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZWl5eXJVLXk4YUdvYW9UUERreDlpZG5Yd0FtNEx0OEI5UVBDLTl0UXoxUEJEVVRuY2Z2dndxeC1pdG1HRVRlVTFYWUtuOEJUQlhYTXpYMERiM1NxbkNBNXpPQ0g?oc=5",
+   "source": "위런치",
+   "source_url": "https://welaunch.kr",
+   "published": "2027-01-01T22:21:27+00:00",
+   "id": "51f8ce8691",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "제니, 250억 현금으로 부동산 샀는데…강남엔 한 평도 안 산 이유는 [초고가 주택 그들이 사는 세상]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoZlJtSkNGWHNUaG5lMGZwYVFpeDJCS05kMGwzQy1taHFkalNLenE0d1gza3JWRVE5SnBzVHdZTGpvV1NlbGh1b0NxMEl5RDI3ZnNkTGh3?oc=5",
+   "source": "헤럴드경제",
+   "source_url": "https://biz.heraldcorp.com",
+   "published": "2027-01-01T22:00:00+00:00",
+   "id": "5dc1fd3382",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "강남"
+   ]
+  },
+  {
    "title": "이마트 몰리스, 유기동물 사료 2.6톤 기부…4년째 나눔 실천",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jeHU5NEVHcllDRG1fLWotc2VQaGFEb1BVVVdUakx1ekRHZGZfTVotVDgxbGdDUFlnOGQ2VnRrTm96TmlzYnJYT002Qk5Db3VXT0hlYVZKSW9wR3hhakk4a212cHR0ZHFnTE1jVF9KRmxTQzg?oc=5",
    "source": "핀포인트뉴스",
@@ -40899,6 +41042,21 @@
    ],
    "regions": [
     "용산"
+   ]
+  },
+  {
+   "title": "블랙핑크 제니, 250억 '부동산 몰빵'은 강남 아닌 이곳..자택,빌딩,기획사까지 모두",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNEVKZFF0bmZybnNRdGFMR2VueHBWVXBnOHEzVjEtQVp1NjQzZ3luU2hQNHhDUUcwQk9XeGlVQkpDRXZPeTdpT2NTR3BoYUlFaFMzN2dQd3diYThKNHVwaXptOVZaVVNUcU90UEItRzlqeVV4SUh3VzJ4T0QzOEHSAXNBVV95cUxOWjdYVzBWVWR0VUxfVXllQUlVMm83V1F2R3UxZ2JnMjNHVjhQU0FOMkNubjFLU3FENzdpNVFfeDljMWpFbXZ0dmlrYWpqVF9kd1ZQUWI5MUNJSXVfVmkyUm83UXd2M1NGMThpNUlSMnRfcHk4?oc=5",
+   "source": "땅집고",
+   "source_url": "https://realty.chosun.com",
+   "published": "2027-01-01T21:00:00+00:00",
+   "id": "67334f1bdd",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": [
+    "강남"
    ]
   },
   {
@@ -41059,6 +41217,19 @@
    "raw_tags": [
     "development:logistics",
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "변광용 거제시장 \"거제역세권 개발 '플랜B' 검토 필요하지 않나\"",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SVG03VmQ4bU4xejJwNVdHMFNfTGxvRTloYU9rN2QwUUFEZnZZSS0tT3lvTkVPLW5LbFZLYWdCdTJrcXlPbk92OWxoeXpuV2p2d1htWTUxTnpicmhmdk50Mndn0gFmQVVfeXFMTXpQSmgyeU9FeXdiWWk0ekZIX0xyZXFjZUxVS1hVMUJxNk05akVsT3lRSmRmUGc4X2hvSWxkd1l1cWlabGN0UTVNbWpvUHJsSS0zUDdfRFlrcWZ4djZmWllkUkhEZDZ3?oc=5",
+   "source": "거제인터넷신문",
+   "source_url": "https://www.gjn.kr",
+   "published": "2027-01-01T09:21:32+00:00",
+   "id": "4508521591",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
    ],
    "regions": []
   },
