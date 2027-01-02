@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:54+09:00",
+ "updated": "2027-01-02T11:46+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2605,
+ "count": 2606,
  "items": [
   {
    "title": "양띠 스타들 부동산, 한남더힐·메세나폴리스 등 매입 현황",
@@ -591,10 +591,18 @@
    "published": "2027-01-01T03:00:36+00:00",
    "id": "e1ad52d58d",
    "tags": [
-    "development:logistics"
+    "capital:investor",
+    "development:datacenter",
+    "development:hotel",
+    "development:logistics",
+    "development:office"
    ],
    "raw_tags": [
-    "development:logistics"
+    "capital:investor",
+    "development:datacenter",
+    "development:hotel",
+    "development:logistics",
+    "development:office"
    ],
    "regions": [],
    "pro": "서울프라퍼티인사이트(SPI)"
@@ -2670,6 +2678,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[2027 금융 무엇이 바뀌나] 非은행권 'PF 한도’ 신설·중금리 인정 폭 확대",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XZy0wMVRsTURmTklpRmd0Zk9Lc05XRkNjTjdvYWk0X3d4clY5Wk9TcWVrRGZsdFVpWnhyZXQtV1Nza28yYkJkcm4zV3o4Sm01a25YS3RLMnFEc05ZQURJc2FJOXREelpjcEFQNERKSk54eDA?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-31T00:44:58+00:00",
+   "id": "5604d72f30",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
