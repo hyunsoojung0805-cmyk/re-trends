@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:30+09:00",
+ "updated": "2027-01-02T18:14+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -12359,11 +12359,13 @@
    "id": "6885b6d404",
    "tags": [
     "development:mixed",
-    "development:office"
+    "development:office",
+    "development:retail"
    ],
    "raw_tags": [
     "development:mixed",
-    "development:office"
+    "development:office",
+    "development:retail"
    ],
    "regions": []
   },
@@ -41012,6 +41014,21 @@
    ]
   },
   {
+   "title": "부산진해경자청, 냉매관리·에너지효율 진단 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xWjJzeERuRW5HUm9hLW9YZlhobEU5eVlDX3pxMl9uM3BKR2NZZW1oTFJVNkxjRkZNVjQwS3FsX3Y3SVhsaVhZaDhIbmJvVmcydUtGS3NuS0txN3lveFItcEEyQnJodw?oc=5",
+   "source": "콜드체인뉴스",
+   "source_url": "https://www.coldchainnews.kr",
+   "published": "2027-01-02T06:01:08+00:00",
+   "id": "76e48afbf6",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [
+    "부산"
+   ]
+  },
+  {
    "title": "이마트 4분기 영업이익 전망 564억원…실적 반등 신호 켜졌다",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmNmdVUkNvbmRVODU5aVhCV1NPTUJEWXlMeXpnUWVndk9TZnFCdjk4UmVxUnduVHppLTBDMFJxV3g3TEZSdWtCWTBfbk91bTlUUER1c053LV9yWmVKTktQc3ZpQXFxdFVxWWJMcFBXN3hOVUU?oc=5",
    "source": "핀포인트뉴스",
@@ -41178,6 +41195,19 @@
    "source_url": "https://www.ppss.kr",
    "published": "2027-01-02T02:43:46+00:00",
    "id": "714060ab18",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[PPSS 기획특집] 외국인은 262조 팔고 국민연금 적립금은 넉 달 새 275조 줄었다…증시정책, 이제는 책임을 물을 때",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lNzIxSGRsdmxxNE1tSkVmSFJIdEh4aldVNUlXQVlKVW5SVV83WTRFOEhILVBWbWtZVDkya0VlQzFBUHRZdktGbjVLSlljczZjM0ZnQ0p0dFVDVGkyQ2d0X202Sks?oc=5",
+   "source": "https://www.ppss.kr/",
+   "source_url": "https://www.ppss.kr",
+   "published": "2027-01-02T02:43:46+00:00",
+   "id": "8d37137ce4",
    "tags": [],
    "raw_tags": [
     "capital:pension"
@@ -41545,6 +41575,19 @@
    "raw_tags": [
     "development:logistics",
     "development:retail"
+   ],
+   "regions": []
+  },
+  {
+   "title": "안경진정성, 광명·김해 잇단 출점…100호점 눈앞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LeVlhamJXbkNFaVU1QVhDRHRnalZkbU1jMzYwOFVxbUhXT2NrQWRuTGNmUHRnRlg3ejJRRk93ejZxc0RnSURJWWt3bU1yMXRPQWRCRFBEM0FpRTZmbkVzVUhNbC1aOFpXdUhBcA?oc=5",
+   "source": "한국안경신문",
+   "source_url": "http://www.opticnews.co.kr",
+   "published": "2027-01-01T10:57:09+00:00",
+   "id": "f3e4532061",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
