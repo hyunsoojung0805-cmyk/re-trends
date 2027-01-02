@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:46+09:00",
+ "updated": "2027-01-02T12:27+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,70 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2606,
+ "count": 2611,
  "items": [
+  {
+   "title": "갤럭시디지털($GLXY), 투자 축소해 RWA·데이터센터 집중",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43UWN5SW9VeDI1V1JDOXhxM1FVVmpWVVg1TFhUVTdvVVk1VVdRdWdMMXNzd3RYdnUzaWdPaXh6SXlWSFJoQlVEQ0VkZlpjQzl3YW42a2h5bXZNZnpHMUlfOdIBZkFVX3lxTE9DZEp5RWZnY1dEaENfc2hDN21JcDZBY043Uk94RjhEQ284VGFNT1lfUXdDZ0QtRS11Z1JsX2MwRDhhcWZ1WXQxWEtrVTYxN3VnVmFfYkVvdHJmLWxfMFZ3Q2ZZaW03dw?oc=5",
+   "source": "토큰포스트",
+   "source_url": "https://www.tokenpost.kr",
+   "published": "2027-01-02T03:03:30+00:00",
+   "id": "968a11b369",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "남양주 퇴계원5구역, 재개발 정비구역 지정…370세대 조성",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53MVNUVVp6eUg2ekxKLUl4cDB6MVloWUEwZVVqdC1HcmVoVlptTW1xdVRSbzNuUENMQ2tWSVN6aTkwamRFQmxpUDJ4TGVXYWRlcFgtUEc4cWYwMUhuU0xLYk5VVGY3ZkVq?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2027-01-02T02:58:11+00:00",
+   "id": "02244ce941",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "신당10구역, 정비구역 일몰기한 2년 연장…사업시행인가 탄력",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUVzhpUTFrQVVBU1pPQi1LTkdtMUFuZXZuZ0xSQWthNldNTjN1QVJFU1JFcGxyWTI2WmVHbFZOQlBHdnMtMGdJdW1sN25JYVRRQkVvdU11WHIxY3B4LTVUUmhXQXM4b0F1?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2027-01-02T02:37:15+00:00",
+   "id": "4caece731f",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "[고금리 공습/下] '조달비용·건전성' 이중고에···은행권 자금운용 궤도 수정",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EempuWVJidTlTcHpmcFB2VEFMR3lBcXFCZ1RUQmhsdVhJeVprMmp3ZTh3a3U0SWpmZUtiYjFTOWptX2MyN09OYS1HSWNUOGdGQlZOY1pCQ05hVnNyeDdQUU9vSVR1cUw2R1E?oc=5",
+   "source": "서울파이낸스",
+   "source_url": "https://www.seoulfn.com",
+   "published": "2027-01-02T02:00:00+00:00",
+   "id": "7a6f7a0951",
+   "tags": [
+    "capital:pf"
+   ],
+   "raw_tags": [
+    "capital:pf"
+   ],
+   "regions": []
+  },
   {
    "title": "양띠 스타들 부동산, 한남더힐·메세나폴리스 등 매입 현황",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9odkVWVTFyZHVKNGFjcG9ta3A3QkhIZDhoTnRvVEcxMEJjdnhVSE1Ta2RTQTZkNENMZW5uLU9QNkI4RThxVlM1UDh2TUNFWDVXSGdINXdGVdIBXEFVX3lxTE94NG5TMU5RSUNRdTZtYnlQNEEwRVBSNUZ3ZG5CbXFrTERiek5nUzdEcVVtMDkzbmVLVUxXTC0zZjVBdFRIdVk1SDZFTThqSVFSbTUwR29GMWRXTm1v?oc=5",
@@ -12405,6 +12467,23 @@
     "shinsegae:group"
    ],
    "regions": []
+  },
+  {
+   "title": "SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남에 새 둥지",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13REdIc2ppek5BX0lUWk1lMm1wVS05QTdocUdXNVlKc2FOZGp0NjRRbV8yb01JejRLUklJS2RycUE5REh0ZVFyX241M1N3VUIyRU9FTlJTT2ZTRnJwT1ljVXFDclFGTFhaMFE1eg?oc=5",
+   "source": "메디컬투데이",
+   "source_url": "https://www.mdtoday.co.kr",
+   "published": "2026-12-28T01:19:38+00:00",
+   "id": "485197a24e",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "강남"
+   ]
   },
   {
    "title": "금리 상승에 갈리는 AI 데이터센터 투자 여력…빅테크와 네오클라우드의 차이",
@@ -40625,6 +40704,58 @@
  ],
  "hidden": [
   {
+   "title": "구로마누스DC PFV, 구로 렌터카 차고지 데이터센터로 탈바꿈 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMV9qZXcxS2J5aTZuOW1KV0xaTlhQZEVkZEc0Qjd1ZF9HVUJhUFBOSkV2dzVpb0pjRXU3dzBuNkxIRk9zTUlsZjFsX3I4QlpOZzJ5X3BWR0g2WVBCNTJfZHJOQ0R0bGFsdlZUaGRPRy1udUxkYk12TFBJRmxCX3A0c3cxV1o0NXdJM1BYQ19wNA?oc=5",
+   "source": "Naver Blog",
+   "source_url": "https://blog.naver.com",
+   "published": "2027-01-02T03:02:20+00:00",
+   "id": "6e7734fe0f",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "호치민시, 디지털 인프라 및 데이터 센터 개발 추진",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkpQay1aVmQ5bjVHS0xJZ3ZLVEhZb19VbUpxZW9zdko2c25tRVZpWUNSNG9FQkxPTjg5ZlRWUDc4MFVQRGxMdE5SVWZVMm1IaTA3cG51ZmRSTVdQTE5FQXJnU3R5RV83Vncxc0hhVXlCU0NQT1VYT2NkcFNKbmhmLTBmX3NSUUhwM0VYamRxOW5JbU1NV3Nlbl96aWEtVTl0c3ZZ?oc=5",
+   "source": "Laodong.vn",
+   "source_url": "https://ko.laodong.vn",
+   "published": "2027-01-02T03:00:00+00:00",
+   "id": "bdca515a2c",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[PPSS 기획특집②·끝] 외국인은 262조 팔고 국민연금 적립금은 넉 달 새 275조 줄었다…증시정책, 이제는 책임을 물을 때",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lNzIxSGRsdmxxNE1tSkVmSFJIdEh4aldVNUlXQVlKVW5SVV83WTRFOEhILVBWbWtZVDkya0VlQzFBUHRZdktGbjVLSlljczZjM0ZnQ0p0dFVDVGkyQ2d0X202Sks?oc=5",
+   "source": "https://www.ppss.kr/",
+   "source_url": "https://www.ppss.kr",
+   "published": "2027-01-02T02:43:46+00:00",
+   "id": "714060ab18",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "동기화되고, 현대적이며, 지능적이고, 친환경적인 교통 서비스 시스템을 개발합니다.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVR6SDZmRi1BOF9OMkpHM2ZvV0pRZzJGa0dNQkt4NVlUYl8zcHJ0MWZRbjY3R2RZQnU0YnA5bVM1VU9pVjFMQ1gxaGJuR3ZQbTNxSnZjSjFQbUxzalY1eU1Bc0xaRTlGYUNhaXp0dFZFVlVfeFRKdTNHR1JxanRJSlFXZ215VG05T2R2RE5IZUhIeUFKQWs5T3FR?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-02T02:41:51+00:00",
+   "id": "baaa6612df",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "세노바메이트 앞세운 SK바이오팜… JP모건서 성장성 입증할까",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WTklzVEQtZUxyRFlMNC1jRUZ1ZDhUdHZsN0FwbExla3B3S1RVcUpwVWFZRnJZdGVqS1NpNFBQbG43SUdaWGhiNVh5WkU1dHpvdy1ucFc2VlpEVXNyU0NkUVFVWHN3YVNiZmdZblktckVpUFE?oc=5",
    "source": "핀포인트뉴스",
@@ -40673,6 +40804,19 @@
    "tags": [],
    "raw_tags": [
     "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "스프링 끝 말아 넣고 30% 압축… 시몬스, 연휴 체험 기회",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uSW5HZmFETERUSzNjc2hrTTBSQmFxZnp2OTE0WVJZcXZ0ZU1aNlZQbWR4eTBtR1R4LWJfVDZ2S3pidWFHOHJHZ3ByZXJLVllCdjgxd1FDQjVDMVA1YVEwYnFhY9IBbEFVX3lxTFBTUzlPNFJGNS03R1NnSGpiRHZjdlFfR3l3dWo1TXl3dVB0WUVYc2VkSEVBd2pNei0xNmdJN1Z1YXdiYVExRTF6WEkzelBIeThmN2pmMkl0MHBGdFFybHdoMmIzTVRLNTdkU0Vxaw?oc=5",
+   "source": "소셜밸류",
+   "source_url": "https://www.socialvalue.kr",
+   "published": "2027-01-02T01:00:00+00:00",
+   "id": "7c5a3a616c",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
    ],
    "regions": []
   },
@@ -47171,6 +47315,19 @@
    "regions": []
   },
   {
+   "title": "이마트24, 데일리샷 일반 상품 확대…픽업 상품군 다변화",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yejJSdF9Vam5YZUJCb3lqRVpTRkN3VU00VkgwcjZWejlqTG9tcUJmQmJsSUZnck4yUXZwMXd1dkVZRHItQ3NSSlpBNll2UXZHa193N0txZ1BfM2g2Y2RUQ3BjUVhRUlZKLXVrZFNOOS1heGM?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2026-12-29T23:01:02+00:00",
+   "id": "870da19285",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "[2026 키워드-20%] 가상자산거래소 지분 제한, 입법부터 '난관'",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zVFlhd3Y4UkI3eF9GYUQ0cDdiQzY1WnpxSVJqajVaWV93clhZUXU0Zl82UGk3QjNOcGVXRkhDRHVEM09wZHQzQlFBdWxLMTlDUHIzbWR6MGNPeDF3cFltQ3dJTERsckxD?oc=5",
    "source": "FETV",
@@ -51652,6 +51809,19 @@
    "tags": [],
    "raw_tags": [
     "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[심층기획] 월 900만원 벌어도 노후자금은 제자리…5060세대의 은퇴 딜레마",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ybDg2em0xTmdJOEhmdjRpUHZwV0pvX2NFZmctVi14bFpPdVFlR0szd1l2dm1PcXdzaG1Odmc1ZklaUmsyMWtjNkg5cW1SYTk1WWxFZlhLNEJ5N2JLTUpDQVBwSTB6QTlPUFBSLW1mck1pVkk?oc=5",
+   "source": "코리아이글뉴스",
+   "source_url": "https://www.koreaeaglenews.com",
+   "published": "2026-12-28T08:00:00+00:00",
+   "id": "685a7ab574",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
    ],
    "regions": []
   },
