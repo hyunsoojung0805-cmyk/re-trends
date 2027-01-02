@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:59+09:00",
+ "updated": "2027-01-02T15:50+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,41 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2616,
+ "count": 2621,
  "items": [
+  {
+   "title": "[슬기로운 정비생활 LAW] 재건축 반대하는 집주인, 끝까지 집을 안 판다면?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZU9WQVNjbDg2M1QxYjdWc3JFaGl4RjJxV2J3ZVpYWnhjSVQ2US1qb3NJbklOczBSTFlubG1FMW14RHZhTDQweWtmRTdOd1B5aElWcEZ0NGxXeDVsWlFOUHhDSXF6Qlpk?oc=5",
+   "source": "디벨로퍼뉴스",
+   "source_url": "https://www.dpnews.co.kr",
+   "published": "2027-01-02T06:25:39+00:00",
+   "id": "7223621c37",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [],
+   "pro": "디벨로퍼뉴스"
+  },
+  {
+   "title": "서울 종로구 호텔 화재로 투숙객 39명 대피…인명피해 없어",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GN1dwNnhoYnE0NjdudDhsMHRKalpoMUxoODVkek1KUFhzM0lMMzRZTE9veC1qVW9jVDAtX0NVbTZSLU5mbHJRa2Q4RTBiR2xfTXJwaG1FSjBLdXdSZlpqctIBeEFVX3lxTFB6TUxTQjlvdnp1U1djS1ZMcDdjbF9UYl9qWjFVLVVZa2pqR21HMDhQcFpDZzRHWFBJRjh1NmhOZ2p0dzZoYkM0eEMydXFCbWZ2N1ltSW5yeGJvaHhwc3Q3dS1GWkdGOU92TDVNQm5fcUlKbVhVS0s4aA?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-02T05:57:15+00:00",
+   "id": "3ac05b95bb",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "종로"
+   ]
+  },
   {
    "title": "한겨울 새빨간 유혹…호텔가 딸기 뷔페 ①JW 메리어트 동대문[미각지대]",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15MU5zbHgzay0xcXRhTjVEb1ZSMUpCZEVTd0JQN0VBTzZ3cEx6UnRXMGRZd21YVzB5VERaQ3hOdnp2dlRqWUdpejZIVEFDNUFXX3BXajlGT3FITlhKbEZSbdIBeEFVX3lxTE9GbEsyUzg1bWZtVXI3X0JkYUNiQ0VvemdudzVfT0I1azVKWHhTSlFaVVVJSFZJQ0RRcDJKRXdtNUx6dm56ZU4xV1VGR0RKb09mMjM5VXExcFJ5ZjQyYjZVMGxwZTVER3NIUXJ0LVZzWW5yVVNTaGRZbA?oc=5",
@@ -52,6 +85,21 @@
    ],
    "raw_tags": [
     "development:hotel"
+   ],
+   "regions": []
+  },
+  {
+   "title": "보스턴다이내믹스 아틀라스, 물류시장 정조준…기아와 CES서 로봇 사업 청사진",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jeGNuZ01BYzR2dE1mb3NkSHhvSXRUdHVvN0htdHROVi1lb1RPLVdkTmVtTks4cVpUMXdfcEROU3AtdDRoNWtYMHVscW50bzE4bFp3QUp4QTFNMUtzbk5COUFrMEhnTVU?oc=5",
+   "source": "제민일보",
+   "source_url": "https://www.jemin.com",
+   "published": "2027-01-02T03:17:21+00:00",
+   "id": "e78179556c",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -1182,6 +1230,21 @@
    "regions": []
   },
   {
+   "title": "엑셀에너지, 데이터센터 20년 계약…증분 자본투자 추정 약 80억달러(약 10조7000억원)",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84WFczZWt6bHJrRU5MUnlYbFU3TjlrTHV0blk3TG1qWDYycUhwV0hZSnFqQnZxLWRUd3FqUFQzMGMzQWszcFk1OXZCSlZCOWdPUmhRVy1B0gFbQVVfeXFMT3N0QWlIVFh6b1YwN2gxbDk0QlZKNVJNbXdmSTNrRWtRQzM2Qmk2SWptMFdYRGFoRG9wRnJUZHVZYjBMeDlrRzRWYWhPUExES3JUa0JBYy1VMVpGRQ?oc=5",
+   "source": "토큰포스트",
+   "source_url": "https://www.tokenpost.kr",
+   "published": "2026-12-31T17:58:00+00:00",
+   "id": "a62ac36538",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
    "title": "서울시 '다핵도시' 재편 시동…역삼·자양 등 새 성장거점으로",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93Umtnd2ptZTA3b1prQ3BGYXNMak5LcFIwYndLTVhFNDVXdml2RVhJeDRqejlBXzBHanV4OHVRX3NzRUJhZkdPeUQ0cWRlSFN1eUE?oc=5",
    "source": "매일경제 마켓",
@@ -1512,9 +1575,11 @@
    "published": "2026-12-31T08:33:50+00:00",
    "id": "88b13d0b88",
    "tags": [
+    "shinsegae:group",
     "shinsegae:property"
    ],
    "raw_tags": [
+    "shinsegae:group",
     "shinsegae:property"
    ],
    "regions": []
@@ -3002,6 +3067,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "대웅그룹, 부사장 4인 전진 배치…신약 개발·글로벌 사업 강화",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QSEV4X2d4bGFSM3pfY0pEbUFlVElWczRPLWRZUm9CYlZjMDhKNlZWdzdQRWZKcm1GajZmdkhVNk9QVlNmcGl3a3R2RXVaWXg4cXpiZ0U2NUV3cWlITUZKOWw4TDI0c2ktR3pr?oc=5",
+   "source": "메디파나뉴스",
+   "source_url": "https://www.medipana.com",
+   "published": "2026-12-30T23:13:22+00:00",
+   "id": "9e7aba8ee5",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -40780,6 +40860,34 @@
   }
  ],
  "hidden": [
+  {
+   "title": "[재계핫이슈] 삼전닉스 새 리스크…美 AI 데이터센터 40GW 증설에 경고등",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4SWlyNjNmaG1vb1JCSkxnZC12bExXb3RaNHI3Z3NGY1dUbWpJVTJaOEF5U2RNamdPT09pUENJajJ1TVRVb2gxNEZKSElSUHNnaTI3aTYtQWQ4SXF6aF9PUWVSeU9wd0tpcDBF0gFvQVVfeXFMTVVsekRlQkcwVnI4WXc5bXBJZFV2ZkhxNU1DQkR5UmdpanFEZy1qemlsb2VkQWpWRTVaRlZiNXp3MXNXMlRxak5Gd09sdXRtRHdTeENZSElwQkVOdW5MNHl2N25ucW1kR0U0M3pRVVZz?oc=5",
+   "source": "펜앤마이크",
+   "source_url": "https://www.pennmike.com",
+   "published": "2027-01-02T06:43:35+00:00",
+   "id": "753703e9ff",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "제주시, 소규모 저온저장고 16개소 지원",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40cUhqN2RWeVMzd3gxNmh6OEdBdThYQnJnQml1bGhaY1g3SXI2WlAzWkdLWTNCQUVSVG1sbHR4YkNwd29DaEROMTFQWWp2RzliSWFnNmtrQzdhUFd5TXlDUGRTTVMydw?oc=5",
+   "source": "콜드체인뉴스",
+   "source_url": "https://www.coldchainnews.kr",
+   "published": "2027-01-02T06:32:24+00:00",
+   "id": "6a34a71fb7",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": [
+    "제주"
+   ]
+  },
   {
    "title": "이마트 4분기 영업이익 전망 564억원…실적 반등 신호 켜졌다",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmNmdVUkNvbmRVODU5aVhCV1NPTUJEWXlMeXpnUWVndk9TZnFCdjk4UmVxUnduVHppLTBDMFJxV3g3TEZSdWtCWTBfbk91bTlUUER1c053LV9yWmVKTktQc3ZpQXFxdFVxWWJMcFBXN3hOVUU?oc=5",
