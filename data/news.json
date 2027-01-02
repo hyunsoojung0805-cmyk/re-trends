@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:58+09:00",
+ "updated": "2027-01-02T10:54+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,54 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2602,
+ "count": 2605,
  "items": [
+  {
+   "title": "양띠 스타들 부동산, 한남더힐·메세나폴리스 등 매입 현황",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9odkVWVTFyZHVKNGFjcG9ta3A3QkhIZDhoTnRvVEcxMEJjdnhVSE1Ta2RTQTZkNENMZW5uLU9QNkI4RThxVlM1UDh2TUNFWDVXSGdINXdGVdIBXEFVX3lxTE94NG5TMU5RSUNRdTZtYnlQNEEwRVBSNUZ3ZG5CbXFrTERiek5nUzdEcVVtMDkzbmVLVUxXTC0zZjVBdFRIdVk1SDZFTThqSVFSbTUwR29GMWRXTm1v?oc=5",
+   "source": "기독일보",
+   "source_url": "https://www.christiandaily.co.kr",
+   "published": "2027-01-02T01:32:53+00:00",
+   "id": "aed26b699f",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "2027년 미국투자이민(EB-5) 변곡점… 투자금 조정부터 RITA 입법 동향까지 주목",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zU1kyWEdEZEVtaDlWY2dBaFpyck9JakgyYWNTS2F0VDFzWm16TVlTRzRac3V2THNaemx3SjZNbUtCbGloUnEzU1dKaEE1OGhjMC1lUEFOVlJiWFVKYjBKOWNMbVhIcGlwaG9ZbQ?oc=5",
+   "source": "파이낸스투데이",
+   "source_url": "https://www.fntoday.co.kr",
+   "published": "2027-01-02T01:00:46+00:00",
+   "id": "d3deba0c37",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "월 11만원 더 내도 ‘좋은 사무실’…달라지는 기업들의 오피스 선택 기준",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vbk5DRndkVzVLY3A1dkY3LXhFSlkyTTAzSndYV2VmZTlNT3lKbGpmOGNzVjdpTGhZbmxqUU9aZmtMdlNpb1dBMVIxODA3MGhrcGlBYUVIVVBBaHZBamI0Mk9xNngwU2trU08wRERR?oc=5",
+   "source": "이투데이",
+   "source_url": "https://www.etoday.co.kr",
+   "published": "2027-01-02T01:00:00+00:00",
+   "id": "5f738cf8b1",
+   "tags": [
+    "development:office"
+   ],
+   "raw_tags": [
+    "development:office",
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
   {
    "title": "[신년기획 / 건설업 현주소②] 반도체·AI 인프라로 보폭 넓히는 건설사···주택 의존도 낮춘다",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWFVtVnRVdzFfVENrbWNxbER6NmwxeTktRVM2UzRNRXQwZDJRQ1BaQ1FHN2ZuQy1DZVUyVjRVR2txbkdIM0pubmUyT0RpZ01hRjVLVG9tMldOZUxIU0F2UGhsU3BtWTh2RHc?oc=5",
@@ -40556,6 +40602,58 @@
  ],
  "hidden": [
   {
+   "title": "세노바메이트 앞세운 SK바이오팜… JP모건서 성장성 입증할까",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WTklzVEQtZUxyRFlMNC1jRUZ1ZDhUdHZsN0FwbExla3B3S1RVcUpwVWFZRnJZdGVqS1NpNFBQbG43SUdaWGhiNVh5WkU1dHpvdy1ucFc2VlpEVXNyU0NkUVFVWHN3YVNiZmdZblktckVpUFE?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2027-01-02T01:30:01+00:00",
+   "id": "e586c3ac04",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "美 데이터센터 별도 전기요금제 시행…전력망 비용 부담 강화",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQYVJmXzQ2dkJEZ19rMjdveFlDZTFBM3pGUDZOZC1HYm9nNjZySUdCeFZ6NFI0bUk5Q0dVWlliZS1oNDVFZlNiQ2x2bUluVlM0WC1MVkpR?oc=5",
+   "source": "지디넷코리아",
+   "source_url": "https://zdnet.co.kr",
+   "published": "2027-01-02T01:10:45+00:00",
+   "id": "4c8bc4e17d",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "‘공공기관 이전 최대 승자’ 전북… 15곳 더 온다는데, 아직도 ‘유령도시’",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XdUM0VkJBQWljM2tXUG9wa002RlVfSWxuRnZzRGw2X2QzbmJIWFdDM0RzNGwtbnc2RjgwZXFFa3ZRY1pIOWpQbUN4Mi0zUUdJRVhwV1d1VXgwVWNhS0hkMWEzTWhvc1lXdEl3?oc=5",
+   "source": "주간조선",
+   "source_url": "https://weekly.chosun.com",
+   "published": "2027-01-02T01:00:00+00:00",
+   "id": "5371723b69",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사] 구재용 서해구청장, “재정위기 극복 넘어 지속가능 재정 목표”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tVHBQejZQSXZlcnljSzhwLVBWREVFVUVpaEVqemlyMnpSdFZ4cktIQlpwVHhtcVk2U1piekRIUlk5OGhJeENnaTVVVWs0dUQweTV2THlJT0d4cjI3dGRwYXBaMEVWT1pGZWxVVzdmY2s?oc=5",
+   "source": "인천투데이",
+   "source_url": "https://www.incheontoday.com",
+   "published": "2027-01-02T01:00:00+00:00",
+   "id": "74d0d74a2a",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "국가채무와 재정적자, 나라 살림 적자가 빚으로 쌓이는 과정",
    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQN2VWVmtyM3RJWGxRMFFHX0dQRlJCdDNtaHBDb2ZsMkpjQV85T2c3UExGcDhVX3BhYkY2eXYxbVpEdThkSGdTS0Q2RDlEeDlLSzl2NVpZaWs2MDRWZ0pKVDhoVFFGNGhuX2Zkb3d3MzRHN1BUdHp5Qnc2a3hXZWtCd19id2FQaWItZElMRjlPb1Z3a3ZVX191MlFJbGxBWkw3MWFqb3lXdkQzNG5YZ0dhcV84Q1VnUmFlTTJyWmhqUGlRZWZHTm42SEdhMG9hU0FvaENVX3g4UXU0WS05V1hEa1ByR3owcF92d2hWRGw5dHMxT0FsaG9wRUQxU3k2UzlYMVZGbkt5bnNJS1ZlVWZYS1BNSDhqT19sRUcteUtDanZGZFd6UzVfYjRsYzhCYzB0cXhiaWlSMTM2NVJyZmJ3azY3aTBqTDFIR2FMY2FYS1plQ29vcVE?oc=5",
    "source": "데일리바이트",
@@ -46584,6 +46682,19 @@
    ],
    "regions": [],
    "pro": "대한경제"
+  },
+  {
+   "title": "＂예상 수익 얼마길래＂…이수만, ＇271억＇ 청담동 건물 부순 이유",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iUzFlRnFMdUJNSW9leFd1anNqaFFpaVBvMVJnRGNBTnprSGNfSGRpUGF2Rk5wbWJ0VGVVVW9veUpTNU81YjJKRkgwd2FNSTVObWF5NExoNFk0M2VEU01TaG1XTU1GQkp3blhjSThIVllIcE1HTi1z?oc=5",
+   "source": "한국경제TV",
+   "source_url": "https://www.wowtv.co.kr",
+   "published": "2026-12-30T01:08:00+00:00",
+   "id": "56d7bfb638",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
   },
   {
    "title": "[위클리오늘] 신세계그룹, 신세계프라퍼티(12.30)",
