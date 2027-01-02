@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:33+09:00",
+ "updated": "2027-01-02T20:06+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -41167,6 +41167,19 @@
    "regions": []
   },
   {
+   "title": "어벤져스: 둠스데이, 새해 첫날 박스오피스 1위",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ac3pSN1dyaEJ5UEcwTkVZbXpqZGhPWXpDVUxpZWs0NDFyc3VIZmxodFM2LXZCQkVaQzg3WWdRN3dEOGNxR3F6d25mWQ?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2027-01-02T04:52:30+00:00",
+   "id": "5c9a0dc7ad",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
    "title": "IPARK현대산업개발, 실적 개선으로 재무건전성·주주가치 제고",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TZ2JPVmljUUROYUZLcnZkTVQzNllwbG8yOVhNNllqQ3RUTnJ2cnJzOUIwTVhMdlJQMWFiLWVBV21qTldtWG9MU1FGMUE4TnVlMXVVdVZuU1Ixd01GRndCMnVLYXVQMjNHSXhiTG00S1BiZw?oc=5",
    "source": "KB Think",
@@ -41537,6 +41550,21 @@
     "development:office"
    ],
    "regions": []
+  },
+  {
+   "title": "[신년사] 한대희 군포시장 \"설계도를 현실로…군포 대전환 실행할 것\"",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LUElWRUkxaWxmeG1IMXhaNHo0TGY1ZWtkTFpDMHBGMmxMZjBaV1Q5bVZHTTVLREtyN3Q5OFMzYUIzYXhmMTlqTVBMblp2NG9xZUtjbVJXVmMyOFozT1NsTWdCcjNzajFW?oc=5",
+   "source": "일간경기",
+   "source_url": "https://www.1gan.co.kr",
+   "published": "2027-01-01T15:04:38+00:00",
+   "id": "08ccbd4721",
+   "tags": [],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": [
+    "대전"
+   ]
   },
   {
    "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
