@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:05+09:00",
+ "updated": "2027-01-02T09:58+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,53 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2598,
+ "count": 2602,
  "items": [
+  {
+   "title": "[신년기획 / 건설업 현주소②] 반도체·AI 인프라로 보폭 넓히는 건설사···주택 의존도 낮춘다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWFVtVnRVdzFfVENrbWNxbER6NmwxeTktRVM2UzRNRXQwZDJRQ1BaQ1FHN2ZuQy1DZVUyVjRVR2txbkdIM0pubmUyT0RpZ01hRjVLVG9tMldOZUxIU0F2UGhsU3BtWTh2RHc?oc=5",
+   "source": "서울파이낸스",
+   "source_url": "https://www.seoulfn.com",
+   "published": "2027-01-02T00:30:00+00:00",
+   "id": "416bb2da77",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "새해 투자, 새 전략보다 '내 원칙' 점검이 먼저다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rMmVkRFNTM1htaE5jeHI5ZnZTb0pPUnR0a1NMQTZYWTlycDNBbjg0bEM5Yl9fTlhHd1pfZG5CVUFqbjhCeUtWd0RiRl9RYmRJMHl2emY1RUFtY0l2aTJCUk9TbjMyeTlo0gFuQVVfeXFMTVZ1Skx5eGdUOGNxUFNRbzEtQ29ZUDJaeS1IU1ZlelNfbmxzOEd1Zm9iZFhOak42NmtheFk3QTRZU21GcHhkWGJGYW9zQU5sOFR2OWpKSnJmaUg1R0FCa1EyRHlBQ2ZnQ3hsTFFFQlE?oc=5",
+   "source": "머니투데이",
+   "source_url": "https://www.mt.co.kr",
+   "published": "2027-01-02T00:30:00+00:00",
+   "id": "a2b4101558",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "IPARK현대산업개발, 작년 3분기 영업익 127% 증가…도시정비 수주 7조 육박",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96SlZPb1hpZzEzNkVUWndweWlETU0tTVZPRjU2cEh2RDdUSThxUklMMjc3YXZCSTlBYWs2WTFxeUMtVHhLVHNmOV9ZYUxzbHgyNXVz0gFYQVVfeXFMTWpwMEJKQVhZN2swaVVlV3EyNHNibzl3Ym5JWTFNUWlCaDM5bmhxMnZBZDNZOC1YTnFwcmE3Z3dkNmhfMHhkWVpMakVuOUJzTWtreHJCRWlBMQ?oc=5",
+   "source": "SBS Biz",
+   "source_url": "https://biz.sbs.co.kr",
+   "published": "2027-01-02T00:00:00+00:00",
+   "id": "1bcba12485",
+   "tags": [
+    "development:mixed"
+   ],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": []
+  },
   {
    "title": "한대희 군포시장 2027년 신년사 “혁고정신”…GTX-C·복합물류터미널 이전·AI 행정비서",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZOUtrbmFzU0Y4SXV5d3NIc0pRbU1XZ2theUNOaGdlUTZrOXk0c1IyU0FuU29tNzFUWUhfQzF2RWVVcW5jMlIyVFY5by1rbzZOMmc?oc=5",
@@ -112,6 +157,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[AI와 휴먼 공존시대-물류] ‘휴머노이드·자율주행’…위험한 일은 로봇이, 관리는 사람이",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1obUFMUDhEQy1XOXNaSzFQUVFwX2luQk1zOWthajFZTlZGVDFpTWNwcHNfSXBZUUhpNEpJaFlsM1V2dnFjbGljd0MyRUFPYk1pX0lDMjQ0djZBQkpNU1lwZy1aVHFzeEtYNGJ0TmdXNUbSAXRBVV95cUxQVF9QU3E5UlNET1pPS2JJZm9TenNoalc1SEZQNWhiR2FLSnVnV2VwbnhibGdGMzY4VkN0dXh2TVFCeHJBeTNJOVhBT2x4QzFLQjRVQWtmRlFYcnM5NnRFNzd4M2VaRTNFcXg3UGw3LUVRcW1LLQ?oc=5",
+   "source": "포인트데일리",
+   "source_url": "https://www.pointdaily.co.kr",
+   "published": "2027-01-01T21:00:00+00:00",
+   "id": "8c896897a0",
+   "tags": [
+    "development:logistics"
+   ],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
@@ -40496,6 +40556,19 @@
  ],
  "hidden": [
   {
+   "title": "국가채무와 재정적자, 나라 살림 적자가 빚으로 쌓이는 과정",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQN2VWVmtyM3RJWGxRMFFHX0dQRlJCdDNtaHBDb2ZsMkpjQV85T2c3UExGcDhVX3BhYkY2eXYxbVpEdThkSGdTS0Q2RDlEeDlLSzl2NVpZaWs2MDRWZ0pKVDhoVFFGNGhuX2Zkb3d3MzRHN1BUdHp5Qnc2a3hXZWtCd19id2FQaWItZElMRjlPb1Z3a3ZVX191MlFJbGxBWkw3MWFqb3lXdkQzNG5YZ0dhcV84Q1VnUmFlTTJyWmhqUGlRZWZHTm42SEdhMG9hU0FvaENVX3g4UXU0WS05V1hEa1ByR3owcF92d2hWRGw5dHMxT0FsaG9wRUQxU3k2UzlYMVZGbkt5bnNJS1ZlVWZYS1BNSDhqT19sRUcteUtDanZGZFd6UzVfYjRsYzhCYzB0cXhiaWlSMTM2NVJyZmJ3azY3aTBqTDFIR2FMY2FYS1plQ29vcVE?oc=5",
+   "source": "데일리바이트",
+   "source_url": "https://www.mydailybyte.com",
+   "published": "2027-01-02T00:12:00+00:00",
+   "id": "5a49597936",
+   "tags": [],
+   "raw_tags": [
+    "capital:pension"
+   ],
+   "regions": []
+  },
+  {
    "title": "[청년발언대] 숙련공에게 배운 로봇…그 '손기술'의 주인은 누구인가",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWTRIQUozS2VhdC1Idm9sRWxCNUMzc2F5U2V5WHZRVk1lZ1F4NG1sbWNzYU12WEVfWHpmSFdYcHRHU1BTaTVpUGxCNE1fYk5zX1A1WUk5N3pGLUdMMFZ4TEtmcFNrcms?oc=5",
    "source": "청년일보",
@@ -41826,6 +41899,21 @@
     "development:mixed"
    ],
    "regions": []
+  },
+  {
+   "title": "스쳐 지나가는 대구관광...묶어둘 ‘요소’가 없다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LNUh5UzhwbDNUYTZKYVNnVUVCQ1JNaUpCV1dkdTBRcHNUVXRrMWtialZhNEU1S0RVa3VyanFfV0IxNXVVb0ZZV0p1bXV6REZXX1FIenhGX3lvTXczQ3JXSmNkbTEtRFdhT19j?oc=5",
+   "source": "영남일보",
+   "source_url": "https://www.yeongnam.com",
+   "published": "2026-12-31T09:48:04+00:00",
+   "id": "b5ecff7156",
+   "tags": [],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "대구"
+   ]
   },
   {
    "title": "본업 성적표의 변화...영업이익 셈법 달라진다",
