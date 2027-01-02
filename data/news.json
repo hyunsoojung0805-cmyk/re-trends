@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:41+09:00",
+ "updated": "2027-01-02T17:30+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,55 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2624,
+ "count": 2628,
  "items": [
+  {
+   "title": "한겨울 새빨간 유혹…호텔가 딸기 뷔페 ③쉐라톤 그랜드 인천",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtQ2pCX2ZmNzBKM3hIY1pVOUJIT2FQUDdQcWhhNWdobkdJZEpja3Q3a2RmZkRRS09PdVdHYTNGOWVISEVpNWFDcFBMQ2pIYTNpeGxIaFZfZ3RTRXh3NDlDQtIBeEFVX3lxTE4xY01XV1ZBVkJFU216ZjRFbkQtczl1RUFreGk3a2RRLWFqWlNGSmM3S1dXNWVvc2F6YWMxdkNlbFY5YXZJWEI3dnlSdDBfbFJxUm93SWV4dUVDbW96QVZWeG9zU2M5c2NSd1JyMkRwT3hrdF9QdkdsZg?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-02T08:21:20+00:00",
+   "id": "6dfb91a144",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": [
+    "인천"
+   ]
+  },
+  {
+   "title": "미 10년물 금리 연말 기준 27년 만에 5.2% 최고…서학개미 장기채 투자 주의할 점",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83d0dxb2ZxLXFuM3ZGQkxLSUpLcjR0YTk0QmJSN0pwNzRpVmJWcFdnVkI0U251MFk3Uk1zSGd2cVNMMFhkSVlYcEZNWnZ5RlJGNzBqR2hlT3FSenNCbXdUQWlLQ2EtdmtJMGFR?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "source_url": "https://www.diarypoint.com",
+   "published": "2027-01-02T07:59:00+00:00",
+   "id": "f6ecd802ae",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 데이터센터·전력 인프라 투자 확대…서진시스템 기회 잡나",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYYXdVUGM2S1pGYW5ERHNMbFJyazJrMEFVdjF3TlRDNXlsSlRXWkxiUTBKRUFUUlVaMFlJQkdsYk9qX2s2U1dPY0tGdy1INVVoQW5OamZUTHZ0Z2lSUDMxMUI3S0FXal9WU1NVSncxVnFXMzA?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2027-01-02T07:47:41+00:00",
+   "id": "a3566c7d84",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "현대오토에버, 그룹 보안·AI 데이터센터까지…2027년 기업가치 달라진다",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EbmZjeXlTbnZ2MDJfQW9US1B6TUVQZDFoVVVPcWdOMG5QbFk4eVlTSW5YNlhEQXZsWmZ6dDJMSUdiaXdDTDRmTFd5d2Y4NkRMMTZMaGRxRXJuM3Z2a2tEQlF6OWNhSk1TLVJlQUU1X2laWEk?oc=5",
@@ -119,6 +166,21 @@
    "regions": [
     "종로"
    ]
+  },
+  {
+   "title": "한겨울 새빨간 유혹…호텔가 딸기 뷔페 ②반얀트리 서울[미각지대]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Kd0s2M2E4WDE5b2I5R1luaEJXM3VvdnRaZUJzTFh6cnVoU3BYSzQtZEdGZUl1YWJ5NVFuTzBIVXY5WDhUSGMxd3hRNXhJZnM4QkoxWHBSaC1aZm5BOFpFMtIBeEFVX3lxTE92dWJHOVJvZXVHX2g3aGhaYnNqMEZXYkhWVVg3ZW9GNkd6MzNwVUFPdlFFSnBxMHo3TVlJTjJCdmZXdUJHTEVlcGFlTlJib3V5YXRwQ2hNWkM1ZExEVWFuaEpGb1Q5Q1JmMlRadWtyVUtueTdXZkNrYw?oc=5",
+   "source": "뉴시스",
+   "source_url": "https://www.newsis.com",
+   "published": "2027-01-02T04:54:54+00:00",
+   "id": "6a4261cbe8",
+   "tags": [
+    "development:hotel"
+   ],
+   "raw_tags": [
+    "development:hotel"
+   ],
+   "regions": []
   },
   {
    "title": "한겨울 새빨간 유혹…호텔가 딸기 뷔페 ①JW 메리어트 동대문[미각지대]",
@@ -41878,6 +41940,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사] 구재용 서해구청장 “재정위기 극복하고 원도심·신도시 균형발전 이끌겠다”",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jRzNka3dwMDNSSW94WXoySlZsZVlMdkFFbmxMazlOeHFWaUxrR2RYZkp6U1RZZHpuT0pvSnA0VFdKZHVsb3pBeldEOEx0SkFldF82Z0ZsakgyRmpzNkJOS2RLVTZaYmkwU2c?oc=5",
+   "source": "K채널",
+   "source_url": "https://www.kchannel.kr",
+   "published": "2027-01-01T02:08:34+00:00",
+   "id": "45d9447b39",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
