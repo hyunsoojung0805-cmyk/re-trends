@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:22+09:00",
+ "updated": "2027-01-02T14:18+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,7 +38,7 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2615,
+ "count": 2616,
  "items": [
   {
    "title": "한겨울 새빨간 유혹…호텔가 딸기 뷔페 ①JW 메리어트 동대문[미각지대]",
@@ -1672,6 +1672,21 @@
    ],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NQ3Vwd1ZBQ3k2eVZianUxdkt6ZlhVd1h3a0lSTk9EZWJ1WFo2UUN0WTdJT2RMQXVIdWF5a01veEFIOVdGUjlFXzI4QnBfNWU4akl6dUVUeG4wZw?oc=5",
+   "source": "한국경제",
+   "source_url": "https://www.hankyung.com",
+   "published": "2026-12-31T08:00:00+00:00",
+   "id": "79edccbf22",
+   "tags": [
+    "capital:investor"
+   ],
+   "raw_tags": [
+    "capital:investor"
    ],
    "regions": []
   },
@@ -40766,6 +40781,33 @@
  ],
  "hidden": [
   {
+   "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만 돌파…새해 첫날도 박스오피스 1위",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03NE82VnlGVEs4Vks1c3RNYllLUzM3aC1uclBQbmM0dkl6V3V3R2JhSDdPSHlYajBUMVRScUFzcFpJYTBNM3pmb2RZV0gtdGhLNFh1U2phQjVkXzB1Q05IejNuT1kyeG1FaDZDQ0tyNA?oc=5",
+   "source": "전남일보|진일보",
+   "source_url": "https://www.jnilbo.com",
+   "published": "2027-01-02T05:04:42+00:00",
+   "id": "e2bf8d360a",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년기획 / 유통 3세 경영본색③] 정용진은 공간·정유경은 프리미엄···신세계의 두 성장 공식(끝)",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pM0tOUjdVTWY1Tk5GWHBlZkRMcW5lRWphQ0ZnRTE2eUZfejdYbHozSlZGdWRuZFFiOVZPR0ozOVdOSUhVRkpnYjFnc2d1blF4MHJqTkt2Q3NUWmlSSG4zZnlYRHdmYXhPUGc?oc=5",
+   "source": "서울파이낸스",
+   "source_url": "https://www.seoulfn.com",
+   "published": "2027-01-02T05:00:00+00:00",
+   "id": "ffebfe421a",
+   "tags": [],
+   "raw_tags": [
+    "development:retail",
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
    "title": "IPARK현대산업개발, 실적 개선으로 재무건전성·주주가치 제고",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TZ2JPVmljUUROYUZLcnZkTVQzNllwbG8yOVhNNllqQ3RUTnJ2cnJzOUIwTVhMdlJQMWFiLWVBV21qTldtWG9MU1FGMUE4TnVlMXVVdVZuU1Ixd01GRndCMnVLYXVQMjNHSXhiTG00S1BiZw?oc=5",
    "source": "KB Think",
@@ -45253,6 +45295,19 @@
    "tags": [],
    "raw_tags": [
     "capital:equity"
+   ],
+   "regions": []
+  },
+  {
+   "title": "오화경 저축은행중앙회장 “새해 서민금융 공급 여력 늘릴 것” [신년사]",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNYVVNclA3dFBwalp3MXNqSlN4T0dGN3I1YXdOR0otRVh4dU91TDR3RVVTLVlFYVFzYm1wRDZmbGNPWmFLSHIyX1QxeE9jV3pkaHRKM0pGaW5fWU5pdXF5ckc2YTRDRXVUX3RENnQtLXFnaUFiNU5MZzgzbTZPMlRiS3h1Y2pFYnotMUVUQUVvNTN1eUxOSE1sN2JYZU9RYnRzbHRHUGlsVGpJYWEwUjUwb1R6aFhGdkh3dm1tM21WOUNYQnRmaldtNHBGZGV6OUJ3a2FoWDVvUnZVMlZtZGJLY2RUVWoxV2Z6azVmMW9VM0QxLXhxVHpIbVFaMnlPaFdkZWRQOUxHREdhX0YwZERoQVdpRXRlendOZFMycjQ1ZWFoWjEydVVKX0hXdGMtbWlHV2dtUXphbw?oc=5",
+   "source": "데일리안",
+   "source_url": "https://www.dailian.co.kr",
+   "published": "2026-12-30T10:57:00+00:00",
+   "id": "f54b5a5665",
+   "tags": [],
+   "raw_tags": [
+    "capital:pf"
    ],
    "regions": []
   },
@@ -57219,6 +57274,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "(기고) 김어준 시대의 종말, 정체성 대신 실체가 드러났다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWWFE0WTB6dDJLRWxIVXVXcDZWU280dzRienBxUnJHXzJVa2s1aGJYZmUyVkR1Sy1DSjZYZ2I1RlV5OXl4NE80U3dTZjdVODV1YXF1U2thMnluS2d0RTZWM0w1UG16Y3ZkYmplenRSUHYzdHRF?oc=5",
+   "source": "글로벌뉴스통신GNA",
+   "source_url": "https://www.globalnewsagency.kr",
+   "published": "2026-12-26T06:39:54+00:00",
+   "id": "dc2e8b7745",
+   "tags": [],
+   "raw_tags": [
+    "development:office"
    ],
    "regions": []
   },
