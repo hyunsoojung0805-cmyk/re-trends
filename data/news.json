@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:32+09:00",
+ "updated": "2027-01-02T09:05+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2597,
+ "count": 2598,
  "items": [
+  {
+   "title": "한대희 군포시장 2027년 신년사 “혁고정신”…GTX-C·복합물류터미널 이전·AI 행정비서",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZOUtrbmFzU0Y4SXV5d3NIc0pRbU1XZ2theUNOaGdlUTZrOXk0c1IyU0FuU29tNzFUWUhfQzF2RWVVcW5jMlIyVFY5by1rbzZOMmc?oc=5",
+   "source": "AI경기방송",
+   "source_url": "https://www.kfm.co.kr",
+   "published": "2027-01-01T23:30:00+00:00",
+   "id": "90a3967912",
+   "tags": [
+    "development:retail"
+   ],
+   "raw_tags": [
+    "development:retail"
+   ],
+   "regions": []
+  },
   {
    "title": "임대료 30% 더 내도 간다…재택근무 줄자 달라진 오피스 시장",
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdVY5MktlTmxDNGZtYzJwbG0xd0V1dVNFTUhfR3dyWjFfSnVWc3ZqS2dZX0Q5c3dmaTh4U1ZMNnNiSldSVTROTGx1TWNaT283a2g1WHlGNnNseUNINGh6Vi1lX21CajFkNW9TaFBpM3lDNF9aXzc4YmRDT0haX0E5QjBIYTUzWTJxZnVXYWRHdnpzUGFxWktqbzBQWl96OGdIc3RRcmM1b0JpMlpjRTd2OUtFQXhySHcxQjRhT0J5SGZvVnA4S3hSaWlqNEpSYkdmdEtJMnFLN3JaY0tZSnhvem84Ry1nbDB1UmZpVnNhZGt6cllVSnRyOTk5ZXRmUE9SQi1F?oc=5",
@@ -40481,6 +40496,19 @@
  ],
  "hidden": [
   {
+   "title": "[청년발언대] 숙련공에게 배운 로봇…그 '손기술'의 주인은 누구인가",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWTRIQUozS2VhdC1Idm9sRWxCNUMzc2F5U2V5WHZRVk1lZ1F4NG1sbWNzYU12WEVfWHpmSFdYcHRHU1BTaTVpUGxCNE1fYk5zX1A1WUk5N3pGLUdMMFZ4TEtmcFNrcms?oc=5",
+   "source": "청년일보",
+   "source_url": "https://www.youthdaily.co.kr",
+   "published": "2027-01-02T00:00:00+00:00",
+   "id": "199929c265",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
    "title": "[헬로 2027] “전면 등판한 정용진, 홀로 선 정유경”… ‘계열분리 시대’ 맞는 신세계 남매 경영",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBId0JBMG1lMjBMVGhXYkM4MVpIWkJXUUUtS0RTT2NEOWVDX2g0YU12UndlQzU5TWRzbW9PNm5zOVZ5MDBsVEwxVk16S0QybkpQMklZWjI4R00wMm5ReTl4YzNRLWJKbkJlZXlWWC1BSzbSAXRBVV95cUxOUGo2UXJoM1htZWwzQlQtLVhMa1dvOUpNVGRqVkFYcnVsSUNaSGlnVUduckJkeGlpNGpvNEREN3hybUkwVWNmQXZrWXFTUHZVSDV1MV96cEpPSXdzLWpPWWhFdkVBVGxfV1ZsMnN0b3BtTWg5Zw?oc=5",
    "source": "IT조선",
@@ -47683,6 +47711,7 @@
    "id": "da363a087b",
    "tags": [],
    "raw_tags": [
+    "capital:investor",
     "development:datacenter"
    ],
    "regions": [],
