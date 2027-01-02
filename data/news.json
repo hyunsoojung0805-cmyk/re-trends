@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:18+09:00",
+ "updated": "2027-01-02T14:59+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -40781,6 +40781,48 @@
  ],
  "hidden": [
   {
+   "title": "이마트 4분기 영업이익 전망 564억원…실적 반등 신호 켜졌다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmNmdVUkNvbmRVODU5aVhCV1NPTUJEWXlMeXpnUWVndk9TZnFCdjk4UmVxUnduVHppLTBDMFJxV3g3TEZSdWtCWTBfbk91bTlUUER1c053LV9yWmVKTktQc3ZpQXFxdFVxWWJMcFBXN3hOVUU?oc=5",
+   "source": "핀포인트뉴스",
+   "source_url": "https://www.pinpointnews.co.kr",
+   "published": "2027-01-02T05:50:34+00:00",
+   "id": "57b98962a0",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
+   ],
+   "regions": []
+  },
+  {
+   "title": "교통 인프라 구축은 꽝찌가 물류 허브로 발돋움하는 데 박차를 가하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWjk3ZFFxU2dDS0llY0lXal9lZFhiX3V4T1RydjNGWGhkSGJrWW1maFJ0dmxEX1lQeURoeDJyek4yNWFUTHlXOWQzaXVMVHpzdzNZWmFScjRYOF81OXJoWk9WZk0wcnUtMUdIQ0pFXzNIci1JMzR6QldBWTQ2WE5HYV85eENKN3NFb05HTXQyaE1IZ0RLdmdv?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-02T05:17:00+00:00",
+   "id": "769652ed04",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
+   ],
+   "regions": []
+  },
+  {
+   "title": "[신년사]박찬대 인천시장 “내 삶에서 만나는 인천시대 열겠다”…원도심·교통 대전환 본격화",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54N1FMYWd6U1NwUjFxa1IzeVN5NEoxQU1temlacS1WLVRZbUY1Rm9vLUNQYVkyalViZTZQampjZnRSZlpFNVJHVnNHOEFoQnctdlFLUXVEWHpCNUpVYjNHaUVzQWw4OS1HVXFVRnZR?oc=5",
+   "source": "서프라이즈뉴스",
+   "source_url": "http://www.surprisenews.kr",
+   "published": "2027-01-02T05:12:42+00:00",
+   "id": "7bcb8b6fd4",
+   "tags": [],
+   "raw_tags": [
+    "development:mixed"
+   ],
+   "regions": [
+    "인천",
+    "대전"
+   ]
+  },
+  {
    "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만 돌파…새해 첫날도 박스오피스 1위",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03NE82VnlGVEs4Vks1c3RNYllLUzM3aC1uclBQbmM0dkl6V3V3R2JhSDdPSHlYajBUMVRScUFzcFpJYTBNM3pmb2RZV0gtdGhLNFh1U2phQjVkXzB1Q05IejNuT1kyeG1FaDZDQ0tyNA?oc=5",
    "source": "전남일보|진일보",
@@ -48304,6 +48346,19 @@
    "tags": [],
    "raw_tags": [
     "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "'동네 장보기' 시장 재편 경쟁…SSM, 편의점과 연대·상품 고도화",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GdDVKU0F3cWtTRVpUYXJJeG1EdnlOVnh4MzNrR1JGRFFSTG9JZW5HcnExNWdGQ3IwclZQRGJBY2FuWjlHOTBsMXBNUW1nS2hjTzZRUzZzdFRSNWMxZXVvWndFb29XQXpIUkw2SjNNaE_SAXRBVV95cUxPZ1BVMnd5aG5ZcWtPYUdWWTczNWxMZTNUdGhRRGpEeXJwVzBqTlRFX0tnRWtGUU8yNGJ2aFBZUVZPZXl1XzJMVTlqMWVSdUZFS0pZMHlPVVRBcS1ObXdiRy1zTFY0YU1GdVc5M210Z1JhV2N1ZA?oc=5",
+   "source": "포인트데일리",
+   "source_url": "https://www.pointdaily.co.kr",
+   "published": "2026-12-29T09:05:58+00:00",
+   "id": "5c4ca879f5",
+   "tags": [],
+   "raw_tags": [
+    "development:logistics"
    ],
    "regions": []
   },
