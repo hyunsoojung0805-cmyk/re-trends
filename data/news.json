@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:14+09:00",
+ "updated": "2027-01-02T18:54+09:00",
  "categories": {
   "development": {
    "label": "개발동향",
@@ -38,8 +38,23 @@
   "대한경제",
   "네이버페이 부동산"
  ],
- "count": 2628,
+ "count": 2629,
  "items": [
+  {
+   "title": "정부, 외국인 데이터센터 투자 안내서 발간…3월 시행 인공지능 특별법도 수록",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95TVhDVmxfVlh1b1RiUHlRMVF2M1JsSUR2SDk3VDBVdTNKOEtLamxXaDVka1o4OWRGaUEyeW1xbC1XU3RpWWg1ckg4ZmlTQWw3ZGx4bzFSVHBLMXdwMWxLYWEtaXJQa2JMY2t0Z3JURTTSAXBBVV95cUxPeU1YQ1ZsX1ZYdW9UYlB5UTFRdjNSbElEdkg5N1QwVXUzSjhLS2psV2g1ZGtaODlkRmlBMnltcWwtV1N0aVloNXJIOGZpU0FsN2RseG8xUlRwSzF3cDFsS2FhLWlyUGtiTGNrdGdyVEU0?oc=5",
+   "source": "한국미디어창업뉴스",
+   "source_url": "http://www.kmedia-news.com",
+   "published": "2027-01-02T09:12:06+00:00",
+   "id": "81811cd35c",
+   "tags": [
+    "development:datacenter"
+   ],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
   {
    "title": "한겨울 새빨간 유혹…호텔가 딸기 뷔페 ③쉐라톤 그랜드 인천",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtQ2pCX2ZmNzBKM3hIY1pVOUJIT2FQUDdQcWhhNWdobkdJZEpja3Q3a2RmZkRRS09PdVdHYTNGOWVISEVpNWFDcFBMQ2pIYTNpeGxIaFZfZ3RTRXh3NDlDQtIBeEFVX3lxTE4xY01XV1ZBVkJFU216ZjRFbkQtczl1RUFreGk3a2RRLWFqWlNGSmM3S1dXNWVvc2F6YWMxdkNlbFY5YXZJWEI3dnlSdDBfbFJxUm93SWV4dUVDbW96QVZWeG9zU2M5c2NSd1JyMkRwT3hrdF9QdkdsZg?oc=5",
@@ -40972,6 +40987,32 @@
  ],
  "hidden": [
   {
+   "title": "신용부도스와프(CDS) 프리미엄 읽는 법: 부도 위험에 매기는 보험료부터 국가 신용까지",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNM01nSjhZQ2MzSDRlOGk1OE9DVEZlSVh6amRSdXdkenM4MEJCTEVfRGl1Z0VyZVVBQ3E5ZEFrWXc1Y1V4ZE50MXQ4YTFJOUhUMEJiNENJMl9TX0pqblNSQWF2OENaY2dpSUtvTlB1ekRFMG9pYmJ3NVBaQjJMcklQS3BnMWpLNEI5TDNac1JBa1NkdzlndE50X2ZhYVpQb2Qtd0lxVzRuMlFySzV6QUdZbTF4b0VUSFpqcDU2dmY2dnRKMU4ybUcySmVzd1ZsX2xtdkhvOUliZW5aWmF5X3h5dW5xOVRpMmIwbV9sR3F6STlPYjJtZzZZTU96b3VDVXVkMUNUSTVJMmIzZWFuUGxEX1FYYnhHZDk3R0JYaTVB?oc=5",
+   "source": "데일리바이트",
+   "source_url": "https://www.mydailybyte.com",
+   "published": "2027-01-02T09:12:00+00:00",
+   "id": "ccf180eb4e",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "VIFC-HCMC는 국제 자본을 지역으로 유치하는 통로를 열어줍니다.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MVkt0dERpS2kyRkNOelFRcFdyLUt5SG9zUnRaXy1IZjRvX21MLUhkNGptS2llT293VG9zcVlsMXE2VVRvckpKR3FTSTgzUXBUcEZmZ183a3JyclJ3RnlpOEJtT1JUXzVLUzdpS2hmdVN1RUVRU2VYLXdadTM2QQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2027-01-02T09:01:34+00:00",
+   "id": "09ea500cba",
+   "tags": [],
+   "raw_tags": [
+    "capital:investor"
+   ],
+   "regions": []
+  },
+  {
    "title": "연휴에 만나는 ‘뷰티레스트 블랙’… 시몬스 정상 영업",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zWXVBMXNWdmhKQUpQWkdUX3RYRnBVaHNHWGROcHRaRWhlbHN1QnphcUxxUWtObXBqRXhLbG90Wm1OSndMQ245bkhUa0VPTUNkakh6c0V5NXo?oc=5",
    "source": "뷰어스",
@@ -41133,6 +41174,19 @@
    "tags": [],
    "raw_tags": [
     "capital:pension"
+   ],
+   "regions": []
+  },
+  {
+   "title": "기사 제목과 본문을 함께 읽어야 하는 바카라 신",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUTNwbnF4NVU3ZldwUmpTNGxpYWpCWmMwNzVQRmlyc1hzM1dpN0hPWHNoQlhaaktMZmZSTm5TQ2hsbnZvRno1ck5lSklJcW1tVHJCNk9LMWtwRkdfTUxUaHN4TnVRajRWV1BQcVB2SlBmbDEwaGZCQ1VYNnhDa3dDM2dKZ1JTQXNsdGZQTlJxRzl2dWl2d3RR?oc=5",
+   "source": "www.belpostel.com",
+   "source_url": "https://www.belpostel.com",
+   "published": "2027-01-02T03:52:51+00:00",
+   "id": "47e4821e57",
+   "tags": [],
+   "raw_tags": [
+    "shinsegae:group"
    ],
    "regions": []
   },
@@ -42560,6 +42614,19 @@
    "tags": [],
    "raw_tags": [
     "capital:investor"
+   ],
+   "regions": []
+  },
+  {
+   "title": "정부 R&D 재투자 구상…업계 'M&A·구주 시장 확대 시급'",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04OGFZWVpiQjhteThXREpaYm91TlVBZEFDejRONTUxc2MwZDk2eU9GbUNKa1VuLVNnbzRtOFdZTEJteDUxdG5DM2lhYVBMWVBQNVFmbVFNZ0llR0R5Y2F3MzhCM2U1UWF5Skp3?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-31T14:20:00+00:00",
+   "id": "265037f668",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
    ],
    "regions": []
   },
@@ -46364,6 +46431,20 @@
    "regions": []
   },
   {
+   "title": "정몽원 HL그룹 회장 장녀·차녀, 지분 확대 이어 나란히 전무 승진",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtZ0FXQkJwRk1pbVBIcUk4aXBDT0FhYWNDRzRxOW1iV3c2MmxDNWlHblVCbHRQdk5qeGtia3RnVzlpek9yTW9TOWhEQjJYXzg?oc=5",
+   "source": "딜사이트",
+   "source_url": "https://dealsite.co.kr",
+   "published": "2026-12-30T06:44:52+00:00",
+   "id": "f73c0efd82",
+   "tags": [],
+   "raw_tags": [
+    "capital:equity"
+   ],
+   "regions": [],
+   "pro": "딜사이트"
+  },
+  {
    "title": "1600조 굴릴 국민연금 운용역 뽑는다…\"AI는 두고 오세요\"",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sckFQVEczcUJ4c3pKaXZiOWp6a1F0M1U3V09tSE9lamkzVkZMdkFfN1NrNVRIOU9zbDljUUltaWw2VlAxRkFCbE5mc1loWV9UbjZpLWV5cXV1UUlzcEN3bQ?oc=5",
    "source": "아시아경제",
@@ -48308,6 +48389,19 @@
    "source_url": "https://www.economytribune.co.kr",
    "published": "2026-12-29T14:08:00+00:00",
    "id": "dd19d36c4c",
+   "tags": [],
+   "raw_tags": [
+    "development:datacenter"
+   ],
+   "regions": []
+  },
+  {
+   "title": "AI 데이터센터 발열 잡아라…국내 건설사 냉각 기술 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aTXNSSFFlQmdaV1hmYXpJck9XSTJkaWZqZ0JHZ2xqRzlPNDhQaHB6ZV94dVNrYS1GQVEyU2ZzM0hIc1dpUWFORTNDYmY4bkRsSDNiMWRSVkVKUmVnZzNiTVN2MGc?oc=5",
+   "source": "Dosya Haber",
+   "source_url": "https://dosyahaber.com",
+   "published": "2026-12-29T13:50:00+00:00",
+   "id": "0fb60fc407",
    "tags": [],
    "raw_tags": [
     "development:datacenter"
